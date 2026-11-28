@@ -1,0 +1,167 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "Medicare Plan Finder",
+   "url": "https://www.medicare.gov/plan-compare/",
+   "note": "Compare Part D and Medicare Advantage plans sold in your ZIP code.",
+   "match": [
+    "advantage",
+    "part d",
+    "drug plan",
+    "formulary",
+    "compare plan",
+    "plan finder",
+    "choose",
+    "switch"
+   ],
+   "default": true
+  },
+  {
+   "name": "Find your State Health Insurance Assistance Program (SHIP)",
+   "url": "https://www.shiphelp.org/",
+   "note": "Free, unbiased one-on-one Medicare counseling in your state.",
+   "match": [
+    "enroll",
+    "state",
+    "counsel",
+    "help",
+    "resources",
+    "situation",
+    "confus",
+    "mistake"
+   ],
+   "default": true
+  },
+  {
+   "name": "Medigap plans and prices in your area",
+   "url": "https://www.medicare.gov/medigap-supplemental-insurance-plans/",
+   "note": "See which Medigap policies are sold where you live and what they cost.",
+   "match": [
+    "medigap",
+    "supplement",
+    "plan g",
+    "plan n",
+    "plan f"
+   ]
+  },
+  {
+   "name": "Sign up for Medicare (Social Security)",
+   "url": "https://www.ssa.gov/medicare/sign-up",
+   "note": "Apply for Part A and Part B online through Social Security.",
+   "match": [
+    "enroll",
+    "sign up",
+    "signing up",
+    "part a",
+    "part b",
+    "turning 65",
+    "late enrollment",
+    "penalt",
+    "eligib",
+    "qualif"
+   ]
+  },
+  {
+   "name": "Medicare Savings Programs",
+   "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+   "note": "Check whether your state can pay your Part B premium and cost sharing.",
+   "match": [
+    "low income",
+    "savings program",
+    "medicaid",
+    "dual",
+    "afford",
+    "help paying",
+    "pay less",
+    "costs less"
+   ]
+  },
+  {
+   "name": "Extra Help with drug costs (Social Security)",
+   "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+   "note": "Apply for help paying Part D premiums, deductibles and copays.",
+   "match": [
+    "part d",
+    "drug",
+    "prescription",
+    "glp",
+    "ozempic",
+    "wegovy",
+    "insulin",
+    "extra help"
+   ]
+  },
+  {
+   "name": "Is my test, item or service covered?",
+   "url": "https://www.medicare.gov/coverage",
+   "note": "Look up whether Original Medicare covers a specific service.",
+   "match": [
+    "cover",
+    "dental",
+    "vision",
+    "hearing",
+    "test",
+    "screening",
+    "service",
+    "surgery",
+    "therapy",
+    "equipment"
+   ]
+  },
+  {
+   "name": "Current Medicare costs",
+   "url": "https://www.medicare.gov/basics/costs/medicare-costs",
+   "note": "This year's official Part A and Part B premiums and deductibles.",
+   "match": [
+    "cost",
+    "premium",
+    "deductible",
+    "price",
+    "pay",
+    "2026",
+    "2027"
+   ]
+  },
+  {
+   "name": "Request a lower IRMAA (Social Security)",
+   "url": "https://www.ssa.gov/medicare/lower-irmaa",
+   "note": "Ask Social Security to recalculate IRMAA after a life-changing event such as retirement.",
+   "match": [
+    "irmaa",
+    "income related",
+    "high income",
+    "retire"
+   ]
+  },
+  {
+   "name": "Medicare Care Compare",
+   "url": "https://www.medicare.gov/care-compare/",
+   "note": "Find and compare doctors, hospitals, nursing homes and home health agencies.",
+   "match": [
+    "doctor",
+    "hospital",
+    "nursing",
+    "provider",
+    "home health",
+    "hospice",
+    "specialist",
+    "network"
+   ]
+  },
+  {
+   "name": "Medicare & You handbook",
+   "url": "https://www.medicare.gov/medicare-and-you",
+   "note": "The official yearly handbook mailed to every beneficiary.",
+   "match": [
+    "original medicare",
+    "basics",
+    "explained",
+    "beginner",
+    "new to medicare"
+   ],
+   "default": true
+  }
+ ]
+}

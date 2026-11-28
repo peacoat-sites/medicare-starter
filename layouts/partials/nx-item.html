@@ -1,0 +1,2 @@
+{{- $host := replaceRE `^www\.` "" (urls.Parse .url).Host -}}
+<li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a><span class="nx-host">{{ $host }}</span><span class="nx-note">{{ .note }}</span></li>
