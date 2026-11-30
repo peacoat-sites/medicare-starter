@@ -62,7 +62,7 @@ Once you leave that qualifying job-based coverage, you get a [Special Enrollment
 
 There are a few situations where I see people get caught off guard more than others.
 
-Self-employed people who buy their own health insurance on the individual market sometimes assume that coverage counts as a penalty exemption. It doesn't. If your coverage isn't coming from an employer group plan tied to active employment, you're not protected.
+[Self-employed people](/medicare-for-self-employed-people/) who buy their own health insurance on the individual market sometimes assume that coverage counts as a penalty exemption. It doesn't. If your coverage isn't coming from an employer group plan tied to active employment, you're not protected.
 
 People who retire before 65 and get covered through COBRA are in a genuinely tricky spot. They might coast on COBRA until it runs out, thinking they've been covered and are fine. But COBRA, as I mentioned, doesn't count as qualifying coverage for the Part B penalty exemption. If you're turning 65 while on COBRA and you don't enroll in Part B during your IEP, you're accumulating a penalty the whole time. AARP's Medicare resource center has a solid breakdown of exactly this scenario if you want to read through the details at your own pace.
 

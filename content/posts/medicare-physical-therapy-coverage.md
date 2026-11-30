@@ -1,8 +1,8 @@
 ---
-title: "Does Medicare Cover Physical Therapy?"
+title: "Does Medicare Cover Physical Therapy? Limits and Approval"
 date: 2026-07-03T15:59:48.631341+00:00
 draft: false
-description: "Learn about Medicare physical therapy coverage limits, eligibility requirements, and how to access PT services. Understand copays, deductibles, and approval pro"
+description: "Medicare physical therapy coverage depends on your plan type. See how pre-authorization works, what happens when PT is denied, and paperwork you need."
 image: "/img/heroes/24193871.jpg"
 categories: ["Medicare Costs"]
 tags: ["medicare", "physical", "therapy", "coverage"]

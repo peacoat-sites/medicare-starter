@@ -3,7 +3,7 @@ title: "Does Medicare Cover Vision? Eye Exams, Glasses and Costs"
 date: 2026-07-27T16:31:21.974755+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Original Medicare does not cover routine eye exams, glasses or contacts, but it does cover some medical eye care. See what's covered, costs, and Advantage options."
+description: "Medicare vision coverage is limited: Original Medicare skips routine eye exams, glasses and contacts. See costs, Advantage benefits and standalone plans."
 image: "/img/heroes/7179233.jpg"
 categories: ["Medicare Costs"]
 tags: ["medicare", "vision", "coverage", "cost"]

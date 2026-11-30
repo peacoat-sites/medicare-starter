@@ -2,7 +2,7 @@
 title: "Self-Employed Medicare Options: A Complete Guide"
 date: 2026-07-07T16:39:29.917711+00:00
 draft: false
-description: "Learn how self-employed workers can get Medicare coverage, understand enrollment rules, costs, and supplement plans to protect your health and finances."
+description: "Self-employed people handle Medicare enrollment alone. See what to sign up for, Original Medicare vs. Advantage, timing, and premium costs on income."
 image: "/img/heroes/5749140.jpg"
 categories: ["Special Situations"]
 tags: ["medicare", "self", "employed", "people"]

@@ -34,7 +34,7 @@ This distinction will change your entire enrollment strategy. A lot of people at
 
 What if you're covered under your spouse's plan instead of your own? Same rules apply based on your spouse's employer size. If your spouse works at a company with 20+ employees, that plan is primary for you, even though you're the Medicare beneficiary.
 
-[RELATED: Medicare Enrollment Periods Explained]
+[RELATED: [Medicare Enrollment](/medicare-enrollment-at-65/) Periods Explained]
 
 ---
 

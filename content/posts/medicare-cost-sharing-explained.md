@@ -1,5 +1,5 @@
 ---
-title: "Medicare Cost Sharing: Deductibles, Copays, and Coinsurance Explained"
+title: "Medicare Cost Sharing: Copays, Coinsurance, Deductibles"
 date: 2026-07-29T15:56:18.644601+00:00
 lastmod: 2026-11-26
 draft: false

@@ -90,7 +90,7 @@ If you're approaching 65 or helping a parent figure this out, Medicare.gov is th
 
 ## The Low-Income Help Programs Florida Doesn't Advertise Well Enough
 
-Florida has a meaningful population of Medicare beneficiaries who struggle with costs but don't know help is available. The federal Extra Help program (also called the Low-Income Subsidy, or LIS) can dramatically reduce Part D drug costs, sometimes to $0 premiums and just a few dollars per prescription. Separately, Florida's Medicaid program offers Medicare Savings Programs (MSPs) that can pay your Part B premium (currently $202.90 per month in 2026) and sometimes more.
+Florida has a meaningful population of Medicare beneficiaries who struggle with costs but don't know help is available. The federal [Extra Help program](/medicare-extra-help-program/) (also called the Low-Income Subsidy, or LIS) can dramatically reduce Part D drug costs, sometimes to $0 premiums and just a few dollars per prescription. Separately, Florida's Medicaid program offers Medicare Savings Programs (MSPs) that can pay your Part B premium (currently $202.90 per month in 2026) and sometimes more.
 
 The income and asset thresholds for these programs are more generous than most people assume. A single person can often qualify for some level of MSP assistance even with modest savings. Yet application rates are frustratingly low, largely because people assume they won't qualify without checking.
 

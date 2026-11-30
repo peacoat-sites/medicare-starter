@@ -2,7 +2,7 @@
 title: "How to Choose the Right Medicare Part D Plan"
 date: 2026-05-25T16:06:12.216608+00:00
 draft: false
-description: "Compare the best Medicare Part D plans for 2026 by premiums, drug coverage, and star ratings to find the most affordable prescription drug plan for your needs."
+description: "The best Medicare Part D plan depends on your drugs, not just the premium. See the 2026 changes, what to compare side by side, and how Extra Help works."
 image: "/img/heroes/9155926.jpg"
 categories: ["Part D Drug Coverage"]
 tags: ["best", "Medicare", "Part", "plans", "2026"]

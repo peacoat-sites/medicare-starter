@@ -75,7 +75,7 @@ Scenario 2: Consider a 68-year-old who retires June 30, starts COBRA July 1, and
 Action: He enrolls 10 months after employer coverage ended.
 Result: 10-month gap counts as one full 12-month period. Part B penalty of 10% added permanently. At the current premium, that's roughly an extra $17.47 per month for life.
 
-COBRA does not extend your SEP. Retiree insurance from a former employer does not extend your SEP. This is the single most commonly misunderstood rule in Medicare enrollment, and I've never seen a clear official handout that explains it in plain terms.
+COBRA does not extend your SEP. Retiree insurance from a former employer does not extend your SEP. This is the single most commonly misunderstood rule in [Medicare enrollment](/medicare-enrollment-at-65/), and I've never seen a clear official handout that explains it in plain terms.
 
 ## Initial Enrollment Period Timing: The Detail Nobody Mentions
 

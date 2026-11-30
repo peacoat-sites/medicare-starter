@@ -84,7 +84,7 @@ A few concrete resources worth knowing.
 
 The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free counseling in every state. SHIP counselors can walk you through what your specific Advantage or Medigap plan covers and help you compare alternatives during Open Enrollment (October 15 to December 7 each year). If you haven't talked to a SHIP counselor before switching plans, you're missing a free resource that could save you thousands.
 
-Some state Medicaid programs cover hearing aids for dual-eligible beneficiaries, meaning people who qualify for both Medicare and Medicaid. Benefits vary considerably by state. California's Medi-Cal covers them. Texas Medicaid covers them under certain circumstances. If you have limited income and assets, it's worth checking whether you qualify for a Medicare Savings Program, which could open Medicaid eligibility and with it, hearing coverage.
+Some state Medicaid programs [cover hearing aids](/does-medicare-cover-hearing-aids/) for dual-eligible beneficiaries, meaning people who qualify for both Medicare and Medicaid. Benefits vary considerably by state. California's Medi-Cal covers them. Texas Medicaid covers them under certain circumstances. If you have limited income and assets, it's worth checking whether you qualify for a Medicare Savings Program, which could open Medicaid eligibility and with it, hearing coverage.
 
 The Hearing Loss Association of America maintains a database of financial assistance programs, including manufacturer discount programs (most major brands offer them for low-income patients), state vocational rehabilitation funding, and charitable organizations that provide aids at low or no cost.
 

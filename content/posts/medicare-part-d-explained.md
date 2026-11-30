@@ -87,7 +87,7 @@ Open Enrollment runs October 15 through December 7 annually. Changes take effect
 
 ## Extra Help: The Low-Income Subsidy You May Qualify For
 
-If money is tight, don't skip the Extra Help program (also called the Low-Income Subsidy). It's a federal program helping people with limited income and resources pay for Part D premiums, deductibles, and copays. In 2026, income below 150% of the federal poverty level (about $23,475 for a single person) and resources under $18,090 may qualify you.
+If money is tight, don't skip the [Extra Help program](/medicare-extra-help-program/) (also called the Low-Income Subsidy). It's a federal program helping people with limited income and resources pay for Part D premiums, deductibles, and copays. In 2026, income below 150% of the federal poverty level (about $23,475 for a single person) and resources under $18,090 may qualify you.
 
 Extra Help isn't a secret. It's just dramatically underused. Millions of eligible people never apply. The Social Security Administration handles applications at ssa.gov or 1-800-772-1213.
 

@@ -111,7 +111,7 @@ The safest move: call Medicare directly at 1-800-MEDICARE, and also talk to your
 
 ## How to Check Both Accounts, Right Now
 
-If you haven't looked at your My Social Security account online, go do it today at ssa.gov/myaccount. You can see your projected Social Security benefit at 62, at your full retirement age, and at 70. You can verify your earnings record. And you can check your Medicare enrollment status.
+If you haven't looked at your My Social Security account online, go do it today at ssa.gov/myaccount. You can see your projected Social Security benefit at 62, at your full retirement age, and at 70. You can verify your earnings record. And you can check your [Medicare enrollment](/medicare-enrollment-at-65/) status.
 
 For Medicare-specific information, [Medicare.gov](https://www.medicare.gov/) has a plan comparison tool that lets you plug in your zip code and medications to compare Part D and Medicare Advantage options side by side. I use it with clients every fall during Open Enrollment. It's not perfect, but it's the most useful free tool available.
 

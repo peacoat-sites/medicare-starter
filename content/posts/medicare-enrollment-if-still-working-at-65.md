@@ -37,7 +37,7 @@ Here's what I tell people in this situation first: the rules depend almost entir
 | 20+ employees | Employer plan is primary | Enroll at 65 (generally recommended) | Can delay without penalty if creditable coverage exists | Can delay without penalty if creditable coverage exists |
 | Fewer than 20 employees | Medicare is primary | Enroll at 65 | Enroll at 65 to avoid penalty | Enroll at 65 to avoid penalty |
 
-Your employer's size is the single most important fact you need to know before you make any Medicare decision at 65. If the company you work for has 20 or more employees, your employer-sponsored health plan is considered the "primary" payer, meaning it pays first on your claims, and Medicare would only pay second. In that situation, you generally have real options, and delaying Medicare enrollment is often perfectly fine.
+Your employer's size is the single most important fact you need to know before you make any Medicare decision at 65. If the company you work for has 20 or more employees, your employer-sponsored health plan is considered the "primary" payer, meaning it pays first on your claims, and Medicare would only pay second. In that situation, you generally have real options, and delaying [Medicare enrollment](/medicare-enrollment-at-65/) is often perfectly fine.
 
 If your employer has fewer than 20 employees, Medicare becomes the primary payer the moment you're eligible, even if you haven't enrolled. That means your employer plan may start paying as if Medicare had already covered its share, leaving you responsible for a chunk of your bills that Medicare would have covered if you'd actually enrolled. This catches people off guard constantly, and it's one of the most expensive mistakes you can make.
 

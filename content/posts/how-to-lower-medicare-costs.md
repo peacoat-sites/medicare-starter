@@ -48,7 +48,7 @@ That's not a complaint about Medicare; I think it's genuinely one of the most va
 
 Before we talk about plan optimization or drug cost tricks, I want to make sure you haven't missed something much bigger. There are federal and state programs specifically designed to reduce Medicare costs for people with limited income and resources, and they go dramatically underused. These programs go underused, and many eligible people never enroll.
 
-The big one is the Extra Help program (also called the Low Income Subsidy, or LIS). It helps pay for Part D prescription drug costs, including premiums, deductibles, and copays. Depending on your income and assets, it could meaningfully lower your annual drug costs. You apply through Social Security at ssa.gov or call 1-800-772-1213.
+The big one is the [Extra Help program](/medicare-extra-help-program/) (also called the Low Income Subsidy, or LIS). It helps pay for Part D prescription drug costs, including premiums, deductibles, and copays. Depending on your income and assets, it could meaningfully lower your annual drug costs. You apply through Social Security at ssa.gov or call 1-800-772-1213.
 
 There's also the [Medicare Savings Program (MSP)](/medicare-savings-programs/), actually a group of four related programs, that can pay your Part B premium, deductibles, and copays if you meet income limits. The income thresholds are higher than most people expect, so don't rule yourself out before you check. Your state Medicaid office handles enrollment.
 

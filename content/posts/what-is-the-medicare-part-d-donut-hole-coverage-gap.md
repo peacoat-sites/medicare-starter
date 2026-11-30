@@ -71,7 +71,7 @@ If you're in one of those situations and struggling, the first thing to do is ca
 
 ## Extra Help: The Coverage Gap Doesn't Apply to Everyone
 
-If your income and resources fall below certain thresholds, you may qualify for the federal Extra Help program (also called the Low Income Subsidy, or LIS). Extra Help completely eliminates the coverage gap. No donut hole at all. You'll pay reduced copays throughout the year, and many people on Extra Help pay very little for their prescriptions regardless of which stage they're in.
+If your income and resources fall below certain thresholds, you may qualify for the federal [Extra Help program](/medicare-extra-help-program/) (also called the Low Income Subsidy, or LIS). Extra Help completely eliminates the coverage gap. No donut hole at all. You'll pay reduced copays throughout the year, and many people on Extra Help pay very little for their prescriptions regardless of which stage they're in.
 
 You apply for Extra Help through the Social Security Administration, either online at ssa.gov or by calling 1-800-772-1213. It's one of the most underused benefits in Medicare, partly because people don't know it exists or assume they won't qualify. Worth a 20-minute application to find out.
 

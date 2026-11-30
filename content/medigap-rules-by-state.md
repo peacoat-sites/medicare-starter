@@ -1,5 +1,5 @@
 ---
-title: "Medigap Rules by State: Birthday Rules, Guaranteed Issue, and What Plan G Really Costs"
+title: "Medicare Birthday Rule States: Medigap Rules and Plan G"
 slug: "medigap-rules-by-state"
 date: 2026-07-18
 lastmod: 2026-11-26

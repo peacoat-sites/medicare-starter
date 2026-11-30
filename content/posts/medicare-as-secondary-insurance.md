@@ -2,7 +2,7 @@
 title: "When Medicare Becomes Your Second Insurance Plan"
 date: 2026-06-24T16:33:40.208064+00:00
 draft: false
-description: "Learn how Medicare works as secondary insurance, what it covers after your primary plan pays, and how coordination of benefits can reduce your out-of-pocket cos"
+description: "Medicare can be secondary insurance and pays after your other insurer. See the basic rules, how claims are processed, and the working past 65 decision."
 image: "/img/heroes/32642485.jpg"
 categories: ["Special Situations"]
 tags: ["medicare", "secondary", "insurance"]

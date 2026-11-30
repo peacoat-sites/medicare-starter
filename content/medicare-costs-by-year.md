@@ -3,7 +3,7 @@ title: "Medicare Costs 2027: Premiums and Deductibles vs. 2026"
 date: 2026-01-03
 lastmod: 2026-11-26
 draft: false
-description: "Official 2027 Medicare costs from CMS: Part B is $209.40 a month with a $292 deductible, and the Part A deductible is $1,776. Compare 2026 and every year since 2015."
+description: "How much are Medicare premiums in 2027? Part B is $209.40 a month with a $292 deductible, per CMS. See what changed from 2026 and how Part B moved by year."
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

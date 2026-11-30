@@ -89,7 +89,7 @@ Part D, Medicare's prescription drug program, is optional. You choose a stand-al
 
 Someone who gets Medicare at age 40 and skips Part D will pay a penalty that continues across potentially decades of enrollment. Don't make that call.
 
-Worked example: A 44-year-old woman on SSDI decided Part D wasn't worth it since she only took two generic medications. She went 36 months without creditable coverage. Her penalty was calculated as 1% of the national base beneficiary premium ($38.99 in 2026) per uncovered month, so 36% of $38.99, about $14.00 (rounded to the nearest $0.10), added to her monthly premium permanently. That's an extra $14.00 every single month, every year, for the rest of her Medicare enrollment. Over 20 years: more than $3,300 in penalties for skipping a plan that would have cost her far less than that.
+Worked example: A 44-year-old woman on SSDI decided Part D wasn't worth it since she only took two generic medications. She went 36 months without creditable coverage. Her penalty was calculated as 1% of the national base beneficiary premium ($38.99 in 2026) per uncovered month, so 36% of $38.99, about $14.00 (rounded to the nearest $0.10), added to her monthly premium permanently. That's an extra $14.00 every single month, every year, for the rest of her [Medicare enrollment](/medicare-enrollment-at-65/). Over 20 years: more than $3,300 in penalties for skipping a plan that would have cost her far less than that.
 
 ## Sources
 

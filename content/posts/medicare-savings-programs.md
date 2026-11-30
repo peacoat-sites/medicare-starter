@@ -32,7 +32,7 @@ That's the thing about Medicare Savings Programs (MSPs). They're not hidden exac
 
 ## What Medicare Savings Programs Actually Are
 
-MSPs are state-administered programs funded jointly by states and the federal government through Medicaid. There are four of them, and they all do the same basic thing: they pay for some or all of your Medicare cost-sharing if your income and assets fall below certain thresholds. The four programs have bureaucratic names, but here's what they actually do:
+MSPs are state-administered programs funded jointly by states and the federal government through Medicaid. There are four of them, and they all do the same basic thing: they pay for some or all of your [Medicare cost-sharing](/medicare-cost-sharing-explained/) if your income and assets fall below certain thresholds. The four programs have bureaucratic names, but here's what they actually do:
 
 The **Qualified Medicare Beneficiary (QMB)** program is the most comprehensive. It covers your Part A premium (if you have one), your Part B premium, and your deductibles, copays, and coinsurance across both parts. If you're enrolled in QMB, Medicare providers are actually prohibited by federal law from billing you for cost-sharing. Not just supposed to not bill you. Prohibited. Some people enrolled in QMB still receive bills from providers who aren't aware of or don't follow this rule. You can push back on those.
 

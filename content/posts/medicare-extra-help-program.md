@@ -2,7 +2,7 @@
 title: "Who Qualifies For Medicare Extra Help?"
 date: 2026-05-24T23:38:53.590249+00:00
 draft: false
-description: "Learn how the Medicare Extra Help program reduces prescription drug costs for eligible beneficiaries. Find out if you qualify and how to apply for this valuable"
+description: "Medicare Extra Help can cut prescription drug costs to almost nothing. See who qualifies, how to apply, what it covers, and what to do if denied."
 image: "/img/heroes/7567600.jpg"
 categories: ["Part D Drug Coverage"]
 tags: ["Medicare", "Extra", "Help", "program"]

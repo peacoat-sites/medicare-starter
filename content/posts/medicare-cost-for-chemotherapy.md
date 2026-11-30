@@ -3,7 +3,7 @@ title: "$100,000 Chemotherapy Costs: What Medicare Actually Covers"
 date: 2026-08-09T14:45:56.425183+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Learn how Medicare covers chemotherapy costs, typical expenses, and out-of-pocket costs patients face during cancer treatment."
+description: "Chemo bills can top $100,000, so what does Medicare actually cover? See how Parts B and D split it, real out-of-pocket numbers, and where Medigap helps."
 image: "/img/heroes/6436246.jpg"
 categories: ["Medicare Costs"]
 tags: ["medicare", "cost", "chemotherapy"]

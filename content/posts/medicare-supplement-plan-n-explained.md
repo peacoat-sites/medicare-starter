@@ -1,8 +1,8 @@
 ---
-title: "Plan N Coverage: What You're Really Getting"
+title: "Medicare Supplement Plan N: What It Covers and Costs"
 date: 2026-05-23T17:50:59.830498+00:00
 draft: false
-description: "Compare Medicare Supplement Plan N costs and coverage. Learn what it covers, its copays, and whether this affordable Medigap plan is right for your needs."
+description: "Medicare Supplement Plan N explained: how it compares with Plans G and F, the Part B excess charge question, typical costs, and how to apply."
 image: "/img/heroes/5466281.jpg"
 categories: ["Medigap Plans"]
 tags: ["Medicare", "supplement", "Plan", "explained"]

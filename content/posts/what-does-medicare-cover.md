@@ -67,7 +67,7 @@ Original Medicare (Parts A and B) doesn't cover most prescriptions you take at h
 
 Part D plans come from private insurance companies approved by Medicare. You get a standalone Part D plan if you have Original Medicare, or it might be bundled into a Medicare Advantage plan. Each plan has a formulary, a list of covered drugs and their cost tiers. Generic drugs sit in lower tiers with lower copays. Specialty drugs land in higher tiers with bigger cost-sharing.
 
-Understand the Extra Help program (Low Income Subsidy, or LIS). If your income and resources fall below certain thresholds, you may qualify for help paying Part D premiums, deductibles, and copays. This can save hundreds of dollars a year. Apply through the Social Security Administration.
+Understand the [Extra Help program](/medicare-extra-help-program/) (Low Income Subsidy, or LIS). If your income and resources fall below certain thresholds, you may qualify for help paying Part D premiums, deductibles, and copays. This can save hundreds of dollars a year. Apply through the Social Security Administration.
 
 If you take multiple prescriptions, comparing Part D plans before open enrollment closes each year is worth your time. The Medicare Plan Finder tool on [Medicare.gov](https://www.medicare.gov/) lets you plug in your exact medications and see what each plan costs annually.
 

@@ -2,7 +2,7 @@
 title: "When to Sign Up for Medicare at 65"
 date: 2026-06-09T16:41:02.520681+00:00
 draft: false
-description: "Learn when and how to enroll in Medicare at 65, key deadlines to avoid penalties, and which parts A, B, C, and D you may need for full coverage."
+description: "You can sign up for Medicare during a seven month window around your 65th birthday. See who must enroll, the IRMAA trap, and the steps in order."
 image: "/img/heroes/7867665.jpg"
 categories: ["Enrollment Periods"]
 tags: ["Medicare", "enrollment"]

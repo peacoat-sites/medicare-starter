@@ -3,7 +3,7 @@ title: "Medicare Advantage OTC Benefits: What You Can Buy"
 date: 2026-08-02T15:13:34.849077+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Learn which over-the-counter products Medicare Advantage plans cover, eligibility requirements, and how to use your OTC benefits."
+description: "Medicare Advantage supplemental benefits like the OTC credit cover more than aspirin. See what it covers, how much it is worth, and where to spend it."
 image: "/img/heroes/8667534.jpg"
 categories: ["Medicare Advantage"]
 tags: ["medicare", "advantage", "benefits"]

@@ -1,5 +1,5 @@
 ---
-title: "Medicare Eye Exam Coverage: What It Pays For and What It Skips"
+title: "Does Medicare Cover Eye Exams? What It Pays and Skips"
 date: 2026-07-08T16:07:53.574272+00:00
 lastmod: 2026-11-26
 draft: false

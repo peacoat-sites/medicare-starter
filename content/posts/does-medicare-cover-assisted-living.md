@@ -1,9 +1,9 @@
 ---
-title: "Medicare and Assisted Living: Coverage Facts You Need"
+title: "Does Medicare Cover Assisted Living? What Pays Instead"
 date: 2026-07-14T15:39:26.756459+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Learn what Medicare covers for assisted living costs, eligibility requirements, and alternative payment options to help plan your care."
+description: "Medicare does not cover assisted living. See what it does cover, the real costs involved, what actually pays for assisted living and what Medigap won't fix."
 image: "/img/heroes/16364306.jpg"
 categories: ["Does Medicare Cover"]
 tags: ["does", "medicare", "cover", "assisted", "living"]

@@ -81,7 +81,7 @@ After age 65, HSA withdrawals for non-medical expenses become penalty-free (you'
 
 ## Timing Strategy: Getting the Most Out of Both
 
-If you're still working at 65 and have good employer coverage, you have options most people don't take advantage of. You can delay Medicare enrollment without penalty as long as you're actively employed and covered by employer-sponsored health insurance (through your own employer, not a spouse's in all cases, verify with your HR team). Delaying Medicare lets you keep contributing to your HSA.
+If you're still working at 65 and have good employer coverage, you have options most people don't take advantage of. You can delay [Medicare enrollment](/medicare-enrollment-at-65/) without penalty as long as you're actively employed and covered by employer-sponsored health insurance (through your own employer, not a spouse's in all cases, verify with your HR team). Delaying Medicare lets you keep contributing to your HSA.
 
 The math works. HSA contribution limits in 2026 allow $4,300 for self-only coverage plus a $1,000 catch-up contribution for those 55 and over, so $5,300 per year in tax-advantaged savings you'd lose the moment you enroll in Medicare. For someone who stays employed from 65 to 67, that's potentially over $10,000 in additional tax-free savings.
 

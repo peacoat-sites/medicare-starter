@@ -2,7 +2,7 @@
 title: "Find Your Best Medicare Plan by Location"
 date: 2026-06-29T17:11:39.608367+00:00
 draft: false
-description: "Find Medicare plans in your area by entering your zip code. Compare coverage options, costs, and benefits to choose the best plan for your needs."
+description: "The Medicare.gov Plan Finder lets you find a plan by zip code. Get the steps, how to read results, and how Part D-only searches work."
 image: "/img/heroes/5647209.jpg"
 categories: ["State Medicare Resources"]
 tags: ["medicare", "plan", "finder", "code"]

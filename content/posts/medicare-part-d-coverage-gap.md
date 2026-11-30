@@ -2,7 +2,7 @@
 title: "How To Navigate The Medicare Part D Coverage Gap"
 date: 2026-05-29T13:50:32.184846+00:00
 draft: false
-description: "Learn how the Medicare Part D coverage gap works, what costs you may face, and how to save money on prescription drugs while in the donut hole."
+description: "The Medicare coverage gap is a Part D spending phase where your drug costs change. See the four phases, the 2025 change, and ways to lower costs."
 image: "/img/heroes/12512675.jpg"
 categories: ["Part D Drug Coverage"]
 tags: ["Medicare", "Part", "coverage"]

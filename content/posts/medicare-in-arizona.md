@@ -3,7 +3,7 @@ title: "Medicare in Arizona: Coverage Options and Enrollment"
 date: 2026-08-13T15:08:42.174532+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Learn about Medicare coverage options available to Arizona residents, including eligibility requirements, enrollment periods, and local resources for beneficiar"
+description: "Medicare Arizona plans vary by zip code. See Original Medicare vs. Advantage, the snowbird problem, Part D coverage, and help from the Arizona SHIP."
 image: "/img/heroes/8376222.jpg"
 categories: ["State Medicare Resources"]
 tags: ["medicare", "arizona"]

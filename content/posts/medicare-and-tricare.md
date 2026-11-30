@@ -2,7 +2,7 @@
 title: "TRICARE and Medicare: Which Coverage Works Best"
 date: 2026-05-25T14:56:18.386547+00:00
 draft: false
-description: "Learn how Medicare and TRICARE work together to cover military retirees. Discover coordination of benefits, enrollment tips, and how to maximize your coverage."
+description: "TRICARE and Medicare work together for military retirees. See how coordination of benefits, TRICARE for Life, and Medicare Advantage affect your costs."
 image: "/img/heroes/4990545.jpg"
 categories: ["Special Situations"]
 tags: ["Medicare", "and", "TRICARE"]

@@ -104,7 +104,7 @@ This one sounds obvious, but it's worth saying. Dropping your Part D plan to sav
 
 ## The Low-Income Exception: Extra Help and Penalty Waivers
 
-The late enrollment penalty has one meaningful carve-out: the Extra Help program, sometimes called the Low-Income Subsidy (LIS).
+The late enrollment penalty has one meaningful carve-out: the [Extra Help program](/medicare-extra-help-program/), sometimes called the Low-Income Subsidy (LIS).
 
 If you qualify for Extra Help, Medicare's program that assists with Part D premiums, deductibles, and copays, you are not subject to the late enrollment penalty. Not reduced. Eliminated entirely.
 

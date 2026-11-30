@@ -2,7 +2,7 @@
 title: "Compare Medicare Plans Side-by-Side for Lower Costs"
 date: 2026-06-28T15:25:06.511990+00:00
 draft: false
-description: "Learn how to compare Medicare plan costs including premiums, deductibles, and out-of-pocket maximums to find the best coverage for your budget."
+description: "A Medicare plan comparison that goes beyond premiums: the numbers that matter, how to run them, often forgotten costs, and where to get free help."
 image: "/img/heroes/7731335.jpg"
 categories: ["Medicare Costs"]
 tags: ["compare", "medicare", "plans", "cost"]

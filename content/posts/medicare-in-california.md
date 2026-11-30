@@ -2,7 +2,7 @@
 title: "California Medicare Plans: Your Complete Coverage Guide"
 date: 2026-06-02T12:56:47.779993+00:00
 draft: false
-description: "Learn how Medicare works in California, including coverage options, costs, and how to enroll. Find plans that fit your health needs and budget in the Golden Sta"
+description: "Medicare in California varies by ZIP code. See Original Medicare, Advantage options, Part D, California programs that cut costs, and how to enroll."
 image: "/img/heroes/8083429.jpg"
 categories: ["State Medicare Resources"]
 tags: ["Medicare", "California"]

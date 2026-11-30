@@ -2,7 +2,7 @@
 title: "Plan G Medicare Supplement: Coverage Details Decoded"
 date: 2026-05-25T14:16:54.004273+00:00
 draft: false
-description: "Discover how Medicare Supplement Plan G works, what it covers, costs, and why it's one of the most popular Medigap options for reducing out-of-pocket expenses."
+description: "Medicare Supplement Plan G explained: what it covers, how much it costs, how it compares with Plan F, and when to enroll for Medigap."
 image: "/img/heroes/5466280.jpg"
 categories: ["Medigap Plans"]
 tags: ["Medicare", "supplement", "Plan", "explained"]
