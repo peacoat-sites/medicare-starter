@@ -177,6 +177,11 @@ body { font-feature-settings: "cv11", "ss01"; }
   :root body a:not([class*="btn"]):not([class*="cta"]):not([class*="chip"]):not(.hero-feature-card):not(.site-logo) { color: color-mix(in srgb, var(--accent) 62%, #fff); }
   :root body :is(.post-content, .about-wrap, .ap-bio) a:not([class]) { color: color-mix(in srgb, var(--accent) 62%, #fff); }
   :root body .site-header a:not([class*="btn"]), :root body .site-footer a:not(.beams-card-link) { color: rgba(255,255,255,.86) !important; }
+  @media (min-width: 769px) {
+    :root body .site-nav .nav-tools-menu { background: var(--surface); border-color: rgba(255,255,255,.12); }
+    :root body .site-nav .nav-tools-menu .nt-item:hover { background: rgba(255,255,255,.08); }
+    :root body .site-nav .nav-tools-menu .nt-quiz { border-bottom-color: rgba(255,255,255,.12); }
+  }
   :root body :is(h1, h2, h3, h4) a, :root body .article-card a, :root body [class*="title"] a, :root body a [class*="title"] { color: var(--text); }
   /* Surfaces: white cards, quiz panels, buttons and light inline callouts move to dark surfaces */
   .hero-feature-card, .article-card, .widget, .quiz, .quiz-opt, .afb-btn, .amazon-card, .amazon-inline, .cta-box, .next-read, .nr-card, .qc, .quiz-cta, .ap-hero, .author-bio, .faq-item, .toc, .kt, .cf-input, .cf-textarea { background-color: var(--surface) !important; border-color: var(--border) !important; }
