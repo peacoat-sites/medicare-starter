@@ -225,7 +225,7 @@ body { font-feature-settings: "cv11", "ss01"; }
 @media not (prefers-color-scheme: dark) { :root:root { --stone: #5b6676; } }
 @media (prefers-color-scheme: dark) { :root body .kt > div:first-child { color: color-mix(in srgb, var(--accent) 62%, #fff) !important; } }
 :root body :is(.article-cat, .post-cat, .hero-feature-badge, .hero-feature-cat, .beams-card-label) { font-size: 11px; }
-:root body p.disclaimer { font-size: 12px; }
+:root body p.disclaimer { font-size: 12px !important; }
 </style>
 
 <script type="speculationrules">
@@ -306,4 +306,25 @@ document.addEventListener('DOMContentLoaded', function () {
     share.classList.add('mdn-native');
   }
 });
+</script>
+<script>/* contrast guard: widgets and embedded post styles hard-code colors; fix boxes that stay light in dark mode and any text below 3:1 */
+(function(){
+  var root=document.querySelector('main')||document.body, dark=matchMedia('(prefers-color-scheme: dark)'), done=[], SKIP=/^(IMG|SVG|INPUT|BUTTON|SELECT|TEXTAREA|OPTION|VIDEO|IFRAME|CANVAS|SCRIPT|STYLE|PATH)$/i;
+  function P(s){var m=s&&s.match(/-?[\d.]+(e-?\d+)?/g);if(!m||m.length<3)return null;var k=s.indexOf('color(')===0?255:1;return[m[0]*k,m[1]*k,m[2]*k,m[3]===undefined?1:+m[3]]}
+  function L(c){function f(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)}return .2126*f(c[0])+.7152*f(c[1])+.0722*f(c[2])}
+  function mix(t,b){return[t[0]*t[3]+b[0]*(1-t[3]),t[1]*t[3]+b[1]*(1-t[3]),t[2]*t[3]+b[2]*(1-t[3]),1]}
+  function bgOf(el){var st=[];for(var e=el;e;e=e.parentElement){var cs=getComputedStyle(e);if(cs.backgroundImage&&cs.backgroundImage!=='none')return null;var c=P(cs.backgroundColor);if(c&&c[3]>0){st.push(c);if(c[3]>=1)break}}var b=[255,255,255,1],r=P(getComputedStyle(document.body).backgroundColor);if(r&&r[3]>0)b=mix(r,b);for(var i=st.length-1;i>=0;i--)b=mix(st[i],b);return b}
+  function set(el,p,v){el.style.setProperty(p,v,'important');done.push([el,p])}
+  function run(){
+    var els=root.querySelectorAll('*'),i,el,cs,c;
+    if(dark.matches){for(i=0;i<els.length;i++){el=els[i];if(el.__cgb||SKIP.test(el.tagName)||el.closest('a,button,[class*="btn"],[class*="cta"],[class*="badge"],[class*="chip"]'))continue;cs=getComputedStyle(el);c=P(cs.backgroundColor);if(c&&c[3]>=.5&&L(c)>.6){set(el,'background-color','color-mix(in srgb, '+cs.backgroundColor+' 12%, var(--surface))');set(el,'border-color','var(--border)');el.__cgb=1}}}
+    for(i=0;i<els.length;i++){el=els[i];if(el.__cgt||SKIP.test(el.tagName))continue;var t=0;for(var n=el.firstChild;n;n=n.nextSibling){if(n.nodeType===3&&n.nodeValue.trim()){t=1;break}}if(!t)continue;
+      cs=getComputedStyle(el);if(cs.visibility!=='visible')continue;var b=bgOf(el);if(!b)continue;c=P(cs.color);if(!c)continue;if(c[3]<1)c=mix(c,b);var l1=L(c),l2=L(b);
+      if((Math.max(l1,l2)+.05)/(Math.min(l1,l2)+.05)<3){set(el,'color',l2<.3?'#e7ecf3':'#1f2937');el.__cgt=1}}
+  }
+  function reset(){done.forEach(function(d){d[0].style.removeProperty(d[1]);d[0].__cgb=d[0].__cgt=0});done=[];run()}
+  var q=0;function later(){if(q)return;q=1;setTimeout(function(){q=0;run()},250)}
+  function start(){(window.requestIdleCallback||setTimeout)(run);new MutationObserver(later).observe(root,{childList:true,subtree:true,characterData:true});if(dark.addEventListener)dark.addEventListener('change',reset)}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
 </script>
