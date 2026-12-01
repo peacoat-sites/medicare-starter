@@ -1,0 +1,29 @@
+name: Refresh Original Data Pages
+on:
+  schedule:
+    - cron: '30 13 3 * *'   # monthly, 3rd day
+  workflow_dispatch:
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PIPELINE_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Rebuild data files
+        run: |
+          for s in pipeline/data_*.py; do
+            echo "== $s"
+            python "$s" || echo "::warning::$s failed, keeping previous data"
+          done
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/*.json || true
+          git diff --staged --quiet || git commit -m "chore: refresh original data pages"
+          git pull --rebase origin main
+          git push

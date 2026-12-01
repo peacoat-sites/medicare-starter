@@ -1,0 +1,22 @@
+{{ $d := index site.Data (.Get 0) }}
+{{ with $d.bars }}
+{{ $max := 0.0 }}{{ range .items }}{{ if gt (float .value) $max }}{{ $max = float .value }}{{ end }}{{ end }}
+<figure class="dbars">
+  <figcaption>{{ .title }}</figcaption>
+  <ol>
+    {{ range .items }}{{ $w := div (mul (float .value) 100.0) (cond (gt $max 0.0) $max 1.0) }}
+    <li><span class="dbars-l">{{ .label }}</span><span class="dbars-t"><span class="dbars-b" style="{{ printf "width:%.1f%%" $w | safeCSS }}"></span></span><span class="dbars-v">{{ .display }}</span></li>
+    {{ end }}
+  </ol>
+</figure>
+<style>
+.dbars{margin:26px 0;padding:18px 18px 12px;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px}
+.dbars figcaption{font-weight:800;margin-bottom:12px}
+.dbars ol{list-style:none;margin:0;padding:0}
+.dbars li{display:grid;grid-template-columns:minmax(90px,150px) 1fr 64px;align-items:center;gap:10px;margin:0 0 8px;font-size:14px}
+.dbars-l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dbars-t{background:var(--surface2,rgba(0,0,0,.06));border-radius:6px;height:14px;overflow:hidden}
+.dbars-b{display:block;height:100%;background:var(--accent,#c2410c);border-radius:6px}
+.dbars-v{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+</style>
+{{ end }}

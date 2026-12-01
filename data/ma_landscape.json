@@ -1,0 +1,671 @@
+{
+ "title": "2027 Medicare Advantage and Part D Plans by State",
+ "as_of": "CMS 2027 and 2026 landscape files, retrieved 2026-11-30",
+ "source": "Centers for Medicare & Medicaid Services (CMS) plan landscape files",
+ "source_url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+ "findings": [
+  "Insurers are offering 3,166 Medicare Advantage plans with drug coverage (MA-PD) for 2027, down 5% from 3,317 in 2026 (special needs and employer plans excluded).",
+  "66% of 2027 MA-PD plans charge a $0 monthly premium, compared with 65% in 2026.",
+  "The typical (median) in-network out-of-pocket maximum for 2027 MA-PD plans is $6,550.",
+  "Biggest drops in plan count: Wyoming (-43%), Montana (-33%), Minnesota (-29%).",
+  "Stand-alone Part D (PDP) plans: 316 for 2027, versus 360 in 2026."
+ ],
+ "bars": {
+  "title": "Typical number of MA-PD plans per county, 2027",
+  "items": [
+   {
+    "label": "Pennsylvania",
+    "value": 47,
+    "display": "47"
+   },
+   {
+    "label": "Ohio",
+    "value": 36.5,
+    "display": "36"
+   },
+   {
+    "label": "Michigan",
+    "value": 34,
+    "display": "34"
+   },
+   {
+    "label": "South Carolina",
+    "value": 28.0,
+    "display": "28"
+   },
+   {
+    "label": "Alabama",
+    "value": 27,
+    "display": "27"
+   },
+   {
+    "label": "Georgia",
+    "value": 27,
+    "display": "27"
+   },
+   {
+    "label": "New Jersey",
+    "value": 27,
+    "display": "27"
+   },
+   {
+    "label": "North Carolina",
+    "value": 27.0,
+    "display": "27"
+   },
+   {
+    "label": "Tennessee",
+    "value": 27,
+    "display": "27"
+   },
+   {
+    "label": "Massachusetts",
+    "value": 26.5,
+    "display": "26"
+   },
+   {
+    "label": "Indiana",
+    "value": 26.0,
+    "display": "26"
+   },
+   {
+    "label": "Kentucky",
+    "value": 25.0,
+    "display": "25"
+   }
+  ]
+ },
+ "note": "MA-PD = Medicare Advantage plans with Part D drug coverage open to anyone eligible in the area; special needs plans (SNPs), cost plans, employer plans and sanctioned plans are excluded. Plans are counted once per plan segment. Plans per county is the median across the state's counties. Star rating is the average CMS overall rating of contracts offering MA-PD plans in the state. Lowest PDP premium is the lowest total monthly Part D premium among stand-alone drug plans in the state. Alaska is not listed because no MA-PD plans are offered there.",
+ "search_placeholder": "Search your state\u2026",
+ "columns": [
+  {
+   "key": "state",
+   "label": "State",
+   "primary": true
+  },
+  {
+   "key": "n",
+   "label": "MA-PD plans 2027"
+  },
+  {
+   "key": "chg",
+   "label": "vs 2026"
+  },
+  {
+   "key": "county",
+   "label": "Plans per county"
+  },
+  {
+   "key": "zero",
+   "label": "$0 premium"
+  },
+  {
+   "key": "moop",
+   "label": "Median MOOP"
+  },
+  {
+   "key": "stars",
+   "label": "Avg stars"
+  },
+  {
+   "key": "pdp",
+   "label": "Part D plans"
+  },
+  {
+   "key": "pdp_low",
+   "label": "Lowest PDP premium"
+  }
+ ],
+ "rows": [
+  {
+   "state": "Alabama",
+   "n": 56,
+   "chg": "+2%",
+   "county": "27",
+   "zero": "64%",
+   "moop": "$6,500",
+   "stars": "3.8",
+   "pdp": 11,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Arizona",
+   "n": 81,
+   "chg": "+5%",
+   "county": "11",
+   "zero": "88%",
+   "moop": "$5,220",
+   "stars": "3.7",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Arkansas",
+   "n": 45,
+   "chg": "-2%",
+   "county": "20",
+   "zero": "82%",
+   "moop": "$6,750",
+   "stars": "3.6",
+   "pdp": 11,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "California",
+   "n": 252,
+   "chg": "-5%",
+   "county": "4",
+   "zero": "67%",
+   "moop": "$2,874",
+   "stars": "3.6",
+   "pdp": 10,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Colorado",
+   "n": 59,
+   "chg": "-5%",
+   "county": "7",
+   "zero": "83%",
+   "moop": "$6,050",
+   "stars": "3.8",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Connecticut",
+   "n": 23,
+   "chg": "-12%",
+   "county": "16",
+   "zero": "48%",
+   "moop": "$7,150",
+   "stars": "3.5",
+   "pdp": 10,
+   "pdp_low": "$13.30"
+  },
+  {
+   "state": "Delaware",
+   "n": 20,
+   "chg": "+5%",
+   "county": "13",
+   "zero": "55%",
+   "moop": "$7,200",
+   "stars": "3.5",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "District of Columbia",
+   "n": 8,
+   "chg": "-27%",
+   "county": "8",
+   "zero": "25%",
+   "moop": "$7,150",
+   "stars": "3.8",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Florida",
+   "n": 286,
+   "chg": "-5%",
+   "county": "19",
+   "zero": "94%",
+   "moop": "$3,950",
+   "stars": "4.1",
+   "pdp": 11,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Georgia",
+   "n": 80,
+   "chg": "-9%",
+   "county": "27",
+   "zero": "76%",
+   "moop": "$9,850",
+   "stars": "3.7",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Hawaii",
+   "n": 33,
+   "chg": "+6%",
+   "county": "15",
+   "zero": "45%",
+   "moop": "$7,050",
+   "stars": "3.8",
+   "pdp": 8,
+   "pdp_low": "$10.30"
+  },
+  {
+   "state": "Idaho",
+   "n": 26,
+   "chg": "-7%",
+   "county": "4",
+   "zero": "23%",
+   "moop": "$6,700",
+   "stars": "3.8",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Illinois",
+   "n": 93,
+   "chg": "-15%",
+   "county": "13",
+   "zero": "73%",
+   "moop": "$5,000",
+   "stars": "3.8",
+   "pdp": 10,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Indiana",
+   "n": 90,
+   "chg": "+6%",
+   "county": "26",
+   "zero": "71%",
+   "moop": "$6,750",
+   "stars": "3.6",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Iowa",
+   "n": 32,
+   "chg": "-11%",
+   "county": "13",
+   "zero": "53%",
+   "moop": "$6,150",
+   "stars": "3.8",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Kansas",
+   "n": 52,
+   "chg": "-10%",
+   "county": "12",
+   "zero": "79%",
+   "moop": "$5,475",
+   "stars": "3.7",
+   "pdp": 12,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Kentucky",
+   "n": 72,
+   "chg": "+3%",
+   "county": "25",
+   "zero": "65%",
+   "moop": "$6,775",
+   "stars": "3.8",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Louisiana",
+   "n": 64,
+   "chg": "+0%",
+   "county": "19",
+   "zero": "73%",
+   "moop": "$6,150",
+   "stars": "3.9",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Maine",
+   "n": 26,
+   "chg": "-10%",
+   "county": "13",
+   "zero": "31%",
+   "moop": "$7,150",
+   "stars": "3.8",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Maryland",
+   "n": 23,
+   "chg": "-18%",
+   "county": "9",
+   "zero": "30%",
+   "moop": "$7,550",
+   "stars": "3.7",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Massachusetts",
+   "n": 64,
+   "chg": "-3%",
+   "county": "26",
+   "zero": "36%",
+   "moop": "$6,500",
+   "stars": "3.7",
+   "pdp": 10,
+   "pdp_low": "$13.30"
+  },
+  {
+   "state": "Michigan",
+   "n": 122,
+   "chg": "-9%",
+   "county": "34",
+   "zero": "44%",
+   "moop": "$6,000",
+   "stars": "3.7",
+   "pdp": 11,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Minnesota",
+   "n": 35,
+   "chg": "-29%",
+   "county": "4",
+   "zero": "26%",
+   "moop": "$7,150",
+   "stars": "4.1",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Mississippi",
+   "n": 45,
+   "chg": "+7%",
+   "county": "22",
+   "zero": "76%",
+   "moop": "$6,900",
+   "stars": "3.8",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Missouri",
+   "n": 101,
+   "chg": "+4%",
+   "county": "17",
+   "zero": "78%",
+   "moop": "$5,450",
+   "stars": "3.8",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Montana",
+   "n": 14,
+   "chg": "-33%",
+   "county": "3",
+   "zero": "29%",
+   "moop": "$6,700",
+   "stars": "3.8",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Nebraska",
+   "n": 24,
+   "chg": "-11%",
+   "county": "10",
+   "zero": "67%",
+   "moop": "$7,000",
+   "stars": "3.6",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Nevada",
+   "n": 51,
+   "chg": "-14%",
+   "county": "8",
+   "zero": "82%",
+   "moop": "$3,500",
+   "stars": "4.0",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "New Hampshire",
+   "n": 12,
+   "chg": "-14%",
+   "county": "5",
+   "zero": "50%",
+   "moop": "$7,150",
+   "stars": "4.2",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "New Jersey",
+   "n": 48,
+   "chg": "-20%",
+   "county": "27",
+   "zero": "52%",
+   "moop": "$9,850",
+   "stars": "3.6",
+   "pdp": 11,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "New Mexico",
+   "n": 36,
+   "chg": "-18%",
+   "county": "5",
+   "zero": "81%",
+   "moop": "$5,900",
+   "stars": "3.9",
+   "pdp": 10,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "New York",
+   "n": 127,
+   "chg": "+1%",
+   "county": "17",
+   "zero": "33%",
+   "moop": "$9,850",
+   "stars": "3.5",
+   "pdp": 9,
+   "pdp_low": "$37.30"
+  },
+  {
+   "state": "North Carolina",
+   "n": 107,
+   "chg": "-1%",
+   "county": "27",
+   "zero": "78%",
+   "moop": "$6,750",
+   "stars": "3.9",
+   "pdp": 11,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "North Dakota",
+   "n": 10,
+   "chg": "-17%",
+   "county": "5",
+   "zero": "30%",
+   "moop": "$7,150",
+   "stars": "3.8",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Ohio",
+   "n": 118,
+   "chg": "-15%",
+   "county": "36",
+   "zero": "57%",
+   "moop": "$5,900",
+   "stars": "3.9",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Oklahoma",
+   "n": 43,
+   "chg": "-4%",
+   "county": "12",
+   "zero": "65%",
+   "moop": "$6,500",
+   "stars": "3.8",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Oregon",
+   "n": 58,
+   "chg": "-11%",
+   "county": "5",
+   "zero": "53%",
+   "moop": "$7,125",
+   "stars": "3.6",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Pennsylvania",
+   "n": 245,
+   "chg": "-1%",
+   "county": "47",
+   "zero": "48%",
+   "moop": "$7,100",
+   "stars": "4.0",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Rhode Island",
+   "n": 10,
+   "chg": "-9%",
+   "county": "9",
+   "zero": "40%",
+   "moop": "$6,750",
+   "stars": "3.7",
+   "pdp": 10,
+   "pdp_low": "$13.30"
+  },
+  {
+   "state": "South Carolina",
+   "n": 54,
+   "chg": "-4%",
+   "county": "28",
+   "zero": "69%",
+   "moop": "$9,100",
+   "stars": "3.8",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "South Dakota",
+   "n": 12,
+   "chg": "+33%",
+   "county": "3",
+   "zero": "17%",
+   "moop": "$7,150",
+   "stars": "4.0",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Tennessee",
+   "n": 96,
+   "chg": "+13%",
+   "county": "27",
+   "zero": "69%",
+   "moop": "$6,400",
+   "stars": "3.8",
+   "pdp": 11,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Texas",
+   "n": 209,
+   "chg": "-15%",
+   "county": "12",
+   "zero": "79%",
+   "moop": "$6,500",
+   "stars": "3.7",
+   "pdp": 10,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Utah",
+   "n": 27,
+   "chg": "-13%",
+   "county": "8",
+   "zero": "67%",
+   "moop": "$6,700",
+   "stars": "4.1",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Vermont",
+   "n": 4,
+   "chg": "+100%",
+   "county": "3",
+   "zero": "50%",
+   "moop": "$7,150",
+   "stars": "4.2",
+   "pdp": 10,
+   "pdp_low": "$13.30"
+  },
+  {
+   "state": "Virginia",
+   "n": 94,
+   "chg": "+6%",
+   "county": "21",
+   "zero": "70%",
+   "moop": "$7,150",
+   "stars": "3.8",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Washington",
+   "n": 62,
+   "chg": "-21%",
+   "county": "5",
+   "zero": "56%",
+   "moop": "$6,750",
+   "stars": "4.0",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "West Virginia",
+   "n": 43,
+   "chg": "-7%",
+   "county": "22",
+   "zero": "51%",
+   "moop": "$7,150",
+   "stars": "3.8",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Wisconsin",
+   "n": 59,
+   "chg": "-5%",
+   "county": "13",
+   "zero": "47%",
+   "moop": "$5,800",
+   "stars": "3.8",
+   "pdp": 8,
+   "pdp_low": "$5.30"
+  },
+  {
+   "state": "Wyoming",
+   "n": 4,
+   "chg": "-43%",
+   "county": "2",
+   "zero": "0%",
+   "moop": "$7,150",
+   "stars": "4.0",
+   "pdp": 9,
+   "pdp_low": "$5.30"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{{ $d := index site.Data (.Get 0) }}
+{{ with $d }}
+<aside class="dfind">
+  <div class="dfind-h">Key findings</div>
+  <ul>{{ range .findings }}<li>{{ . }}</li>{{ end }}</ul>
+  <p class="dfind-src">Data: {{ if $d.source_url }}<a href="{{ $d.source_url }}" target="_blank" rel="noopener">{{ $d.source }}</a>{{ else }}{{ $d.source }}{{ end }}. {{ $d.as_of }}.</p>
+</aside>
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Dataset" "name" $d.title "description" (delimit $d.findings " ") "url" $.Page.Permalink "creator" (dict "@type" "Organization" "name" site.Title "url" site.BaseURL) "isBasedOn" $d.source_url "dateModified" (now.Format "2006-01-02") "license" "https://creativecommons.org/licenses/by/4.0/" | jsonify | safeJS }}</script>
+<style>
+.dfind{margin:24px 0;padding:18px 20px;border-left:4px solid var(--accent,#c2410c);background:var(--surface2,#f5f2ec);border-radius:12px}
+.dfind-h{font-weight:800;margin-bottom:8px}
+.dfind ul{margin:0 0 10px 18px;padding:0}
+.dfind li{margin:0 0 6px}
+.dfind-src{margin:0;font-size:12.5px;color:var(--muted,#6b6860)}
+</style>
+{{ end }}
