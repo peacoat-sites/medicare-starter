@@ -25,7 +25,7 @@ author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
 lastmod: 2026-11-26
 ---
-Every year, I watch the same thing happen to people turning 65. They get their Medicare card in the mail, feel a wave of relief, and assume they're basically covered. Then they get a bill for over $1,700 after a hospital stay and call me completely blindsided.
+A common pattern among people turning 65 goes like this. They get their Medicare card in the mail, feel a wave of relief, and assume they're basically covered. Then a hospital stay produces a bill of more than $1,700, and it comes as a complete surprise.
 
 That bill isn't a billing error. It's the Part A deductible. And it's just one of the gaps that Original Medicare, meaning Part A and Part B, leaves wide open. Before you can make smart decisions about supplements, Advantage plans, or prescription drug coverage, you have to understand what you actually have in the first place.
 

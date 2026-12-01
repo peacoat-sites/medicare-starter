@@ -52,7 +52,7 @@ One thing I tell people clearly: if you miss these windows, you're generally stu
 
 ## The Medigap Problem (This Is the Part People Miss)
 
-Here's where I see people get genuinely hurt, and I wish more advisors led with this.
+This is where people get genuinely hurt, and it deserves more attention than it usually gets.
 
 When you first enrolled in Medicare Part B, you had what's called a "guaranteed issue" right to buy a Medicare Supplement policy (commonly called Medigap) without medical underwriting. That window is gone once you've been in Medicare Advantage. In most states, when you [switch back to Original Medicare](/switching-from-medicare-advantage-to-original-medicare/), insurance companies can review your health history and deny you Medigap coverage, or charge you significantly more, based on preexisting conditions.
 

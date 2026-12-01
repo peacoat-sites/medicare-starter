@@ -103,7 +103,7 @@ This quick comparison framework can help you organize your research:
 
 If your income and resources are limited, you may qualify for Extra Help, officially called the Low Income Subsidy (LIS). This is a federal program that pays for most of your Part D costs, including premiums, deductibles, and copays. For 2026, people with income below 150% of the federal poverty level who meet the resource limit ($18,090 single / $36,100 married) qualify for full Extra Help. People with Medicaid, SSI or a Medicare Savings Program qualify automatically.
 
-What I find heartbreaking is how many people are eligible and simply don't know it. Many people who qualify for Extra Help never apply. You apply through Social Security, either online at ssa.gov, by phone, or at your local Social Security office. If you qualify, you also get a Special Enrollment Period to switch Part D plans at any time during the year, which is a significant flexibility benefit.
+Many people who are eligible for Extra Help never apply, often because they assume their income or savings are too high. If your income is near the limit, apply anyway, since the application is free and Social Security makes the decision. You apply through Social Security, either online at ssa.gov, by phone, or at your local Social Security office. If you qualify, you also get a Special Enrollment Period to switch Part D plans at any time during the year, which is a significant flexibility benefit.
 
 Not sure whether you qualify? Your State Health Insurance Assistance Program (SHIP) can help. SHIP counselors provide free, unbiased Medicare counseling. Find your local SHIP at shiphelp.org.
 

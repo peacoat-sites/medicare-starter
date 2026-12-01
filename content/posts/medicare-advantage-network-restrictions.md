@@ -26,7 +26,7 @@ faqs:
     a: "Your state's SHIP (State Health Insurance Assistance Program) offers free, unbiased counseling. Find your local counselor at shiphelp.org. Medicare.gov also has a free Plan Finder tool where you can enter your specific doctors and prescriptions to compare plans side by side."
 ---
 
-Many Medicare Advantage (MA) enrollees run into trouble accessing a specialist because their doctor isn't in-network. Let that sink in for a second. You picked a plan, you paid your premiums, and then the system tells you the cardiologist your primary care doctor trusts most isn't covered. I've sat across the table from too many people in exactly that situation, and it's one of the most preventable disasters in all of Medicare.
+Many Medicare Advantage (MA) enrollees run into trouble accessing a specialist because their doctor isn't in-network. Let that sink in for a second. You picked a plan, you paid your premiums, and then the system tells you the cardiologist your primary care doctor trusts most isn't covered. It's one of the most preventable problems in all of Medicare, because a few minutes of checking before you enroll can catch it.
 
 So let's talk about how these networks actually work, where people get tripped up, and what you can do right now to protect yourself.
 
@@ -86,7 +86,7 @@ A few scenarios worth walking through, because the abstract stuff only goes so f
 
 Every fall, during Open Enrollment (October 15 through December 7), you have the chance to switch plans. Most people don't do nearly enough homework before picking. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) has solid tools for side-by-side comparisons, and Medicare.gov's Plan Finder (available at Medicare.gov/plan-compare) lets you input your specific doctors and drugs to see which plans cover them.
 
-Three things I tell everyone to check before enrolling:
+Three things to check before enrolling:
 
 First, put each of your current doctors and specialists into the plan's provider directory search tool individually. Don't search by practice name only. Search by the individual provider's NPI (National Provider Identifier) number if you can get it, because same-name duplicate listings are more common than you'd think.
 

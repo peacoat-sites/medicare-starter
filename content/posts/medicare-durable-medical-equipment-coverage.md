@@ -34,7 +34,7 @@ DME stands for durable medical equipment. Medicare defines it with four criteria
 
 What most people don't realize is how narrow "home use" is interpreted. The equipment has to be something you'd use in your own home. If you're in a skilled nursing facility, Medicare Part A is usually paying for that stay, and DME rules don't apply the same way. The moment you're back at your kitchen table, Part B and its DME benefit kick in.
 
-Part B is the piece of Medicare that covers DME, not Part A. I made this mistake myself early in my career, telling a client to check their Part A summary when the denial was clearly a Part B issue. Embarrassing lesson, but I've never mixed it up since.
+Part B is the piece of Medicare that covers DME, not Part A. This is an easy mix-up, and it sends people to the wrong paperwork. If you get a DME denial, check your Part B claims and your Medicare Summary Notice for the Part B section rather than looking at a Part A hospital summary. If you are on a Medicare Advantage plan, the denial will come from your plan instead, so look at its Explanation of Benefits.
 
 ## The Cost Structure (and Where It Gets Expensive)
 
@@ -80,7 +80,7 @@ Consider a COPD patient who needs home oxygen → Pulmonologist orders oxygen wi
 
 If you're on a Medicare Advantage plan rather than Original Medicare, the DME benefit has to be at least as good as Original Medicare's, per federal law. But the plan can require you to use in-network suppliers, get prior authorization, or follow a different claims process. Some MA plans actually have better DME benefits (lower cost-sharing for certain items), and some have narrower supplier networks that create practical access problems.
 
-The prior authorization requirement is the one I worry about most. I know people who waited three to five weeks for an authorization decision on a power wheelchair while they were essentially homebound. If you're on Medicare Advantage and your doctor wants to prescribe significant DME, call your plan first and ask specifically: does this equipment require prior authorization, what documentation does the plan need, and which suppliers are in-network for this category? Get those answers before the prescription is written. It saves enormous headaches.
+The prior authorization requirement is the one that deserves the most attention. A decision on a power wheelchair can take weeks, and that is a long wait if you are essentially homebound. If you're on Medicare Advantage and your doctor wants to prescribe significant DME, call your plan first and ask specifically: does this equipment require prior authorization, what documentation does the plan need, how long does a decision usually take, and which suppliers are in-network for this category? Get those answers before the prescription is written. It can prevent a denial or a delay.
 
 ## Sources
 

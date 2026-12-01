@@ -30,7 +30,7 @@ Most people who get a Medicare denial letter assume the decision is final. It is
 
 Appealing a denial is often worth the effort, and many cases are reversed on appeal. That means the initial denial, which feels so official and intimidating in that envelope, is often just... wrong. Or at least contestable. And most people never push back.
 
-I've sat across the table from hundreds of people over the years who quietly absorbed a denial, paid the bill, and moved on. I understand why. The letters are full of codes and jargon, and when you're also managing a health condition, fighting paperwork feels like one burden too many. But if there's one thing I want you to take from this article, it's that the appeals process was specifically built for you, and it works more often than anyone tells you.
+Many people quietly absorb a denial, pay the bill, and move on. It's easy to see why. The letters are full of codes and jargon, and when you're also managing a health condition, fighting paperwork feels like one burden too many. But the appeals process was built for you, and it works more often than most people expect. Before you pay a denied bill, read the denial reason, check your filing deadline, and decide whether a supporting letter from your doctor could answer it.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Many denials are reversed on appeal, especially when your doctor supplies supporting documentation.</li><li style="margin:5px 0">You have 120 days from receiving a denial to file a standard appeal (redetermination).</li><li style="margin:5px 0">The appeals process has 5 levels; most disputes resolve at levels 1 or 2, without a hearing.</li><li style="margin:5px 0">Always request your Medicare Summary Notice (MSN) first, it's the starting document for every dispute.</li><li style="margin:5px 0">A free SHIP counselor (State Health Insurance Assistance Program) can walk you through every step at no cost.</li></ul></div>
 
@@ -54,7 +54,7 @@ The Medicare appeals process is structured in five levels, each escalating if th
 | 4 | Medicare Appeals Council | Federal body (DAB) | 60 days from Level 3 | 90 days (target) |
 | 5 | Federal District Court | Federal judge | 60 days from Level 4 | Varies |
 
-A few things worth knowing that aren't obvious from the table: Level 3 (the ALJ hearing) has a minimum dollar threshold, currently $180 for Part B and $180 for Part A disputes (these amounts adjust annually, so verify the current figure at Medicare.gov). Below that threshold, you can't request an ALJ hearing. Also, at Level 3, you can often request an on-the-record review instead of an in-person hearing, which is faster and doesn't require travel. I almost always recommend that for straightforward cases.
+A few things worth knowing that aren't obvious from the table: Level 3 (the ALJ hearing) has a minimum dollar threshold, currently $180 for Part B and $180 for Part A disputes (these amounts adjust annually, so verify the current figure at Medicare.gov). Below that threshold, you can't request an ALJ hearing. Also, at Level 3, you can often request an on-the-record review instead of an in-person hearing, which is faster and doesn't require travel. For a straightforward case where the paperwork makes your argument, that option is worth considering.
 
 ## How to Actually File the Dispute: Step by Step
 
@@ -76,7 +76,7 @@ Or consider a man disputing a skilled nursing facility discharge who takes his c
 
 ## The "Medically Necessary" Problem
 
-This is the source of most denials I see. Medicare uses a specific definition: a service is medically necessary if it's "reasonable and necessary for the diagnosis or treatment of illness or injury." Sounds clear. It isn't.
+This is the source of many denials. Medicare uses a specific definition: a service is medically necessary if it's "reasonable and necessary for the diagnosis or treatment of illness or injury." Sounds clear. It isn't.
 
 Medicare contractors, who are private companies paid by the government to process claims, sometimes apply Local Coverage Determinations (LCDs) that are stricter than what your doctor ordered. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes all LCDs publicly. I'd encourage you to look up the LCD for whatever service was denied, because sometimes the denial is based on missing documentation rather than the service itself being uncovered. That's actually good news, because it means adding the right documentation can reverse the denial at Level 1 without a fight.
 
@@ -90,7 +90,7 @@ You don't need a law degree to navigate this process. The [State Health Insuranc
 
 You can also hire a Medicare attorney, though for most Part B disputes, the amounts involved don't justify legal fees unless you've reached Level 3 or beyond. At that point, some attorneys work on contingency.
 
-One thing I'll admit I got wrong for years: I used to tell people to just call Medicare first before filing a formal appeal. I thought it might resolve faster. It almost never does. A phone call doesn't stop the clock on your appeal deadline, and it rarely changes a contractor's decision. File the formal appeal. You can call too, but file.
+One common mistake is calling Medicare first and hoping the problem resolves faster than a formal appeal. It rarely does. A phone call doesn't stop the clock on your appeal deadline, and it rarely changes a contractor's decision. File the formal appeal. You can call too, but file.
 
 ## Sources
 

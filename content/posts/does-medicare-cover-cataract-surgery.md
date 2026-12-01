@@ -23,7 +23,7 @@ faqs:
   - q: "Can I use my Medicare Advantage plan instead of Original Medicare for cataract surgery?"
     a: "Yes, and Medicare Advantage (Part C) plans must cover everything Original Medicare covers. However, you'll need to follow your plan's rules: use in-network providers, get referrals if your plan requires them, and confirm prior authorization isn't needed. Copays and cost-sharing vary widely by plan, so call your plan's member services before scheduling."
   - q: "Does Medicare cover the eye exam to diagnose cataracts?"
-    a: "This is one people get wrong all the time, myself included the first time I looked it up. Routine eye exams are not covered by Original Medicare Part B. However, a medical eye exam with an ophthalmologist to diagnose and evaluate a cataract is covered as a medical service, not a routine vision exam. The distinction is whether the exam is for a medical condition vs. a general vision check. If your primary care doctor refers you to an ophthalmologist because of vision changes or a suspected cataract, that visit is generally covered under Part B."
+    a: "This is one people get wrong all the time. Routine eye exams are not covered by Original Medicare Part B. However, a medical eye exam with an ophthalmologist to diagnose and evaluate a cataract is covered as a medical service, not a routine vision exam. The distinction is whether the exam is for a medical condition vs. a general vision check. If your primary care doctor refers you to an ophthalmologist because of vision changes or a suspected cataract, that visit is generally covered under Part B."
 ---
 
 Cataract surgery is one of the most common surgical procedures Medicare pays for. That number alone should tell you something: if you're sitting with a diagnosis and wondering whether your Medicare card covers this, you are absolutely not alone, and the answer is almost certainly yes.
@@ -70,13 +70,13 @@ These figures reflect typical ranges for the base surgery with a standard lens. 
 
 ## The Lens Choice Decision (More Important Than Most People Realize)
 
-I'll be direct here: I generally tell people not to let a surgeon upsell them on a premium lens without sitting with that decision for at least a few days. A standard monofocal IOL produces excellent vision outcomes for the vast majority of people. The evidence that multifocal IOLs reduce overall glasses dependence is real, but so is the evidence that a small percentage of patients experience halos, glare, or reduced contrast sensitivity with multifocal lenses that they don't with monofocals. Multifocal IOLs can improve spectacle independence compared to monofocals, but patient satisfaction is not always higher because of those visual side effects.
+Do not let anyone rush you into a premium lens. Take at least a few days to think it over before you agree to an upgrade. A standard monofocal IOL produces excellent vision outcomes for the vast majority of people. The evidence that multifocal IOLs reduce overall glasses dependence is real, but so is the evidence that a small percentage of patients experience halos, glare, or reduced contrast sensitivity with multifocal lenses that they don't with monofocals. Multifocal IOLs can improve spectacle independence compared to monofocals, but patient satisfaction is not always higher because of those visual side effects.
 
 If you have significant astigmatism, a toric lens is often genuinely worth discussing. If you're very motivated to be free of reading glasses, a multifocal or extended depth-of-focus lens might suit you. But go in knowing that Medicare won't cover the upgrade cost, the price is often $1,500 to $3,000+ per eye above what Medicare pays, and the visual tradeoffs are real for some patients. It's a personal decision, and a good surgeon will give you time to make it without pressure.
 
 ## Before Surgery: Four Things to Verify
 
-The logistics trip people up more than the medical part. Here's what I walk through with anyone before their surgery date:
+The logistics trip people up more than the medical part. Here's what to work through before your surgery date:
 
 1. Confirm your surgeon is a Medicare-participating provider (not just "Medicare-accepting." Participating means they've agreed to accept Medicare's approved amount as payment in full, which protects you from excess charges in most states).
 2. Ask the facility whether it's classified as a hospital outpatient department or an ambulatory surgical center. The cost-sharing is different under Medicare's rules.

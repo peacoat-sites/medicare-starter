@@ -26,9 +26,9 @@ faqs:
 lastmod: 2026-11-26
 ---
 
-Most self-employed people I've talked with over the years assume Medicare is simple: you turn 65, you sign up, done. The part they consistently miss is that without an employer handling enrollment, the entire thing lands on you, and the penalties for getting it wrong can follow you for life.
+Many self-employed people assume Medicare is simple: you turn 65, you sign up, done. The part they often miss is that without an employer handling enrollment, the entire thing lands on you, and the penalties for getting it wrong can follow you for life.
 
-That's not a scare tactic. The late enrollment penalty for Part B (medical insurance) is 10% added to your premium permanently for every 12-month period you went without coverage when you were supposed to have it. Permanently. I've sat across from freelancers and sole proprietors who owe an extra $40 or $50 a month for the rest of their lives because nobody told them this.
+That's not a scare tactic. The late enrollment penalty for Part B (medical insurance) is 10% added to your premium permanently for every 12-month period you went without coverage when you were supposed to have it. Permanently. For example, at the 2026 standard premium of $202.90, one missed 12-month period adds about $20.29 a month for the rest of your life, and two missed periods add about $40.58. Nobody sends a reminder, so the cost lands on people who simply were not told.
 
 So let's fix that.
 

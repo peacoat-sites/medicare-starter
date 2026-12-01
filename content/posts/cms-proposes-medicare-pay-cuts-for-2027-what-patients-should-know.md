@@ -34,15 +34,15 @@ Some analysts expect the real-world payment decline to be steeper than the headl
 
 ## Why Is This Cut Happening?
 
-This is usually the first question people ask me. It feels counterintuitive, doesn't it? Congress can't possibly want to cut payments during a time when finding a doctor who accepts Medicare is already a challenge in many parts of the country.
+The first question most people ask is why this is happening at all. It feels counterintuitive, doesn't it? Congress can't possibly want to cut payments during a time when finding a doctor who accepts Medicare is already a challenge in many parts of the country.
 
 The truth is that this particular cut isn't a deliberate policy choice so much as the expiration of a temporary fix. When Congress passed the Working Families Tax Cut legislation, it included a 2.5% boost to the 2026 conversion factor. That boost was always a one-year patch, and it expires at the end of 2026. It doesn't carry forward. So even though the proposed 2027 rate looks like a cut compared to this year, part of what you're seeing is simply 2026's temporary increase going away.
 
-This is a pattern that has frustrated doctors, patient advocates, and honestly a lot of people in my position for many years. Congress props up payments for a year or two, then lets the boost lapse, and suddenly the headline reads "CMS cuts physician payments." The underlying payment system, tied to a formula that has not kept pace with the cost of running a medical practice, is the deeper problem. The American Hospital Association noted on July 14, 2026 that this kind of short-term approach creates real instability for providers trying to plan their practices.
+This is a pattern that has frustrated doctors and patient advocates for many years. Congress props up payments for a year or two, then lets the boost lapse, and suddenly the headline reads "CMS cuts physician payments." The underlying payment system, tied to a formula that has not kept pace with the cost of running a medical practice, is the deeper problem. The American Hospital Association noted on July 14, 2026 that this kind of short-term approach creates real instability for providers trying to plan their practices.
 
 ## What This Means for Your Access to Care
 
-Here's what I tell people when they sit down across from me with this worry: a 1.68% cut to what CMS pays your cardiologist does not automatically mean your cardiologist stops seeing Medicare patients next February. Most physicians don't make those decisions on a single year's rate change. But persistent, year-over-year cuts that outpace inflation and practice costs? Those do move the needle over time.
+If you are worried about your own doctor, keep this in mind: a 1.68% cut to what CMS pays your cardiologist does not automatically mean your cardiologist stops seeing Medicare patients next February. Most physicians don't make those decisions on a single year's rate change. But persistent, year-over-year cuts that outpace inflation and practice costs? Those do move the needle over time. If you want to be sure, ask your doctor's office whether they plan to keep accepting Medicare in 2027.
 
 The concern is especially real in specialties like orthopedics, neurology, and primary care in rural or underserved areas, where thin margins already make Medicare participation a financial stretch. If a solo practice internist is already operating close to break-even on Medicare patients, another 2-plus percent cut in effective payment rates can tip the math.
 

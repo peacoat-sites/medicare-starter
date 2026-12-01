@@ -65,7 +65,7 @@ A few wrinkles complicate things:
 
 ## Why This Window Matters More Than People Realize
 
-I've talked to countless people who put it off. They felt fine. Didn't think they needed a supplement yet. Got busy. Then they got sick, tried to buy a Medigap policy, and got turned down or quoted a price they couldn't swallow.
+Plenty of people put it off. They feel fine. They don't think they need a supplement yet. They get busy. Then they get sick, try to buy a Medigap policy, and get turned down or quoted a price they can't afford. Don't wait for a diagnosis to find out what you'd be offered. Put your window's closing date on your calendar now, and plan to apply well before it ends.
 
 Original Medicare has real gaps. Part A has a deductible per benefit period (not per year) with no out-of-pocket cap. Part B covers 80% of approved charges; you pay the other 20%, forever, no annual limit. A serious diagnosis or surgery can generate thousands of dollars in that 20%.
 

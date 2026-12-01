@@ -40,7 +40,7 @@ Maricopa County (metro Phoenix) is a Medicare Advantage goldmine, and I don't us
 
 Pima County (Tucson) and Yavapai County (Prescott area) also have robust plan availability. Rural counties like Greenlee, La Paz, and Graham are a different story. There, [Original Medicare](/original-medicare-now-requires-prior-authorization-in-six-states/) (Parts A and B) plus a Medigap supplement may actually be the stronger choice, not because Advantage plans are bad in principle, but because limited provider networks in rural areas can create real headaches when you need a specialist two hours away.
 
-Here's something I always warn people about: Arizona's large independent hospital systems don't all contract with the same Advantage plans. Banner Health, Dignity Health, and Valleywise Health have different network agreements with different insurers, and those agreements can change year to year. Consider a Chandler resident who enrolled in a plan that her cardiologist accepted, only to discover during the [Annual Enrollment Period](/medicare-annual-enrollment-period-dates/) (AEP) in October that he'd dropped out of that network for the coming year. If she catches it in time, she can switch. Not everyone does.
+Here's a warning worth heeding: Arizona's large independent hospital systems don't all contract with the same Advantage plans. Banner Health, Dignity Health, and Valleywise Health have different network agreements with different insurers, and those agreements can change year to year. Consider a Chandler resident who enrolled in a plan that her cardiologist accepted, only to discover during the [Annual Enrollment Period](/medicare-annual-enrollment-period-dates/) (AEP) in October that he'd dropped out of that network for the coming year. If she catches it in time, she can switch. Not everyone does. Each fall, confirm with your doctors' offices and hospital that they will be in your plan's network for the coming year.
 
 ## Original Medicare vs. Medicare Advantage in Arizona
 
@@ -57,11 +57,11 @@ Let me lay out the basic comparison honestly, because I find that most articles 
 
 Original Medicare has no out-of-pocket maximum, which is a significant financial risk. A single hospital stay carries a $1,736 Part A deductible in 2026, and skilled nursing days 21-100 cost $217 per day, so a long hospitalization and rehab can add up quickly. That's why anyone choosing Original Medicare in Arizona should pair it with a Medigap (Medicare Supplement) policy. Plan G is currently the most popular for new enrollees, covering almost everything except the Part B deductible ($283 in 2026). Monthly premiums for Plan G in Arizona typically run between $90 and $200 depending on age, gender, tobacco use, and the insurer.
 
-One thing that only becomes obvious once you've sat across the table from dozens of Arizona clients: Medigap premiums here are actually quite competitive compared to many other states. I don't have a rigorous study to cite on that specific point, so take it as observational, but the pricing I see consistently is favorable.
+Medigap premiums in Arizona appear to be fairly competitive compared to many other states, though no rigorous study is cited here, so treat that as a general impression rather than a established finding. Premiums vary by insurer, age, and zip code, so get quotes from several companies for the same plan letter before you decide.
 
 ## The Snowbird Problem (It's Bigger Than You Think)
 
-Arizona draws a large number of seasonal residents every winter, and many of them are Medicare-eligible. I'll be honest: this creates the single most common and most costly Medicare mistake I encounter.
+Arizona draws a large number of seasonal residents every winter, and many of them are Medicare-eligible. This creates one of the most common and costly Medicare mistakes: keeping a plan that only works in your home state.
 
 If you spend January through April in Scottsdale and the rest of the year in Minnesota, your Medicare Advantage plan is probably attached to your Minnesota county. That plan may have zero in-network providers in Arizona except for emergency care. Which means that nagging knee, the routine cardiology follow-up, the dermatology check, all of it has to wait until you drive back north, or you pay out-of-network rates that can be eye-watering.
 
@@ -75,7 +75,7 @@ Scenario: A retired teacher from Illinois spends seven months in Tucson and five
 
 Prescription drug plans vary enormously by zip code and by what medications you actually take. Choosing a plan based on premium alone can backfire if the plan's formulary doesn't cover your medications at a reasonable cost-share. A $12/month premium plan can easily cost more annually than a $42/month plan if your formulary (list of covered drugs) isn't aligned with your prescriptions.
 
-[Medicare.gov](https://www.medicare.gov/) has a Part D Plan Finder tool that lets you enter your exact medications and get a total estimated annual cost per plan. I strongly encourage everyone to use it before the AEP closes on December 7th. I use it myself every year when I help family members review their coverage.
+[Medicare.gov](https://www.medicare.gov/) has a Part D Plan Finder tool that lets you enter your exact medications and get a total estimated annual cost per plan. Use it before the AEP closes on December 7th, and run it again each year, since formularies and prices change.
 
 One underappreciated wrinkle in Arizona: the state doesn't have its own drug assistance program quite as robust as some states, but the federal Extra Help (also called Low Income Subsidy, or LIS) program can dramatically reduce Part D costs for beneficiaries below roughly 150% of the federal poverty level. If you're anywhere near that threshold, apply. Extra Help can substantially reduce annual Part D costs for those who qualify.
 
@@ -83,7 +83,7 @@ Scenario: A 71-year-old in Mesa takes three brand-name medications, including a 
 
 ## Getting Help: Arizona's SHIP Program
 
-I point almost every Arizona client to [Arizona's SHIP program](https://www.shiphelp.org/) early and often. SHIP stands for State Health Insurance Assistance Program, and in Arizona it operates through the Arizona Department of Insurance and Financial Institutions. The counselors are trained volunteers and staff who have no financial stake in what you enroll in. They're not selling you anything.
+Make [Arizona's SHIP program](https://www.shiphelp.org/) one of your first calls. SHIP stands for State Health Insurance Assistance Program, and in Arizona it operates through the Arizona Department of Insurance and Financial Institutions. The counselors are trained volunteers and staff who have no financial stake in what you enroll in. They're not selling you anything.
 
 You can reach Arizona SHIP by calling 1-800-432-4040. They offer appointments at locations throughout the state, including senior centers, libraries, and community health clinics. During Medicare's busiest periods, October through December, wait times for appointments can stretch to two to three weeks, so don't wait until November to call if you want help before the AEP deadline.
 

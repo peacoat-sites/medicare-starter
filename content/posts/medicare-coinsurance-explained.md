@@ -36,7 +36,7 @@ A lot of people use "coinsurance" and "copay" interchangeably. They're not the s
 
 A **copay** is a flat dollar amount. You see your primary care doctor, you pay $20. Done. Predictable.
 
-**Coinsurance** is a percentage. You pay a share of whatever the total bill turns out to be. Under Medicare Part B (which covers outpatient care, doctor visits, lab work, durable medical equipment), the standard coinsurance is 20% of the Medicare-approved amount after you meet your deductible. That sounds manageable until you realize there's no cap on it. No [out-of-pocket maximum](/how-to-lower-medicare-costs/) in original Medicare Part A and Part B alone. That's the part that genuinely surprises most people I talk with.
+**Coinsurance** is a percentage. You pay a share of whatever the total bill turns out to be. Under Medicare Part B (which covers outpatient care, doctor visits, lab work, durable medical equipment), the standard coinsurance is 20% of the Medicare-approved amount after you meet your deductible. That sounds manageable until you realize there's no cap on it. No [out-of-pocket maximum](/how-to-lower-medicare-costs/) in original Medicare Part A and Part B alone. That's the part that surprises many people, so before any costly procedure, ask the provider for the expected Medicare-approved amount and multiply it by 20%.
 
 Here's a worked example to make that concrete:
 
@@ -64,7 +64,7 @@ Skilled nursing facility (SNF) stays work similarly. Days 1 through 20 are cover
 
 **Part B** is where most people run into coinsurance day-to-day. After the annual deductible ($283 in 2026), you typically owe 20% of the Medicare-approved amount for covered services. This applies to doctor visits, outpatient therapy, imaging, labs, and most durable medical equipment. Mental health outpatient visits, chemotherapy, dialysis, even some preventive services, they all fall under Part B rules.
 
-One important note: some preventive services (the "Welcome to Medicare" visit, annual wellness visits, certain screenings) are covered at 100% with no coinsurance, provided the visit stays focused on prevention and doesn't turn into a diagnostic appointment mid-visit. That last caveat has bitten a few people I know, so watch for it.
+One important note: some preventive services (the "Welcome to Medicare" visit, annual wellness visits, certain screenings) are covered at 100% with no coinsurance, provided the visit stays focused on prevention and doesn't turn into a diagnostic appointment mid-visit. That last caveat is where surprise bills tend to come from. If you bring up a new symptom or a doctor orders extra tests during a preventive visit, part of the visit may be billed as diagnostic, and Part B coinsurance can apply. Before you go, ask the office which services will be billed as preventive, and ask what happens if a problem comes up during the visit.
 
 **Part D (prescription drug coverage)** has its own coinsurance structure, and it varies by plan. Most Part D plans divide drugs into tiers, and your coinsurance or copay for each tier depends on the specific plan's formulary. Generic drugs might have a $0 or low copay. Specialty drugs, on the other hand, can carry coinsurance of 25% or more, and for very expensive medications, that percentage translates to serious money. The good news: the Inflation Reduction Act capped annual out-of-pocket drug costs for Medicare beneficiaries, starting at $2,000 in 2025 and rising to $2,100 in 2026. That's a real change that genuinely helps people on expensive medications.
 

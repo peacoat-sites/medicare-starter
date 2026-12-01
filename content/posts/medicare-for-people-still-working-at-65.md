@@ -42,11 +42,11 @@ Work for a company with 20 or more employees and you're enrolled in their group 
 
 Part A is different. Hospital stays, skilled nursing facility care, home health services, that's Part A. If you've worked at least 10 years (40 quarters) paying Medicare taxes, Part A is premium-free. Most people in this situation sign up for Part A at 65 even while still working, because it costs nothing and could cover a hospital stay if your employer plan doesn't. There's a meaningful exception I'll get to in a moment, but generally: sign up for Part A, hold off on Part B if you're still actively covered through a large employer.
 
-Companies with fewer than 20 employees flip this completely. Medicare becomes primary even if you're still working, which means your small employer plan is basically supplemental. You really do need both Part A and Part B at 65, or you're leaving your primary coverage behind. Some small employers won't tell you this. I've talked to people who found out the hard way, after a claim was denied, that their small-group plan had been paying as if Medicare was primary for months.
+Companies with fewer than 20 employees flip this completely. Medicare becomes primary even if you're still working, which means your small employer plan is basically supplemental. You really do need both Part A and Part B at 65, or you're leaving your primary coverage behind. Some small employers won't tell you this. The warning sign is a denied claim months later, when you learn the small-group plan had been paying as if Medicare was primary. To avoid that, ask your HR department in writing how many employees the company has and whether the plan pays before or after Medicare, before your 65th birthday.
 
 ## The HSA Trap Nobody Warns You About
 
-This catches a lot of high earners off guard. I wish someone had flagged it for me years ago.
+This catches a lot of high earners off guard, and it is easy to miss until a tax bill arrives. Check it before you enroll in anything.
 
 If you or your employer contributes to an [HSA (Health Savings Account)](/medicare-and-health-savings-account-hsa/), enrolling in any part of Medicare, including Part A, makes you ineligible to contribute anymore. The moment Medicare kicks in, contributions must stop or you'll owe taxes and a penalty.
 
@@ -86,7 +86,7 @@ The 8-month Special Enrollment Period starts the day your employment ends or you
 
 A common mistake: people assume the SEP starts when they retire, so they figure they have 8 months to figure it out. Then they realize Medicare Part B doesn't start immediately after you apply; there's a processing lag. Apply a few months before your employer coverage ends if you can. Aiming for January 1 Part B coverage? You generally need to apply by October 1 of the prior year.
 
-COBRA is not creditable coverage for avoiding the Medicare late enrollment penalty. If you leave work, turn down Part B, and take COBRA instead, the clock on penalty-free enrollment doesn't pause. That's one of the most expensive misconceptions I come across. COBRA is often costly and it doesn't protect you from Medicare penalties. It's almost never the right bridge strategy.
+COBRA is not creditable coverage for avoiding the Medicare late enrollment penalty. If you leave work, turn down Part B, and take COBRA instead, the clock on penalty-free enrollment doesn't pause. This is one of the most expensive misconceptions about retiring at 65. COBRA is often costly and it doesn't protect you from Medicare penalties. It's almost never the right bridge strategy.
 
 ---
 

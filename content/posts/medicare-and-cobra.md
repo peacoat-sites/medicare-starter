@@ -25,7 +25,7 @@ faqs:
    a: "Honestly, yes. Employers are required to give you a COBRA election notice, but they're not required to explain how COBRA interacts with Medicare. That gap in communication is a big reason this mistake happens so often. HR departments aren't Medicare counselors, and they can't give you individualized advice anyway. This is exactly why programs like SHIP exist. Call them before you sign anything."
 lastmod: 2026-11-26
 ---
-Most people get this backwards. They assume COBRA is the safe choice, the familiar bridge that keeps them covered while they figure out Medicare, and so they sign up for COBRA first and assume they can sort out Medicare later. That assumption costs some people thousands of dollars. I've sat across from enough seniors to know that this particular misunderstanding is one of the most expensive Medicare mistakes there is, and it's completely avoidable once you understand how the two programs actually interact.
+Most people get this backwards. They assume COBRA is the safe choice, the familiar bridge that keeps them covered while they figure out Medicare, and so they sign up for COBRA first and assume they can sort out Medicare later. That assumption costs some people thousands of dollars. It is one of the most expensive Medicare mistakes there is, and it's completely avoidable once you understand how the two programs actually interact.
 
 So if you're staring down a job loss, a retirement date, or the end of a spouse's employer coverage, and you're wondering whether to take COBRA or sign up for Medicare (or both), you're in exactly the right place.
 
@@ -37,7 +37,7 @@ COBRA is not a qualifying reason.
 
 Let me say that again, because this is where people get into trouble. Enrolling in COBRA after you leave a job does not give you a Special Enrollment Period for Medicare. It doesn't pause your Initial Enrollment Period. If you're already 65 (or turning 65 soon) and you take COBRA instead of signing up for Medicare, you may be letting that window close without even realizing it.
 
-The late enrollment penalty for Part B (the part that covers doctor visits and outpatient care) is a 10% premium increase for every 12-month period you were eligible but didn't enroll. Those penalties stick around forever. If you delayed by three years, your Part B premium goes up 30% for the rest of your life. That's not a hypothetical. I've met people paying it.
+The late enrollment penalty for Part B (the part that covers doctor visits and outpatient care) is a 10% premium increase for every 12-month period you were eligible but didn't enroll. Those penalties stick around forever. If you delayed by three years, your Part B premium goes up 30% for the rest of your life. That's not a hypothetical risk: anyone who leaves a job at 65 or older and relies on COBRA instead of enrolling in Part B can end up paying it.
 
 Part D (prescription drug coverage) has a similar penalty: 1% of the national base beneficiary premium ($38.99 in 2026) for each full month you went 63 or more days without creditable drug coverage. It is simple multiplication, but the penalty stays on your monthly premium for as long as you have Part D.
 
@@ -51,7 +51,7 @@ Part D (prescription drug coverage) has a similar penalty: 1% of the national ba
 | Late enrollment penalty (Part B) | 10% increase per 12-month period of delay | N/A | Penalties permanent |
 | Late enrollment penalty (Part D) | ~1% per month without creditable coverage | N/A | Penalties permanent |
 
-Here's what I tell people who are coming off employer coverage and are already Medicare-eligible: in most situations, Medicare should come first. But COBRA can still play a supporting role.
+If you are coming off employer coverage and are already Medicare-eligible, in most situations Medicare should come first. But COBRA can still play a supporting role.
 
 Some people take both. Enroll in Medicare Part A and Part B on time, then also elect COBRA, and COBRA becomes secondary insurance. Medicare pays first, COBRA picks up some of what's left. This combination can significantly reduce your out-of-pocket costs during the COBRA period, which can last up to 18 months (or 29 months in some disability situations, and up to 36 months for dependents).
 

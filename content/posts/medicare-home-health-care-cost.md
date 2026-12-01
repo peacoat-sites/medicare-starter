@@ -40,7 +40,7 @@ Medicare covers home health care if you meet all four conditions: you're homebou
 
 When you qualify, Medicare pays 100% for skilled nursing visits, therapy, and medical social worker visits. There's no cost to you. For home health aide services (help with bathing, dressing, personal care), Medicare also covers these, but only when you're already receiving skilled care. The moment your skilled care need ends, aide visits end with it.
 
-What Medicare won't touch: custodial care alone. If your mother needs help getting dressed and managing meals but doesn't need a nurse or therapist, Medicare pays nothing. Not a dime. This surprises almost everyone I talk to, and honestly, it's the single most damaging gap in the entire program.
+What Medicare won't touch: custodial care alone. If your mother needs help getting dressed and managing meals but doesn't need a nurse or therapist, Medicare pays nothing. Not a dime. This surprises many families, and it is one of the most costly gaps in the program, so plan for it early.
 
 Also not covered: homemaker services, grocery shopping, meal delivery, 24-hour care, personal emergency response systems, and most assistive devices beyond what falls under durable medical equipment.
 
@@ -60,7 +60,7 @@ Those numbers hurt. Home health aide care runs roughly $25 to $35 per hour throu
 | Homemaker/companion services | No | $25-$35/hour |
 | Meal delivery | No | $8-$15/meal |
 
-Three scenarios, from my own casework over the years:
+Here are three hypothetical scenarios that show how the rules play out. The people and dollar figures are examples, not real cases:
 
 **Consider a 78-year-old recovering from hip replacement in suburban Ohio** → Certified as homebound post-surgery, doctor ordered skilled PT three times weekly → Medicare covered 100% of 18 PT visits and intermittent nursing checks. Total out-of-pocket: $0. Duration: 6 weeks.
 

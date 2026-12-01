@@ -40,7 +40,7 @@ Let me be direct about something most articles skip: prior authorization exists,
 
 That said, prior auth also has a legitimate side. It's meant to catch situations where a requested service might be duplicative, unsafe in combination with something else the patient is taking, or genuinely outside what the plan covers. I don't want to be unfair. But when so many denials are reversed on appeal, something is off in how those initial decisions are being made.
 
-Here's what I tell people when they call me in a panic: prior authorization is not a final answer. It's a first answer.
+If you get a denial notice and feel panicked, remember this: prior authorization is not a final answer. It's a first answer. You have the right to appeal, and a denial is the start of the process, not the end of it.
 
 ## What Requires Prior Authorization (and What Doesn't)
 
@@ -74,7 +74,7 @@ Most people give up after the first denial. The high rate of reversals on appeal
 
 Here's how the appeal process works, step by step, in plain English:
 
-**Step 1: Request a reconsideration.** This is your first appeal, called a Level 1 Organization Determination. You or your doctor submits it in writing. You have 60 days from the denial notice to file. Your doctor should include a letter of medical necessity, clinical notes, any relevant test results, and a direct argument for why the service meets Medicare coverage criteria. I always tell people: do not just resubmit the same paperwork. Add something new.
+**Step 1: Request a reconsideration.** This is your first appeal, called a Level 1 Organization Determination. You or your doctor submits it in writing. You have 60 days from the denial notice to file. Your doctor should include a letter of medical necessity, clinical notes, any relevant test results, and a direct argument for why the service meets Medicare coverage criteria. Do not just resubmit the same paperwork. Add something new, such as updated test results, notes on treatments that already failed, or a direct response to the reason the plan gave for the denial.
 
 **Step 2: Peer-to-peer review.** Before or during the formal appeal, your doctor can request a direct phone call with the plan's medical reviewer. This is not an official appeal step, but it can be one of the most effective tools available. A physician explaining a case to another physician, without an administrator in the middle, often produces better outcomes.
 

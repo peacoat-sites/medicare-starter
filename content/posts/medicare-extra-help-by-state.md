@@ -27,7 +27,7 @@ lastmod: 2026-11-26
 ---
 Many people who qualify for Extra Help with Medicare drug costs never apply.
 
-That number stuck with me the first time I read it, and I think about it every time someone tells me, "I didn't know I could get help with that." They're not careless people. They're people who got a packet in the mail, assumed it was junk, and moved on. Or they heard "Medicare" and figured everything worked the same way for everyone. Or nobody told them.
+That gap is common, and the reasons are usually ordinary. People get a packet in the mail, assume it is junk, and move on. Or they hear "Medicare" and figure everything works the same way for everyone. Or nobody ever told them. If you have a letter from Social Security or your state about drug help, open it and read it before you toss it. If you are unsure whether it is real, call Social Security at 1-800-772-1213 to check.
 
 If you're paying more for prescriptions than feels right, or if someone in your family is, let's talk about Extra Help. What it actually is, how where you live affects what you get, and how to apply without losing your mind in the process.
 

@@ -26,11 +26,11 @@ faqs:
     a: "It depends on your specific Advantage plan, your preferred providers, and your enrollment window. If your oncologist and cancer center are in-network, switching may not be necessary. If they're out-of-network, you may face access barriers. Talk to a State Health Insurance Assistance Program (SHIP) counselor, which is a free service, before making any changes. You can find your local SHIP through Medicare.gov."
 ---
 
-Chemotherapy bills can climb past $100,000 over the course of treatment, and the follow-up question matters just as much: how much of that does Medicare actually cover? The answer is more complicated than most people expect, and I'll be honest, I got it wrong myself for years before I really dug into the details.
+Chemotherapy bills can climb past $100,000 over the course of treatment, and the follow-up question matters just as much: how much of that does Medicare actually cover? The answer is more complicated than most people expect, and it is easy to get wrong without looking closely at the details.
 
 Most seniors assume Medicare covers chemotherapy the same way it covers a doctor's visit. It doesn't. Where your chemo is administered, whether it's a pill or an infusion, and which part of Medicare you're enrolled in can swing your out-of-pocket costs by tens of thousands of dollars in a single year. That's not a small planning detail. That's the [difference between](/medicare-vs-medicaid-difference/) keeping your savings intact and watching them evaporate.
 
-What surprised me most when I researched this deeply is how few oncology patients fully understand their cost exposure before treatment starts. Coverage isn't the same thing as affordability.
+Many oncology patients don't see their full cost exposure until treatment is already underway. Before you start, ask your oncology office which drugs you will receive, whether each one is billed under Part B or Part D, and what your share would be for each. Coverage isn't the same thing as affordability.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Medicare Part B covers IV chemotherapy at 80% after the deductible; you owe 20% with no cap.</li><li style="margin:5px 0">Oral chemo drugs fall under Part D, where costs vary dramatically by plan and formulary tier.</li><li style="margin:5px 0">Without a Medigap (Medicare Supplement) policy, the 20% Part B coinsurance has no annual limit.</li><li style="margin:5px 0">The Inflation Reduction Act capped Medicare Part D out-of-pocket drug costs at $2,100 per year in 2026.</li><li style="margin:5px 0">Part B drug costs add up quickly, so a 20% share of each infusion can reach thousands of dollars.</li></ul></div>
 
@@ -42,7 +42,7 @@ Intravenous (IV) chemotherapy administered in a [hospital outpatient](/cms-propo
 
 Oral chemotherapy, the kind you take as a pill or capsule at home, is a different story. Those drugs are covered under **Medicare Part D** ([Prescription Drug](/medicare-prescription-drug-costs/) Coverage). The specific cost depends entirely on which plan you're enrolled in and which tier the drug falls on in that plan's formulary (the approved drug list). Some oral chemo drugs, like capecitabine (Xeloda) or temozolomide (Temodar), can land on specialty tiers with coinsurance rates of 25% to 33%. Before 2025, there was no cap on how much you could spend under Part D. Starting in 2025, thanks to the Inflation Reduction Act, an annual out-of-pocket maximum took effect under Part D, beginning at $2,000 that year and rising to $2,100 in 2026. That's a genuinely significant protection that didn't exist just a few years ago.
 
-The bifurcation matters because your coverage strategy has to address both parts. I've talked with seniors who had excellent Medigap coverage for their infusions but were blindsided by the cost of a take-home chemo pill that their Part D plan placed on the highest specialty tier.
+The split matters because your coverage strategy has to address both parts. Say you have excellent Medigap coverage for your infusions. That does nothing for a take-home chemo pill, which falls under Part D. If your plan places that pill on the highest specialty tier, the cost can come as a shock. Check the formulary tier for every oral drug before you fill the first prescription.
 
 ## The Real Numbers: What You Might Actually Pay
 
@@ -70,7 +70,7 @@ A few worked examples show how the numbers play out in real life:
 
 ## Medigap: The Piece Most People Wait Too Long to Get
 
-I'll be honest about something. The single most common mistake I see seniors make is waiting until after a diagnosis to think about Medigap. By then, in most states, insurers can deny you coverage or charge higher premiums based on your health history. The guaranteed issue window, when you can't be turned down, is typically the six months immediately following your enrollment in Part B.
+The most common Medigap mistake is waiting until after a diagnosis to think about it. By then, in most states, insurers can deny you coverage or charge higher premiums based on your health history. The guaranteed issue window, when you can't be turned down, is typically the six months immediately following your enrollment in Part B. If you are approaching that date, compare plans now rather than later.
 
 Medigap Plan G is the one I'd look at most carefully for cancer coverage. It covers the Part B coinsurance (that unlimited 20%), the Part A deductible, and several other gaps. Plan N is another option, slightly cheaper, but it retains some copays. Plan F, which covered the Part B deductible too, is no longer available to people who became Medicare-eligible after January 1, 2020.
 

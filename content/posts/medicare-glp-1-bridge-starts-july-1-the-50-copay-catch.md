@@ -54,7 +54,7 @@ One more thing physicians need to know: according to guidance the American Medic
 
 ## The Bigger Picture Behind This Program
 
-What surprised me while researching this was the scale of the financial pressure driving it. The [2026 Medicare Trustees Report](/what-the-2026-medicare-trustees-report-means-for-your-benefits/), cited by KFF in an analysis published June 24, projects that Part D spending will nearly double from $181 billion in 2025 to $346 billion by 2035. GLP-1 drug utilization is specifically named as a primary cost driver in that projection.
+The scale of the financial pressure behind this program is large. The [2026 Medicare Trustees Report](/what-the-2026-medicare-trustees-report-means-for-your-benefits/), cited by KFF in an analysis published June 24, projects that Part D spending will nearly double from $181 billion in 2025 to $346 billion by 2035. GLP-1 drug utilization is specifically named as a primary cost driver in that projection. For you, the takeaway is that cost pressure like this tends to shape how programs are built, so read the cost-sharing rules closely before you enroll.
 
 The Bridge program is, in part, CMS trying to control how and when these drugs enter the Medicare system while longer-term policy decisions are made. Running the program outside the Part D benefit structure isn't just a technical quirk. It's a deliberate choice that limits CMS's exposure while still offering beneficiaries meaningful access. Understanding that helps explain why the $50 copay doesn't integrate with Part D protections. The program was designed that way intentionally.
 

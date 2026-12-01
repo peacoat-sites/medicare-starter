@@ -24,9 +24,9 @@ faqs:
     a: "No. These three waiver states standardize Medigap their own way: Massachusetts sells Core and Supplement 1A plans, Minnesota sells Basic and Extended Basic, and Wisconsin sells a Basic Plan with optional riders."
 ---
 
-After fourteen years of comparing Medicare plans for clients, the single most misunderstood fact I run into is this: your Medigap rights depend almost entirely on your state. Two neighbors with identical health can have completely different options simply because one lives across a state line. Federal law sets a floor, and about a third of states have built something better on top of it.
+The most misunderstood fact about Medigap is this: your rights depend almost entirely on your state. Two neighbors with identical health can have completely different options simply because one lives across a state line. Federal law sets a floor, and about a third of states have built something better on top of it.
 
-This page puts every state's rules in one place: who has a birthday rule, who has year-round guaranteed issue, how insurers are allowed to price, and what a 65-year-old typically pays for Plan G in 2026. I keep this table current because it is the reference I use myself.
+This page puts every state's rules in one place: who has a birthday rule, who has year-round guaranteed issue, how insurers are allowed to price, and what a 65-year-old typically pays for Plan G in 2026. Premium ranges and rules change, so check your own state's insurance department before you act on any single figure.
 
 {{< datatable "medigap_rules" >}}
 
@@ -50,7 +50,7 @@ The premium you are quoted at 65 tells you less than the rating method behind it
 - **Issue-age** (required in Florida and Georgia): locked to your purchase age, rises only with medical inflation. Costs more up front, crosses over around your mid-70s.
 - **Community-rated** (required in New York, Connecticut, Vermont, Maine, Arkansas, and the waiver states): everyone pays the same base rate regardless of age.
 
-When I compare two quotes for a client, I always ask the agent which method applies. A $130 attained-age policy and a $155 issue-age policy are not $25 apart; over twenty years the issue-age policy frequently wins.
+When you compare two quotes, always ask the agent which rating method applies. A $130 attained-age policy and a $155 issue-age policy are not $25 apart; over twenty years the issue-age policy frequently wins, because the attained-age premium keeps climbing as you get older.
 
 ## How to actually use this table
 

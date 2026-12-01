@@ -26,7 +26,7 @@ faqs:
     a: "For Part B and Part D, the penalty is permanent as current law stands. It doesn't phase out or cap after a certain number of years. That's why acting quickly to enroll, even late, matters: the longer you wait, the larger the permanent penalty grows. Current rules (as of late 2026) haven't changed this structure, though Congress periodically discusses reforms."
 ---
 
-Every week, someone calls me in a panic. They just turned 65, realized they missed their Medicare sign-up window, and now they're terrified they've broken something that can't be fixed. Consider a woman whose HR rep gave her the wrong information about her retiree coverage counting as "qualifying" insurance. It didn't. She'd been uninsured for Medicare purposes for fourteen months without knowing it, and now she was staring down a permanent penalty on her Part B premium.
+Many people realize shortly after turning 65 that they missed their Medicare sign-up window, and they worry they've broken something that can't be fixed. A common version of this: someone's HR rep says their retiree coverage counts as "qualifying" insurance. It doesn't. They can go months without realizing they've been uninsured for Medicare purposes, and then face a permanent penalty on their Part B premium. If you're relying on any coverage to delay Medicare, ask the plan administrator in writing whether it counts as creditable employer group coverage for Medicare.
 
 Missing your enrollment window is serious, but it's rarely catastrophic. The penalties are real and they can hurt, but there are more escape hatches than most people realize. The system is frustrating and badly explained. Here's what happens, what your options are, and where to focus your energy.
 
@@ -46,7 +46,7 @@ So which one did you miss? Your next steps depend entirely on the answer.
 
 ## The Penalty Math (And It's Worse Than You Think for Part B)
 
-I'll be honest: the Part B late enrollment penalty surprised me the first time I looked at it closely. I'd assumed it would be a one-time fee. It's not. It's permanent.
+The Part B late enrollment penalty catches many people off guard. It's easy to assume it's a one-time fee. It's not. It's permanent.
 
 For every 12-month period you were eligible for Part B but didn't sign up, your premium goes up by 10%. And that penalty rides with you for as long as you have Medicare. So if you delayed three years unnecessarily, your Part B premium is 30% higher forever. On a $202.90 monthly premium, that's an extra $60.87 a month, $730.44 a year, for the rest of your life.
 
@@ -59,7 +59,7 @@ Part D works similarly but slightly differently: the penalty is 1% of the nation
 | Part D | ~1% of national base per month uncovered | Per month uncovered | Permanent (for life) |
 | Medigap | Possible medical underwriting | Varies by state and plan | N/A (access issue, not penalty) |
 
-The Medigap situation is its own beast. During your six-month Medigap Open Enrollment Period (which starts when you're 65 and enrolled in Part B), insurers can't turn you away or charge you more based on health. Miss that window, and in most states they can medically underwrite you, meaning they can reject you outright if you have preexisting conditions. I've talked to people who waited a few years to get Medigap and then couldn't get it at any price. That's not a penalty. That's a door closing.
+The Medigap situation is its own beast. During your six-month Medigap Open Enrollment Period (which starts when you're 65 and enrolled in Part B), insurers can't turn you away or charge you more based on health. Miss that window, and in most states they can medically underwrite you, meaning they can reject you outright if you have preexisting conditions. Someone who waits a few years to buy Medigap may find that no insurer will sell them a policy at any price. That's not a penalty. That's a door closing. If you're nearing the end of this window, compare Medigap plans before it closes.
 
 ## The Exceptions That Can Save You
 

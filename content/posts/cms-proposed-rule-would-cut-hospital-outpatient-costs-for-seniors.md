@@ -15,7 +15,7 @@ slug: "cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors"
 affiliate_disclosure: true
 ---
 
-Most seniors I talk to assume that a Medicare payment rule is hospital business, not their business. That assumption is worth questioning right now. On July 2, 2026, the Centers for Medicare & Medicaid Services (CMS, the federal agency that runs Medicare) dropped what analysts are calling one of the most sweeping outpatient payment proposals in years. It affects roughly 3,500 hospitals and 6,400 ambulatory surgical centers across the country. And buried inside the policy language are changes that could directly shift where you get your MRI, what you pay for certain medications, and whether your next procedure happens in a hospital or an outpatient surgery center. The public comment window closes August 31, 2026. That means right now, today, ordinary people can still weigh in.
+It is easy to assume that a Medicare payment rule is hospital business, not yours. That assumption is worth questioning right now. On July 2, 2026, the Centers for Medicare & Medicaid Services (CMS, the federal agency that runs Medicare) dropped what analysts are calling one of the most sweeping outpatient payment proposals in years. It affects roughly 3,500 hospitals and 6,400 ambulatory surgical centers across the country. And buried inside the policy language are changes that could directly shift where you get your MRI, what you pay for certain medications, and whether your next procedure happens in a hospital or an outpatient surgery center. The public comment window closes August 31, 2026. That means right now, today, ordinary people can still weigh in.
 
 ## What CMS Is Actually Proposing
 
@@ -29,7 +29,7 @@ This is where the dollar amounts get large fast. The 340B Drug Pricing Program a
 
 That's a reduction of about 39 percentage points in reimbursement for covered drugs (from ASP+6% to ASP-33.4%).
 
-CMS estimates the change would save Medicare $4.85 billion in 2027 alone and save patients $1.15 billion in cost-sharing. Cost-sharing is the portion you pay, so that beneficiary savings figure matters. But hospital advocacy groups argue that safety-net hospitals, the ones most likely to serve Medicaid patients and rural communities, will absorb brutal financial hits that could affect staffing and services. What surprised me was how little public attention this piece of the rule is getting compared to the imaging changes, given that the 340B cut is nearly 20 times larger in dollar terms.
+CMS estimates the change would save Medicare $4.85 billion in 2027 alone and save patients $1.15 billion in cost-sharing. Cost-sharing is the portion you pay, so that beneficiary savings figure matters. But hospital advocacy groups argue that safety-net hospitals, the ones most likely to serve Medicaid patients and rural communities, will absorb brutal financial hits that could affect staffing and services. The 340B cut also gets far less public attention than the imaging changes, even though it is nearly 20 times larger in dollar terms ($4.85 billion versus $260 million in estimated savings).
 
 ## Site-Neutral Imaging: Why Your MRI Location Could Change
 

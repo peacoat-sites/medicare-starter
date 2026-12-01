@@ -36,15 +36,15 @@ Here's where things actually stand, as of July 2026.
 
 Original Medicare, meaning Part A (hospital insurance) and Part B (medical insurance), explicitly excludes hearing aids and routine hearing exams from coverage. That's not an oversight or an administrative quirk. It's written directly into the statute. Medicare Part B will cover a diagnostic hearing exam if your doctor orders it to investigate a specific medical problem, but that's a narrow carve-out, and it does not include the cost of fitting or purchasing a hearing aid afterward.
 
-What surprised me when I first dug into this was how old that exclusion is. The original 1965 Medicare legislation left out hearing aids, along with dental care and vision care, on the assumption that these were "routine" needs rather than acute medical ones. That framing has aged poorly, given what we now know about untreated hearing loss and its links to cognitive decline, depression, and social isolation. A 2020 study in The Lancet Commission on Dementia found that hearing loss in midlife is one of the largest modifiable risk factors for dementia. But the statute hasn't caught up.
+The age of that exclusion is worth knowing. The original 1965 Medicare legislation left out hearing aids, along with dental care and vision care, on the assumption that these were "routine" needs rather than acute medical ones. That framing has aged poorly, given what we now know about untreated hearing loss and its links to cognitive decline, depression, and social isolation. A 2020 study in The Lancet Commission on Dementia found that hearing loss in midlife is one of the largest modifiable risk factors for dementia. But the statute hasn't caught up.
 
 So: Part A, no. Part B, no, except for that narrow diagnostic exam.
 
 ## Medicare Advantage: Where It Gets More Interesting
 
-Medicare Advantage (Part C) is a different story, and this is where I spend most of my time when a client asks about hearing aids. These are private insurance plans that contract with Medicare to deliver your benefits, and they're allowed to offer additional coverage beyond what original Medicare provides. Hearing aid coverage is a common extra they advertise.
+Medicare Advantage (Part C) is a different story, and it is where most hearing aid questions end up. These are private insurance plans that contract with Medicare to deliver your benefits, and they're allowed to offer additional coverage beyond what original Medicare provides. Hearing aid coverage is a common extra they advertise.
 
-Here's what I've learned to tell people: the marketing is generous; the actual coverage requires careful reading.
+The rule to remember: the marketing is generous; the actual coverage requires careful reading. Before you count on a plan's hearing benefit, check the dollar limit, which brands and providers qualify, and whether the benefit covers one device or a pair.
 
 A typical Medicare Advantage plan might offer something like a $1,500 annual hearing aid benefit. Sounds great. But a quality pair of hearing aids from an audiologist currently runs anywhere from $3,000 to $7,000, and some premium devices push past $8,000. That $1,500 doesn't go as far as the brochure implies, and many plans restrict which providers you can use or which device brands qualify.
 

@@ -28,7 +28,7 @@ faqs:
 
 Most people hear "OTC benefit" from their [Medicare Advantage plan](/medicare-advantage-plan-exits-are-accelerating-into-2027/) and picture a $10 monthly credit toward aspirin and bandages. That's wrong in a way that costs real money.
 
-The OTC (over-the-counter) benefit built into many [Medicare Advantage](/medicare-advantage-vs-medicare-supplement-total-cost/) (MA) plans is often one of the most underused, least-understood perks in the entire package. I've sat across from hundreds of beneficiaries over the years, and many of the people who have this benefit never use the full amount. The rest let the credits expire, usually because nobody explained what "OTC benefit" actually covers, where to spend it, or that it doesn't roll over.
+The OTC (over-the-counter) benefit built into many [Medicare Advantage](/medicare-advantage-vs-medicare-supplement-total-cost/) (MA) plans is often one of the most underused, least-understood perks in the entire package. Many people who have this benefit never use the full amount. Credits tend to expire because nobody explained what "OTC benefit" actually covers, where to spend it, or that it doesn't roll over.
 
 Let me fix that.
 
@@ -68,11 +68,11 @@ Most plans use one of three delivery mechanisms:
 
 **A debit-style card.** Your plan mails you a card (usually branded by a third-party administrator like NationsOTC, OTC Health Solutions, or Convey Health Solutions). You load funds, use it at approved retailers. The card often only works at specific chains: CVS, Walmart, Walgreens, Dollar General, and similar. It won't work at a random independent pharmacy unless that pharmacy is in the network.
 
-**An online or mailed catalog.** You order from a curated list; items ship to your door. This is actually my preferred option for people who have mobility issues or don't live near a participating retailer. The catalog items are pre-approved, so you can't accidentally buy something ineligible. Delivery usually takes 7 to 10 business days, so plan ahead.
+**An online or mailed catalog.** You order from a curated list; items ship to your door. This is often the best option if you have mobility issues or don't live near a participating retailer. The catalog items are pre-approved, so you can't accidentally buy something ineligible. Delivery usually takes 7 to 10 business days, so plan ahead.
 
 **A plan's mobile app.** Increasingly common. Some plans let you scan barcodes in-store to check eligibility before you hit the register. That's genuinely helpful, and I wish more plans offered it.
 
-One thing I've learned from watching people fumble with this: the card balance doesn't always display correctly at checkout. Keep a running total yourself, or call your plan's OTC benefit line (it's a separate number from general member services) to check your balance before a big trip.
+Watch for one common problem: the card balance doesn't always display correctly at checkout. Keep a running total yourself, or call your plan's OTC benefit line (it's a separate number from general member services) to check your balance before a big trip.
 
 ## What Actually Determines the Value
 
@@ -80,7 +80,7 @@ Here's a claim I'll commit to: the OTC benefit alone should never be the reason 
 
 The real value calculation involves three factors: the dollar amount, the eligible item list, and the credit frequency. A plan that gives you $150 a month but has a narrow eligible item list and no rollover can be worth less in practice than a plan giving $75 a month with a broad list and flexible spending. Do the math for your specific situation.
 
-I made this mistake myself when I helped a relative choose a plan several years ago. I focused on the premium and the drug formulary (the list of covered drugs), did a quick scan of the OTC benefit, and moved on. Three months in, she called me because her plan's OTC catalog didn't include the blood pressure cuff brand she wanted, and the generic option sold out online constantly. The lesson: verify the specific items you'll actually use are on the eligible list.
+A common mistake is to focus on the premium and the drug formulary (the list of covered drugs), give the OTC benefit a quick scan, and move on. Then the plan's OTC catalog turns out not to include the blood pressure cuff brand you wanted, or the generic option sells out online constantly. Before you enroll, verify that the specific items you'll actually use are on the eligible list.
 
 Scenario walkthrough:
 

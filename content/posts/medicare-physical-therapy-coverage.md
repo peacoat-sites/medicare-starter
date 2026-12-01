@@ -71,7 +71,7 @@ Here's where it gets important: keep track of how many visits you've had. As you
 
 ## When Medicare Denies Physical Therapy
 
-I see this happen more often than people expect. Medicare denies a claim because the therapist didn't document that the therapy was medically necessary, or because the diagnosis doesn't clearly warrant ongoing treatment, or because the provider wasn't properly credentialed.
+Denials happen more often than people expect. Medicare denies a claim because the therapist didn't document that the therapy was medically necessary, or because the diagnosis doesn't clearly warrant ongoing treatment, or because the provider wasn't properly credentialed. Before you start, ask the clinic whether the therapist is enrolled in Medicare, and ask how they document functional limits at the evaluation.
 
 Example: Consider a patient who is denied coverage for physical therapy after a minor ankle sprain. Her therapist had submitted the claim with a diagnosis code but no documentation of functional limitations. Medicare said "this looks like general conditioning, not rehabilitation," and denied it. The therapist resubmitted with better documentation (measurements showing loss of range of motion, functional tests showing difficulty walking), and on resubmission, it was approved. The delay cost her about six weeks of treatment.
 

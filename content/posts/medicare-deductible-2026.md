@@ -100,7 +100,7 @@ The Medicare Plan Finder at Medicare.gov lets you enter your actual medications 
 
 ## What Medigap Does (and Doesn't Do) for Your Deductibles
 
-Here's where I want to be direct, because this comes up constantly.
+Here's the direct answer on what Medigap does and doesn't cover, because this is one of the most common points of confusion.
 
 Medigap plans can cover some or all of these deductibles, but the rules changed. If you became eligible for Medicare after January 1, 2020, you cannot buy a Medigap plan that covers the Part B deductible. That means Plans C and F are off the table for newer enrollees. Plan G is the most comprehensive plan available to you, and it covers everything except the Part B deductible. Plan N covers everything except Part B coinsurance for some visits and the Part B deductible.
 
@@ -115,9 +115,9 @@ Result: Robert's out-of-pocket costs for both hospitalizations: $0 for the cover
 
 ---
 
-## One Thing I Got Wrong for Too Long
+## One Thing People Commonly Get Wrong
 
-For years, I thought that if someone had a Medicare Advantage (Part C) plan, these deductibles essentially didn't apply to them. That's not quite right.
+A common mistake is assuming that if you have a Medicare Advantage (Part C) plan, these deductibles don't apply to you. That's not quite right.
 
 Medicare Advantage plans replace Original Medicare's cost structure with their own. They must cover at least what Original Medicare covers, but they set their own deductibles, copays, and out-of-pocket maximums. Some MA plans have $0 deductibles. Some have hospital deductibles of $300 or $400. The structure is different, but the concept of a deductible absolutely still exists in many of them.
 

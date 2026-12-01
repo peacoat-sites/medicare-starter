@@ -28,9 +28,9 @@ faqs:
 
 Many Florida seniors who qualify for [Medicare Savings Programs](/medicare-savings-programs/) never enroll in one. Let that sink in for a second.
 
-I've spent two decades walking people through Medicare benefits, and the low enrollment rate still stops me cold every time I think about it. We're talking about a program that can eliminate a beneficiary's Part B premium entirely, which in 2026 runs $202.90 [per month](/how-much-does-medicare-cost-per-month/), and yet millions of eligible people just... don't know it exists. Or they tried to apply once, got confused by a form, and gave up. I've seen both.
+The low enrollment rate is the part worth pausing on. This is a program that can eliminate a beneficiary's Part B premium entirely, which in 2026 runs $202.90 [per month](/how-much-does-medicare-cost-per-month/), and yet millions of eligible people just... don't know it exists. Others try to apply once, get confused by a form, and give up. If either describes you, it is worth a second attempt with the document list below in hand.
 
-I'll be honest: I went deep on this specifically because I kept getting the same question from Florida seniors in our counseling sessions. "Frank, I'm on Medicare and I can barely make rent. What can I actually do?" The answer is more specific, and more actionable, than most articles tell you.
+The question many Florida seniors ask is some version of this: "I'm on Medicare and I can barely make rent. What can I actually do?" The answer is more specific, and more actionable, than most articles tell you.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Florida has 4 Medicare Savings Program levels; the most common (SLMB) pays your $202.90/month Part B premium.</li><li style="margin:5px 0">Income limits in 2026: roughly $1,660/month for a single person to qualify for at least one MSP tier.</li><li style="margin:5px 0">Enrolling in any MSP automatically qualifies you for Extra Help for Part D drug costs, which caps most copays at $5.10 (generic) or $12.65 (brand) in 2026.</li><li style="margin:5px 0">Apply through Florida's Department of Children and Families (DCF), not Social Security or Medicare directly.</li><li style="margin:5px 0">Assets are no longer counted for MSP eligibility in Florida as of 2023, a rule change most people don't know about.</li></ul></div>
 
@@ -38,7 +38,7 @@ I'll be honest: I went deep on this specifically because I kept getting the same
 
 Many Florida beneficiaries who are eligible for a Medicare Savings Program are not enrolled in one. The gap between eligible and enrolled is uncomfortable.
 
-What surprised me when I dug into the state-level data was the geographic skew. Miami-Dade, Hillsborough, and Broward counties account for a disproportionate share of enrollees, partly because those areas have more robust community outreach, and partly because the legal services networks there are better funded. If you're in a rural county like Levy or Gilchrist, your odds of ever hearing about these programs from a caseworker are significantly lower.
+One thing to know is that outreach is uneven across the state. Larger metro areas like Miami-Dade, Hillsborough, and Broward tend to have more community outreach and better-funded legal services networks, so people there are more likely to hear about these programs. If you're in a rural county like Levy or Gilchrist, your odds of hearing about them from a caseworker may be lower, so don't wait to be contacted. Check your eligibility yourself through DCF, or ask your local Area Agency on Aging or SHINE counselor to walk you through it.
 
 The Part B premium alone tells most of the story. At $202.90 per month in 2026 (per [Medicare.gov](https://www.medicare.gov/)), a senior on the Specified Low-Income Medicare Beneficiary program, which is just the second MSP tier, saves $2,434.80 a year ($202.90 x 12). Every year. Just from one enrollment.
 
@@ -48,7 +48,7 @@ The QMB figure is estimated conservatively, it covers premiums, deductibles, and
 
 ## The Four Tiers, Explained Plainly
 
-Here's where I see people get tangled. There isn't "one" Medicare Savings Program. There are four, each with a slightly different income cutoff and a different set of benefits.
+This is where people often get tangled. There isn't "one" Medicare Savings Program. There are four, each with a slightly different income cutoff and a different set of benefits.
 
 | Program | What It Pays | 2026 Income Limit (Single) | 2026 Income Limit (Couple) |
 |---|---|---|---|
@@ -67,9 +67,9 @@ The QI tier is worth flagging separately: it's federally funded on a first-come,
 
 Florida eliminated the asset test for Medicare Savings Programs. Completely. As of 2023, it doesn't matter if you have $20,000 sitting in a [savings account](/medicare-and-health-savings-account-hsa/). Your car, your small savings, a modest checking balance: none of it counts against you.
 
-Before this change, the asset limits were narrow enough that a lot of seniors with even modest savings got disqualified. I had a client in Sarasota, retired teacher, who had $14,000 in a CD she was saving for funeral expenses. Under the old rules, she was over the asset limit and couldn't get SLMB. She would qualify today.
+Before this change, the asset limits were narrow enough that a lot of seniors with even modest savings got disqualified. For example, picture a retired teacher with $14,000 in a CD set aside for funeral expenses. Under the old rules, she could have been over the asset limit and denied SLMB. She would qualify today.
 
-This is one of the biggest underreported changes in Florida Medicare policy in recent years, and I can tell you from the calls and emails I still get that almost nobody outside the enrollment assistance world knows it happened. If you or someone you know applied before 2023 and got turned down because of assets, it's worth reapplying.
+This is one of the biggest underreported changes in Florida Medicare policy in recent years, and almost nobody outside the enrollment assistance world seems to know it happened. If you or someone you know applied before 2023 and got turned down because of assets, it's worth reapplying.
 
 ## How to Actually Apply in Florida
 

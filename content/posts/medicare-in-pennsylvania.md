@@ -42,7 +42,7 @@ One thing most people don't realize: there's no single "Pennsylvania Medicare" a
 
 ## PACE and PACENET: The Programs That Can Save You Real Money
 
-This is the one I talk about most, because it surprises people every time.
+This is the program most worth checking, because many eligible people have never heard of it.
 
 Pennsylvania runs two related [prescription drug](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) assistance programs: PACE (Pharmaceutical Assistance Contract for the Elderly) and PACENET, its broader-income-range sibling. Both are administered by the state, not by Medicare. And both exist specifically to help Pennsylvanians who are 65 or older (or certain younger adults with disabilities) afford medications.
 
@@ -56,7 +56,7 @@ PACE/PACENET coordinates with [Medicare Part](/medicare-part-d-donut-hole-2026/)
 
 ## APPRISE: Free Help That's Actually Good
 
-Let me be direct here. I've sat in on a lot of insurance seminars marketed to seniors in Pennsylvania. Some are fine. Others are essentially sales pitches for specific Medicare Advantage plans, and the person leading them has a financial stake in what you choose. It's legal, and sometimes the plan they're pushing is actually decent, but you deserve to know the difference.
+Be careful about where your advice comes from. Many insurance seminars marketed to seniors in Pennsylvania are really sales pitches for specific Medicare Advantage plans, and the person leading them may have a financial stake in what you choose. That is legal, and sometimes the plan being pushed is decent, but you deserve to know the difference. Ask any presenter whether they are paid commission by the plans they discuss.
 
 APPRISE is Pennsylvania's State Health Insurance Assistance Program (often called SHIP nationally). It's federally funded, locally staffed by trained volunteers and counselors, and completely free with absolutely no product to sell. They can sit with you, look at your actual medications and doctors, and tell you whether your current plan still makes sense or whether you'd be better off elsewhere.
 
@@ -68,7 +68,7 @@ Consider a hypothetical Lancaster County resident who switched plans with the he
 
 Pennsylvania is not a small state with a couple of plan options. Depending on your county, you may have 40 or more Medicare Advantage plans available, plus a separate stack of stand-alone Part D plans, plus Medigap (Medicare Supplement) policies from multiple carriers. The number of choices is genuinely overwhelming, and I won't pretend otherwise.
 
-Here's how I'd approach it, having helped a lot of people through this:
+Here's a sensible order for working through the decision:
 
 Start with your prescriptions. Before worrying about premiums or star ratings, know exactly which drugs you take, their dosages, and your preferred pharmacies. Every plan has a formulary (the list of covered drugs), and a plan that looks cheap can cost you dearly if two of your medications aren't on it or are in a high-cost tier.
 

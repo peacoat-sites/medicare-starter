@@ -26,11 +26,11 @@ faqs:
     a: "A Medicare Advantage vision benefit is bundled into your health plan and subject to its network and rules. A standalone vision plan is separate private insurance you buy independently, available to anyone regardless of what Medicare coverage you have. Both have annual limits on what they'll pay toward frames and lenses."
 ---
 
-Most people assume Medicare covers the basics. Eyes, ears, teeth. It seems so obvious that it trips up nearly everyone I've talked to over the past two decades. I'll be honest: even I had to double-check my own understanding early in my career, because the answer is more tangled than it should be.
+Most people assume Medicare covers the basics. Eyes, ears, teeth. It seems so obvious that it trips up a lot of new enrollees. The answer is more tangled than it should be, and it pays to check before you book an appointment.
 
 Here's the short version: Original Medicare (that's Part A and Part B, the traditional government program) does **not** cover routine eye exams for glasses or contacts. No annual vision check. No new prescription for your readers. That's just... not in the package. For millions of seniors, this comes as a real shock, usually right after they turn 65 and walk into the eye doctor's office expecting their shiny new Medicare card to take care of it.
 
-But here's what surprised me when I went deep on this: the coverage that *does* exist is more useful than most people realize. And with the right plan structure, you can get meaningful protection. Let me walk you through the real story.
+Here's the good news: the coverage that *does* exist is more useful than most people realize. And with the right plan structure, you can get meaningful protection. Here is how it breaks down.
 
 ---
 
@@ -83,9 +83,9 @@ The calculation tips in favor of a standalone plan if you have complex vision ne
 
 ## Medigap Doesn't Help Here (A Common Misconception)
 
-A lot of people I talk to believe their Medigap (Medicare Supplement) plan covers vision. It doesn't. Medigap fills the *gaps* in Original Medicare, meaning it helps with copays, coinsurance, and deductibles for things Medicare already covers. Since Original Medicare doesn't cover routine vision, Medigap has no gap to fill there.
+Many people believe their Medigap (Medicare Supplement) plan covers vision. It doesn't. Medigap fills the *gaps* in Original Medicare, meaning it helps with copays, coinsurance, and deductibles for things Medicare already covers. Since Original Medicare doesn't cover routine vision, Medigap has no gap to fill there.
 
-This is probably the single most common misconception I run into. Someone calls me after paying $180 a month for a Plan G Medigap policy and genuinely believes their eye exam is covered. It's not a fun conversation.
+This is probably the most common misconception about Medicare vision coverage. Say you pay $180 a month (an example figure) for a Plan G Medigap policy. It is easy to assume that premium buys an eye exam. It doesn't, so a routine exam would still be a bill you pay yourself. Before you book, ask the eye doctor's office whether the visit is routine or tied to a medical condition, because that decides whether Part B pays.
 
 If you want routine vision coverage, you need either a Medicare Advantage plan that includes it, or a separate vision policy.
 

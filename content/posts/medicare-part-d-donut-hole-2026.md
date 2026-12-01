@@ -60,7 +60,7 @@ Even with the cap, Part D still runs in stages, and knowing them saves money. As
 
 **Initial coverage phase.** Once you've cleared your deductible, your plan starts sharing costs with you. You pay your standard co-pays or coinsurance rates (whatever your specific plan charges per drug tier), and this continues until your own out-of-pocket spending reaches the $2,100 cap.
 
-Wait, actually, I need to correct something I almost got wrong here myself the first time I studied the new structure. The $2,100 cap is on your *out-of-pocket* spending, not total drug spending. These are not the same number. Total drug spending includes what your plan pays. What counts toward the $2,100 is only what *you* pay out of pocket. How much total drug spending it takes to reach that cap depends heavily on your specific drugs and plan.
+One point trips up many people: the $2,100 cap is on your *out-of-pocket* spending, not total drug spending. These are not the same number. Total drug spending includes what your plan pays. What counts toward the $2,100 is only what *you* pay out of pocket. How much total drug spending it takes to reach that cap depends heavily on your specific drugs and plan.
 
 **The coverage gap (the donut hole).** This is where it gets a little odd in 2026. The coverage gap phase was eliminated by the Inflation Reduction Act, and the $2,100 out-of-pocket cap replaced it. In practice there is no longer a gap in which your cost-sharing jumps; you keep paying your plan's normal cost-sharing until you reach the cap.
 
@@ -72,7 +72,7 @@ Consider a hypothetical patient who takes three brand-name specialty drugs for a
 
 ## What Counts Toward Your Out-of-Pocket Cap (and What Doesn't)
 
-This is where I see the most confusion, and I want to be direct with you: not everything you spend on prescriptions counts toward your $2,100 TrOOP.
+This is where confusion is most common, so here is the direct answer: not everything you spend on prescriptions counts toward your $2,100 TrOOP.
 
 What *does* count: your deductible payments, your co-pays and coinsurance during the initial coverage phase, and manufacturer discount payments on brand-name drugs in the coverage gap (this is a quirk of how the law works, and it actually helps you).
 
@@ -103,7 +103,7 @@ If you're helping a parent or spouse figure this out and they've been quietly sk
 
 Open Enrollment runs every year from October 15 through December 7, and changes take effect January 1. The plan you're in right now might not be the best one for your drugs next year, because formularies change, tier placements change, and new plans enter your market.
 
-Here's what I tell everyone:
+Here is the step to take before every Open Enrollment:
 
 Run a comparison using the Medicare Plan Finder tool on Medicare.gov. Plug in every drug you take, the exact doses, and your preferred pharmacy. The tool will show you estimated total annual costs including premiums, deductibles, and expected out-of-pocket drug costs. Use that number, not just the monthly premium, to make your decision. Some people can save meaningful money by switching plans based on this comparison.
 
@@ -112,7 +112,7 @@ Tom, 68, diabetes and high cholesterol, on three generics and one brand-name dru
 Action: His daughter runs the Medicare Plan Finder comparison in October 2025 during Open Enrollment.
 Result: She finds a different plan, same network pharmacy, that places his brand-name drug at a lower tier. Estimated annual out-of-pocket cost drops from $1,840 to $1,210. He switches. Saves roughly $630 that year just from the tier difference.
 
-He told me at a senior center presentation in March 2026, "I figured it wasn't worth the hassle." It almost always is.
+Many people in Tom's position skip the comparison because they assume it is not worth the hassle. It almost always is, since a single tier change on one drug can shift a year of costs.
 
 ---
 

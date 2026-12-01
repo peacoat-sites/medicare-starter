@@ -89,9 +89,9 @@ One thing most advice on D-SNPs gets wrong: people assume that higher plan ratin
 
 ## Finding Help That Isn't Terrible
 
-The first time I tried to explain Medicare Savings Program enrollment to a client who was already exhausted from a hospitalization, I realized how badly this system is designed for real humans. The income and asset verification paperwork alone can take weeks. States like Connecticut automatically enroll people in MSPs when they apply for Medicaid, which is the right model. Most states don't do this.
+This system is not designed for people who are worn out from a hospital stay, and the paperwork shows it. The income and asset verification alone can take weeks. States like Connecticut automatically enroll people in MSPs when they apply for Medicaid, which is the right model. Most states don't do this. If you are helping a family member who is recovering from an illness, start the application early, gather recent Social Security statements and bank statements before you begin, and ask the state office whether you can name an authorized representative to handle follow-up requests.
 
-Your best free resource, and I mean genuinely excellent, is your local SHIP (State Health Insurance Assistance Program) office. [SHIP counselors at shiphelp.org](https://www.shiphelp.org/) are federally funded, free, unbiased, and trained specifically on your state's Medicaid rules. This is not the same as calling a Medicare plan's sales line. SHIP counselors don't sell anything. I've referred hundreds of people to SHIP over the years and I've never heard a bad outcome.
+Your best free resource is your local SHIP (State Health Insurance Assistance Program) office. [SHIP counselors at shiphelp.org](https://www.shiphelp.org/) are federally funded, free, unbiased, and trained specifically on your state's Medicaid rules. This is not the same as calling a Medicare plan's sales line. SHIP counselors don't sell anything. Before you call, have your Medicare card, recent Social Security statement, and a list of your monthly income and savings ready, so the counselor can check your eligibility for MSPs in a single conversation.
 
 [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) is also worth bookmarking. Their state-by-state Medicaid guides are updated regularly and written for normal people.
 

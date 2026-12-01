@@ -28,7 +28,7 @@ faqs:
 
 Ohio has more Medicare-eligible residents than most people realize. Medicare enrollment in Ohio climbs every year as the Baby Boomer wave keeps rolling through. If you're one of them, or you're helping a parent or spouse sort this out, you might be wondering where Ohio fits into the national picture. Is it better or worse than other states? What does Ohio specifically offer that you can't get elsewhere? And honestly, how do you even begin?
 
-Here's what I tell people when they sit down with me: Medicare itself is a federal program, meaning your Part A (hospital insurance) and Part B (medical insurance) benefits are the same whether you live in Toledo or Tampa. But what happens after that, the choices you layer on top of [original Medicare](/switching-from-medicare-advantage-to-original-medicare/), those vary enormously by state. Ohio actually has quite a bit to offer. More plan options, strong state-specific assistance programs, and a well-developed network of counselors who can help you make sense of it all.
+Here's the key point to understand first: Medicare itself is a federal program, meaning your Part A (hospital insurance) and Part B (medical insurance) benefits are the same whether you live in Toledo or Tampa. But what happens after that, the choices you layer on top of [original Medicare](/switching-from-medicare-advantage-to-original-medicare/), those vary enormously by state. Ohio actually has quite a bit to offer. More plan options, strong state-specific assistance programs, and a well-developed network of counselors who can help you make sense of it all.
 
 Let me walk you through what matters most if you're in Ohio.
 
@@ -60,7 +60,7 @@ One thing most people don't realize until it's too late: if you choose Original 
 
 ## Ohio's Best-Kept Secret: OSHIIP
 
-If I could point every Ohio Medicare beneficiary to one resource, it would be the Ohio Senior Health Insurance Information Program, or OSHIIP (pronounced "oh-ship"). This is Ohio's State Health Insurance Assistance Program (SHIP), and it's one of the better-run ones I've encountered. Trained volunteer counselors provide free, unbiased help comparing plans, understanding your rights, and handling billing disputes. No commissions. No sales pitch. They'll sit with you for as long as you need.
+If you only use one resource, make it the Ohio Senior Health Insurance Information Program, or OSHIIP (pronounced "oh-ship"). This is Ohio's State Health Insurance Assistance Program (SHIP), and it is one of the best places to start. Trained volunteer counselors provide free, unbiased help comparing plans, understanding your rights, and handling billing disputes. No commissions. No sales pitch. Ask for as much time as you need to go through your options.
 
 You can reach OSHIIP at 1-800-686-1578, or find them through [www.shiphelp.org](https://www.shiphelp.org/). Calling in June or July, before the busy season leading into the Annual Enrollment Period (October 15 through December 7), typically means shorter wait times and more thorough answers from counselors.
 
@@ -78,7 +78,7 @@ If you think you might qualify, don't let the application process scare you off.
 
 ## Choosing a Part D Drug Plan in Ohio
 
-This is where I see people make the most expensive mistakes. Most people pick a Part D plan once and never look at it again. That's a problem, because formularies (the list of drugs a plan covers) change every year. A drug that was $12/month on your plan in 2025 might cost $80/month on that same plan in 2026.
+This is where people often make the most expensive mistakes. Most people pick a Part D plan once and never look at it again. That's a problem, because formularies (the list of drugs a plan covers) change every year. For example, a drug that was $12/month on your plan in 2025 might cost $80/month on that same plan in 2026. Check your plan's annual notice of changes each fall for any drug you take.
 
 Every fall, during the Annual Enrollment Period (October 15 to December 7), I strongly encourage you to use the Plan Finder tool at [Medicare.gov](https://www.medicare.gov/plan-compare/) to re-shop your Part D coverage. Enter your actual medications, dosages, and preferred pharmacy, and it will rank plans by your total estimated annual cost. Not just the premium. The total. That's the number that matters.
 
@@ -94,7 +94,7 @@ Missing an enrollment deadline is one of the more painful Medicare mistakes, and
 
 Your Initial Enrollment Period (IEP) is a 7-month window: 3 months before your 65th birthday month, your birthday month itself, and 3 months after. If you're still working and covered by employer insurance, different rules apply, and I'd genuinely encourage you to call OSHIIP or visit Medicare.gov before assuming you can delay without penalty.
 
-If you miss your IEP and aren't covered by employer insurance, you may face a late enrollment penalty on Part B (10% added to your premium for every 12-month period you were eligible but didn't enroll, and that penalty is permanent). I've counseled people who are still paying elevated premiums a decade later because of a six-month delay at 65.
+If you miss your IEP and aren't covered by employer insurance, you may face a late enrollment penalty on Part B (10% added to your premium for every 12-month period you were eligible but didn't enroll, and that penalty is permanent). Even a short delay can follow you for life. For example, a six-month delay at 65 does not count as a full 12-month period, but a delay of 12 months or more adds the 10% to your premium every month for as long as you have Part B.
 
 Scenario: A Columbus woman retired at 63, continued on her husband's employer plan until 65, then enrolled in Medicare within her IEP. No penalty, seamless coverage. Her neighbor, same age, didn't realize her COBRA coverage didn't count as "qualifying employer coverage" for Medicare delay purposes, waited eight months past her IEP, and now pays an extra 80 cents per month per year she was late, permanently. A small number but an irritating and preventable one.
 

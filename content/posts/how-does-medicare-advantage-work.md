@@ -112,7 +112,7 @@ Timing matters with Medicare Advantage. Here are the windows:
 3. **Medicare Advantage Open Enrollment Period (MA OEP):** January 1 through March 31 each year. If you're already in Medicare Advantage, you can switch to a different MA plan or go back to Original Medicare. You get one shot.
 4. **Special Enrollment Periods (SEPs):** Certain life events like moving, losing employer coverage, or qualifying for extra help can trigger a SEP that lets you change outside normal windows.
 
-Here's something I always tell people: if you drop Medicare Advantage and go back to Original Medicare, you'll probably want a Medigap policy to cover gaps. But outside your initial enrollment, Medigap insurers in most states use medical underwriting, meaning they can charge you more or deny coverage based on health history. That's a real risk to understand before switching. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased counseling in every state, and their counselors can help you think through the timing.
+Before you drop Medicare Advantage and go back to Original Medicare, plan for a Medigap policy to cover the gaps. Outside your initial enrollment, Medigap insurers in most states use medical underwriting, meaning they can charge you more or deny coverage based on health history. That's a real risk to understand before switching. Ask a Medigap insurer whether you would qualify before you cancel your current plan, and do not disenroll until you know the answer. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased counseling in every state, and their counselors can help you think through the timing.
 
 ## How to Choose the Right Medicare Advantage Plan
 

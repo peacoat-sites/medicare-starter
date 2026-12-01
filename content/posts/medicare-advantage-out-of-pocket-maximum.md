@@ -87,7 +87,7 @@ That point about prescription drugs deserves emphasis. Your Part D drug costs fo
 
 ## How to Compare Plans Based on the MOOP
 
-When you shop during the Annual Enrollment Period (October 15 to December 7 each year) or a Special Enrollment Period, the MOOP should sit near the top of your list. Here's how I walk clients through it.
+When you shop during the Annual Enrollment Period (October 15 to December 7 each year) or a Special Enrollment Period, the MOOP should sit near the top of your list. Here's a step-by-step way to work through it.
 
 **Step 1: Find your plan's Summary of Benefits.**
 Every Medicare Advantage plan must provide this. It lists your MOOP clearly, along with all cost-sharing details. Check the plan's website or Medicare.gov.

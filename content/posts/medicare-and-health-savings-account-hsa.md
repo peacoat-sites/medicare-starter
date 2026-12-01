@@ -29,7 +29,7 @@ Most people get the Medicare-HSA relationship completely backwards. They assume 
 
 Here's what actually happens: you can't contribute to an HSA once you're enrolled in any part of Medicare. Part A, Part B, doesn't matter. Even Part A alone kills your eligibility. The account doesn't disappear, and the money already in it remains yours to use, but new contributions stop. Permanently, unless you disenroll from Medicare (which is complicated and rarely worth doing).
 
-I've talked to retirees who kept contributing for a year or two after signing up for Medicare because nobody told them to stop. The IRS catches it eventually, and the penalty is a 6% excise tax on excess contributions for each year the excess sits there. Not catastrophic, but annoying and completely avoidable.
+Plenty of retirees keep contributing for a year or two after signing up for Medicare because nobody told them to stop. The IRS catches it eventually, and the penalty is a 6% excise tax on excess contributions for each year the excess sits there. Not catastrophic, but annoying and completely avoidable. To check yourself, find your Medicare Part A start date on your enrollment letter or your Medicare account, then compare it with the date of your last HSA deposit, including any employer contributions.
 
 ## Why Medicare and HSAs Can't Coexist (for Contributions)
 

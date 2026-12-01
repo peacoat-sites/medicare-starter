@@ -33,7 +33,7 @@ Medigap, also called Medicare Supplement Insurance, is private insurance that fi
 
 There are 10 standardized Medigap plans, labeled A through N (C and F can't be bought by anyone who became Medicare-eligible on or after January 1, 2020). Because the federal government standardizes these plans, a Plan G from Blue Cross covers the exact same benefits as a Plan G from Aetna or Cigna. The only real difference is the premium and customer service quality.
 
-What Medigap does NOT cover: prescription drugs (that's Part D), dental, vision, hearing, or long-term care. I've talked with seniors who thought their Medigap card would cover everything, and the confusion around dental alone causes genuine frustration. Know the boundaries before you commit.
+What Medigap does NOT cover: prescription drugs (that's Part D), dental, vision, hearing, or long-term care. Many people assume a Medigap card covers everything Medicare leaves out, and dental is the most common surprise. Before you commit, ask the insurer for a written list of what the plan excludes. If you want routine dental, glasses, or hearing aids covered, you will need a separate policy or a different type of coverage. Know the boundaries before you buy.
 
 ## The Top Medigap Plans for 2026 and Who They're Best For
 
@@ -102,7 +102,7 @@ For free, unbiased one-on-one help, contact your State Health Insurance Assistan
 
 **Skipping Medigap and relying on Medicare Advantage instead.** Medicare Advantage (Part C) is a completely different product, it replaces Original Medicare rather than supplementing it. Some people do well with Advantage plans. But if you want the freedom to see any Medicare-accepting doctor anywhere in the country, Medigap with Original Medicare gives you that. Advantage plans come with networks and prior authorization requirements that Medigap doesn't.
 
-**Waiting too long to enroll.** I've talked with people who decided to "wait and see how healthy they stay," then developed diabetes or heart disease before buying. In most states, they then faced medical underwriting, higher premiums, or denial.
+**Waiting too long to enroll.** It is tempting to "wait and see how healthy you stay." The risk is that a new diagnosis such as diabetes or heart disease can show up before you buy. In most states, you would then face medical underwriting, higher premiums, or denial. Your six-month Open Enrollment Period is the one time the insurer can't consider your health, so decide before it closes.
 
 **Choosing a plan based only on lowest monthly premium.** A Plan N with copays might cost less per month, but if you see multiple specialists yearly, Plan G could save you money overall. Run the numbers based on your actual usage.
 
@@ -122,7 +122,7 @@ AARP's Medicare resource center at [aarp.org/health/medicare-insurance](https://
 
 *Note: Plan F and Plan C cover the Part B deductible but are only available to those eligible for Medicare before January 1, 2020.*
 
-The right Medigap plan depends on your health, budget, doctor relationships, and how much financial uncertainty you can tolerate. After two decades of helping seniors with these decisions, I can tell you this: taking time to understand your options before your enrollment window opens is one of the most valuable things you can do for your financial and physical wellbeing. A little homework now saves a lot of stress later.
+The right Medigap plan depends on your health, budget, doctor relationships, and how much financial uncertainty you can tolerate. Taking time to understand your options before your enrollment window opens is one of the most valuable things you can do for your finances and your health. Before the window opens, write down your expected doctor visits, compare quotes from several insurers, and ask each one how it rates premiums. A little homework now saves a lot of stress later.
 
 ## Sources & References
 

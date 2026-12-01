@@ -62,7 +62,7 @@ That's not unusual. Plans change every year, and if you're not comparing annuall
 | Medicare Advantage (Part C) | PPO | No | Covered (higher cost) | Flexibility, multiple providers |
 | Original Medicare + Part D | N/A | No | Nationwide coverage | Provider choice, specialist access |
 
-The plan comparison page can feel overwhelming. Here's how I tell people to cut through it.
+The plan comparison page can feel overwhelming. Here's a simple way to cut through it.
 
 First, filter by plan type. If you have a trusted specialist or a specific hospital you want to keep, HMO plans are riskier because they generally require referrals and won't cover out-of-network care except in emergencies. A PPO (Preferred Provider Organization) gives you more flexibility. Filter to PPO if that matters to you.
 
@@ -70,7 +70,7 @@ Second, look at the out-of-pocket maximum. Under Medicare Advantage, federal rul
 
 Third, check the star rating, but don't worship it. Medicare rates MA and Part D plans on a one-to-five star scale covering things like customer service, accuracy of drug pricing information, and how well the plan manages chronic conditions. As of June 2026, CMS (the Centers for Medicare and Medicaid Services) has continued emphasizing star ratings as a quality indicator, but plans shift ratings year to year, and a plan that earned four stars last year might be sitting at three this year. Use it as a tiebreaker, not a deciding factor.
 
-One thing I got wrong for years: I used to tell people to always pick the highest-star plan available. Consider someone with cancer: a three-star plan that has her oncologist in-network and covers her cancer medications at low cost can do more for her than a five-star plan with a network that doesn't include her cancer center. Network fit and drug coverage fit beat star ratings every time for people with real health needs.
+Don't default to the highest-star plan available. Consider someone with cancer: a three-star plan that has her oncologist in-network and covers her cancer medications at low cost can do more for her than a five-star plan with a network that doesn't include her cancer center. Network fit and drug coverage fit beat star ratings every time for people with real health needs. Before you rank plans by stars, confirm your doctors and drugs are covered, then use stars to break ties.
 
 ## The Part D-Only Search: When You're Staying on Original Medicare
 
@@ -90,7 +90,7 @@ It shows you whether your pharmacy is "in-network," but it doesn't always reflec
 
 It won't flag plans that are new to your area and have no track record. A brand-new plan in your zip code might show a great premium and a good drug formulary (the list of covered drugs), but with no star rating yet and no reviews, you're taking a chance.
 
-AARP's Medicare resource center at [aarp.org/health/medicare-insurance](https://www.aarp.org/health/medicare-insurance/) has good supplemental guides on reading plan documents that I often point people to, especially for understanding Explanation of Benefits statements and appeals processes.
+AARP's Medicare resource center at [aarp.org/health/medicare-insurance](https://www.aarp.org/health/medicare-insurance/) has good supplemental guides on reading plan documents, especially for understanding Explanation of Benefits statements and appeals processes.
 
 And finally: the tool is updated continuously, but if you're searching in the spring or summer, you're seeing plans for the current year. New plan options for the following year become visible in October, which is when Annual Enrollment Period (AEP) opens. AEP runs October 15 through December 7 each year, and any changes you make take effect January 1. That's your main window to switch.
 

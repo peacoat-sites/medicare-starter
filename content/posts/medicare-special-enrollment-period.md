@@ -112,7 +112,7 @@ The GEP is your fallback, not your plan. If you have a qualifying event, use the
 
 ## Common Mistakes That Cost People Money
 
-Assuming COBRA buys you time is the most expensive mistake I see. It doesn't. The moment you leave employment, your eight-month SEP clock starts ticking. The fact that COBRA keeps you insured doesn't slow it down one bit.
+Assuming COBRA buys you time is the most expensive mistake people make. It doesn't. The moment you leave employment, your eight-month SEP clock starts ticking. The fact that COBRA keeps you insured doesn't slow it down one bit. If you are on COBRA, write down the date your employment or group coverage ended, count eight months forward, and enroll in Part B well before that date.
 
 Waiting until the last month of your SEP to enroll is risky. Processing delays happen. Mail gets lost. Social Security offices get backed up. Submit your application at least two months before your eight-month window closes.
 

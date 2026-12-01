@@ -26,11 +26,11 @@ faqs:
     a: "Your state's SHIP program (State Health Insurance Assistance Program) offers free, one-on-one counseling with no sales agenda. Find your local counselor at shiphelp.org. For FEHB-specific questions, OPM's website and NARFE (National Active and Retired Federal Employees Association) are both excellent resources."
 ---
 
-Most federal employees I've talked to assume they don't really [need Medicare](/do-i-need-medicare-if-im-still-working/). They've got FEHB, the Federal Employees Health Benefits program, and it's good coverage. Why pay for something else? I held that same assumption for a long time, honestly. Then I started digging into what actually happens when federal retirees hit 65, and what surprised me was how many people were leaving money on the table, or worse, getting hit with permanent penalties they didn't know existed.
+Many federal employees assume they don't really [need Medicare](/do-i-need-medicare-if-im-still-working/). They've got FEHB, the Federal Employees Health Benefits program, and it's good coverage. Why pay for something else? That assumption is common, but it can backfire. When federal retirees hit 65, many leave money on the table or, worse, get hit with permanent penalties they didn't know existed.
 
 Federal employees aren't automatically exempt [from Medicare](/switching-from-medicare-advantage-to-original-medicare/) rules just because they have FEHB. The two systems can work together beautifully, but only if you understand how they interact and when you need to act.
 
-The enrollment rules for federal employees are genuinely different from the general population, and the standard Medicare advice you'll find everywhere doesn't fully apply to you. Let me walk you through what I've pieced together from years of talking to federal retirees, digging into OPM guidance, and yes, a few hard conversations with people who got it wrong.
+The enrollment rules for federal employees are genuinely different from the general population, and the standard Medicare advice you'll find everywhere doesn't fully apply to you. This guide walks through how FEHB and Medicare interact, based on OPM guidance, and points out the common mistakes that cause people trouble.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Federal employees with FEHB can delay Medicare Part B without penalty while actively employed.</li><li style="margin:5px 0">Most federal retirees benefit from enrolling in Medicare Part B at 65, especially for cost-sharing reduction.</li><li style="margin:5px 0">Missing your Special Enrollment Period as a retiree triggers a 10% permanent premium penalty for each full 12-month period you delay.</li><li style="margin:5px 0">Medicare Part A is almost always free for federal employees with 10+ years of federal service (40 quarters).</li><li style="margin:5px 0">Coordinating FEHB with Medicare can dramatically reduce or eliminate most out-of-pocket costs.</li></ul></div>
 
@@ -40,7 +40,7 @@ Let's start with Part A, the hospital insurance piece. Most federal employees qu
 
 Part B, the outpatient coverage, is where most of the real decisions happen. The standard Part B premium in 2026 is $202.90 per month, though higher-income individuals pay more under IRMAA (Income-Related Monthly Adjustment Amount) surcharges.
 
-While you're still actively working for the federal government, you can delay Part B enrollment without any penalty. Your FEHB coverage counts as creditable coverage, meaning Medicare recognizes it as equivalent. This is the same protection that applies to anyone covered by a large employer group plan. What I see go wrong is when someone retires and doesn't realize their protection changes.
+While you're still actively working for the federal government, you can delay Part B enrollment without any penalty. Your FEHB coverage counts as creditable coverage, meaning Medicare recognizes it as equivalent. This is the same protection that applies to anyone covered by a large employer group plan. The trouble starts when someone retires and doesn't realize their protection changes. Before your last day of work, check your retirement date and mark the start of your eight-month window.
 
 ## The Retirement Transition: Where People Get Hurt
 
@@ -64,9 +64,9 @@ If you miss that eight-month SEP window entirely, you're stuck waiting for the G
 
 ## Should You Actually Enroll in Part B?
 
-I'll be honest: this is where I see the most genuinely mixed advice. Some financial planners tell federal retirees to skip Part B because FEHB alone is enough. That's sometimes true, but not as often as people think.
+This is where the advice is most genuinely mixed. Some financial planners tell federal retirees to skip Part B because FEHB alone is enough. That's sometimes true, but not as often as people think.
 
-Here's the practical calculus. Many FEHB plans have a sweetener specifically for retirees who are enrolled in Medicare: when Medicare is primary and FEHB is secondary, the FEHB plan often waives its deductibles and copays entirely. The two together function almost like a true zero-cost-sharing arrangement for covered services. I've looked at the Blue Cross Blue Shield Service Benefit Plan (the most popular FEHB plan among federal retirees), and their Medicare coordination benefit is substantial.
+Here's the practical calculus. Many FEHB plans have a sweetener specifically for retirees who are enrolled in Medicare: when Medicare is primary and FEHB is secondary, the FEHB plan often waives its deductibles and copays entirely. The two together function almost like a true zero-cost-sharing arrangement for covered services. Check your own plan's brochure for its Medicare coordination section, and ask the plan directly what it waives when you have Part B. Plans such as the Blue Cross Blue Shield Service Benefit Plan publish these details each year.
 
 Example: Consider a hypothetical federal retiree who has a $3,500 knee replacement surgery. Without Medicare Part B, her FEHB plan pays 75% after a $350 deductible, leaving her with around $1,225 out of pocket. With Medicare Part B as primary, Medicare covers 80% of the approved amount, and her FEHB plan picks up nearly all the remainder. Her out-of-pocket costs drop to close to $0.
 
@@ -75,7 +75,7 @@ Result: Annual out-of-pocket maximum essentially eliminated for major medical ev
 
 The break-even math depends on your specific FEHB plan, your health status, and how much healthcare you actually use. If you're generally healthy and your FEHB plan has strong coverage, the roughly $2,220 annual Part B premium might exceed what you'd save in cost-sharing for a few years. The research here is genuinely mixed for low-utilizers. But once you factor in that a single hospitalization or outpatient surgery can easily trigger four-figure cost-sharing, most retirees come out ahead with Part B.
 
-For personalized help running these numbers, your state's SHIP counselors (you can find them at [shiphelp.org](https://www.shiphelp.org/)) offer free, unbiased guidance. They're not selling anything. I refer people there constantly.
+For personalized help running these numbers, your state's SHIP counselors (you can find them at [shiphelp.org](https://www.shiphelp.org/)) offer free, unbiased guidance. They're not selling anything, so they're a good first stop before you decide.
 
 ## Part D and Federal Employees
 
@@ -83,7 +83,7 @@ Medicare Part D covers prescription drugs. Here's what's different for federal r
 
 What surprises most people is that you also don't need to worry about the Part D late enrollment penalty as long as you keep your FEHB coverage active. The moment you drop FEHB, though, you need to pick up Part D coverage within 63 days or the penalty kicks in: 1% of the national base beneficiary premium per month you were without creditable coverage. As of 2026, that base premium is $38.99 per month, so the penalty grows with every month you go without coverage and stays for as long as you have Part D.
 
-One thing I'd flag: some federal retirees drop FEHB thinking Medicare Advantage (Part C) will cover everything. It might, but you can never re-enroll in FEHB if you drop it. That door closes permanently. I've heard this described as one of the most consequential and irreversible decisions a federal retiree can make, and I agree with that framing completely.
+One thing to flag: some federal retirees drop FEHB thinking Medicare Advantage (Part C) will cover everything. It might, but you can never re-enroll in FEHB if you drop it. That door closes permanently. This is one of the most consequential and irreversible decisions a federal retiree can make, so confirm the rules with OPM before you cancel anything.
 
 ## Medicare Advantage Is Probably Not for You
 

@@ -26,17 +26,17 @@ faqs:
 lastmod: 2026-11-26
 ---
 
-Most people spend more time picking a Netflix plan than comparing their Medicare options. I'll be honest: I spent years watching that pattern play out, and it still frustrates me. Because the stakes here aren't $15 a month. They're your savings, your health, and whether you can afford to see the doctors you trust.
+Most people spend more time picking a Netflix plan than comparing their Medicare options. That pattern is common, and it is costly. The stakes here aren't $15 a month. They're your savings, your health, and whether you can afford to see the doctors you trust.
 
-Here's the assumption I want to challenge right out of the gate: most seniors believe the plan with the lowest premium is the cheapest plan. It's almost never true. The premium is just one number on a page full of numbers, and focusing on it alone is one of the most expensive mistakes I see people make year after year.
+Here's an assumption worth challenging right out of the gate: most seniors believe the plan with the lowest premium is the cheapest plan. It's almost never true. The premium is just one number on a page full of numbers, and focusing on it alone is one of the most expensive mistakes people make year after year.
 
-So let me walk you through how I actually compare Medicare plan costs, including the parts most articles skip entirely.
+Here is how to compare Medicare plan costs step by step, including the parts most articles skip entirely.
 
 ## The Numbers That Actually Matter (And the Ones That Don't)
 
-Before you can compare anything, you need to understand what you're comparing. Medicare has four basic parts: Part A (hospital insurance), Part B (medical insurance), Part C (Medicare Advantage, which bundles A, B, and often D together), and Part D (prescription drug coverage). Most people I counsel are choosing between Original Medicare (Parts A and B, often paired with a Medigap supplement and a [Part D plan](/how-much-does-medicare-cost-per-month/)) and Medicare Advantage (Part C).
+Before you can compare anything, you need to understand what you're comparing. Medicare has four basic parts: Part A (hospital insurance), Part B (medical insurance), Part C (Medicare Advantage, which bundles A, B, and often D together), and Part D (prescription drug coverage). Most people face a choice between Original Medicare (Parts A and B, often paired with a Medigap supplement and a [Part D plan](/how-much-does-medicare-cost-per-month/)) and Medicare Advantage (Part C).
 
-Here's what surprised me the first time I mapped out the real cost structure: Original Medicare, on its own, has no [out-of-pocket maximum](/does-medicare-cover-100-percent/). None. A catastrophic illness could leave you facing very large bills in a bad year. Medicare Advantage plans, by contrast, are required to cap your annual out-of-pocket spending. In 2026, that cap can be as high as $9,250 for in-network services, but many plans set it lower.
+Here's the cost structure fact that surprises many people: Original Medicare, on its own, has no [out-of-pocket maximum](/does-medicare-cover-100-percent/). None. A catastrophic illness could leave you facing very large bills in a bad year. Medicare Advantage plans, by contrast, are required to cap your annual out-of-pocket spending. In 2026, that cap can be as high as $9,250 for in-network services, but many plans set it lower.
 
 The numbers you absolutely must compare across any plans you're considering:
 
@@ -111,9 +111,9 @@ Learn more about when and how to enroll in Medigap by [reading our supplement in
 
 Here's something that should be more widely known: free, unbiased Medicare counseling is available in every state through the State Health Insurance Assistance Program, or [SHIP](https://www.shiphelp.org/). SHIP counselors are not insurance agents. They're not paid commissions. They're trained volunteers and staff whose entire job is to sit down with you, look at your actual situation, and help you compare plans honestly.
 
-I've sent dozens of people to SHIP over the years, and the feedback I get is consistently positive. They can walk you through the Plan Finder, help you understand your specific plan documents, and flag costs you might have missed.
+SHIP is worth a call before you choose a plan. Counselors can walk you through the Plan Finder, help you understand your specific plan documents, and flag costs you might have missed. Bring your medication list and any plan documents you are considering.
 
-What surprised me, honestly, is how underused this resource is. SHIP counseling appointments are often available within a week or two, and they're completely free.
+SHIP is also underused. Appointments are often available within a week or two, and they're completely free, so there is little reason to wait until the enrollment deadline to ask.
 
 **Worked example 3:**
 

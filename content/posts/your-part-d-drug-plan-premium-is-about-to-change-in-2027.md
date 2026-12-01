@@ -15,9 +15,9 @@ slug: "your-part-d-drug-plan-premium-is-about-to-change-in-2027"
 affiliate_disclosure: true
 ---
 
-Most people assume their Medicare drug plan premium is basically stable year to year. Maybe it nudges up a few dollars, maybe it holds steady. What's happening right now is different, and I'll be honest, it caught a lot of people I talk to completely off guard. A federal subsidy that's been quietly holding down the cost of standalone Medicare Part D drug plans is expiring on December 31, 2026, one full year ahead of schedule. If you're enrolled in a standalone Part D plan, your premium is almost certainly going up in 2027. And the window to do something about it closes when [Medicare Open Enrollment](/medicare-open-enrollment-period/) ends on December 7, 2026.
+Most people assume their Medicare drug plan premium is basically stable year to year. Maybe it nudges up a few dollars, maybe it holds steady. What's happening right now is different, and it is easy to miss. A federal subsidy that's been quietly holding down the cost of standalone Medicare Part D drug plans is expiring on December 31, 2026, one full year ahead of schedule. If you're enrolled in a standalone Part D plan, your premium is almost certainly going up in 2027. And the window to do something about it closes when [Medicare Open Enrollment](/medicare-open-enrollment-period/) ends on December 7, 2026.
 
-The program being cut is called the Part D Premium Stabilization Demonstration. The Trump administration ended it early, pulling $9.8 billion in subsidies that insurance companies had been using to keep premiums lower than they otherwise would have been. Without that subsidy, the base beneficiary premium for Part D rises from $38.99 [per month](/how-much-does-medicare-cost-per-month/) in 2026 to $41.33 in 2027. That sounds modest. But here's what surprised me when I went deeper into the numbers: that base figure doesn't tell the whole story of what individual plan holders will actually pay.
+The program being cut is called the Part D Premium Stabilization Demonstration. The Trump administration ended it early, pulling $9.8 billion in subsidies that insurance companies had been using to keep premiums lower than they otherwise would have been. Without that subsidy, the base beneficiary premium for Part D rises from $38.99 [per month](/how-much-does-medicare-cost-per-month/) in 2026 to $41.33 in 2027. That sounds modest. But the base figure doesn't tell the whole story of what individual plan holders will actually pay, so check your own plan's 2027 premium rather than relying on the national average.
 
 A KFF analysis published July 29, 2026, found that approximately 45% of standalone Part D enrollees are looking at monthly premium increases of $11 to $20 for 2027. That's not pocket change for someone on a fixed income. CMS Administrator Dr. Mehmet Oz has said most beneficiaries will pay less than $10 more per month and has called the subsidy a "bailout" for insurers. Families USA, an advocacy group, pushed back hard, calling the termination an "unnecessary blow to seniors." As NPR reported in July 2026, the disagreement over who actually benefits from the subsidy, insurers or patients, sits right at the center of this debate.
 
@@ -29,7 +29,7 @@ Not everyone in Medicare is equally exposed here. The people most at risk are th
 
 Medicare Advantage enrollees are in a different position. Most Medicare Advantage plans bundle drug coverage in, and those plans are structured differently. The subsidy's expiration doesn't hit Advantage enrollees the same way. People who receive Extra Help, also called the Low-Income Subsidy or LIS, are also largely insulated because the government caps how much they pay regardless.
 
-What genuinely concerned me in the research is the rural picture. Many Part D enrollees in the most rural counties use standalone PDPs (prescription drug plans). Why? Because Medicare Advantage plans are thin or nonexistent in many rural areas. Those folks don't have the option of switching to an Advantage plan to soften the blow. They're locked into the standalone market, which is exactly the market getting hit hardest.
+The rural picture deserves particular attention. Many Part D enrollees in the most rural counties use standalone PDPs (prescription drug plans). Why? Because Medicare Advantage plans are thin or nonexistent in many rural areas. Those folks don't have the option of switching to an Advantage plan to soften the blow. They're locked into the standalone market, which is exactly the market getting hit hardest.
 
 ## What the Numbers Actually Look Like
 
@@ -60,7 +60,7 @@ Second, if you think you might qualify for Extra Help (income and resource limit
 
 Third, if you're in a rural area, ask a State Health Insurance Assistance Program counselor, called a SHIP counselor, what standalone options exist for your county. SHIP counseling is free and unbiased. Find your local counselor at shiphelp.org.
 
-The expiration of this subsidy isn't a catastrophe for every single Part D enrollee, but it's a real cost increase for a lot of people who are already managing tight budgets. What surprised me most in researching this is how quietly it's happening. The window to respond is small. Talk to a Medicare counselor, check your plan, and don't assume last year's choice is still the right one.
+The expiration of this subsidy isn't a catastrophe for every single Part D enrollee, but it's a real cost increase for a lot of people who are already managing tight budgets. It is also happening quietly, so many people won't notice until January. The window to respond is small. Talk to a Medicare counselor, check your plan, and don't assume last year's choice is still the right one.
 
 ## Sources
 

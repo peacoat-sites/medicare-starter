@@ -86,7 +86,7 @@ Benefits for standardized Medigap plans are set by federal law, so the actual co
 
 I'd look at A.M. Best ratings (you want at least an A- rating) and check how long the carrier has been offering Medigap specifically. Some of the biggest names in HDG currently include Mutual of Omaha, Aetna, and Cigna, though regional carriers sometimes beat them on price. A licensed Medicare broker who works with multiple carriers (not a captive agent for one company) can pull comparative quotes for your area in about ten minutes. There's no cost to you for a broker's help; they're compensated by the insurer if you enroll.
 
-One thing I check for personally when evaluating a carrier: how often they've raised HDG premiums in the past five years. Some insurers use low initial premiums to get you in the door, then raise rates sharply in years two and three. Ask for rate increase history. Any decent agent should be able to pull that data.
+One thing worth checking when you evaluate a carrier: how often it has raised HDG premiums over the past five years. Some insurers use low initial premiums to get you in the door, then raise rates sharply in years two and three. Ask for the rate increase history before you enroll, and compare it across carriers. Any decent agent should be able to pull that data.
 
 ## Sources
 

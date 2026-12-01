@@ -44,7 +44,7 @@ So let me give you the real picture, not the brochure version.
 
 ## First, Understand What "Best" Actually Means Here
 
-There's no single best Medicare plan in California. What surprised me, even after years of helping people through this, is how wildly different the right answer can be for two people who live on the same block. A 68-year-old in San Diego who takes two generic medications and sees one specialist is looking at a completely different calculation than a 74-year-old in Fresno managing diabetes, heart disease, and a handful of brand-name prescriptions.
+There's no single best Medicare plan in California. The right answer can differ sharply for two people who live on the same block. A 68-year-old in San Diego who takes two generic medications and sees one specialist is looking at a completely different calculation than a 74-year-old in Fresno managing diabetes, heart disease, and a handful of brand-name prescriptions.
 
 Four things should drive your decision:
 
@@ -64,7 +64,7 @@ In 2026, the Medicare Advantage market in California is dominated by a handful o
 
 **Kaiser Permanente** consistently ranks at or near the top for California Advantage plans, and I'll stand behind that assessment. Kaiser's integrated model (insurance and care delivery under the same roof) means fewer billing headaches and often better care coordination. In recent Star Ratings published by the Centers for Medicare and Medicaid Services (CMS), Kaiser's California HMO plans have earned some of the highest ratings in the state, which is legitimately exceptional. The tradeoff: you have to use Kaiser providers. If you're already in the Kaiser system and like it, this is a very hard plan to beat.
 
-**Blue Shield of California** and **Anthem Blue Cross** both offer strong PPO options, which give you more flexibility to see out-of-network providers (usually at higher cost sharing). What surprised me about Anthem's 2025 offerings in Southern California specifically was how competitive the drug coverage had gotten after a couple of years of complaints about their formularies.
+**Blue Shield of California** and **Anthem Blue Cross** both offer strong PPO options, which give you more flexibility to see out-of-network providers (usually at higher cost sharing). Anthem has faced complaints about its formularies in the past, so don't assume its drug coverage is competitive in your area. Check the current formulary for your Southern California county in the Medicare Plan Finder and compare it against your actual prescriptions.
 
 **Alignment Health** and **Molina Healthcare** are worth knowing about if you're lower income and likely to qualify for dual-eligible (Medicare and Medicaid) programs or Extra Help for Part D. Their benefits packages for those populations can be significantly richer than what you'd get from the bigger names.
 
@@ -76,7 +76,7 @@ One thing I'll flag: star ratings matter more than people realize. CMS uses them
 
 ## The Case for Original Medicare Plus Medigap (It's Not Dead)
 
-A lot of people assume that because so many Advantage plans advertise $0 premiums, Medigap is only for people with money to burn. That's not right, and it's one of the most persistent misconceptions I come across.
+A lot of people assume that because so many Advantage plans advertise $0 premiums, Medigap is only for people with money to burn. That's not right, and it's one of the most persistent misconceptions about Medicare.
 
 The honest tradeoff: Original Medicare (Parts A and B) has no network restrictions. You can see any doctor in the country who accepts Medicare, no referrals needed. Add a Medigap policy, and you're covering most or all of the gaps in Original Medicare's cost sharing. Add a standalone Part D plan for drug coverage, and you have comprehensive, predictable coverage.
 

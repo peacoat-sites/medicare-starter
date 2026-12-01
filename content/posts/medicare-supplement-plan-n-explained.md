@@ -57,7 +57,7 @@ What Plan N doesn't cover is just as important. It does not pay the Part B deduc
 | Foreign travel emergency | 80% (after deductible) | 80% (after deductible) |
 | Typical monthly premium | Higher | Lower |
 
-This is the comparison question I hear most often, and for good reason. Plans F, G, and N are the three most popular Medigap options, and understanding the differences makes choosing much easier.
+Comparing Plans F, G, and N is the question shoppers ask most, and for good reason. These are the three most popular Medigap options, and understanding the differences makes choosing much easier.
 
 **Plan F** is the most comprehensive coverage available, but it can't be bought by people who became eligible for Medicare on or after January 1, 2020. People eligible before then can still buy it. If you're newly eligible, you can skip Plan F entirely.
 

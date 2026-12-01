@@ -61,7 +61,7 @@ If you're not yet collecting Social Security, you have to actively sign up. You 
 
 Now, the big exception: if you're still working at 65 and covered by an employer group health plan (yours or a spouse's), you may be able to delay Part B without penalty. "May be able to" is doing real work in that sentence. The employer plan has to be from a company with 20 or more employees, and the coverage has to count as "primary" to Medicare. Small employer plans (fewer than 20 employees) don't qualify. Retiree coverage doesn't qualify. COBRA doesn't qualify.
 
-I've talked to people who assumed their retiree coverage bought them extra time. It doesn't. The window still starts at 65.
+A common assumption is that retiree coverage buys extra time. It doesn't. Retiree coverage does not count as qualifying employer coverage, so your window still starts at 65. Before you delay Part B, ask your benefits office in writing whether the plan is based on current employment and whether it is primary to Medicare.
 
 When you eventually leave that qualifying employer coverage, you get a [Special Enrollment Period](/medicare-special-enrollment-period/) (SEP) of eight months to sign up for Part B without penalty. Don't wait for the COBRA period to expire to start that clock, though. The eight months runs from when the employment or coverage ends, whichever comes first.
 

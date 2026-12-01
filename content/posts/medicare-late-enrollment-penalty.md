@@ -25,7 +25,7 @@ author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
 lastmod: 2026-11-26
 ---
-Most people think the Medicare late enrollment penalty is a one-time fee you pay and forget about. It's not. It follows you. Every single month, for the rest of your life, your premium gets higher than it would've been if you'd enrolled on time. I've sat across from seniors who didn't find this out until they were already paying it, and the moment they realized it was permanent, not temporary? I still remember those faces. If you're here because you missed your enrollment window or you're not sure when it actually closes, this is the place to start.
+Most people think the Medicare late enrollment penalty is a one-time fee you pay and forget about. It's not. It follows you. Every single month, for the rest of your life, your premium gets higher than it would've been if you'd enrolled on time. Many people don't find this out until the surcharge already shows up in their bill, and by then it's permanent, not temporary. If you're here because you missed your enrollment window or you're not sure when it actually closes, this is the place to start.
 
 ## What the Late Enrollment Penalty Actually Is (And Why It Exists)
 
@@ -33,7 +33,7 @@ Medicare works on risk pooling. Healthy people pay in, sick people draw out, and
 
 The penalty applies to three parts of Medicare: Part B (medical insurance), Part D (prescription drug coverage), and sometimes Part A (hospital insurance). Most people get Part A free, so that penalty's relatively rare. It applies only to people who must buy Part A (2026 premium: $311 a month with 30-39 quarters of work, $565 under 30 quarters). Part B and Part D penalties? Those catch people constantly.
 
-Here's what surprised me digging into this: the penalty isn't a flat dollar amount. It's a percentage-based surcharge that sticks with you permanently. That percentage gets applied to your base premium, which the federal government recalculates every single year. So your penalty doesn't just hang around, it actually grows in dollar terms over time as the base premium rises.
+One detail that catches people off guard: the penalty isn't a flat dollar amount. It's a percentage-based surcharge that sticks with you permanently. That percentage gets applied to your base premium, which the federal government recalculates every single year. So your penalty doesn't just hang around, it actually grows in dollar terms over time as the base premium rises.
 
 ## The Part B Penalty: The One That Stings the Most
 

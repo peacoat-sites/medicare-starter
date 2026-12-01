@@ -60,7 +60,7 @@ Once you leave that qualifying job-based coverage, you get a [Special Enrollment
 
 ## The Groups Most Likely to Get Hit
 
-There are a few situations where I see people get caught off guard more than others.
+A few situations catch people off guard more than others.
 
 [Self-employed people](/medicare-for-self-employed-people/) who buy their own health insurance on the individual market sometimes assume that coverage counts as a penalty exemption. It doesn't. If your coverage isn't coming from an employer group plan tied to active employment, you're not protected.
 

@@ -89,7 +89,7 @@ If your income dropped because of a life-changing event such as retiring, cuttin
 
 ## Original Medicare vs. Medicare Advantage: The Real Trade-Off
 
-Lots of people ask me which is better. There isn't a universal right answer, and anyone who tells you otherwise is oversimplifying. But here's my honest take after two decades of this work.
+People often ask which is better, Original Medicare or Medicare Advantage. There isn't a universal right answer, and anyone who tells you otherwise is oversimplifying. The better fit depends on how much you value free choice of doctors versus lower upfront costs, so weigh the trade-offs below against your own health needs and budget.
 
 [Original Medicare](/can-i-switch-from-medicare-advantage-back-to-original-medicare/) (Parts A + B) gives you the widest access to doctors and hospitals in the country. Almost every provider accepts it. You pay your Part B premium, your deductibles (the Part A hospital deductible is $1,736 per benefit period in 2026, and the Part B deductible is $283 for the year), and then coinsurance on most services. The catch: there's no out-of-pocket maximum. A bad year can cost you tens of thousands. That's why many people add a Medigap supplement plan.
 
@@ -109,7 +109,7 @@ Medigap plans are sold by private insurers, but they're standardized by the fede
 
 In 2026, a 65-year-old woman in good health in a mid-sized city might pay around $120 to $165 per month for Plan G. A 72-year-old man in a high-cost state like New York might pay $280 or more. Prices vary by age, sex, tobacco use, and location. The open enrollment window right when you turn 65 and enroll in Part B is the only time insurers must accept you regardless of health. Miss that window and you could be denied coverage or charged significantly more based on your medical history.
 
-Plan G is what I usually point people toward these days. Plan F (the old favorite) can't be bought by anyone who became eligible for Medicare on or after January 1, 2020, and Plan G covers everything F did except the Part B deductible, which is only $283 a year. The premium difference between F and G is almost always larger than $283. Do the math and G usually wins.
+For many people, Plan G is the Medigap plan worth pricing first. Plan F (the old favorite) can't be bought by anyone who became eligible for Medicare on or after January 1, 2020, and Plan G covers everything F did except the Part B deductible, which is only $283 a year. So the test is simple: if Plan F costs more than $283 a year more than Plan G, Plan G wins. For example, if F cost $40 a month more than G, that would be $480 a year, well above the $283 deductible you'd pay under G. Get quotes for both from the same insurer, if you can still buy F, and compare the annual difference.
 
 ## Low-Income Help: Programs That Can Reduce Your Costs to Nearly Zero
 

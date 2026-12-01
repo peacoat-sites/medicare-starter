@@ -72,7 +72,7 @@ Medicare Savings Programs (MSPs) are run by individual states with federal fundi
 
 **Qualified Disabled and Working Individuals (QDWI):** For people under 65 with disabilities who lost their premium-free Part A when they went back to work. Narrower program. Less commonly used but worth remembering if it applies to you.
 
-One thing that genuinely shocked me early on was how many QMB-eligible people were still being billed by doctors for cost-sharing they shouldn't be paying. If you have QMB, a provider charging you violates federal law. You can dispute those charges. Carry your QMB card everywhere and show it at check-in.
+One common problem is that QMB-eligible people still get billed by providers for cost-sharing they shouldn't be paying. If you have QMB, a provider charging you for Medicare cost-sharing violates federal law. You can dispute those charges. Carry your QMB card everywhere and show it at check-in. If a bill still arrives, tell the provider's billing office you have QMB status and ask them to withdraw it. A SHIP counselor can help if they refuse.
 
 To apply, contact your state Medicaid office. Find the number through Medicare.gov. You'll need proof of income, a bank statement, and proof you're enrolled in Medicare. The paperwork looks intimidating but it's usually straightforward. If you want help, the State Health Insurance Assistance Program (SHIP) at shiphelp.org gives free one-on-one counseling in every state through trained volunteers who'll walk you through everything.
 
@@ -102,7 +102,7 @@ I'll be straight with you: dual eligibility is phenomenal coverage, but coordina
 
 ## The Asset Question Everyone's Afraid to Ask
 
-Almost every time I talk to someone about these programs, eventually they ask: "But they check my savings, right? I can't have anything in the bank?"
+A question that comes up often about these programs is: "But they check my savings, right? I can't have anything in the bank?"
 
 It depends on the program. Extra Help has asset limits of $18,090 for an individual and $36,100 for a couple in 2026. Certain things don't count: your home, one car, household goods, and life insurance under $1,500 face value.
 

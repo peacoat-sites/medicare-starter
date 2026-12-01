@@ -25,7 +25,7 @@ author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
 lastmod: 2026-11-26
 ---
-Most people spend more time choosing a Netflix subscription than comparing Medicare Part D plans. I'll be honest: I used to find that statistic hard to believe. Consider someone who pays far more per month than necessary for her prescriptions because she simply re-enrolled in the same plan she'd had for three years without checking whether it still made sense. That kind of gap isn't because one plan is a scam and the other is a steal. It was because drug formularies change, premiums shift, and what worked perfectly last October may be quietly working against you by January. If you have Medicare and you take even one prescription medication, what I found when I dug into how Part D comparisons actually work might genuinely change what you do this fall.
+Most people spend more time choosing a Netflix subscription than comparing Medicare Part D plans. Picture someone who pays far more per month than necessary for her prescriptions because she simply re-enrolled in the same plan she'd had for three years without checking whether it still made sense. That kind of gap isn't because one plan is a scam and the other is a steal. It happens because drug formularies change, premiums shift, and what worked perfectly last October may be quietly working against you by January. If you have Medicare and you take even one prescription medication, understanding how Part D comparisons actually work might change what you do this fall.
 
 <div class="value-module">
  <div class="vm-head">Annual Cost Comparison Worksheet</div>
@@ -44,7 +44,7 @@ Because private companies run these plans, there's no single "standard" Part D e
 
 Part D coverage comes in two forms. You can get it as a standalone Prescription Drug Plan (called a PDP), which layers on top of Original Medicare (Parts A and B). Or you can get it bundled inside a [Medicare Advantage plan](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) (often called an MA-PD), which replaces Original Medicare altogether. Both cover prescription drugs, but the rest of your coverage looks very different depending on which path you choose. For this article, I'm focused on the comparison process itself, which applies to both.
 
-What surprised me when I went deep on this topic was how often people compare only the monthly premium. That's one of the least useful numbers to focus on in isolation.
+Many people compare only the monthly premium. That's one of the least useful numbers to focus on in isolation, because it says nothing about your deductible, your drug tiers, or your pharmacy costs.
 
 ## The Five Numbers That Actually Matter When Comparing Plans
 
@@ -82,7 +82,7 @@ The most powerful free tool available to you is the Medicare Plan Finder at [Med
 
 ## The Extra Help Program: A Critical Factor That Often Gets Overlooked
 
-I didn't fully appreciate how significant this was until I started seeing how many people were eligible but not enrolled. If your income and resources fall below certain thresholds, you may qualify for Extra Help, also called the Low Income Subsidy (LIS). This federal program, administered through the Social Security Administration, can dramatically reduce or eliminate your Part D premiums, deductible, and copays.
+Extra Help is easy to overlook, and many people who are eligible never enroll. If your income and resources fall below certain thresholds, you may qualify for Extra Help, also called the Low Income Subsidy (LIS). This federal program, administered through the Social Security Administration, can dramatically reduce or eliminate your Part D premiums, deductible, and copays.
 
 Many people who qualify for Extra Help never apply because they don't know it exists or assume they won't qualify. The income limits are higher than most people expect. In 2026, a single person can have income up to about $23,475 and still qualify for Extra Help, and since 2024 there is no partial tier: people under 150% of the federal poverty level who meet the resource limit ($18,090 for a single person) get full Extra Help.
 

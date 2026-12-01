@@ -28,7 +28,7 @@ lastmod: 2026-11-26
 
 You're turning 65, still working, and your inbox is suddenly full of Medicare mailers that all seem to assume you're about to retire. You might be wondering whether any of this actually applies to you right now, or whether you can just set it aside until you're ready to stop working. That's exactly the question I want to answer here, because getting this wrong can cost you real money and create coverage headaches that follow you for years.
 
-Here's what I tell people in this situation first: the rules depend almost entirely on the size of your employer.
+Start with this: the rules depend almost entirely on the size of your employer.
 
 ## The Number That Changes Everything: 20 Employees
 
@@ -61,7 +61,7 @@ Here's something I wish more people knew before they turned 65. If you're curren
 
 The moment your Medicare coverage begins, your HSA contributions stop. This matters because if you enroll in Part A at 65, Medicare can retroactively cover the six months before your enrollment date (or back to your 65th birthday, whichever is shorter). That retroactive coverage can create excess HSA contributions if you were contributing during that period, and the IRS will not be amused.
 
-What I tell people in this specific situation: if you're still working at 65, still contributing to an HSA, and want to keep doing so, you may want to delay both Part A and Part B. That's a legitimate choice if your employer plan is your primary coverage and your employer has 20 or more employees. But stop contributing to the HSA at least six months before you plan to enroll in Medicare, so you don't get caught by the lookback rule. Your benefits administrator and a tax advisor should both be in the loop on this one.
+If you're still working at 65, still contributing to an HSA, and want to keep doing so, you may want to delay both Part A and Part B. That's a legitimate choice if your employer plan is your primary coverage and your employer has 20 or more employees. But stop contributing to the HSA at least six months before you plan to enroll in Medicare, so you don't get caught by the lookback rule. Bring your benefits administrator and a tax advisor into the decision before you act.
 
 ## The Enrollment Windows You Actually Need to Know
 

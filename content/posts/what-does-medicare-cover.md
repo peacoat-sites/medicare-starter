@@ -25,7 +25,7 @@ author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
 lastmod: 2026-11-26
 ---
-Your Medicare card shows up in the mail on your 65th birthday, and you're holding it thinking: "Okay, but what exactly does this cover?" I hear this question constantly. People paid into Medicare their whole working lives and still don't know what they're actually entitled to. The honest answer is that Medicare covers quite a lot, but it also has gaps that catch people off guard. Here's what you need to know.
+Your Medicare card shows up in the mail around your 65th birthday, and you're holding it thinking: "Okay, but what exactly does this cover?" It's a common question. People paid into Medicare their whole working lives and still don't know what they're actually entitled to. The honest answer is that Medicare covers quite a lot, but it also has gaps that catch people off guard. Here's what you need to know.
 
 ## The Basic Building Blocks: Parts A and B
 

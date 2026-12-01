@@ -36,7 +36,7 @@ The confusion comes from one stubborn myth: that Medicare "covers everything." I
 
 ## What You're Actually Paying Every Month
 
-Let's build the real number from scratch, because most estimates I've seen bury the pieces in footnotes.
+Let's build the real number from scratch, because many estimates bury the pieces in footnotes.
 
 As of 2026, the standard Part B premium is $202.90/month. That's the floor. You also have a $283 annual Part B deductible (confirmed in the 2026 Medicare & You handbook). After the deductible, Medicare pays 80% of approved costs, and you owe the remaining 20% with no annual cap. None.
 

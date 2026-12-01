@@ -77,7 +77,7 @@ One practical thing worth knowing: providers are generally required to bill Medi
 
 ## The Working Past 65 Decision: Get This Right
 
-This is the decision I see people get wrong more than any other.
+This is the decision people most often get wrong, because the cost of a mistake does not show up until years later.
 
 You're turning 65, you're still working, you have good employer coverage, and someone tells you that you should sign up for Medicare Part B (outpatient coverage, with a monthly premium that's currently around $202.90 for most enrollees, though it varies by income). You wonder: if my employer plan covers most things, why pay the Part B premium at all?
 

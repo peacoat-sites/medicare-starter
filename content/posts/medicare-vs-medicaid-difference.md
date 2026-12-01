@@ -111,7 +111,7 @@ Medicaid requires an application through your state. You can apply at your state
 
 If you're under 65 and have a disability, you might qualify for Medicare too. After receiving Social Security Disability Insurance (SSDI) benefits for 24 months, Medicare coverage kicks in automatically.
 
-One thing people always ask me: do they need to choose? Usually no. If you qualify for both, you enroll in both, and they coordinate.
+A common question is whether you have to choose between the two. Usually no. If you qualify for both, you enroll in both, and they coordinate, with Medicare paying first and Medicaid covering costs Medicare leaves behind.
 
 ---
 

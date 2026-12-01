@@ -25,7 +25,7 @@ author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
 lastmod: 2026-11-26
 ---
-Every year, someone calls me in a panic in late November, convinced they've already missed their chance to sign up for Medicare. Sometimes they're right. More often, they're wrong about which deadline actually applies to them, and the difference costs them either a lifetime penalty or months of uncovered medical bills while they wait for the next window.
+Every year, plenty of people hit late November convinced they've already missed their chance to sign up for Medicare. Sometimes they're right. More often, they're wrong about which deadline actually applies to them, and the difference costs them either a lifetime penalty or months of uncovered medical bills while they wait for the next window. Before you assume the worst, work out which enrollment period applies to you.
 
 Medicare deadlines are genuinely confusing, and I say that with zero condescension. The system has at least four distinct enrollment periods, each with different rules, different consequences for missing them, and different exceptions. Even people who work in healthcare get this wrong. So let's just go through it the right way.
 
@@ -52,7 +52,7 @@ One more thing. The IEP covers Part A (hospital insurance) and Part B. Part D, w
 
 ## If You're Still Working Past 65, Read This Carefully
 
-Here's where I see the most expensive mistakes.
+This is where the most expensive mistakes happen.
 
 If you're covered by a group health plan through your own current employer (or your spouse's), you may qualify to delay Part B enrollment without any penalty. The keyword is "current." Retiree coverage doesn't count. COBRA doesn't count. Coverage from a former employer doesn't count, even if the premiums feel similar.
 
@@ -64,7 +64,7 @@ A common mistake is assuming that coverage under a spouse's retiree health plan 
 
 ## The Annual Enrollment Period Is Not Your Backup for Late Signups
 
-I want to clear up a misconception I encounter constantly.
+One misconception comes up again and again, so it's worth clearing up.
 
 The Annual Enrollment Period, or AEP, runs from October 15 to December 7 every year. This is when you can switch Medicare Advantage plans, move from Medicare Advantage back to Original Medicare, or change [Part D drug plan](/how-to-sign-up-for-medicare/)s. Coverage for any changes made during AEP starts January 1.
 
@@ -88,7 +88,7 @@ The Part D penalty is the most punishing of the Medicare penalties because it's 
 
 For every full month you go without Part D or creditable drug coverage after your IEP ends, you'll owe 1% of the national base beneficiary premium (which is $38.99 in 2026) for every month you were late. The penalty gets added to your monthly Part D premium permanently.
 
-If you're healthy and don't take any prescriptions, skipping Part D might feel financially logical. I understand the temptation. But I've watched people do the math at 65 and stop taking it seriously by 72, when they suddenly need three or four medications. At that point, you either pay inflated premiums forever because of the penalty, or you wait for AEP and spend months paying full retail for prescriptions.
+If you're healthy and don't take any prescriptions, skipping Part D might feel financially logical. It's an understandable temptation. But the math changes fast. Say you skip Part D at 65, then at 72 you suddenly need three or four medications. At that point, you either pay inflated premiums forever because of the penalty, or you wait for AEP and spend months paying full retail for prescriptions.
 
 The pragmatic move: find the cheapest Part D plan available in your area when you turn 65, even if it costs $10 or $15 a month. You're essentially buying penalty protection. You can always switch to a richer plan during AEP when your prescription needs change. The [Medicare Plan Finder on Medicare.gov](https://www.medicare.gov/plan-compare/) lets you compare Part D options by the actual drugs you take, and it's more useful than most people realize once you put in your specific medications.
 

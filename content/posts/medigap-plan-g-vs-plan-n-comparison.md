@@ -18,7 +18,7 @@ faqs:
  - q: "Is Plan N available everywhere?"
    a: "Plan N is widely available, but not every insurer offers it in every state or ZIP code. A few states (Massachusetts, Minnesota, and Wisconsin) have their own standardized Medigap systems that don't use the standard lettered plan structure at all. If you're in one of those states, you'll want to work with a counselor who understands your state's specific plan options."
  - q: "If I'm healthy now, is it smarter to wait and see which plan I need?"
-   a: "This is the one piece of advice I push back on most often. Your Medigap Open Enrollment Period, when you have guaranteed issue rights regardless of health, only lasts six months. Once it closes, you lose that protection in most states. Making a decision based on your health right now is actually the worst time to wait. Get enrolled in the plan that makes sense for your current situation and financial comfort level, knowing that Plan G offers more predictable costs if anything changes."
+   a: "This is a common piece of advice to question. Your Medigap Open Enrollment Period, when you have guaranteed issue rights regardless of health, only lasts six months. Once it closes, you lose that protection in most states. Waiting until your health is settled is actually the riskiest move. Get enrolled in the plan that makes sense for your current situation and financial comfort level, knowing that Plan G offers more predictable costs if anything changes."
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
@@ -65,7 +65,7 @@ That's really it. The question becomes whether those three differences matter fo
 
 The premium difference between Plan G and Plan N isn't fixed. It depends on your age, where you live, which insurance company you pick, and whether you're going through open enrollment or medical underwriting.
 
-In many markets, Plan N costs $30 to $80 a month less than Plan G for a 65-year-old. I've seen gaps as narrow as $20 in some regions and over $100 in others. Geography matters. As a purely hypothetical illustration, a 65-year-old in one high-cost city might pay $195 monthly for Plan G and $145 for Plan N, while the same person in a lower-cost city could see $140 for Plan G and $105 for Plan N.
+In many markets, Plan N costs $30 to $80 a month less than Plan G for a 65-year-old. The gap can be narrower than $20 in some regions and over $100 in others. Geography matters. As a purely hypothetical illustration, a 65-year-old in one high-cost city might pay $195 monthly for Plan G and $145 for Plan N, while the same person in a lower-cost city could see $140 for Plan G and $105 for Plan N.
 
 This is why you should price both plans in your specific ZIP code instead of trusting numbers from a general article (including this one). The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) has a Medigap comparison tool on Medicare.gov that actually works for getting real local prices.
 
@@ -81,7 +81,7 @@ Plan G covers these completely. Plan N doesn't. You pay 100% of any excess charg
 
 Here's where people reasonably disagree. Some counselors say excess charges are uncommon and shouldn't drive you toward a pricier plan. They're not entirely wrong. Excess charges have become less frequent as more doctors accept assignment. Most Medicare-participating providers accept assignment and don't bill excess charges.
 
-But consider the exception. If you live in a major city with lots of concierge practices or academic medical centers, or if you're dealing with serious specialist care, excess charges pile up fast. I've talked to people who got hit with $300 or $400 in excess charges after a handful of specialist visits they didn't anticipate. Not catastrophic, but it eats into your Plan N savings.
+But consider the exception. If you live in a major city with lots of concierge practices or academic medical centers, or if you're dealing with serious specialist care, excess charges pile up fast. For example, say a handful of specialist visits each carried an excess charge, and the total came to $300 or $400 you didn't anticipate. Not catastrophic, but it eats into your Plan N savings.
 
 My honest assessment: if you're in a major metropolitan area with many specialists, or if you have a chronic condition requiring visits to multiple providers, check whether the doctors you actually see accept Medicare assignment before you commit to Plan N. Use Medicare.gov's physician search tool (takes two minutes) and get this information.
 
@@ -97,7 +97,7 @@ Avoid choosing Plan N purely for price without thinking through your actual heal
 
 ## Who Should Strongly Consider Plan G
 
-Most people I work with who have any moderate health complexity end up better served by Plan G.
+If you have any moderate health complexity, such as ongoing conditions or regular specialist visits, Plan G is often the better fit because its costs are easier to predict.
 
 Managing diabetes, heart disease, COPD, or any condition involving frequent specialist care? Plan G's predictability matters. There's real peace in knowing that once you've paid your $283 Part B deductible annually, you're done. No copays. No excess charge surprises. No mental math every time you schedule an appointment.
 

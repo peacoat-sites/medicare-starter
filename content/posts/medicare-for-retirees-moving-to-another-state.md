@@ -26,7 +26,7 @@ faqs:
     a: "Yes, sometimes significantly. Insurers set premiums based on your location, age, and sometimes health history (depending on state rules and whether you have guaranteed-issue rights). A Plan G policy that costs $145/month in Missouri might run $210/month in New Jersey for the same benefits. Comparing quotes in your new state through a licensed broker or through your state's SHIP office is worth the hour it takes."
 ---
 
-Most people don't realize their [Medicare coverage](/medicare-coverage-for-people-with-disabilities-under-65/) doesn't care about state lines the way their car insurance does. I've watched retirees pack up a lifetime of belongings, drive across three states, and then spend the first six months in their new home completely confused about why their doctor won't accept their plan or why their prescription costs suddenly jumped by nearly $200 a month. It's an avoidable mess, and it usually starts with one wrong assumption: "Medicare is federal, so it works everywhere."
+Most people don't realize their [Medicare coverage](/medicare-coverage-for-people-with-disabilities-under-65/) doesn't care about state lines the way their car insurance does. Retirees who pack up, drive across several states, and then try to use their old plan can spend months confused about why a doctor won't accept it or why prescription costs jumped. For example, a drug that cost $47 a month on the old plan could cost far more on a plan in the new state. It's an avoidable mess, and it usually starts with one wrong assumption: "Medicare is federal, so it works everywhere."
 
 That's partly true. And partly the thing that trips people up.
 
@@ -40,9 +40,9 @@ A common issue for well-prepared retirees is overlooking whether their [Medicare
 
 Medicare Advantage plans are geographically defined. An insurer selling a plan in Phoenix has contracted with specific hospitals and doctors in the Phoenix metro area. When you move to Raleigh, you're outside that network entirely. Some plans have emergency coverage provisions for out-of-area situations, but a permanent address change is a different matter. Most plans will disenroll you, and if you don't act quickly, you could end up with no coverage at all.
 
-The good news is that moving permanently to a new address outside your plan's service area qualifies you for a Special Enrollment Period, or SEP. You have 60 days from your move date to either join a new Medicare Advantage plan in your new area or switch back to Original Medicare. Miss that window, and you're waiting until the next Annual Enrollment Period (October 15 to December 7 each year). I've seen people miss it by a week. It's a painful situation.
+The good news is that moving permanently to a new address outside your plan's service area qualifies you for a Special Enrollment Period, or SEP. You have 60 days from your move date to either join a new Medicare Advantage plan in your new area or switch back to Original Medicare. Miss that window, and you're waiting until the next Annual Enrollment Period (October 15 to December 7 each year). Even missing it by a single week can leave you without a plan, so put the deadline on your calendar the day you move.
 
-One detail most people don't catch until it's too late: the SEP clock starts when you move, not when you notify your plan. Keep documentation of your actual move date: a signed lease, a closing statement, a utility bill. When I've walked people through the enrollment process, the representative on the phone will often ask for proof of your new address and the date you established residency. Having that paperwork ready saves a lot of back-and-forth.
+One detail most people don't catch until it's too late: the SEP clock starts when you move, not when you notify your plan. Keep documentation of your actual move date: a signed lease, a closing statement, a utility bill. The representative you speak with will often ask for proof of your new address and the date you established residency. Having that paperwork ready saves a lot of back-and-forth.
 
 ## Medigap: The Rules Are More Complicated Than Anyone Tells You
 
@@ -60,7 +60,7 @@ Even if everything else stays the same, your prescription drug costs probably wo
 
 Your move also triggers a Part D SEP, giving you 60 days to enroll in a new standalone drug plan or make changes to existing drug coverage. Use Medicare's Plan Finder tool at Medicare.gov to compare Part D options in your new ZIP code, and enter your actual medications when it asks. Don't skip that step. The cost differences between plans for the same drug list can sometimes exceed $100 a month.
 
-One thing I always tell people: if you're currently in a Medicare Advantage plan that includes drug coverage (called an MAPD plan), switching back to Original Medicare when you move means you'll need to pick up a standalone Part D plan separately. If you let more than 63 days lapse without creditable drug coverage, you'll face a late enrollment penalty that adds permanently to your premium. It's a small percentage per month, but it adds up over years.
+One thing to check: if you're currently in a Medicare Advantage plan that includes drug coverage (called an MAPD plan), switching back to Original Medicare when you move means you'll need to pick up a standalone Part D plan separately. If you let more than 63 days lapse without creditable drug coverage, you'll face a late enrollment penalty that adds permanently to your premium. It's a small percentage per month, but it adds up over years.
 
 ## A Comparison Worth Knowing
 
@@ -85,7 +85,7 @@ Current as of August 2026: Medicare rules and plan availability change annually,
 
 First, call your current plan, whether Advantage, Medigap, or standalone Part D, and ask directly: "What happens to my coverage when I move to [new state]?" Get the answer in writing if you can, or at least note the date, time, and representative's name.
 
-Second, go to Medicare.gov and use the Plan Finder for your new ZIP code. Do this before you move, so you know what's available and how much it'll cost. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) also has good plain-language guides on comparing plan types that I've found genuinely useful for readers who want a second opinion before making a decision.
+Second, go to Medicare.gov and use the Plan Finder for your new ZIP code. Do this before you move, so you know what's available and how much it'll cost. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) also has plain-language guides on comparing plan types, which can be useful if you want a second opinion before making a decision.
 
 Third, update your address with Social Security, because Medicare records are linked to your Social Security account. You can do this at SSA.gov or by calling 1-800-772-1213. Don't wait until after the move.
 

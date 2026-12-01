@@ -50,7 +50,7 @@ Part B is where the real decisions live.
 
 If you have health coverage through your job or your spouse's job at 65, you may be able to delay Part B without penalty. This is the one area where "wait and see" is actually correct strategy, not procrastination.
 
-The key word is "qualifying coverage." Coverage from an employer with 20 or more employees generally qualifies. COBRA doesn't. Retiree coverage doesn't. Coverage through the marketplace (ACA plans) doesn't. I've talked to people who delayed Part B thinking their COBRA would protect them, and they were wrong, painfully so.
+The key word is "qualifying coverage." Coverage from an employer with 20 or more employees generally qualifies. COBRA doesn't. Retiree coverage doesn't. Coverage through the marketplace (ACA plans) doesn't. A common and costly mistake is delaying Part B because COBRA seems like it should count. It doesn't, so the delay can trigger the late enrollment penalty. If you are on COBRA or retiree coverage, check before you turn 65 and plan to enroll in Part B on time.
 
 When that employer coverage ends, you get a **[Special Enrollment Period (SEP)](/medicare-special-enrollment-period/)**: 8 months to sign up for Part B penalty-free. Eight months sounds generous. It is, until you're dealing with a health crisis simultaneously, which is when people tend to let deadlines slip. Set a calendar reminder the day your employer coverage ends and treat the 8-month clock as real.
 

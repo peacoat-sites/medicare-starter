@@ -28,7 +28,7 @@ lastmod: 2026-11-26
 
 Most people shopping for Medicare coverage fixate on the monthly premium. That number shows up first, it's easy to compare, and a $0 premium Medicare Advantage plan looks like an obvious winner against a Medigap Plan G that might run $140 a month or more. But the premium is almost the worst number to focus on. Total annual cost is what actually matters, and those two plans might end up costing you more or less the same, or wildly different, depending entirely on how much healthcare you use.
 
-Let me walk you through what I actually found when I dug into this comparison recently, because a few things surprised even me.
+Here is what the comparison shows once you look past the premium, because a few of the results may surprise you.
 
 ## The premium gap is real, but it's not the whole story
 
@@ -60,7 +60,7 @@ I'll be honest: for people with serious, ongoing health conditions, heart diseas
 
 For example, consider a hip replacement scenario. On a Medicare Advantage plan, costs can include per-day hospital copays and coinsurance on surgical facility fees, which can add up to thousands of dollars for a single procedure, though never more than the plan's out-of-pocket maximum. On a Medigap Plan G, after the [Part B deductible](/medicare-deductible-2026/), you would owe essentially nothing beyond the monthly premiums already paid. At $150 a month in Medigap premiums, a year costs $1,800. The protection is clear.
 
-What surprised me when I looked harder at this is how much the annual out-of-pocket maximum on MA plans has drifted upward over the past few years. Plans with low maximums aren't gone, but many enrollees don't realize their maximum applies only to in-network costs.
+Watch the annual out-of-pocket maximum on MA plans. Plans with low maximums still exist, but the legal ceiling is high ($9,250 in-network in 2026), and many enrollees don't realize their maximum applies only to in-network costs. Check the maximum on any plan you are considering, and ask whether it covers out-of-network care.
 
 Medigap also gives you something that's almost impossible to put a dollar value on: freedom. You can see any doctor in the country who accepts Medicare. No network restrictions, no referral requirements for specialists, no prior authorization for most services. For anyone who travels frequently, winters in a different state, or lives in a rural area with limited specialists, that flexibility is a real financial consideration, not just a lifestyle preference. Getting stuck out-of-network on an MA plan in the middle of a health event can be genuinely expensive.
 
@@ -80,7 +80,7 @@ The network issue also affects costs more than people expect. Prescription drug 
 
 ## How to actually compare the numbers
 
-Here's the process I walk people through, and it's more useful than any chart.
+Here is a process that is more useful than any chart.
 
 Start with your own health history. Look at what you actually spent out-of-pocket last year, including copays, specialist visits, hospital stays, procedures, and drugs. If you don't have records, your Explanation of Benefits (EOB) statements from your current insurer will have everything.
 

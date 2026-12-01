@@ -109,7 +109,7 @@ Both plans vary in price by carrier, age, gender, tobacco use, and ZIP code. Our
 
 ## Step-by-Step: How to Actually Shop for the Best Company
 
-This is the practical process I walk clients through. Two or three hours total. Worth it.
+This is a practical process you can follow on your own. Plan on two or three hours total. Worth it.
 
 **Step 1: Confirm your eligibility window.** Medigap Open Enrollment starts when you're 65 and enrolled in Part B. During this six-month window, no company can reject you or charge more for health conditions. This window is gold. Don't miss it. Our [Medicare eligibility requirements](/medicare-eligibility-requirements/) guide explains exactly when it opens.
 

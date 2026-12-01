@@ -108,7 +108,7 @@ SHIP stands for State Health Insurance Assistance Program. These are free, unbia
 
 ## Costs, Trade-Offs, and What People Often Get Wrong
 
-A few things I want to address directly because they come up constantly.
+A few misconceptions about HMO and PPO plans come up again and again, so they are worth addressing directly.
 
 **"PPOs always cost more."** Not true. In some regions, PPO and HMO premiums are nearly identical. The real cost difference often shows up in cost-sharing rather than the monthly premium.
 

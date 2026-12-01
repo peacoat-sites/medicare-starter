@@ -63,7 +63,7 @@ Here's where I want you to actually stop and think, because these problems surpr
 
 **Network restrictions bite hard.** Most plans are [HMOs or PPOs](/medicare-advantage-hmo-vs-ppo/). HMOs lock you into a specific network and usually require specialist referrals. PPOs give flexibility but cost more out of network. If your longtime cardiologist isn't in the plan, you either switch doctors or pay significantly more. That's brutal when you're managing serious illness.
 
-**Prior authorization delays treatment.** Insurers can require approval before procedures, tests, or medications. Denials happen. Appeals take time and energy you may not have when you're sick. This is one of the most common frustrations I hear from Medicare Advantage enrollees.
+**Prior authorization delays treatment.** Insurers can require approval before procedures, tests, or medications. Denials happen. Appeals take time and energy you may not have when you're sick. Before you enroll, check the plan's Evidence of Coverage to see which services need prior authorization, and ask your doctors' offices how often they have to seek approval from that plan. If a request is denied, you have the right to appeal, so ask for the denial in writing and note the deadline for filing.
 
 **Geographic limits are real problems.** Travel frequently? Split time between states? A network plan creates constant headaches. Coverage outside the service area is typically emergency-only. Original Medicare covers you anywhere a participating provider operates.
 
@@ -108,7 +108,7 @@ Don't pick based on the fanciest brochure. Here's the real way to evaluate wheth
 
 **Step 5: Check the star rating.** Medicare rates plans 1 to 5 stars based on quality and member satisfaction. Find ratings at Medicare.gov. Aim for 4 stars or higher.
 
-**Step 6: Call a SHIP counselor.** The [State Health Insurance Assistance Program](https://www.shiphelp.org/) offers free, unbiased guidance in every state. Trained volunteers with zero financial interest in your choice. I always recommend them.
+**Step 6: Call a SHIP counselor.** The [State Health Insurance Assistance Program](https://www.shiphelp.org/) offers free, unbiased guidance in every state. Trained volunteers with zero financial interest in your choice. Bring your doctor list, your medication list, and the Summary of Benefits for any plan you're considering, and ask the counselor to help you compare it against Original Medicare with a Medigap policy.
 
 ---
 

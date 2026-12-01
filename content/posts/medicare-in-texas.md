@@ -25,11 +25,11 @@ author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen is a benefits counselor who has helped hundreds of seniors navigate Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
 lastmod: 2026-11-26
 ---
-Most people assume Medicare is just... Medicare. Federal program, same rules everywhere, one-size-fits-all. I believed that too, until I started really digging into how the program actually plays out state by state. Texas, it turns out, is one of the most interesting cases in the country, and not always in a good way.
+Most people assume Medicare is just... Medicare. Federal program, same rules everywhere, one-size-fits-all. That is true for Original Medicare, but the program plays out differently state by state once you look at the plans, prices, and assistance around it. Texas is one of the most interesting cases in the country, and not always in a good way.
 
 Here's what I mean. Texas has the highest uninsured rate of any state in America, and that culture of going without coverage doesn't just disappear when Texans turn 65. It shapes how people approach Medicare enrollment, what plans are available, and what mistakes are most common. Add in the fact that Texas hasn't expanded Medicaid under the Affordable Care Act, which creates a brutal coverage gap for low-income Texans under 65, and you've got a situation where getting Medicare right the first time matters enormously.
 
-I've talked with hundreds of Texas seniors over the years, and the same misunderstandings come up over and over. Let me walk you through what Medicare actually looks like on the ground in Texas.
+The same few misunderstandings trip up many Texas seniors: assuming Medicare covers everything, assuming a $0 premium plan costs nothing, and assuming enrollment can wait. Here is what Medicare actually looks like on the ground in Texas.
 
 ## How Medicare Parts A and B Work Here (The Basics, Without the Boredom)
 
@@ -69,7 +69,7 @@ Texas has what's called a "Birthday Rule" that deserves mention. As of 2024, Tex
 | Medigap Plan N | Supplemental coverage | N/A | Lower-cost alternative with some copays |
 | Part D (Standalone) | Prescription drug | $2,100 (2026) | Many plans available; premiums and formularies vary widely |
 
-Part D plans are where I see the most "set it and forget it" behavior, and it costs people real money. Texas beneficiaries have a wide range of standalone Part D plans in most regions. Premiums vary widely, and the formularies (the list of covered drugs) are completely different across plans.
+Part D is where "set it and forget it" behavior is most common, and it costs people real money. Texas beneficiaries have a wide range of standalone Part D plans in most regions. Premiums vary widely, and the formularies (the list of covered drugs) are completely different across plans, so a plan that fit last year may not fit this year.
 
 In 2026, the Medicare Part D out-of-pocket cap is $2,100: once you hit $2,100 in out-of-pocket drug costs, you pay nothing for the rest of the year. The old "donut hole" structure is largely gone. That's a meaningful protection, especially for Texans on expensive specialty medications.
 
@@ -91,7 +91,7 @@ Federal enrollment rules apply everywhere, but certain timing mistakes are espec
 
 Your Initial Enrollment Period (IEP) is a 7-month window: the 3 months before you turn 65, the month of your birthday, and 3 months after. Miss it without a qualifying Special Enrollment Period (like employer coverage), and you face late enrollment penalties. The Part B penalty specifically is a 10% premium increase for every 12-month period you were eligible but didn't enroll. That penalty is permanent. It follows you for life.
 
-In Texas, where I've talked to ranchers, small business owners, and freelancers who just never thought about insurance deadlines, this catches people off guard. If you're self-employed and buying coverage through the ACA marketplace, your marketplace plan does not count as the kind of employer coverage that lets you delay Medicare penalty-free. Sign up on time.
+In Texas, ranchers, small business owners, and freelancers who never thought much about insurance deadlines are especially likely to get caught off guard. If you're self-employed and buying coverage through the ACA marketplace, your marketplace plan does not count as the kind of employer coverage that lets you delay Medicare penalty-free. Sign up on time.
 
 ---
 

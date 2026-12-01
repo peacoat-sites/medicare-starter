@@ -43,7 +43,7 @@ Part B also covers certain outpatient mental health services: psychiatrists, psy
 
 ## How Much Does Part B Cost?
 
-This is the question I hear most, and the honest answer is: it depends on your income.
+Most people ask this first, and the honest answer is: it depends on your income.
 
 Everyone on Part B pays a monthly premium. The Centers for Medicare and Medicaid Services (CMS) sets a standard premium amount each year, and it changes. You can find the current number at [Medicare.gov](https://www.medicare.gov/). Most people have it pulled straight from their Social Security check, which makes it easy to overlook.
 

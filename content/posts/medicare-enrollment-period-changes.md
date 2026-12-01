@@ -34,7 +34,7 @@ The [enrollment period](/medicare-special-enrollment-period/) changes that have 
 
 ## The Periods Most People Confuse
 
-There are six distinct enrollment periods in Medicare, and I'd estimate at least half the people I've counseled over the years couldn't name them accurately. That's not a knock on them. The names are genuinely confusing, and the rules overlap in ways that seem designed to trip you up.
+There are six distinct enrollment periods in Medicare, and many people have trouble naming them accurately. That's not a knock on anyone. The names are genuinely confusing, and the rules overlap in ways that seem designed to trip you up. A good habit is to match your situation to one period before you act: turning 65, leaving employer coverage, missing your window, or changing a plan you already have.
 
 Here's the full picture, current as of July 2026:
 
@@ -47,7 +47,7 @@ Here's the full picture, current as of July 2026:
 | Annual Enrollment Period (AEP) | Oct 15, Dec 7 annually | Anyone changing Part D or MA plans | Jan 1 of next year |
 | 5-Star Special Enrollment Period | Dec 8, Nov 30 annually | Switching to a 5-star rated plan | 1st of following month |
 
-The 5-star SEP is the one almost nobody knows about, which is a shame because it's a clean, penalty-free way to move to a higher-rated plan if one exists in your area. AARP's Medicare resource center covers it, but I rarely see it mentioned in mainstream guides.
+The 5-star SEP is the one almost nobody knows about, which is a shame because it's a clean, penalty-free way to move to a higher-rated plan if one exists in your area. AARP's Medicare resource center covers it, but it gets little attention in mainstream guides. To use it, check the star ratings for plans in your ZIP code on Medicare.gov's plan finder and see whether any 5-star plan is offered.
 
 ## What Actually Changed (and Why It Matters)
 
@@ -75,7 +75,7 @@ Scenario 2: Consider a 68-year-old who retires June 30, starts COBRA July 1, and
 Action: He enrolls 10 months after employer coverage ended.
 Result: 10-month gap counts as one full 12-month period. Part B penalty of 10% added permanently. At the current premium, that's roughly an extra $17.47 per month for life.
 
-COBRA does not extend your SEP. Retiree insurance from a former employer does not extend your SEP. This is the single most commonly misunderstood rule in [Medicare enrollment](/medicare-enrollment-at-65/), and I've never seen a clear official handout that explains it in plain terms.
+COBRA does not extend your SEP. Retiree insurance from a former employer does not extend your SEP. This is one of the most commonly misunderstood rules in [Medicare enrollment](/medicare-enrollment-at-65/), and it's rarely spelled out in plain terms. Before you rely on any coverage to delay Part B, ask the plan administrator whether it is active coverage from a current employer, and get the answer in writing.
 
 ## Initial Enrollment Period Timing: The Detail Nobody Mentions
 

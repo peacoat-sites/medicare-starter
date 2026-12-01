@@ -31,7 +31,7 @@ First, that $50 copay does not count toward your Part D deductible or your annua
 
 ## Who Qualifies, and Who Is Specifically Excluded
 
-This is where I see the most confusion. The Bridge is for Part D enrollees who need these medications for obesity or overweight with at least one related health condition. Think cardiovascular risk, high blood pressure, high cholesterol, the kinds of comorbidities that show up alongside excess weight.
+Eligibility is where most of the confusion starts. The Bridge is for Part D enrollees who need these medications for obesity or overweight with at least one related health condition. Think cardiovascular risk, high blood pressure, high cholesterol, the kinds of comorbidities that show up alongside excess weight. Before you ask for a prescription, check your own chart for any of these conditions, and ask your doctor whether they are documented.
 
 But here's what most people don't realize: if you have Type 2 diabetes, moderate-to-severe obstructive sleep apnea, or a condition called MASH (metabolic dysfunction-associated steatohepatitis, a serious liver disease), you are explicitly excluded from the Bridge. That's not a bug. CMS excluded those conditions because GLP-1 drugs prescribed for them must be covered through your standard Part D benefit instead. If you fall into one of those groups, talk to your doctor about getting prior authorization through your plan's normal process. You shouldn't need the Bridge, and applying through it could actually slow things down.
 
@@ -56,7 +56,7 @@ A lot of seniors had heard the GLP-1 Bridge was just a temporary bridge to somet
 
 What that means practically: the Bridge as it exists today is all there is through December 31, 2027. There's no improved program coming in six months. If you're eligible, enrolling now is worth doing because nobody knows what happens after 2027 or whether Congress will act to make this permanent before the Bridge sunsets.
 
-I'd be less than honest if I didn't say this creates real uncertainty. The program could be extended. It could be restructured. It could end on schedule. What I tell people is: don't wait for a better deal that may not arrive.
+This creates real uncertainty. The program could be extended. It could be restructured. It could end on schedule. The practical takeaway: don't wait for a better deal that may not arrive. If you qualify, start the process now, and plan ahead for how you would pay for or replace the medication if the Bridge ends after December 31, 2027.
 
 ## How to Move Forward Right Now
 

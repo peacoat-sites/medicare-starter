@@ -36,15 +36,15 @@ So let me walk you through what a real Medicare plan review actually looks like,
 
 ## Start With the Annual Notice of Change
 
-Every [Medicare Advantage](/medicare-advantage-out-of-pocket-maximum/) (MA) plan and Part D drug plan is required to mail you an Annual Notice of Change (ANOC) by September 30. It's usually a thin document with small print, and I'll be honest: most people recycle it without reading it. That's a mistake.
+Every [Medicare Advantage](/medicare-advantage-out-of-pocket-maximum/) (MA) plan and Part D drug plan is required to mail you an Annual Notice of Change (ANOC) by September 30. It's usually a thin document with small print, and most people recycle it without reading it. That's a mistake.
 
-The ANOC tells you exactly what's changing next year: new premiums, adjusted copays, changes to the drug formulary, shifts in which providers are in-network. What surprised me the first time I read one carefully, years ago, was how many changes were buried in a table on page 6. A $0-premium plan had quietly added a $45 specialist copay and dropped a major hospital from its network. The beneficiary had no idea until January.
+The ANOC tells you exactly what's changing next year: new premiums, adjusted copays, changes to the drug formulary, shifts in which providers are in-network. Important changes are often buried in a table deep in the document, so read the whole thing. For example, a $0-premium plan could quietly add a $45 specialist copay and drop a major hospital from its network, and an enrollee who skipped the notice might not find out until January.
 
 Read it. Specifically look for: premium changes, drug tier changes (if your medication moved from Tier 2 to Tier 3, your cost-sharing just jumped), any changes to the network, and changes to extra benefits like dental or vision if you have a Medicare Advantage plan.
 
 ## The Drug Check Nobody Does Thoroughly Enough
 
-This is the one that catches people off guard the most, and I say that having sat across the table from hundreds of seniors who were blindsided by it.
+This is the check that catches people off guard the most, because a drug that was covered last year can change tiers, gain restrictions, or leave the formulary without much warning.
 
 Here's what I want you to do: go to [Medicare.gov's plan finder tool](https://www.medicare.gov/plan-compare/) and type in every single prescription you take, including the dosage and frequency. Don't approximate. Bring your prescription bottles to the computer if you have to. What you're looking for is whether each drug is still covered in the coming year, what tier it's on, and whether there are any prior authorization or step therapy requirements attached to it.
 
@@ -68,7 +68,7 @@ Also check your preferred pharmacy. Some plans have preferred pharmacy networks 
 
 ## Comparing Total Cost, Not Just the Monthly Premium
 
-Here's the mental trap I see constantly: someone finds a $0-premium Medicare Advantage plan and stops looking. The premium is one number. The total cost is a completely different story.
+Here's a common mental trap: someone finds a $0-premium Medicare Advantage plan and stops looking. The premium is one number. The total cost is a completely different story.
 
 A real comparison needs to include: monthly premium, annual deductible, copays for primary care and specialists, copays or coinsurance for inpatient hospital stays, out-of-pocket maximum, and drug costs. Let me put that into a table, because comparing plans mentally is how you miss things.
 
@@ -86,9 +86,9 @@ A real comparison needs to include: monthly premium, annual deductible, copays f
 
 If you're generally healthy and use few services, the $0-premium plan might genuinely be fine. If you have ongoing conditions, surgery coming up, or take expensive medications, a higher-premium plan with lower cost-sharing often wins on total annual cost. Consider a hypothetical 71-year-old who has knee replacement surgery in early 2026. Her $0-premium plan charges $295 per day for days 1 through 6 of her hospital stay, totaling $1,770 in hospital copays alone, plus specialist copays and physical therapy costs. A plan with a $127/month premium would cost $1,524 annually in premiums but cap her hospital copays at $500. She would pay more in premiums but save over $800 net.
 
-## The Extra Benefits Trap (I'll Be Honest Here)
+## The Extra Benefits Trap (An Honest Warning)
 
-Medicare Advantage plans love advertising dental, vision, hearing, and gym memberships. I've gotten skeptical of these over the years. Not because they're worthless, but because the coverage details often disappoint.
+Medicare Advantage plans love advertising dental, vision, hearing, and gym memberships. These extras are worth a skeptical look. They aren't worthless, but the coverage details often disappoint.
 
 "Dental benefits" might mean $500 toward preventive cleanings only, with no coverage for crowns or dentures. "Vision" might mean $150 toward eyeglass frames every two years. These aren't nothing, but if you're choosing a plan primarily for extras, make sure the extras actually cover what you need. Read the Evidence of Coverage document, not the marketing flyer. Ask: does this dental benefit cover major restorative work? What's the annual maximum?
 

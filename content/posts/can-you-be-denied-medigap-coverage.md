@@ -28,13 +28,13 @@ faqs:
 
 Yes, you can be denied Medigap coverage. And for a lot of people, that comes as a genuine shock.
 
-Most folks reach me after they've already received a denial letter, or after a friend warned them something like this could happen. They assumed that because Medicare is a federal program, Medigap, which is the private supplemental insurance that fills in Medicare's cost-sharing gaps, must have the same open-access rules. It doesn't. Not always, anyway. And the timing of when you apply matters more than almost anything else in this process.
+Many people first learn about Medigap denials only after a denial letter arrives, or after a friend warns them it can happen. They assume that because Medicare is a federal program, Medigap, which is the private supplemental insurance that fills in Medicare's cost-sharing gaps, must have the same open-access rules. It doesn't. Not always, anyway. And the timing of when you apply matters more than almost anything else in this process. Before you apply, check whether you are still inside your Medigap Open Enrollment Period or have a guaranteed issue right.
 
 Let me walk you through how this actually works, because the rules here are misunderstood constantly, and the consequences of getting them wrong can follow you for years.
 
 ## The Open Enrollment Window Is the Thing Most People Miss
 
-Here's what I tell people at every single intake meeting: there is one window in your life when no Medigap insurer in the country can deny you coverage, charge you more because of health conditions, or make you wait out a pre-existing condition. That's your Medigap Open Enrollment Period (OEP).
+Here is the key point to understand: there is one window in your life when no Medigap insurer in the country can deny you coverage, charge you more because of health conditions, or make you wait out a pre-existing condition. That's your Medigap Open Enrollment Period (OEP). Find the date your Part B starts, count six months from it, and put that deadline on your calendar before you shop.
 
 Your OEP starts the first month you're both 65 or older AND enrolled in Medicare Part B (the part that covers outpatient care and doctor visits). It lasts exactly six months. During that window, you have what's called "guaranteed issue" rights, which means the insurer must sell you a policy at their standard rate, no health questions required.
 

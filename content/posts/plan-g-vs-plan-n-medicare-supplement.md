@@ -107,7 +107,7 @@ Plan G looks like the clear winner on benefits. It is, strictly on coverage. Pla
 
 ## How to Actually Decide Between Plan G and Plan N
 
-Here's a practical framework I'd walk through with a client in my office:
+Here's a practical five-step framework you can work through on your own, before you sit down with any agent:
 
 **Step 1: Estimate your doctor visit frequency.**
 Think about how many times you visited a doctor or specialist last year, not counting preventive visits. Fewer than 10? Plan N's copays are probably manageable. Regular visits for ongoing conditions? Those $20 copays eat into savings quickly.

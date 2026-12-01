@@ -28,7 +28,7 @@ lastmod: 2026-11-26
 
 Most people don't realize they're overpaying for Medicare until the bill lands and they're already locked in for the year.
 
-I've sat across from hundreds of people in that exact spot. Retired schoolteachers, factory workers, small business owners, all of them smart, capable people who simply didn't know what they didn't know. And the thing that gets me every time is that the savings were almost always right there, waiting. Not buried in some loophole, not requiring a lawyer. Just a combination of programs, timing decisions, and plan choices that nobody had ever walked them through.
+Retired schoolteachers, factory workers, and small business owners are all smart, capable people, and many of them still overpay simply because nobody explained how the pieces fit together. The savings are usually not buried in some loophole and do not require a lawyer. They tend to come from a combination of programs, timing decisions, and plan choices that nobody ever walked through with them.
 
 So let's do that now.
 
@@ -44,7 +44,7 @@ That's not a complaint about Medicare; I think it's genuinely one of the most va
 
 ---
 
-## The First Thing I Tell Everyone: Check Whether You Qualify for Help
+## Start Here: Check Whether You Qualify for Help
 
 Before we talk about plan optimization or drug cost tricks, I want to make sure you haven't missed something much bigger. There are federal and state programs specifically designed to reduce Medicare costs for people with limited income and resources, and they go dramatically underused. These programs go underused, and many eligible people never enroll.
 
@@ -60,7 +60,7 @@ The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/
 
 ## Choosing the Right Coverage Is Where Most People Either Win or Lose
 
-This is where the real money is, and where I see the most mistakes.
+This is where the real money is, and where the most mistakes happen.
 
 A lot of people pick a [Medicare Advantage plan (Part C)](/medicare-advantage-vs-medicare-supplement-total-cost/) because the $0 premium is appealing. I understand that. But a $0 premium plan isn't necessarily a $0 cost plan. Network restrictions, prior authorization requirements, and higher out-of-pocket limits can cost you far more than a modest premium would have, especially if you have a serious illness.
 
@@ -80,7 +80,7 @@ Drug costs deserve their own section because they're often the biggest variable 
 
 First: make sure your Part D plan actually covers your drugs at the lowest tier possible. Drug formularies (the list of covered medications) change annually. Your pharmacist can run a coverage check. Your Part D plan is required to send you an Annual Notice of Change letter every fall; read it.
 
-Second: ask about generic alternatives. I know that sounds obvious, but I've watched people pay $90 a month for a brand-name drug when a therapeutically equivalent generic was available for $4. Your doctor can often prescribe the generic if you ask directly.
+Second: ask about generic alternatives. That sounds obvious, but the price gap can be large. Say, for example, a brand-name drug costs you $90 a month while a therapeutically equivalent generic costs $4. That would be a savings of $86 a month, or $1,032 a year. Your doctor can often prescribe the generic if you ask directly.
 
 Third: check GoodRx or similar discount programs. This surprises people, but sometimes paying cash with a discount card is cheaper than using your Part D coverage, particularly for common generics. You generally can't combine a discount card and Part D on the same fill, but you can choose which one to use at the counter.
 

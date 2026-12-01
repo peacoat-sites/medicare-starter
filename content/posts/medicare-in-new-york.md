@@ -25,7 +25,7 @@ author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
 lastmod: 2026-11-26
 ---
-New York has some of the most generous Medicare rules in the country, and most people living here never take advantage of them. I've sat across the table from hundreds of seniors in this state who were overpaying by hundreds of dollars a month, sometimes more, simply because nobody told them what New York does differently. That changes today.
+New York has some of the most generous Medicare rules in the country, and many people living here never take advantage of them. Plenty of seniors in this state can end up overpaying, sometimes by hundreds of dollars a month, simply because nobody explained what New York does differently. This guide covers those differences.
 
 Let me be direct: Medicare itself is a federal program, the same basic structure whether you live in Manhattan or Montana. But New York layers on state rules, state-funded assistance programs, and consumer protections that can dramatically change what you pay and what you're entitled to. If you moved here from another state, or if you first enrolled in Medicare years ago without getting good local advice, there's a real chance you're leaving money on the table.
 
@@ -74,7 +74,7 @@ If you're comparing Advantage plans, check each plan's Star Rating at [Medicare.
 
 Part D works the same way in New York as everywhere else: you either get it bundled into a Medicare Advantage plan, or you buy a standalone Part D plan if you're on Original Medicare. There are dozens of standalone Part D plans available in New York, and the premiums, deductibles, and formularies (which is the list of covered drugs) vary enormously.
 
-The single biggest mistake I see people make with Part D is choosing the cheapest premium without checking whether their specific medications are covered at a reasonable cost-sharing tier. A plan with a $12 monthly premium might put your $400-a-month medication on a tier requiring 33% coinsurance. Do the math before you pick.
+One of the biggest mistakes people make with Part D is choosing the cheapest premium without checking whether their specific medications are covered at a reasonable cost-sharing tier. For example, say a plan with a $12 monthly premium puts your $400-a-month medication on a tier requiring 33% coinsurance. That is $132 a month for that drug alone, which is $1,584 a year in coinsurance plus $144 in premiums. Do the math before you pick.
 
 Use Medicare's drug plan finder at Medicare.gov to enter your exact medications, dosages, and preferred pharmacy. It will calculate your total estimated annual drug costs across every plan available to you. This takes about 15 minutes and could save you $1,000 a year or more.
 

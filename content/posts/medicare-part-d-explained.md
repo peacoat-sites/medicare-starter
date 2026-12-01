@@ -57,7 +57,7 @@ Timing matters enormously. Get it wrong and you could pay a penalty forever.
 
 Your Initial Enrollment Period is the seven-month window around your 65th birthday: three months before, your birthday month, and three months after. That's your clean shot with no penalty. The penalty applies after a gap of 63 or more days without Part D or creditable drug coverage.
 
-Miss that window and don't have other creditable prescription drug coverage, and Medicare will hit you with a Late Enrollment Penalty. It's 1% of the national base beneficiary premium for every month you went without coverage, permanently added to your Part D premium. A two-year gap means a 24% permanent increase. I've seen clients shocked years later when they finally needed medications and discovered they'd been overpaying the whole time.
+Miss that window and don't have other creditable prescription drug coverage, and Medicare will hit you with a Late Enrollment Penalty. It's 1% of the national base beneficiary premium for every month you went without coverage, permanently added to your Part D premium. A two-year gap means a 24% permanent increase. The penalty often goes unnoticed until you finally need medications, and by then you've been paying the higher premium for years. If you're unsure whether you ever had a gap, check your past coverage now and ask your plan to confirm how it is calculating your premium.
 
 **Creditable coverage** is the key. If your employer, union, or another source provides drug coverage that's at least as good as standard Part D, that counts. You can delay Part D without penalty as long as it stays active. When it ends, you get a 63-day Special Enrollment Period to sign up penalty-free.
 

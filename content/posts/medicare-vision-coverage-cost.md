@@ -80,7 +80,7 @@ If you want routine vision coverage as a Medicare beneficiary, the realistic pat
 
 A majority of Medicare beneficiaries now choose Medicare Advantage plans, and most of those plans include some form of vision benefit.
 
-What "vision benefit" means varies enormously by plan. Here's the range I typically see:
+What "vision benefit" means varies enormously by plan. Here is a typical range of what plans offer:
 
 - A basic plan might cover one eye exam per year and give you a $100 allowance toward frames or lenses.
 - A mid-tier plan might offer a $150 exam allowance and $200 toward lenses, or cover a set of standard lenses in full at in-network providers.

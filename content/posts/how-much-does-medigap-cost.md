@@ -27,7 +27,7 @@ lastmod: 2026-11-26
 ---
 You've just turned 65, there's a stack of Medicare mail on your kitchen table, and one envelope promises to protect you from "unlimited out-of-pocket costs." You open it. The monthly premium makes your coffee go cold. Is that price reasonable? Too high? Is there something cheaper that does the same job?
 
-I hear these questions every single week. The honest answer: Medigap pricing is genuinely complicated, but it's absolutely learnable. Here's what actually drives those costs, what you can expect to pay, and how to make sure you're not leaving money on the table.
+These are the questions nearly every new enrollee asks. The honest answer: Medigap pricing is genuinely complicated, but it's absolutely learnable. Here's what actually drives those costs, what you can expect to pay, and how to make sure you're not leaving money on the table.
 
 ---
 
@@ -103,7 +103,7 @@ Shopping for Medigap doesn't have to feel overwhelming.
 
 **Step 6: Look up financial ratings.** Use AM Best or similar rating agencies to check the insurer's financial strength. You want a company that will be around and solvent for decades.
 
-**Step 7: Talk to a free SHIP counselor.** The State Health Insurance Assistance Program, SHIP, offers free one-on-one counseling from trained volunteers in every state. They have no financial incentive to sell you anything. Find your local program at [shiphelp.org](https://www.shiphelp.org/). I always recommend this step, especially for anyone who feels unsure.
+**Step 7: Talk to a free SHIP counselor.** The State Health Insurance Assistance Program, SHIP, offers free one-on-one counseling from trained volunteers in every state. They have no financial incentive to sell you anything. Find your local program at [shiphelp.org](https://www.shiphelp.org/). This step is especially worth taking if you feel unsure. Bring your quotes and ask the counselor to check that each one is for the same plan letter and which rating method each company uses.
 
 ---
 

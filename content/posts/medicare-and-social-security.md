@@ -113,7 +113,7 @@ The safest move: call Medicare directly at 1-800-MEDICARE, and also talk to your
 
 If you haven't looked at your My Social Security account online, go do it today at ssa.gov/myaccount. You can see your projected Social Security benefit at 62, at your full retirement age, and at 70. You can verify your earnings record. And you can check your [Medicare enrollment](/medicare-enrollment-at-65/) status.
 
-For Medicare-specific information, [Medicare.gov](https://www.medicare.gov/) has a plan comparison tool that lets you plug in your zip code and medications to compare Part D and Medicare Advantage options side by side. I use it with clients every fall during Open Enrollment. It's not perfect, but it's the most useful free tool available.
+For Medicare-specific information, [Medicare.gov](https://www.medicare.gov/) has a plan comparison tool that lets you plug in your zip code and medications to compare Part D and Medicare Advantage options side by side. Use it every fall during Open Enrollment, since plans change their premiums, drug lists, and pharmacy networks each year. Enter every medication you take, choose your actual pharmacy, and check the estimated total yearly cost rather than the monthly premium alone. It's not perfect, but it's the most useful free tool available.
 
 **Worked example:** Consider a 67-year-old in Phoenix who has never looked at his Medicare.gov account. He was still on his original Part D plan from when he enrolled at 65. If he ran his medications through the plan comparison tool, he might find a different plan that covers his Eliquis (apixaban) at $45/month instead of $310/month. He switched during Open Enrollment, effective January 2026. Annual savings: roughly $3,180.
 

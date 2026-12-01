@@ -56,7 +56,7 @@ The true out-of-pocket cost of a Part D plan comes from four pieces working toge
 
 There's one more thing to understand this year: the [$2,000 out-of-pocket cap](/medicare-2000-out-of-pocket-cap-drugs/). Starting in 2025, the Inflation Reduction Act capped what Medicare Part D enrollees pay out-of-pocket annually, beginning at $2,000 that first year and rising to $2,100 in 2026. That's a genuinely significant protection, especially for people on expensive specialty drugs. If you're paying more than $2,100 in covered drug costs in a calendar year, something is wrong. Check your plan.
 
-I've seen people fixate on a $12/month premium plan and end up paying $80 per refill because their drug sits at Tier 4. A plan with a $45 premium that covers the same drug at Tier 2 for a $15 copay is objectively the better deal. Do the math on your specific drugs, not on the sticker price.
+It's easy to fixate on a $12/month premium plan and end up paying $80 per refill because the drug sits at Tier 4. Say you take one brand-name drug each month. A plan with a $45 premium that covers it at Tier 2 for a $15 copay costs $60 a month in total, while the $12 premium plan costs $92. These figures are only an example, but the pattern is real: a low premium can hide a high drug cost. Do the math on your specific drugs, not on the sticker price.
 
 ## How to Actually Compare Plans: The Medicare Plan Finder
 
@@ -94,7 +94,7 @@ Millions of people qualify and haven't applied. The Social Security Administrati
 
 ---
 
-The single most important thing you can do is run your own drugs through Medicare.gov's Plan Finder every October. Plans shift. Your needs shift. Staying with the same plan out of habit is the most common and most expensive mistake I see. Fifteen minutes a year can easily save you $500 or more. That's not a small thing on a fixed income.
+The single most important thing you can do is run your own drugs through Medicare.gov's Plan Finder every October. Plans shift. Your needs shift. Staying with the same plan out of habit is the most common and most expensive mistake people make. A comparison takes about fifteen minutes a year, and it can save you hundreds of dollars if your plan has raised prices or moved your drugs to a higher tier. That's not a small thing on a fixed income.
 
 ---
 

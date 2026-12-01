@@ -18,7 +18,7 @@ Something significant is about to happen for millions of Medicare beneficiaries,
 
 ## What the GLP-1 Bridge Actually Is, and Why It's Different from Your Regular Part D Coverage
 
-You might be wondering why this is called a "Bridge" and not just regular drug coverage. Here's what I tell people: think of it as a temporary lane that CMS built alongside the existing highway, because the rules of the highway itself haven't changed yet.
+You might be wondering why this is called a "Bridge" and not just regular drug coverage. Think of it as a temporary lane that CMS built alongside the existing highway, because the rules of the highway itself haven't changed yet.
 
 The Bridge runs from July 1, 2026 through December 31, 2027. It operates completely outside your standard Part D benefit. CMS is running a centralized system to handle prior authorization and claims, which means this doesn't work the way most of your other prescriptions do. You won't just hand your pharmacist your Part D card and walk out with Wegovy. There's a separate approval process through CMS specifically for this program.
 
@@ -38,13 +38,13 @@ One more important note on timing: CMS announced in May 2026 that the follow-on 
 
 Three medications are covered under the Bridge. Wegovy, available in both its injectable form and its newer tablet form. Zepbound, but only in the KwikPen formulation. And Foundayo, which received FDA approval and was added to the program on April 6, 2026.
 
-Here's where I see a lot of confusion, and it's completely understandable given how much these medications get grouped together in news coverage. Ozempic and Mounjaro are explicitly excluded. Both of those drugs are approved for type 2 diabetes management, not specifically for weight loss, which is why they sit in a different regulatory and coverage category. If your doctor has been prescribing you Ozempic or Mounjaro for weight management, that does not automatically translate into Bridge eligibility or coverage. The approved drug list matters here.
+Confusion is common here, and it's understandable given how much these medications get grouped together in news coverage. Ozempic and Mounjaro are explicitly excluded. Both of those drugs are approved for type 2 diabetes management, not specifically for weight loss, which is why they sit in a different regulatory and coverage category. If your doctor has been prescribing you Ozempic or Mounjaro for weight management, that does not automatically translate into Bridge eligibility or coverage. The approved drug list matters here, so ask your doctor whether a covered drug such as Wegovy or Zepbound would be appropriate for you.
 
 If you're unsure whether a medication your doctor recommends falls under the Bridge, the [CMS Medicare GLP-1 Bridge page](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge) is the authoritative source to check, and your prescribing physician should be working with the updated guidance the AMA circulated as recently as June 26, 2026.
 
 ## Do You Qualify? Understanding the BMI Thresholds
 
-This is the question I hear most often, and the eligibility rules are actually more nuanced than a single cutoff number. You'll need to be enrolled in Medicare Part D first. Beyond that, the BMI (body mass index) thresholds work in tiers depending on what other health conditions you have.
+Eligibility is the first thing most readers want to know, and the rules are more nuanced than a single cutoff number. You'll need to be enrolled in Medicare Part D first. Beyond that, the BMI (body mass index) thresholds work in tiers depending on what other health conditions you have.
 
 If your BMI is 35 or higher, you may qualify based on that alone. If your BMI is 30 or higher, you may qualify if you also have heart failure, uncontrolled hypertension, or chronic kidney disease. And if your BMI is 27 or higher, you may qualify if you have a history of pre-diabetes, a prior heart attack, a prior stroke, or peripheral artery disease.
 

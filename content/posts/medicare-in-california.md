@@ -18,7 +18,7 @@ faqs:
  - q: "What happens to my Medicare if I move within California?"
    a: "Moving within California might change which Medicare Advantage or Part D plans are available to you, since these plans operate in defined counties. If you move to a new county, you get a Special Enrollment Period to switch plans. Original Medicare and Medigap coverage, on the other hand, don't change based on your address within the state."
  - q: "Does Medicare cover long-term care in California?"
-   a: "This is one of the biggest misconceptions I encounter. Medicare does not cover custodial long-term care, meaning help with daily activities like bathing, dressing, or eating in a nursing home or assisted living facility. Medicare will cover short-term skilled nursing care after a qualifying hospital stay, but that coverage is limited and has specific conditions. Long-term care in California is expensive and typically requires either private long-term care insurance, personal assets, or Medi-Cal once assets are depleted. This is a planning conversation worth having before you need it."
+   a: "This is one of the biggest misconceptions about Medicare. Medicare does not cover custodial long-term care, meaning help with daily activities like bathing, dressing, or eating in a nursing home or assisted living facility. Medicare will cover short-term skilled nursing care after a qualifying hospital stay, but that coverage is limited and has specific conditions. Long-term care in California is expensive and typically requires either private long-term care insurance, personal assets, or Medi-Cal once assets are depleted. This is a planning conversation worth having before you need it."
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
@@ -39,7 +39,7 @@ California residents on Original Medicare can add a Medicare Supplement plan (al
 
 Medicare Advantage (Part C) is where California really stands out. The state has one of the most competitive Advantage markets in the country. Major insurers like Kaiser Permanente, Blue Shield of California, Humana, and UnitedHealthcare all operate here, and in urban areas you'll often find dozens of plans competing for your enrollment.
 
-What surprised me when I dug into the data is how dramatically plan quality and availability shift by county. In Los Angeles, Orange, and San Diego counties, beneficiaries typically have access to 30 or more Advantage plans during Open Enrollment. Rural counties in Northern California, the Central Valley, or the Sierra Nevada foothills may have only a handful. Some of those rural plans have narrower networks and fewer extra benefits like dental, vision, and hearing coverage, which are often cited as reasons people choose Advantage over Original Medicare in the first place.
+Plan quality and availability shift dramatically by county, so check your own ZIP code rather than assuming statewide averages apply. In Los Angeles, Orange, and San Diego counties, beneficiaries typically have access to 30 or more Advantage plans during Open Enrollment. Rural counties in Northern California, the Central Valley, or the Sierra Nevada foothills may have only a handful. Some of those rural plans have narrower networks and fewer extra benefits like dental, vision, and hearing coverage, which are often cited as reasons people choose Advantage over Original Medicare in the first place.
 
 Kaiser Permanente deserves a specific mention here because it operates differently than most insurers in California. Kaiser is both the insurer and the provider. If you join a Kaiser Medicare Advantage plan, you're getting care almost exclusively within the Kaiser system. For people who already love Kaiser and live near Kaiser facilities, this can be excellent. For people who want flexibility to see specialists outside that system, it's a major constraint worth understanding before you sign.
 
@@ -80,7 +80,7 @@ The enrollment process itself trips people up, especially around timing. Missing
 
 **Step 1: Know your Initial Enrollment Period (IEP).** When you turn 65, you have a 7-month window: 3 months before your birthday month, your birthday month itself, and 3 months after. Enroll during the first 3 months before your birthday month to make sure coverage starts on time.
 
-**Step 2: Determine whether you have creditable coverage.** If you or your spouse is still working and covered by employer insurance, you may be able to delay Part B without penalty. But this only applies to active employer coverage, not retiree coverage. Getting this distinction wrong is one of the most common and costly mistakes I see.
+**Step 2: Determine whether you have creditable coverage.** If you or your spouse is still working and covered by employer insurance, you may be able to delay Part B without penalty. But this only applies to active employer coverage, not retiree coverage. Getting this distinction wrong is one of the most common and costly enrollment mistakes, so confirm with the employer's benefits office whether the plan is based on current employment before you delay.
 
 **Step 3: Enroll in Part A and Part B.** You can enroll at ssa.gov or by calling Social Security at 1-800-772-1213. If you've been collecting Social Security, you're likely auto-enrolled. Confirm your enrollment and check your red, white, and blue Medicare card in the mail.
 

@@ -34,7 +34,7 @@ So if you're trying to figure out Medicare coverage for yourself or someone you 
 
 Here's the piece most people get wrong at first: Medicare isn't only for people 65 and older. If you receive Social Security Disability Insurance (SSDI), you automatically become eligible for Medicare after a 24-month waiting period. That's two full years from the date your SSDI benefits begin, not the date you were approved or the date your disability started. The distinction matters a lot.
 
-I'll be honest, I got this wrong myself early in my career. Consider someone who was approved for SSDI in January and assumed Medicare would kick in that summer. It didn't. Her benefit start date was actually backdated several months, which helped, but she still faced a gap she wasn't expecting. Always check your actual SSDI benefit start date, not your approval letter date.
+Many people get this wrong at first. Say someone is approved for SSDI in January and assumes Medicare will start that summer. It won't. The 24 months are counted from the SSDI benefit start date, which can be several months earlier than the approval date because benefits are often backdated. That can shorten the wait, but it rarely lines up with what people expect. Always check your actual SSDI benefit start date, not your approval letter date, and count 24 months from there.
 
 There are two other pathways worth knowing:
 
@@ -44,7 +44,7 @@ People diagnosed with Amyotrophic Lateral Sclerosis (ALS, also called Lou Gehrig
 
 ## The 24-Month Wait and What To Do During It
 
-Two years is a long time to go without coverage. Here's what I tell people who are in that gap: your options depend heavily on your situation, but there are real paths.
+Two years is a long time to go without coverage. Your options depend heavily on your situation, but there are real paths.
 
 If you're still connected to an employer (or a spouse's employer), COBRA (Consolidated Omnibus Budget Reconciliation Act) continuation coverage can bridge part of the gap, though it's expensive. Marketplace plans through Healthcare.gov are another option, and if your income is low enough, you may qualify for a premium tax credit that makes them genuinely affordable. Medicaid is the other big one. Many states allow people receiving SSDI to qualify for Medicaid during the Medicare waiting period, and in some states the two programs overlap and coordinate once you get Medicare. Worth calling your state Medicaid office directly to ask.
 
@@ -71,7 +71,7 @@ Disabled Medicare enrollees can also choose **Medicare Advantage (Part C)**, whi
 
 ## Extra Help Programs You're Probably Eligible For
 
-This is where I feel like I earn my keep in these conversations, because so many people with disabilities leave money on the table.
+This is the section worth reading closely, because many people with disabilities leave money on the table.
 
 The Extra Help program (also called the Low Income Subsidy, or LIS) helps pay Part D premiums, deductibles, and copays for people with limited income and resources. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) reports that millions of people who qualify for Extra Help never apply. That's not a knock on anyone. People don't know it exists.
 
@@ -83,13 +83,13 @@ Consider a 44-year-old woman with MS (multiple sclerosis) who's been on Medicare
 
 ## When Medicare and Work Intersect
 
-A lot of people with disabilities want to try working again, at least part-time, and they're terrified they'll lose Medicare if they do. Here's what I tell them: the Social Security Administration (SSA) built in protections specifically for this.
+A lot of people with disabilities want to try working again, at least part-time, and they worry they'll lose Medicare if they do. The Social Security Administration (SSA) built in protections specifically for this.
 
 The Trial Work Period (TWP) allows you to test your ability to work for up to 9 months (not necessarily consecutive) without losing SSDI or Medicare. After the TWP, there's an Extended Period of Eligibility (EPE) of 36 months during which you can still get benefits in any month your earnings fall below the Substantial Gainful Activity (SGA) threshold.
 
 And even after all of that, if your SSDI cash benefits stop because your earnings are high enough, Medicare can continue for up to 93 additional months. So you could be working and still have Medicare. This is intentional policy meant to encourage people to try returning to work without risking their health coverage.
 
-I don't have precise nationwide data on how often people actually use this pathway successfully long-term, so I won't pretend I do. What I can say is that the fear of losing Medicare is one of the most common reasons people tell me they don't try to work. And in most cases, that fear is based on an incomplete understanding of the rules.
+There is no firm nationwide figure here on how often people use this pathway successfully long-term. What is clear is that fear of losing Medicare keeps many people from trying to work, and that fear often rests on an incomplete understanding of the rules. Before you decide, ask the SSA to explain how the Trial Work Period and Extended Period of Eligibility apply to your situation.
 
 ## Sources
 
