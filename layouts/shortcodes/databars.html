@@ -1,11 +1,11 @@
 {{ $d := index site.Data (.Get 0) }}
 {{ with $d.bars }}
-{{ $max := 0.0 }}{{ range .items }}{{ if gt (float .value) $max }}{{ $max = float .value }}{{ end }}{{ end }}
+{{ $max := 0.0 }}{{ range .items }}{{ $v := float .value }}{{ if lt $v 0.0 }}{{ $v = mul $v -1.0 }}{{ end }}{{ if gt $v $max }}{{ $max = $v }}{{ end }}{{ end }}
 <figure class="dbars">
   <figcaption>{{ .title }}</figcaption>
   <ol>
-    {{ range .items }}{{ $w := div (mul (float .value) 100.0) (cond (gt $max 0.0) $max 1.0) }}
-    <li><span class="dbars-l">{{ .label }}</span><span class="dbars-t"><span class="dbars-b" style="{{ printf "width:%.1f%%" $w | safeCSS }}"></span></span><span class="dbars-v">{{ .display }}</span></li>
+    {{ range .items }}{{ $v := float .value }}{{ $neg := lt $v 0.0 }}{{ if $neg }}{{ $v = mul $v -1.0 }}{{ end }}{{ $w := div (mul $v 100.0) (cond (gt $max 0.0) $max 1.0) }}
+    <li{{ if $neg }} class="dbars-neg"{{ end }}><span class="dbars-l">{{ .label }}</span><span class="dbars-t"><span class="dbars-b" style="{{ printf "width:%.1f%%" $w | safeCSS }}"></span></span><span class="dbars-v">{{ .display }}</span></li>
     {{ end }}
   </ol>
 </figure>
@@ -17,6 +17,7 @@
 .dbars-l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dbars-t{background:var(--surface2,rgba(0,0,0,.06));border-radius:6px;height:14px;overflow:hidden}
 .dbars-b{display:block;height:100%;background:var(--accent,#c2410c);border-radius:6px}
+.dbars-neg .dbars-b{background:var(--muted,#8a8a8a)}
 .dbars-v{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
 </style>
 {{ end }}
