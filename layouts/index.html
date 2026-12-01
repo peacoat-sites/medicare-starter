@@ -7,21 +7,27 @@
 {{ range where $ranked "Params.featured_depth" "!=" true }}{{ $carousel = $carousel | append . }}{{ end }}
 
 <!-- ── ANIMATED GRADIENT HERO ───────────────────────────────────────────── -->
-<section class="hero hero-authority">
+<section class="hero hero-authority hero-v4">
   <div class="hero-authority-inner">
 
     <div class="hero-auth-text">
+      {{ $np := len (where site.RegularPages "Section" "posts") }}<div class="hero-pill"><span class="hero-pill-dot" aria-hidden="true"></span>{{ if ge $np 20 }}{{ mul (div $np 10) 10 }}+ free guides{{ else }}Free guides{{ end }} &middot; Updated {{ site.Lastmod.Format "January 2006" }}</div>
       {{ $tag := .Site.Params.tagline | default .Site.Title }}<h1 class="hero-auth-title{{ if gt (len $tag) 42 }} hero-auth-title-long{{ end }}">{{ $tag }}</h1>
       <p class="hero-auth-sub">{{ .Site.Params.description }}</p>
-      <div class="hero-auth-actions">
-        <a href="/posts/" class="btn-hero-primary">Browse All Articles</a>
-        <a href="/search/" class="btn-hero-ghost">Search Articles</a>
-      </div>
+      <form class="hero-search" action="/search/" method="get" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input type="search" name="q" placeholder="Search guides and tools" aria-label="Search articles" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+      <div class="hero-auth-actions"><a href="/posts/" class="hero-browse">Or browse all articles &rarr;</a></div>
+      {{ with site.Data.tools }}{{ with where . "spotlight" true }}{{ with index . 0 }}
+      <a href="{{ .url }}" class="hero-data"><span class="hero-data-ic" aria-hidden="true">{{ .icon }}</span><span class="hero-data-body"><span class="hero-data-kicker">New original data</span><span class="hero-data-title">{{ .label }}</span><span class="hero-data-desc">{{ .desc }}</span></span><span class="hero-data-go" aria-hidden="true">&rarr;</span></a>
+      {{ end }}{{ end }}{{ end }}
       {{ with .Site.Data.tools }}{{ if . }}
       <div class="hero-tools">
         <span class="hero-tools-label">Free Tools &amp; Calculators</span>
         <div class="hero-tools-chips">
-          {{ range . }}<a href="{{ .url }}" class="hero-tool-chip"><span class="htc-ic" aria-hidden="true">{{ .icon }}</span>{{ .label }}</a>{{ end }}
+          {{ range where . "spotlight" "!=" true }}<a href="{{ .url }}" class="hero-tool-chip"><span class="htc-ic" aria-hidden="true">{{ .icon }}</span>{{ .label }}</a>{{ end }}
         </div>
       </div>
       <style>

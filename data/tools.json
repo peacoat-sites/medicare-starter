@@ -62,6 +62,7 @@
   {
     "label": "2027 Plans by State",
     "url": "/medicare-advantage-plans-by-state/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "medicare advantage",
