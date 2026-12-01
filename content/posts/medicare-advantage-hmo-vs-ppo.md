@@ -118,7 +118,7 @@ A few things I want to address directly because they come up constantly.
 
 If you're weighing Medicare Advantage against Original Medicare with a Medigap supplement, that's a separate and important comparison. The [Medicare Advantage vs. Original Medicare](/medicare-advantage-vs-original-medicare/) breakdown and our look at the [pros and cons of Medicare Advantage](/medicare-advantage-pros-and-cons/) can both help you think through that bigger question before you narrow down to HMO versus PPO.
 
-Choosing between an HMO and a PPO inside Medicare Advantage comes down to your doctors, your health needs, your travel habits, and your tolerance for paperwork. Take the time to build your provider list, run the numbers on actual costs, and use the free tools at Medicare.gov. If you want to see how the [top Medicare Advantage plans for 2026](/best-medicare-advantage-plans-2026/) stack up across both plan types, that comparison is a natural next step. Getting this decision right in October means a much smoother year ahead starting in January.
+Choosing between an HMO and a PPO inside Medicare Advantage comes down to your doctors, your health needs, your travel habits, and your tolerance for paperwork. Take the time to build your provider list, run the numbers on actual costs, and use the free tools at Medicare.gov. If you want to see how the [top Medicare Advantage plans for 2026](/best-medicare-advantage-plans/) stack up across both plan types, that comparison is a natural next step. Getting this decision right in October means a much smoother year ahead starting in January.
 
 ---
 

@@ -69,9 +69,9 @@ I've talked to countless people who put it off. They felt fine. Didn't think the
 
 Original Medicare has real gaps. Part A has a deductible per benefit period (not per year) with no out-of-pocket cap. Part B covers 80% of approved charges; you pay the other 20%, forever, no annual limit. A serious diagnosis or surgery can generate thousands of dollars in that 20%.
 
-Here's what matters: [Medigap plans are standardized](/best-medigap-plans-2026/) by the federal government. Plan G from Company A covers exactly what Plan G from Company B covers. Price is the only difference. During your OEP, you can pick the cheapest plan from a rock-solid insurer because no one can reject you. After your OEP, your health history decides what you get.
+Here's what matters: [Medigap plans are standardized](/best-medigap-plans/) by the federal government. Plan G from Company A covers exactly what Plan G from Company B covers. Price is the only difference. During your OEP, you can pick the cheapest plan from a rock-solid insurer because no one can reject you. After your OEP, your health history decides what you get.
 
-For a full breakdown of how different Medigap plans compare, [Medicare supplement plan comparison](/medicare-supplement-plan-comparison/) covers it clearly.
+For a full breakdown of how different Medigap plans compare, [Medicare supplement plan comparison](/medigap-plan-comparison/) covers it clearly.
 
 ---
 

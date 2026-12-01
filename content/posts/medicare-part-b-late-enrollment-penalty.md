@@ -34,7 +34,7 @@ Let me explain exactly what that means, why so many people get blindsided by it,
 
 Here's the basic mechanics. If you don't sign up for Medicare Part B (which covers doctor visits, outpatient care, and medical equipment) when you're first eligible, and you don't have qualifying coverage elsewhere, Social Security adds 10% to your Part B premium for every 12-month period you went without coverage.
 
-So if you were uninsured for two years past your [Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period/), your premium goes up 20%. Three years? 30%. The penalty grows the longer you wait.
+So if you were uninsured for two years past your [Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period-when-to-sign-up-at-65/), your premium goes up 20%. Three years? 30%. The penalty grows the longer you wait.
 
 The numbers add up quickly over a retirement. The standard Part B premium changes each year, but let's say you're paying a penalty of 30% on top of whatever the base premium happens to be. You're going to pay that elevated amount every single month for the rest of your life. Over a 20-year retirement, a 30% penalty easily costs thousands of extra dollars out of pocket. Not because you got sick. Not because you used more benefits. Just because of timing.
 

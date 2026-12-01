@@ -38,7 +38,7 @@ Let me fix that right now.
 | General Enrollment Period (GEP) | Jan 1 - Mar 31 annually | First of the month after you sign up | No penalty | 10% per 12-month period | 1% per month |
 | Special Enrollment Period (SEP) | 8 months after employer coverage ends | Varies | No penalty | No penalty if employer coverage qualified | No penalty if creditable |
 
-Your **[Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period/)** is a 7-month window: the 3 months before the month you turn 65, your birthday month itself, and the 3 months after. That's your first and cleanest opportunity. Sign up during the 3 months before your birthday month and your coverage starts on the first day of your birthday month. Wait until your birthday month or the 3 months after, and coverage gets pushed back. Not the end of the world, but worth knowing.
+Your **[Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period-when-to-sign-up-at-65/)** is a 7-month window: the 3 months before the month you turn 65, your birthday month itself, and the 3 months after. That's your first and cleanest opportunity. Sign up during the 3 months before your birthday month and your coverage starts on the first day of your birthday month. Wait until your birthday month or the 3 months after, and coverage gets pushed back. Not the end of the world, but worth knowing.
 
 Miss the IEP entirely? Then you're looking at the **General Enrollment Period (GEP)**: January 1 through March 31 each year, with coverage starting the first day of the month after you sign up. And if you went without coverage in the interim, you'll carry late enrollment penalties on top of that delay.
 

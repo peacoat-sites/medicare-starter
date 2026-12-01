@@ -36,7 +36,7 @@ Let me fix that.
 | Full Extra Help | $0 | $0 | Up to $5.10 | Up to $12.65 |
 | Standard Part D (2026) | Varies | Varies | Varies | Varies |
 
-The Low Income Subsidy (LIS) is a federal program that helps people with Medicare pay for Part D prescription drug coverage. [Part D covers medications](/best-medicare-part-d-plans-2026/), and it comes with premiums, deductibles, and copays that'll hurt on a fixed income. The LIS, sometimes called "Extra Help" (that's what Social Security calls it when you apply), covers most or all of those costs.
+The Low Income Subsidy (LIS) is a federal program that helps people with Medicare pay for Part D prescription drug coverage. [Part D covers medications](/medicare-part-d-donut-hole-2026/), and it comes with premiums, deductibles, and copays that'll hurt on a fixed income. The LIS, sometimes called "Extra Help" (that's what Social Security calls it when you apply), covers most or all of those costs.
 
 Here's what most people miss: this isn't a small discount. Full Extra Help means $0 premiums for a benchmark Part D plan, a $0 deductible, and copays of no more than $5.10 for generic drugs and $12.65 for brand-name drugs in 2026. Those numbers adjust every year, but we're talking about near-complete elimination of your drug costs if you qualify for full benefits.
 

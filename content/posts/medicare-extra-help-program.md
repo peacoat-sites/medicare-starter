@@ -39,7 +39,7 @@ That program is called Extra Help. If you or someone you love is on Medicare, th
 
 Extra Help is a federal program run by the Social Security Administration that helps people with Medicare pay for prescription drug costs. The official name is the Low Income Subsidy (LIS), and you'll see both names depending on who you're talking to. They mean the same thing.
 
-[Medicare Part D](/best-medicare-part-d-plans-2026/) is the prescription drug benefit. It comes with monthly premiums, annual deductibles, and copays each time you fill a prescription. Without Extra Help, those costs pile up fast, especially if you take multiple medications or specialty drugs. Extra Help was created specifically to make sure lower-income Medicare beneficiaries aren't forced to choose between groceries and prescriptions.
+[Medicare Part D](/medicare-part-d-donut-hole-2026/) is the prescription drug benefit. It comes with monthly premiums, annual deductibles, and copays each time you fill a prescription. Without Extra Help, those costs pile up fast, especially if you take multiple medications or specialty drugs. Extra Help was created specifically to make sure lower-income Medicare beneficiaries aren't forced to choose between groceries and prescriptions.
 
 Here's what most people don't realize: this program covers a lot. Qualifying beneficiaries can see their Part D costs reduced dramatically, including the monthly premium, the annual deductible, and the copays at the pharmacy. Depending on your income and assets, you may pay as little as a few dollars per prescription or nothing at all for certain generic drugs. The federal government caps these costs each year, and for 2026, copays for Extra Help recipients are capped at $5.10 for generic drugs and $12.65 for brand-name drugs (these figures update annually, so always verify current amounts at [Medicare.gov](https://www.medicare.gov/)).
 
@@ -104,7 +104,7 @@ The details matter here.
 
 | Cost Category | Without Extra Help | With Full Extra Help (2026) |
 |---|---|---|
-| Monthly [Part D premium](/medicare-part-d-premium-2026/) | You pay full premium | Covered up to benchmark amount |
+| Monthly [Part D premium](/medicare-part-d-premium/) | You pay full premium | Covered up to benchmark amount |
 | Annual deductible | Up to $615 | $0 |
 | Copay for generic drugs | Varies by plan | $5.10 or less |
 | Copay for brand-name drugs | Varies by plan | $12.65 or less |

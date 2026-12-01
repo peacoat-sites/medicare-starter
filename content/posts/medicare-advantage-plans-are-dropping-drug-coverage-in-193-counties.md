@@ -16,7 +16,7 @@ affiliate_disclosure: true
 
 If you have a Medicare Advantage plan that includes drug coverage, now is the time to pay close attention to your mail. A KFF analysis published October 9, 2026 found that 193 counties across 16 states will have zero general-enrollment Medicare Advantage prescription drug plans, known as MA-PD plans, available for 2027. That's up from 123 counties this year, a 57% increase in affected areas in just one year. About 638,000 beneficiaries live in those counties, compared to roughly 399,000 people facing the same gap in 2026. The Annual Enrollment Period, the window when you can switch plans, closes December 7, 2026. That's not much time.
 
-The insurers driving this retreat include some of the biggest names in Medicare. UnitedHealthcare and Humana are pulling back coverage in multiple counties. Group 1001, which operates under the name Clear Spring Health, and Molina Healthcare are exiting the general-enrollment MA-PD market entirely, according to the KFF analysis. Alaska is the starkest example: not a single county in the entire state will have a general-enrollment [Medicare Advantage drug plan](/best-medicare-advantage-plans-2026/) in 2027, leaving Alaskan Medicare Advantage beneficiaries without that option, though Alaska has historically had very low Medicare Advantage enrollment relative to its total Medicare population.
+The insurers driving this retreat include some of the biggest names in Medicare. UnitedHealthcare and Humana are pulling back coverage in multiple counties. Group 1001, which operates under the name Clear Spring Health, and Molina Healthcare are exiting the general-enrollment MA-PD market entirely, according to the KFF analysis. Alaska is the starkest example: not a single county in the entire state will have a general-enrollment [Medicare Advantage drug plan](/best-medicare-advantage-plans/) in 2027, leaving Alaskan Medicare Advantage beneficiaries without that option, though Alaska has historically had very low Medicare Advantage enrollment relative to its total Medicare population.
 
 If you're in one of the affected counties, your plan isn't disappearing silently. Medicare is required to send you a notice. But the options you need to weigh, and the deadline you're up against, are real.
 
@@ -32,7 +32,7 @@ The counties losing coverage aren't random. Many are rural, lower-population are
 
 ## What This Means for Your Drug Coverage
 
-Losing an MA-PD plan doesn't mean losing drug coverage forever. It means you need to find it somewhere else. The main path is a standalone [Part D plan](/best-medicare-part-d-plans-2026/), also called a PDP. Part D is the federal prescription drug benefit. You'd pair it with either Original Medicare (Parts A and B) or a Medicare Advantage plan that doesn't include drug coverage, sometimes called an MA-only plan.
+Losing an MA-PD plan doesn't mean losing drug coverage forever. It means you need to find it somewhere else. The main path is a standalone [Part D plan](/medicare-part-d-donut-hole-2026/), also called a PDP. Part D is the federal prescription drug benefit. You'd pair it with either Original Medicare (Parts A and B) or a Medicare Advantage plan that doesn't include drug coverage, sometimes called an MA-only plan.
 
 Here's a quick look at how the two main coverage structures compare for someone in an affected county:
 
@@ -42,7 +42,7 @@ Here's a quick look at how the two main coverage structures compare for someone 
 | Standalone Part D (PDP) + MA-only plan | You join a Medicare Advantage plan without drugs, then add a Part D plan | ~$51/month for drug plan, plus MA premium if any |
 | Return to Original Medicare + Medigap + Part D | Traditional coverage with a supplement for cost-sharing gaps, plus drug plan | Varies; Medigap premiums depend on plan type, age, and location |
 
-The $51 average monthly [Part D premium](/medicare-part-b-premium-2026/) from KFF is an average, not a guarantee. Your actual premium depends on which specific drugs you take, which plan covers them well, and where you live. Use Medicare's Plan Finder at Medicare.gov to compare real options in your zip code.
+The $51 average monthly [Part D premium](/medicare-part-b-premium/) from KFF is an average, not a guarantee. Your actual premium depends on which specific drugs you take, which plan covers them well, and where you live. Use Medicare's Plan Finder at Medicare.gov to compare real options in your zip code.
 
 ## The Medigap Angle Nobody Talks About Enough
 

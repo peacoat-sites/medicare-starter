@@ -70,7 +70,7 @@ Many Americans qualify for both Medicare and Medicaid simultaneously. They're ca
 
 When someone has both, the programs work together in a specific way: Medicare pays first (it's called the "primary payer"), and Medicaid steps in as the "secondary payer" to cover costs Medicare leaves behind, like copays, deductibles, and services Medicare doesn't cover at all.
 
-For someone in this category, Medicaid can also help pay Medicare premiums through programs called [Medicare Savings Programs](/difference-between-medicare-and-medicaid-explained/) (MSPs). There are four MSP levels:
+For someone in this category, Medicaid can also help pay Medicare premiums through programs called [Medicare Savings Programs](/medicare-vs-medicaid-difference/) (MSPs). There are four MSP levels:
 
 - **QMB (Qualified Medicare Beneficiary):** Medicaid pays [Part A and B premiums](/what-does-medicare-part-a-and-b-cover-for-seniors/), deductibles, and cost-sharing.
 - **SLMB (Specified Low-Income Medicare Beneficiary):** Medicaid pays the Part B premium only.
@@ -92,6 +92,16 @@ If you need custodial care, meaning you need help with activities of daily livin
 Medicaid, for those who qualify financially, will cover long-term care, including nursing home stays and home and community-based services. This is why you hear about "spending down" assets to qualify for Medicaid. People who need long-term care and have assets above the eligibility threshold sometimes spend those assets on care until they qualify. The rules around this are complicated and vary enormously by state, and if you're in this situation I'd strongly recommend consulting an elder law attorney.
 
 The contrarian take I'll defend here: Medicaid is not "lesser" coverage than Medicare. For many of the most expensive, most common needs of aging Americans (long-term care, dental, vision), Medicaid covers more. The stigma around Medicaid as a "welfare program" leads some families to avoid applying even when they'd clearly qualify. That stigma is costing people real coverage.
+
+## Why Middle-Class Families End Up Needing Medicaid
+
+More people than you'd think.
+
+Long-term care is the big reason. A semi-private room in a nursing home costs thousands of dollars per month. Very few people can sustain that for long. Most private health insurance doesn't cover it. Long-term care insurance can help but it's expensive and comes with its own complications. At some point, many middle-class families find themselves looking at Medicaid as a realistic and necessary option, not a last resort for the destitute.
+
+There's also the question of your adult children potentially caring for you at home. Some states have Medicaid waiver programs that cover home and community-based care, and in some cases even compensate family caregivers. It's complicated, it varies by state, and it's not guaranteed, but it exists and many families don't know to ask.
+
+If you're doing any kind of estate planning or thinking about how to protect assets as you age, a conversation with an elder law attorney about Medicaid planning is worth having sooner rather than later. In most states Medicaid reviews asset transfers made in the five years before you apply, so any planning has to happen well in advance.
 
 ## How to Figure Out Which One You Have (or Need)
 

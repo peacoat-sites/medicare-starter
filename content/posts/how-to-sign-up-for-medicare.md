@@ -34,7 +34,7 @@ So let's do that now.
 
 ## When You're Eligible (And Why the Timing Actually Matters)
 
-Most people become eligible for Medicare at age 65. That part is simple. What's less obvious is that the window to enroll isn't just your birthday month. You actually have a seven-month [Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period/): the three months before your 65th birthday month, your birthday month itself, and the three months after.
+Most people become eligible for Medicare at age 65. That part is simple. What's less obvious is that the window to enroll isn't just your birthday month. You actually have a seven-month [Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period-when-to-sign-up-at-65/): the three months before your 65th birthday month, your birthday month itself, and the three months after.
 
 Here's what I tell people: don't wait until month 6 or 7 of that window. If you enroll after your birthday month, your coverage start date gets pushed back. Enroll the month before your birthday? Coverage starts the first of your birthday month. Enroll two months after? Coverage may not start for two to three months after that. The Social Security Administration has a helpful breakdown at [Medicare.gov](https://www.medicare.gov/), where you can also find personalized enrollment timelines.
 

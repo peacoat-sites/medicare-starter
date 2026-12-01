@@ -84,7 +84,7 @@ Plan F covers everything, including the Part B deductible, but only people eligi
 
 Plan N costs less than Plan G but leaves you responsible for Part B excess charges (when doctors bill above Medicare's approved rate) and small copays for office and emergency visits. For some people that trade-off makes sense. For others, the extra exposure isn't worth it.
 
-For a complete comparison across all standardized plans, check out the [Medicare Supplement plan comparison guide](/medicare-supplement-plan-comparison/). The [Plan N explanation](/medicare-supplement-plan-n-explained/) is worth reading too if you're weighing your options.
+For a complete comparison across all standardized plans, check out the [Medicare Supplement plan comparison guide](/medigap-plan-comparison/). The [Plan N explanation](/medicare-supplement-plan-n-explained/) is worth reading too if you're weighing your options.
 
 ---
 

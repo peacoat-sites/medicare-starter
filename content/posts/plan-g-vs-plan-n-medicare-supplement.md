@@ -31,7 +31,7 @@ Once you understand what each plan actually does, the choice usually becomes muc
 
 ## What Medigap Is and Why It Matters
 
-Let's start with the basics. Medigap is another name for [Medicare Supplement Insurance](/best-medigap-plans-2026/), private health insurance designed to work alongside Original Medicare (Parts A and B) and cover costs Medicare doesn't fully pay.
+Let's start with the basics. Medigap is another name for [Medicare Supplement Insurance](/best-medigap-plans/), private health insurance designed to work alongside Original Medicare (Parts A and B) and cover costs Medicare doesn't fully pay.
 
 Here's what people often miss: Original Medicare isn't free once you start using it. Part A covers hospital stays, but you owe a deductible each benefit period ($1,736 in 2026). Part B covers outpatient care, but it only pays 80% of approved costs after your annual deductible. You're responsible for the other 20%, with no cap on that exposure. A serious illness could leave you with tens of thousands of dollars in coinsurance.
 

@@ -1,4 +1,4 @@
-{{/* ri-noindex-utility */}}{{ $ri := .RelPermalink }}{{ if or (in $ri "/tags/") (eq $ri "/search/") (in $ri "/page/") }}<meta name="robots" content="noindex, follow">{{ end }}
+{{/* ri-noindex-utility */}}{{ $ri := .RelPermalink }}{{ if and (or (in $ri "/tags/") (eq $ri "/search/") (in $ri "/page/")) (not (or (eq .Kind "taxonomy") (eq .Kind "term") (and (eq .Kind "section") (not .IsHome)) .Params.quiz_page)) }}<meta name="robots" content="noindex, follow">{{ end }}
 {{ with .Site.Params.google_site_verification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
 {{ if .IsHome }}
 <script type="application/ld+json">
@@ -27,7 +27,7 @@
 {{ end }}
 <!-- Open Graph -->
 <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
-<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}">
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">

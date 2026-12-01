@@ -65,7 +65,7 @@ What I tell people in this specific situation: if you're still working at 65, st
 
 ## The Enrollment Windows You Actually Need to Know
 
-Your [Initial Enrollment Period](/medicare-initial-enrollment-period/) (IEP) for Medicare is a 7-month window: the three months before your 65th birthday month, your birthday month itself, and three months after. Most mailers and articles focus heavily on this window, which is fine if you're actually retiring at 65.
+Your [Initial Enrollment Period](/medicare-initial-enrollment-period-when-to-sign-up-at-65/) (IEP) for Medicare is a 7-month window: the three months before your 65th birthday month, your birthday month itself, and three months after. Most mailers and articles focus heavily on this window, which is fine if you're actually retiring at 65.
 
 If you're not retiring, the IEP still opens, but you may have good reason not to act on it. You'll use your Special Enrollment Period instead, which is triggered by your loss of employer coverage when you eventually do retire or leave your job. That 8-month SEP is what protects you from penalties.
 

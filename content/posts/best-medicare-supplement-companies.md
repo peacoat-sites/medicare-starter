@@ -83,7 +83,7 @@ There's no single "best" Medigap company for everyone. What I can tell you is wh
 
 **Transamerica and GPM Life.** These names don't pop up in mainstream coverage often, but they price aggressively in rural areas and underserved states. Don't dismiss them if they surface in a quote tool. Check the AM Best rating and move forward.
 
-For a detailed breakdown of what each plan letter covers and which fits your situation, our [Medicare supplement plan comparison](/medicare-supplement-plan-comparison/) guide compares all standardized plans side by side.
+For a detailed breakdown of what each plan letter covers and which fits your situation, our [Medicare supplement plan comparison](/medigap-plan-comparison/) guide compares all standardized plans side by side.
 
 ## The Most Popular Plan Choices in 2025 and 2026
 

@@ -50,7 +50,7 @@ For patients, the theory is good: you get better-coordinated, quality-focused ca
 
 This one is genuinely good news for a lot of people. CMS is proposing to extend the waiver of in-person visit requirements for mental health telehealth services through December 31, 2027. That means Medicare beneficiaries can continue seeing their therapists, psychiatrists, and counselors via video without first needing an in-person appointment to establish care.
 
-This waiver has been a lifeline, particularly for rural seniors and people with mobility limitations. The research here is mixed on long-term outcomes for telehealth versus in-person mental health care, but access is its own outcome, and for people who simply couldn't or wouldn't attend in-person sessions, telehealth has meant the [difference between](/difference-between-medicare-and-medicaid-explained/) getting help and not.
+This waiver has been a lifeline, particularly for rural seniors and people with mobility limitations. The research here is mixed on long-term outcomes for telehealth versus in-person mental health care, but access is its own outcome, and for people who simply couldn't or wouldn't attend in-person sessions, telehealth has meant the [difference between](/medicare-vs-medicaid-difference/) getting help and not.
 
 If you or someone you care for relies on telehealth mental health services through Medicare, this extension matters. But note: it runs through the end of 2027, not permanently. This will come up again in next year's rule.
 

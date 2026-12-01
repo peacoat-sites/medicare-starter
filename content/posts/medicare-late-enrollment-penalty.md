@@ -43,7 +43,7 @@ Here's what surprised me digging into this: the penalty isn't a flat dollar amou
 | Part D | Late Enrollment | 1% of national base beneficiary premium per month of delay | Permanent, lifetime |
 | Part A | Late Enrollment | 10% premium increase, only for those who must buy Part A | Twice the number of years of delay |
 
-The Part B late enrollment penalty is 10% of the standard monthly premium for every full 12-month period you went without Part B coverage after your [Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period/) ended.
+The Part B late enrollment penalty is 10% of the standard monthly premium for every full 12-month period you went without Part B coverage after your [Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period-when-to-sign-up-at-65/) ended.
 
 Your IEP is a 7-month window: the 3 months before your 65th birthday month, your birthday month itself, and the 3 months after. Miss that without a qualifying reason, and the clock starts.
 

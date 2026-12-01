@@ -118,9 +118,9 @@ This is the real choice you're facing. Medicare Advantage and Medicare Supplemen
 
 Medicare Advantage replaces Original Medicare, usually at lower premiums, but comes with networks and prior authorizations. Medicare Supplement plans sit on top of Original Medicare, letting you see any doctor nationwide who takes Medicare, with far more predictable out-of-pocket costs. The catch is higher monthly premiums.
 
-Our [Medicare Supplement vs. Medicare Advantage cost comparison](/medicare-supplement-vs-medicare-advantage-cost/) breaks down the financial reality in detail. Read it before you decide.
+Our [Medicare Supplement vs. Medicare Advantage cost comparison](/medicare-advantage-vs-medicare-supplement-total-cost/) breaks down the financial reality in detail. Read it before you decide.
 
-If Medigap appeals to you, the [best Medigap plans for 2026](/best-medigap-plans-2026/) guide covers the standardized options. You can also dig into specific plans like [Plan G](/medicare-supplement-plan-g-explained/) or [Plan N](/medicare-supplement-plan-n-explained/) to see exactly what they cover.
+If Medigap appeals to you, the [best Medigap plans for 2026](/best-medigap-plans/) guide covers the standardized options. You can also dig into specific plans like [Plan G](/medicare-supplement-plan-g-explained/) or [Plan N](/medicare-supplement-plan-n-explained/) to see exactly what they cover.
 
 The truth is neither approach wins across the board. Healthy people in solid networks with few specialist visits do fine with Medicare Advantage. People managing multiple chronic conditions, seeing specialists regularly, or wanting to travel freely usually find Medigap gives them peace of mind.
 

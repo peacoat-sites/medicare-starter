@@ -31,7 +31,7 @@ Here's what most Medicare explainers skip over: the Special Enrollment Period (S
 
 ## What a Special Enrollment Period Actually Is
 
-Medicare runs on rigid schedules. Your [Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period/) opens three months before your 65th birthday month and closes three months after it, giving you seven months to sign up. Miss that, and you're stuck waiting for the General Enrollment Period (GEP), which runs January 1 through March 31 each year, with coverage starting the first day of the month after you sign up. That gap can mean months uninsured and a late penalty on top of it.
+Medicare runs on rigid schedules. Your [Initial Enrollment Period (IEP)](/medicare-initial-enrollment-period-when-to-sign-up-at-65/) opens three months before your 65th birthday month and closes three months after it, giving you seven months to sign up. Miss that, and you're stuck waiting for the General Enrollment Period (GEP), which runs January 1 through March 31 each year, with coverage starting the first day of the month after you sign up. That gap can mean months uninsured and a late penalty on top of it.
 
 The SEP handles real life, which doesn't follow Medicare's calendar. It lets you sign up for Medicare Part A (hospital insurance) and Part B (medical insurance) outside those standard windows without triggering a late penalty, assuming you qualify.
 

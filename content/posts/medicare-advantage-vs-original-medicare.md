@@ -78,7 +78,7 @@ If Original Medicare appeals to you because of its freedom but unlimited out-of-
 
 Medigap plans are sold by private insurers and cover some or all of the costs Original Medicare doesn't, including that 20% coinsurance. Plan G covers nearly everything after the Part B deductible. Our [Medicare Supplement Plan G overview](/medicare-supplement-plan-g-explained/) walks through how it works. Plan N is another popular choice with lower premiums and some copays attached. Check our [Medicare Supplement Plan N breakdown](/medicare-supplement-plan-n-explained/) for details on that option.
 
-Medigap plans are federally standardized, so a Plan G from one company covers the same things as a Plan G from another. The difference is price and customer service. Our [Medicare Supplement plan comparison guide](/medicare-supplement-plan-comparison/) shows you the options side by side.
+Medigap plans are federally standardized, so a Plan G from one company covers the same things as a Plan G from another. The difference is price and customer service. Our [Medicare Supplement plan comparison guide](/medigap-plan-comparison/) shows you the options side by side.
 
 The catch: premiums can be substantial, and you'll need a separate Part D plan for drugs. Add those costs together and Original Medicare plus Medigap might cost more monthly than a Medicare Advantage plan. Whether it's worth it depends on your health, your finances, and how much freedom matters to you.
 
@@ -94,7 +94,7 @@ This isn't a TV commercial decision.
 
 **Step 4: Consider where you live and how you live.** Rural areas sometimes have few Advantage plan options and narrow networks. If you travel extensively or split time between states, Original Medicare's nationwide acceptance is tough to beat.
 
-**Step 5: Get a cost comparison.** Add up total estimated annual costs for each scenario: premiums, deductibles, typical copays, and drug costs. Our article on [Medicare Supplement vs. Medicare Advantage costs](/medicare-supplement-vs-medicare-advantage-cost/) helps you structure this.
+**Step 5: Get a cost comparison.** Add up total estimated annual costs for each scenario: premiums, deductibles, typical copays, and drug costs. Our article on [Medicare Supplement vs. Medicare Advantage costs](/medicare-advantage-vs-medicare-supplement-total-cost/) helps you structure this.
 
 **Step 6: Talk to a licensed counselor.** Every state has a free State Health Insurance Assistance Program (SHIP) with counselors who have no financial incentive in your choice. Find yours through Medicare.gov.
 

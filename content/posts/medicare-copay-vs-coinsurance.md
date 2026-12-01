@@ -64,7 +64,7 @@ Here's where things get practical. The choice between Original Medicare and Medi
 
 With Original Medicare, you face open-ended 20% coinsurance on outpatient care. A single outpatient surgery can produce a bill where your share is several thousand dollars. Most people manage this by adding a Medigap (Medicare Supplement) policy, which typically covers all or most of that 20% Part B coinsurance. [Medigap Plan](/what-is-a-medigap-plan/) G, for example, covers Part B coinsurance entirely after the $283 deductible. Plan F (available only to those eligible before January 1, 2020) covers both the deductible and coinsurance.
 
-[Medigap Plans](/best-medigap-plans-2026/) K and L work differently. Plan K covers 50% of Part B coinsurance (not 100%), but it also caps your out-of-pocket costs at $8,000 for 2026. Plan L covers 75% of Part B coinsurance with a $4,000 cap. These are worth considering if your priority is protection from a catastrophic bill rather than eliminating every smaller cost.
+[Medigap Plans](/best-medigap-plans/) K and L work differently. Plan K covers 50% of Part B coinsurance (not 100%), but it also caps your out-of-pocket costs at $8,000 for 2026. Plan L covers 75% of Part B coinsurance with a $4,000 cap. These are worth considering if your priority is protection from a catastrophic bill rather than eliminating every smaller cost.
 
 Medicare Advantage plans flip the model. Instead of the 20% Part B coinsurance, you generally pay fixed copays: a dollar amount per visit, per procedure, per admission. That predictability appeals to people on fixed incomes. The tradeoff is that you're usually limited to the plan's network, and prior authorization requirements can create friction for certain procedures or specialists.
 

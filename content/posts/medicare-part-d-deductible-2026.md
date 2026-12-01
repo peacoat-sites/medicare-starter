@@ -39,7 +39,7 @@ The good news is that the 2026 rules have one genuinely significant change worki
 
 Picture your plan year starting fresh on January 1. If your plan has, say, a $400 deductible, the first $400 you spend on drugs that the deductible applies to comes entirely out of your pocket. After that, you move into your plan's initial coverage phase, where the plan starts paying its share.
 
-The tier structure matters here. Most [Part D plans](/best-medicare-part-d-plans-2026/) apply the deductible selectively. Tier 1 and Tier 2 drugs (generics and preferred generics) are frequently exempt, meaning you pay your plan's copay right away, no deductible required. The deductible tends to hit Tier 3 (preferred brand), Tier 4 (non-preferred brand), and Tier 5 (specialty) drugs hardest. If all your prescriptions are brand-name specialty drugs, you might clear the deductible quickly. If you're mostly on generics, you might never touch it.
+The tier structure matters here. Most [Part D plans](/medicare-part-d-donut-hole-2026/) apply the deductible selectively. Tier 1 and Tier 2 drugs (generics and preferred generics) are frequently exempt, meaning you pay your plan's copay right away, no deductible required. The deductible tends to hit Tier 3 (preferred brand), Tier 4 (non-preferred brand), and Tier 5 (specialty) drugs hardest. If all your prescriptions are brand-name specialty drugs, you might clear the deductible quickly. If you're mostly on generics, you might never touch it.
 
 Check your plan's [Summary of Benefits](/medicare-summary-of-benefits/) to see exactly which tiers are subject to the deductible. That document is mailed to you each fall during the Annual Enrollment Period (October 15 through December 7), or you can find it on your plan's website.
 

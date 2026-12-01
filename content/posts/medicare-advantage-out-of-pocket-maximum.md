@@ -56,7 +56,7 @@ Medicare Advantage works differently. Instead of layering on a supplement, the A
 
 But both options have tradeoffs. [Comparing Medicare Advantage vs. Original Medicare](/medicare-advantage-vs-original-medicare/) lays out which structure fits your health situation and budget better.
 
-Medigap plans protect you differently. Plan G, for example, covers most of your cost-sharing after Part B's deductible, which means your real out-of-pocket exposure is much lower and more predictable. The premiums tend to be higher though. If you're considering that route, [best Medigap plans for 2026](/best-medigap-plans-2026/) breaks down the most popular choices.
+Medigap plans protect you differently. Plan G, for example, covers most of your cost-sharing after Part B's deductible, which means your real out-of-pocket exposure is much lower and more predictable. The premiums tend to be higher though. If you're considering that route, [best Medigap plans for 2026](/best-medigap-plans/) breaks down the most popular choices.
 
 ## In-Network vs. Out-of-Network: Why the Distinction Matters So Much
 
@@ -109,7 +109,7 @@ It's longer and tougher to get through, but if you have a specific condition, it
 
 Need free, professional help? The State Health Insurance Assistance Program (SHIP) offers no-cost, unbiased counseling in every state. Find your local counselor at [shiphelp.org](https://www.shiphelp.org/). AARP's Medicare resource center at [aarp.org](https://www.aarp.org/health/medicare-insurance/) has solid tools for comparing plans.
 
-The [best Medicare Advantage plans for 2026](/best-medicare-advantage-plans-2026/) offers a good starting point too.
+The [best Medicare Advantage plans for 2026](/best-medicare-advantage-plans/) offers a good starting point too.
 
 ---
 

@@ -54,7 +54,7 @@ Experienced Medicare counselors often describe the same pattern: most people arr
 
 That reframe alone changes everything.
 
-Check our [Medicare plan comparison guide](/medicare-plan-comparison) to see how different plan types stack up across all these cost dimensions.
+Check our [Medicare plan comparison guide](/medicare-advantage-vs-medicare-supplement-total-cost/) to see how different plan types stack up across all these cost dimensions.
 
 ## How to Actually Run the Numbers
 
@@ -105,7 +105,7 @@ That's a point I can't make strongly enough. Your health needs will change, and 
 
 Also: if you're considering a Medigap (Medicare Supplement Insurance) policy, know that your ability to enroll in one with guaranteed issue (meaning no medical underwriting) is strongest during your initial enrollment period. If you wait and then try to switch from Advantage to Original Medicare plus Medigap later, you may face medical underwriting in most states, which can mean higher premiums or denial based on health history.
 
-Learn more about when and how to enroll in Medigap by [reading our supplement insurance explainer](/medigap-medicare-supplement-guide).
+Learn more about when and how to enroll in Medigap by [reading our supplement insurance explainer](/medigap-open-enrollment-period/).
 
 ## Getting Help That's Actually Free
 

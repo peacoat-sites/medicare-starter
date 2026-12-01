@@ -35,13 +35,13 @@ I've talked with hundreds of Texas seniors over the years, and the same misunder
 
 Original Medicare, meaning Parts A and B, is federal. The coverage rules don't change whether you're in El Paso or Beaumont. Part A is your hospital insurance. Part B covers doctor visits, outpatient services, preventive care, and durable medical equipment. In 2026, the standard Part B premium is $202.90 per month, though that can be higher depending on your income.
 
-What changes in Texas is everything that sits around Original Medicare: the supplemental plans, the Medicare Advantage options, the drug plans, and the [state-specific assistance programs](/state-medicare-savings-programs/). That's where Texas diverges, and that's where most of the confusion lives.
+What changes in Texas is everything that sits around Original Medicare: the supplemental plans, the Medicare Advantage options, the drug plans, and the [state-specific assistance programs](/medicare-savings-programs/). That's where Texas diverges, and that's where most of the confusion lives.
 
 Original Medicare has no out-of-pocket maximum. None. If you get seriously ill, your costs under just Part A and B could spiral. That's why almost everyone needs something on top of it.
 
 ## Medicare Advantage in Texas: More Choices Than Almost Anywhere
 
-Texas is a massive market, and insurance companies know it. In the Houston metro area alone, beneficiaries typically have access to dozens of [Medicare Advantage plans](/best-medicare-plans-in-california-2026/). Dallas-Fort Worth, San Antonio, and Austin aren't far behind. Even in less densely populated areas of West Texas or the Panhandle, you'll usually find several competitive options.
+Texas is a massive market, and insurance companies know it. In the Houston metro area alone, beneficiaries typically have access to dozens of [Medicare Advantage plans](/best-medicare-plans-in-california/). Dallas-Fort Worth, San Antonio, and Austin aren't far behind. Even in less densely populated areas of West Texas or the Panhandle, you'll usually find several competitive options.
 
 Medicare Advantage (also called Part C) is the all-in-one alternative to Original Medicare. You get your Part A and B coverage through a private insurer instead of directly through the federal government, and most plans bundle Part D (prescription drug coverage) along with extras like dental, vision, and hearing. Many Texas MA plans carry $0 monthly premiums.
 

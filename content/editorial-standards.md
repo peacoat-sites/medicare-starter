@@ -60,7 +60,7 @@ Every article on Medicare Starter displays a "Last Reviewed" date. We maintain a
 
 ## Corrections Policy
 
-We take errors seriously because our readers are making financial and healthcare decisions based on our content. If you believe you have found an inaccuracy, whether a misstatement of a rule, an outdated enrollment window, an incorrect eligibility threshold, or a mischaracterization of how a program works, please report it to us at [medicarestarter.com/contact/](http://medicarestarter.com/contact/). 
+We take errors seriously because our readers are making financial and healthcare decisions based on our content. If you believe you have found an inaccuracy, whether a misstatement of a rule, an outdated enrollment window, an incorrect eligibility threshold, or a mischaracterization of how a program works, please report it to us at [medicarestarter.com/contact/](https://medicarestarter.com/contact/). 
 
 When a correction is reported, Carol investigates it personally within 48 hours. She verifies the claim against authoritative sources, determines whether an error actually exists, and if so, corrects it within seven days. For factual errors (incorrect dates, thresholds, or plan features), the correction is made directly in the article and a correction note is appended explaining what was changed and when. For errors that significantly affect reader safety or decision-making (such as a missed enrollment deadline or an incorrect income limit), we prioritize these for immediate correction and may also reach out to alert readers who accessed the article recently.
 

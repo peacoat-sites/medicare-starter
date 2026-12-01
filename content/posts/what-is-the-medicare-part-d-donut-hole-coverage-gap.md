@@ -26,7 +26,7 @@ faqs:
     a: "Call your plan's member services and ask about tier exceptions or lower-cost alternatives. Apply for Extra Help through the Social Security Administration (1-800-772-1213). Contact your state's SHIP program for free counseling. Some drug manufacturers also have patient assistance programs for people who don't qualify for Extra Help but still can't afford their medications."
 ---
 
-Most people on Medicare Part D ([prescription drug](/medicare-prescription-drug-costs-2026/) coverage) hit the coverage gap at some point, and the first time it happens, it's genuinely confusing. The short version: once you and your plan together spend a certain amount on covered drugs in a year, you enter a phase called the coverage gap, sometimes called the "donut hole," where your cost-sharing temporarily changes. The good news is that the donut hole has been eliminated: since 2025, Part D has an annual out-of-pocket cap ($2,100 in 2026) instead of a coverage gap.
+Most people on Medicare Part D ([prescription drug](/medicare-prescription-drug-costs/) coverage) hit the coverage gap at some point, and the first time it happens, it's genuinely confusing. The short version: once you and your plan together spend a certain amount on covered drugs in a year, you enter a phase called the coverage gap, sometimes called the "donut hole," where your cost-sharing temporarily changes. The good news is that the donut hole has been eliminated: since 2025, Part D has an annual out-of-pocket cap ($2,100 in 2026) instead of a coverage gap.
 
 Understanding exactly how this works, and what you can do about it, matters more than most people realize.
 

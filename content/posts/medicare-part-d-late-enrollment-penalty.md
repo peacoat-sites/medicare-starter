@@ -51,7 +51,7 @@ The penalty doesn't care whether you needed coverage during the gap. It only car
 - TRICARE drug coverage
 - FEHB (Federal Employees Health Benefits) plans
 - Indian Health Service coverage
-- [Medicare Advantage plans](/best-medicare-part-d-plans-2026/) that include Part D drug coverage
+- [Medicare Advantage plans](/medicare-part-d-donut-hole-2026/) that include Part D drug coverage
 
 **Coverage that does NOT count:**
 

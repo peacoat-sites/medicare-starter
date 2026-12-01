@@ -55,7 +55,7 @@ More premiums qualify than people realize. Here's what the IRS includes:
 
 That IRMAA point catches people off guard. If your 2024 income was above $109,000 (single) or $218,000 (joint), you're paying more than $202.90 for Part B in 2026, and all of it counts. Use the [IRMAA Medicare Calc](/irmaa-medicare-calculator/) if you want to see exactly which tier applies to your situation.
 
-What doesn't qualify: late enrollment penalties added to your Part B or [Part D premiums](/medicare-part-d-premium-2026/). Those aren't considered premiums by the IRS; they're penalties.
+What doesn't qualify: late enrollment penalties added to your Part B or [Part D premiums](/medicare-part-d-premium/). Those aren't considered premiums by the IRS; they're penalties.
 
 ## The Math in Practice
 

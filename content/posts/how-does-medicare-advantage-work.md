@@ -43,7 +43,7 @@ Not every Medicare Advantage plan works the same way. The most common is the [HM
 
 The second common type is the PPO, or Preferred Provider Organization. PPOs offer more flexibility. You can see out-of-network providers, though you'll usually pay more. You don't always need referrals. Many people prefer PPOs, especially if they live in rural areas or travel.
 
-Then there are PFFS plans (Private Fee-for-Service), SNPs (Special Needs Plans for people with specific chronic conditions or limited incomes), and HMO-POS (Point of Service) plans. [SNPs deserve real attention](/best-medicare-advantage-plans-2026/) if you have diabetes, heart failure, or end-stage renal disease. They're designed around managing those specific conditions and often coordinate care very tightly.
+Then there are PFFS plans (Private Fee-for-Service), SNPs (Special Needs Plans for people with specific chronic conditions or limited incomes), and HMO-POS (Point of Service) plans. [SNPs deserve real attention](/best-medicare-advantage-plans/) if you have diabetes, heart failure, or end-stage renal disease. They're designed around managing those specific conditions and often coordinate care very tightly.
 
 ## What Medicare Advantage Plans Cover, and What They Add
 
@@ -127,7 +127,7 @@ Choosing a plan doesn't have to be a shot in the dark. Here's how to do it:
 
 AARP's Medicare resource center at [aarp.org](https://www.aarp.org/health/medicare-insurance/) has solid, plain-language guides to support your research.
 
-For what's available right now, the guide to [best Medicare Advantage plans](/best-medicare-advantage-plans-2026/) covers top-rated options in detail.
+For what's available right now, the guide to [best Medicare Advantage plans](/best-medicare-advantage-plans/) covers top-rated options in detail.
 
 ---
 
