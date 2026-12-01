@@ -93,7 +93,7 @@ Some people try to stock up on brand-name medications in December to push dollar
 
 - [CMS (Centers for Medicare and Medicaid Services)](https://www.cms.gov/): Official 2026 Part D parameters including maximum deductible, out-of-pocket cap, and benefit structure.
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): The official tool for comparing Part D plans by drug list, premium, deductible, and total estimated cost.
-- [Social Security Administration, Extra Help](https://www.ssa.gov/medicare/part-d): Application and eligibility information for the Part D Low-Income Subsidy.
+- [Social Security Administration, Extra Help](https://www.ssa.gov/medicare/part-d-extra-help): Application and eligibility information for the Part D Low-Income Subsidy.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): Free, unbiased Medicare counseling in every state, including help comparing Part D options.
 
 ---

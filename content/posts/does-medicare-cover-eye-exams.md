@@ -109,7 +109,6 @@ That said, Medicare Advantage isn't the right move for everyone. You give up the
 
 ## Sources
 
-- [Medicare.gov, "Your Medicare Coverage: Eye exams"](https://www.medicare.gov/coverage/eye-exams): Official CMS guidance on what Part B covers for eye care, including diabetic and glaucoma screenings.
 - [Centers for Medicare & Medicaid Services (CMS), Medicare & You 2026 Handbook](https://www.medicare.gov/medicare-and-you): Annual official handbook with benefit and cost details.
 - [Kaiser Family Foundation, Medicare Advantage 2025 Spotlight: Extra Benefits](https://www.kff.org): Analysis of supplemental benefits in Medicare Advantage plans, including vision coverage rates.
 - [SHIP National Technical Assistance Center, shiphelp.org](https://www.shiphelp.org): Free Medicare counseling resources and local SHIP finder.

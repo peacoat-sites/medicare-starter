@@ -88,11 +88,11 @@ One scenario worth flagging: if you became eligible for Medicare mid-year while 
 
 ## Sources
 
-- IRS: Publication 502 (Medical and Dental Expenses), which lists qualifying expenses and explains the 7.5% AGI threshold
-- IRS: Schedule A (Form 1040) instructions, for the itemized deduction process
-- IRS: Publication 535 (Business Expenses), covering the self-employed health insurance deduction
-- CMS (Centers for Medicare and Medicaid Services): 2026 Medicare Costs fact sheet, available at Medicare.gov/your-medicare-costs
-- AARP's Medicare resource center (aarp.org) has plain-English explanations of cost-sharing and deduction eligibility that are worth bookmarking
+- [IRS, Publication 502: Medical and Dental Expenses](https://www.irs.gov/publications/p502): Lists qualifying medical and dental expenses and explains the AGI threshold.
+- [IRS: Instructions for Schedule A (Form 1040)](https://www.irs.gov/instructions/i1040sca): Official instructions for claiming itemized deductions.
+- [IRS: Publication 535, Business Expenses](https://www.irs.gov/forms-pubs/about-publication-535): Business expense guidance; last revised 2022, and the self-employed health insurance worksheet moved to Form 7206.
+- [CMS: 2026 Medicare Costs fact sheet](https://www.medicare.gov/publications/11579-medicare-costs.pdf): Official Medicare.gov fact sheet on 2026 Medicare costs.
+- [AARP Medicare resources](https://www.aarp.org/medicare/): Medicare information and resources from AARP.
 
 ---
 

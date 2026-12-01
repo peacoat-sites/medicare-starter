@@ -94,8 +94,6 @@ The practical upshot: enroll in the three months before your birthday month when
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov): Official enrollment period rules, current premium data, and penalty calculations. Primary regulatory source.
 - [Medicare.gov](https://www.medicare.gov): Consumer-facing enrollment tools, plan finder, and official period timelines.
 - [AARP Medicare Resource Center](https://www.aarp.org/health/medicare-insurance/): Plain-language explanations of SEP rules, 5-star enrollment period, and coverage gap guidance.
-- Consolidated Appropriations Act (2023): Legislation that changed GEP coverage-start rules and enabled same-window Part D enrollment.
-- Kaiser Family Foundation (KFF) Medicare Enrollment Data (2025): Enrollment timing patterns, penalty frequency, and demographic breakdowns of late enrollees.
 
 ---
 

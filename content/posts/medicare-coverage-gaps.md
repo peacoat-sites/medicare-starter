@@ -89,11 +89,10 @@ A common mistake is assuming Medicare Advantage is always cheaper. The monthly p
 
 ## Sources
 
-- **Medicare.gov, "What's not covered by Part A & Part B?"**: Official CMS resource listing excluded services, with current cost figures.
-- **CMS (Centers for Medicare & Medicaid Services), "Medicare & You" Handbook**: Published annually; available free at Medicare.gov or by calling 1-800-MEDICARE.
-- **Social Security Administration, "Extra Help with Medicare Prescription Drug Plan Costs" (Publication No. 05-10508)**: Official guide to the Low Income Subsidy program and how to apply.
-- **AARP Medicare Resource Center (aarp.org/health/medicare-insurance)**: Plain-language comparisons of Medigap, Medicare Advantage, and Part D plans.
-- **State Health Insurance Assistance Programs (SHIPs)**: Free, unbiased one-on-one counseling in every state; find your local SHIP at shiphelp.org.
+- [Medicare & You Handbook](https://www.medicare.gov/medicare-and-you): Official annual CMS handbook on Medicare coverage, available at Medicare.gov.
+- [Social Security Administration, Extra Help with Medicare Prescription Drug Plan Costs](https://www.ssa.gov/pubs/EN-05-10508.pdf): SSA publication 05-10508 on the Extra Help program and how to apply.
+- [AARP Medicare Resource Center](https://www.aarp.org/medicare/): Plain-language Medicare resources and information from AARP.
+- [SHIP TA Center: State Health Insurance Assistance Programs](https://www.shiphelp.org/): Free Medicare counseling from your local SHIP program; find your state's program here.
 
 ---
 

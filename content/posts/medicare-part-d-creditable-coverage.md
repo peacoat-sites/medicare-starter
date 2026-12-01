@@ -105,8 +105,7 @@ Worked examples:
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official Part D late enrollment penalty rules, base beneficiary premium figures (2026: $38.99), and creditable coverage notice requirements
 - [Medicare.gov](https://www.medicare.gov/drug-coverage-part-d/costs-for-medicare-drug-coverage/part-d-late-enrollment-penalty): Medicare's official explanation of the late enrollment penalty calculation
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): Free counseling resource for Medicare creditable coverage questions, available in all 50 states
-- CMS Creditable Coverage Guidance for Plan Sponsors (2026): Actuarial equivalence standards and model notice language for insurers
-- CMS Medicare Part D Enrollment Data: general program and enrollment reporting
+- [CMS, Creditable Coverage and Late Enrollment Penalty](https://www.cms.gov/medicare/enrollment-renewal/part-d-plans/creditable-coverage-and-late-enrollment-penalty): CMS page on Part D creditable coverage guidance and model notices.
 
 ---
 

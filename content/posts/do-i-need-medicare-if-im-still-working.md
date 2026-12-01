@@ -107,7 +107,7 @@ Also worth saying clearly: turning 65 is not the same thing as Medicare being au
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Primary source for coordination of benefits rules, employer size thresholds, and penalty calculations.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): State-by-state free counseling resources for Medicare beneficiaries.
 - [IRS Publication 969 (current year)](https://www.irs.gov/pub/irs-pdf/p969.pdf): HSA contribution rules and Medicare interaction.
-- Social Security Administration: Automatic enrollment rules for those already receiving benefits.
+- [Social Security Administration](https://www.ssa.gov): Official SSA site with information on benefits and Medicare enrollment.
 
 ---
 

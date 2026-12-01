@@ -95,7 +95,7 @@ There is no firm nationwide figure here on how often people use this pathway suc
 
 - [Social Security Administration: Disability Benefits and Medicare](https://www.ssa.gov/benefits/medicare/): Official SSA guidance on how SSDI recipients become Medicare eligible, including the 24-month waiting period and exceptions for ALS and ESRD.
 - [Centers for Medicare & Medicaid Services: Medicare & You Handbook](https://www.medicare.gov/medicare-and-you): The official annual Medicare handbook, current as of 2026, covering all parts and enrollment rules.
-- [CMS: Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-program): State-by-state resource on income-based programs that help cover Medicare premiums and cost-sharing.
+- [Medicare.gov: Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs): Information on income-based state programs that help pay Medicare premiums and cost-sharing.
 - [Social Security Administration: Ticket to Work Program](https://www.ssa.gov/work/): Information on the Trial Work Period and Extended Period of Eligibility for disabled beneficiaries who want to return to work.
 - [AARP Medicare Resource Center](https://www.aarp.org/health/medicare-insurance/): Plain-language guides on Medicare eligibility, Extra Help, and coverage options for people with disabilities.
 

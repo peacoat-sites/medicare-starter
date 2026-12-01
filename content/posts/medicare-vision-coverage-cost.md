@@ -115,8 +115,8 @@ This is genuinely one of those areas where talking to a real human saves money. 
 - [Medicare.gov](https://www.medicare.gov/): Official Medicare benefits information, plan finder tool, 2026 Part B deductible and premium figures
 - [KFF (Kaiser Family Foundation)](https://www.kff.org/): Medicare Advantage enrollment data and plan benefit surveys, 2026
 - [SHIP National Technical Assistance Center (shiphelp.org)](https://www.shiphelp.org/): Free Medicare counseling program directory and benefit guidance
-- CMS (Centers for Medicare & Medicaid Services): Medicare Benefit Policy Manual, Chapter 15, Covered Medical and Other Health Services
-- National Eye Institute: Prevalence and cost data for age-related eye conditions in adults 65+
+- [CMS: Medicare Benefit Policy Manual, Chapter 15](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.pdf): Covered medical and other health services.
+- [National Eye Institute](https://www.nei.nih.gov/): NIH institute homepage covering eye health research and information.
 
 ---
 

@@ -97,10 +97,9 @@ And finally: the tool is updated continuously, but if you're searching in the sp
 ## Sources
 
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare): Official CMS tool for comparing Medicare Advantage and Part D plans by zip code
-- CMS Medicare Plan Finder User Guide (2026): Official documentation on Plan Finder data sources, star ratings methodology, and drug cost estimation
 - [AARP Medicare Resource Center](https://www.aarp.org/health/medicare-insurance/): Consumer guides on understanding Medicare plan types, Medigap, and enrollment periods
-- Kaiser Family Foundation (KFF) Medicare Advantage Data Reports: Annual analysis of plan availability, premiums, and coverage trends by county and zip code
-- CMS Medicare & You Handbook 2026: Official annual handbook covering Parts A, B, C, and D, enrollment rules, and cost-sharing structures
+- [KFF, Medicare Advantage Plan Availability Varies Widely by County for 2027](https://www.kff.org/medicare/medicare-advantage-plan-availability-varies-widely-by-county-for-2027/): KFF analysis of Medicare Advantage plan availability by county.
+- [CMS, Medicare & You Handbook](https://www.medicare.gov/basics/forms-publications-mailings/mailings/other/medicare-you-handbook): Official CMS annual handbook on Medicare coverage, enrollment, and costs.
 
 ---
 

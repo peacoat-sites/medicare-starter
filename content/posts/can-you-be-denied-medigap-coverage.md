@@ -108,8 +108,8 @@ Not ideal. But better than being uninsured for major cost-sharing.
 - [Medicare.gov](https://www.medicare.gov): Official federal Medicare resource for plan comparison, enrollment periods, and Medigap standardized plan details
 - [SHIP National Technical Assistance Center (shiphelp.org)](https://www.shiphelp.org): Free state-by-state Medicare counseling; authoritative on local Medigap rules
 - [Centers for Medicare & Medicaid Services (CMS), "Choosing a Medigap Policy" guide](https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf): Federal publication on Medigap rights, underwriting rules, and guaranteed issue protections (updated regularly)
-- National Association of Insurance Commissioners (NAIC): Tracks state-level Medigap regulatory variations and consumer protection rules
-- Kaiser Family Foundation (KFF): Research on Medicare beneficiary coverage gaps and supplemental insurance enrollment patterns
+- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org): Organization of state insurance regulators, with resources on insurance regulation and consumer protection.
+- [KFF: Medicare Research and Data](https://www.kff.org/topic/medicare/): KFF research and data on Medicare, including coverage and supplemental insurance topics.
 
 ---
 

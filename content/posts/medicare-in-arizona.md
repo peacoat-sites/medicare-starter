@@ -97,7 +97,7 @@ Scenario: A 68-year-old recently divorced woman in Flagstaff, new to Medicare, c
 - [Centers for Medicare & Medicaid Services (CMS) Medicare Plan Finder](https://www.medicare.gov/plan-compare/): County-level data on plan availability and premiums, 2026 plan year.
 - [Arizona Department of Insurance and Financial Institutions, SHIP Program](https://www.azinsurance.gov/): State-level counseling program information and contact details.
 - [SHIP Locator, shiphelp.org](https://www.shiphelp.org/): National directory for finding local SHIP counselors by state.
-- CMS 2026 Medicare & You Handbook: Annual official overview of Medicare benefits, costs, and coverage rules.
+- [CMS, Medicare & You Handbook](https://www.medicare.gov/publications/10050-medicare-and-you.epub): Official CMS annual overview of Medicare benefits, costs, and coverage rules.
 
 ---
 

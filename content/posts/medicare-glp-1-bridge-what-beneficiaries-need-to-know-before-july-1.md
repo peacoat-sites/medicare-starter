@@ -74,7 +74,6 @@ The GLP-1 Bridge is genuinely historic. Medicare has never covered drugs prescri
 
 ## Sources
 
-- [CMS, Information for Medicare Beneficiaries: Medicare GLP-1 Bridge](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-medicare-beneficiaries) (June 2026)
 - [Medicare Rights Center, GLP-1 Weight-Loss Drug Demonstration Begins July 2026](https://www.medicarerights.org/medicare-watch/2026/06/04/glp-1-weight-loss-drug-demonstration-begins-july-2026) (June 4, 2026)
 - [NCOA, Medicare GLP-1 Bridge Program: Eligibility, Costs, and Coverage](https://www.ncoa.org/article/expanding-access-to-weight-loss-medications-the-medicare-glp-1-bridge-program/) (June 2026)
 - [KFF, What Medicare's Temporary Program Covering GLP-1s for Obesity Means for Beneficiaries](https://kfforg.substack.com/p/what-medicares-temporary-program) (June 2026)

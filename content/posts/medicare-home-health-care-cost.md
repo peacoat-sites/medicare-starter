@@ -102,7 +102,7 @@ I don't have reliable national data on average waiver wait times broken down by 
 - [Genworth Cost of Care Survey](https://www.genworth.com/aging-and-you/finances/cost-of-care.html): Annual survey of home care, assisted living, and nursing facility costs by state and city
 - [CMS Home Health Quality Reporting Program](https://www.cms.gov/Medicare/Quality-Initiatives-Patient-Assessment-Instruments/HomeHealthQualityInits): Source for agency-level outcome data published on Care Compare
 - [SHIP National Network (shiphelp.org)](https://www.shiphelp.org/): Free Medicare counseling directory by state
-- Centers for Medicare & Medicaid Services, Medicare Benefit Policy Manual, Chapter 7: Home Health Services. The actual regulatory language governing eligibility.
+- [CMS, Medicare Benefit Policy Manual, Chapter 7: Home Health Services](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c07.pdf): Official CMS manual chapter on home health eligibility and coverage.
 
 ---
 

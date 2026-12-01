@@ -93,8 +93,7 @@ One thing worth checking when you evaluate a carrier: how often it has raised HD
 - [Medicare.gov](https://www.medicare.gov/): Official Medicare plan comparison, Medigap rules by state, and enrollment period information
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): 2026 Medigap benefit standardization charts and annual deductible figures
 - [Medicare & You 2026 Handbook](https://www.medicare.gov/Pubs/pdf/10050-Medicare-and-You.pdf): CMS's official annual handbook covering supplement plan details
-- A.M. Best Company: Financial strength ratings for insurance carriers (used to evaluate insurer stability)
-- Kaiser Family Foundation (KFF): Research on Medigap enrollment trends and cost-sharing analysis
+- [KFF (Kaiser Family Foundation)](https://www.kff.org/): Independent health policy research, polling, and news.
 
 ---
 

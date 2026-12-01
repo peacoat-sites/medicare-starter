@@ -87,11 +87,11 @@ This matters most for people with chronic conditions who cycle in and out of car
 
 ## Sources
 
-- **Centers for Medicare & Medicaid Services (CMS)**: Medicare & You handbook (updated annually), covers current Part A deductible and coinsurance amounts, available at Medicare.gov
-- **Medicare.gov**: Official plan finder and cost comparison tool at medicare.gov/plan-compare
-- **Medicare.gov**: "Inpatient hospital care" and "Skilled nursing facility (SNF) care" benefit pages with current cost figures
-- **State Health Insurance Assistance Program (SHIP)**: Free Medicare counseling by state, directory at shiphelp.org
-- **AARP**: Medicare supplement plan comparison resources at aarp.org/health/medicare-insurance
+- [Medicare & You handbook](https://www.medicare.gov/medicare-and-you): Official CMS handbook overview of Medicare benefits and costs, available at Medicare.gov.
+- [Medicare.gov Plan Compare](https://www.medicare.gov/plan-compare): Official Medicare plan finder and cost comparison tool.
+- [Medicare.gov: Inpatient hospital care](https://www.medicare.gov/coverage/inpatient-hospital-care): Official Medicare coverage page for inpatient hospital care benefits and costs.
+- [SHIP TA Center: State Health Insurance Assistance Programs](https://www.shiphelp.org/): Free Medicare counseling by state; directory of local SHIP programs.
+- [AARP: Medicare](https://www.aarp.org/medicare/): Medicare resources and information from AARP.
 
 ---
 

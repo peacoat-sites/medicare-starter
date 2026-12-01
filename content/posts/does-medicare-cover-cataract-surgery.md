@@ -89,9 +89,8 @@ That fourth step is easy to overlook. The form goes in front of you, everything 
 
 - [Medicare.gov](https://www.medicare.gov/): Official Medicare coverage details for cataract surgery and eyewear benefits, current as of 2026
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Physician Fee Schedule and Outpatient Prospective Payment System data
-- American Academy of Ophthalmology (2026): Cataract surgery statistics and IOL outcomes guidance
-- *Ophthalmology* journal (2021): Systematic review of monofocal vs. multifocal IOL patient satisfaction outcomes
-- Kaiser Family Foundation: Medicare beneficiary cost-sharing and Medigap coverage analysis
+- [American Academy of Ophthalmology](https://www.aao.org/): Homepage of the professional organization for eye physicians, with clinical and patient eye care information
+- [KFF: Medicare Research and Data](https://www.kff.org/topic/medicare/): KFF research and data on Medicare, including cost-sharing and Medigap coverage.
 
 ---
 

@@ -101,8 +101,7 @@ Drug tiers matter enormously. A generic statin might cost you $5 per fill. A spe
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official 2026 Medicare cost-sharing figures including Part A, B, and D parameters
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): Official plan comparison tool for Part D and Medicare Advantage
 - [AARP Medicare Resource Center](https://www.aarp.org/health/medicare-insurance/): Consumer-oriented guides to Medigap standardized plans and enrollment
-- CMS Medicare & You 2026 Handbook: Annual official handbook covering current benefits, costs, and rights
-- Kaiser Family Foundation Medicare Cost-Sharing Analysis: Research on beneficiary out-of-pocket exposure under Original Medicare vs. Advantage plans
+- [Medicare & You Handbook](https://www.medicare.gov/medicare-and-you): Official annual CMS handbook covering Medicare benefits, costs, and rights.
 
 ---
 

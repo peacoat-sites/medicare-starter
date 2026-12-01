@@ -98,7 +98,6 @@ Here is something many people miss: a formulary exception is technically a type 
 - [CMS Office of Medicare Hearings and Appeals (OMHA)](https://www.hhs.gov/omha): Annual reports on ALJ hearing volumes, timelines, and reversal rates
 - [Medicare.gov](https://www.medicare.gov/): Beneficiary-facing appeals guide and CMS-20027 form download
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): Free local counseling for Medicare beneficiaries navigating appeals
-- Medicare Rights Center, *Beneficiary Rights in the Medicare Appeals Process* (2025): Policy analysis of denial and reversal trends across all five appeal levels
 
 ---
 

@@ -127,9 +127,8 @@ Build your short list of plans to compare before your SHIP appointment using the
 
 - [Medicare.gov Plan Finder](https://www.medicare.gov/): Official federal tool for comparing Medicare Advantage and Part D plan costs by ZIP code, drug list, and pharmacy.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): Directory of free, unbiased Medicare counseling services in every state.
-- Kaiser Family Foundation Medicare Policy Analysis (current): Ongoing research on Medicare Advantage enrollment trends, out-of-pocket costs, and benefit design.
-- Centers for Medicare and Medicaid Services (CMS), 2026 Medicare & You Handbook: Official annual reference for Part A, B, C, and D costs, rules, and enrollment windows.
-- JAMA Internal Medicine, "Out-of-Pocket Spending Among Medicare Beneficiaries" (2022): Peer-reviewed analysis of how out-of-pocket costs vary by plan type and health status.
+- [KFF: Medicare Research and Data](https://www.kff.org/topic/medicare/): Ongoing KFF research and analysis on Medicare, including Medicare Advantage and benefit design.
+- [CMS, Medicare & You Handbook](https://www.medicare.gov/publications/10050-medicare-and-you.pdf): Official CMS handbook (Pub. 10050) covering Medicare Parts A, B, C, and D costs, rules, and enrollment.
 
 ---
 

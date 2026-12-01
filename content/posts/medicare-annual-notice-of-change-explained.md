@@ -101,11 +101,11 @@ The other common mistake is waiting until November or early December to look at 
 
 ## Sources
 
-- **Centers for Medicare & Medicaid Services (CMS):** Official Medicare.gov plan finder tool and regulatory guidance on ANOC requirements
-- **Medicare & You Handbook:** Annual CMS publication detailing enrollment periods, plan types, and coverage rules
-- **State Health Insurance Assistance Program (SHIP), shiphelp.org:** Free Medicare counseling resources by state
-- **AARP Medicare Resource Center:** Plain-language explanations of Medicare plan comparison and enrollment
-- **Code of Federal Regulations, 42 CFR Part 423:** Federal rules governing Part D plan notification requirements, including ANOC timing
+- [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare): Official CMS tool for comparing Medicare health and drug plans.
+- [Medicare & You Handbook](https://www.medicare.gov/medicare-and-you): Official annual CMS handbook on Medicare enrollment, plan types, and coverage.
+- [SHIP TA Center (shiphelp.org)](https://www.shiphelp.org/): Directory to find free Medicare counseling from local State Health Insurance Assistance Programs.
+- [AARP Medicare Resource Center](https://www.aarp.org/medicare/): Plain-language Medicare resources and information from AARP.
+- [eCFR: 42 CFR Part 423](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-423): Federal regulations for the Voluntary Medicare Prescription Drug Benefit (Part D).
 
 ---
 

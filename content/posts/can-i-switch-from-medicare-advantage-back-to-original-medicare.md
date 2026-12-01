@@ -94,8 +94,8 @@ As of July 2026, CMS continues to allow most of this process to be completed onl
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare): Official CMS tool for comparing Medicare Advantage and Part D plans, including cost and coverage details.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official federal source for Medicare enrollment rules, Special Enrollment Period criteria, and coverage guidelines.
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): Federally funded, free counseling program for Medicare beneficiaries in every state.
-- "Medicare & You 2026" (CMS, 2026): The official annual Medicare handbook, updated yearly, covering enrollment periods, plan types, and rights.
-- Kaiser Family Foundation, Medicare Policy Research: Ongoing analysis of Medicare Advantage enrollment trends, plan availability, and beneficiary experiences.
+- [Medicare & You (CMS)](https://www.medicare.gov/publications/10050-medicare-and-you.pdf): Official annual Medicare handbook covering enrollment, plan types, and rights.
+- [KFF: Medicare Research and Data](https://www.kff.org/topic/medicare/): Ongoing KFF research and analysis on Medicare, including Medicare Advantage enrollment and plan trends.
 
 ---
 

@@ -141,8 +141,8 @@ Finally, think about next year, not just today. Your health needs will change. A
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): Official CMS tool for comparing Medicare Advantage and Part D plans by zip code, with real-time formulary and cost data.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): 2026 Medicare Advantage and Part D landscape data, including enrollment figures and star rating methodology.
 - [SHINE Florida (SHIP)](https://www.shiphelp.org/): Florida's State Health Insurance Assistance Program, offering free Medicare counseling statewide.
-- Kaiser Family Foundation Medicare Policy Research (2025): Annual analysis of Medicare Advantage enrollment trends, benefits, and county-level plan availability.
-- Florida Agency for Health Care Administration (AHCA): State-level data on Medicare enrollment by county and plan type in Florida.
+- [KFF: Medicare research and data](https://www.kff.org/topic/medicare/): Kaiser Family Foundation research, analysis, and data on Medicare and Medicare Advantage.
+- [Florida Agency for Health Care Administration (AHCA)](https://ahca.myflorida.com/): Florida state agency overseeing health care, including Medicaid and health data.
 
 ---
 

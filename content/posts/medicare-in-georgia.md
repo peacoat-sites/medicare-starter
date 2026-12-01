@@ -110,11 +110,11 @@ Step 6 is where things can go wrong. Online directories aren't always current. A
 
 ## Sources
 
-- **Medicare.gov**: Official Medicare plan finder, cost information, and enrollment tools maintained by the Centers for Medicare and Medicaid Services (CMS)
-- **CMS.gov**: 2026 Medicare Part B and Part D premiums and cost-sharing figures announced by the Centers for Medicare and Medicaid Services
-- **GeorgiaCares / Georgia SHIP**: Georgia's State Health Insurance Assistance Program, reachable at 1-866-552-4464; free, unbiased local counseling
-- **Social Security Administration (SSA.gov)**: Extra Help / LIS enrollment, Medicare enrollment for those not on Social Security benefits
-- **Georgia Division of Family and Children Services (DFCS)**: Medicare Savings Program eligibility and applications for Georgia residents
+- [Medicare.gov](https://www.medicare.gov/): Official Medicare website from CMS with plan finder, cost information, and enrollment resources.
+- [Centers for Medicare & Medicaid Services (CMS.gov)](https://www.cms.gov/): Official CMS homepage with Medicare program information, including premiums and cost-sharing.
+- [GeorgiaCares](https://www.georgiacares.com): Georgia's State Health Insurance Assistance Program offering free, unbiased local Medicare counseling.
+- [Social Security Administration](https://www.ssa.gov): Extra Help/LIS information and Medicare enrollment.
+- [Georgia Division of Family and Children Services (DFCS)](https://dfcs.georgia.gov/): Georgia Department of Human Services agency for benefits applications, including Medicare Savings Programs.
 
 ---
 

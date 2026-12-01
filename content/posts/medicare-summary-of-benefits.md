@@ -91,7 +91,7 @@ If you've lost yours and can't find it online, call 1-800-MEDICARE (1-800-633-42
 
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): Official tool for comparing Medicare Advantage and Part D plan documents, including Summaries of Benefits.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Regulatory guidance on standardized plan document requirements and beneficiary rights.
-- CMS Medicare & You Handbook (2026 edition): Annual reference covering Original Medicare, Advantage plans, and supplemental coverage, mailed to all Medicare beneficiaries each fall.
+- [CMS Medicare & You Handbook](https://www.medicare.gov/basics/forms-publications-mailings/mailings/other/medicare-you-handbook): Official annual handbook on Medicare coverage and options.
 - [KFF (Kaiser Family Foundation) Medicare Advantage Enrollment & Plan Availability Data](https://www.kff.org/medicare/): Annual analysis of plan availability, premiums, and benefit structures by market.
 
 ---

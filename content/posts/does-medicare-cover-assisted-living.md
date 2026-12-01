@@ -86,7 +86,7 @@ If you want to research your plan options yourself, [Medicare.gov](https://www.m
 - [Kaiser Family Foundation (2023)](https://www.kff.org/medicare/): Survey data on Medicare beneficiary understanding of long-term care coverage
 - [Medicare.gov](https://www.medicare.gov/): Official CMS resource for coverage rules, skilled nursing facility criteria, and plan comparison tools
 - [AARP Medicare Resource Center](https://www.aarp.org/health/medicare-insurance/): Plain-language explainers on Medicare coverage limits and long-term care planning
-- [Medicaid.gov HCBS Waiver Information](https://www.medicaid.gov/medicaid/home-community-based-services/index.html): State-by-state data on Home and Community Based Services waiver programs
+- [Medicaid.gov: Home & Community Based Services](https://www.medicaid.gov/medicaid/home-community-based-services): Official CMS page on Medicaid Home and Community Based Services programs and waivers.
 
 ---
 

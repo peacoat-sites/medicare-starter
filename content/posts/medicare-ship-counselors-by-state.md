@@ -96,11 +96,11 @@ AARP's Medicare resource center at [aarp.org/health/medicare-insurance](https://
 
 ## Sources
 
-- **Administration for Community Living (ACL)**: SHIP National Technical Assistance Center information and state program directory at shiphelp.org
-- **Centers for Medicare & Medicaid Services (CMS)**: Medicare.gov official plan comparison tools, enrollment period rules, and appeals guidance
-- **Eldercare Locator (U.S. Administration on Aging)**: Local resource directory at eldercare.acl.gov, including SHIP referrals by zip code
-- **1-800-MEDICARE**: Official Medicare helpline documentation and SHIP referral service
-- **AARP**: Medicare insurance education and plan information at aarp.org/health/medicare-insurance
+- [SHIP National Technical Assistance Center](https://www.shiphelp.org/): Information on getting Medicare help from local SHIP programs.
+- [Centers for Medicare & Medicaid Services: Medicare.gov](https://www.medicare.gov/): Official Medicare site with plan information and enrollment guidance.
+- [Eldercare Locator (Administration for Community Living)](https://eldercare.acl.gov/home): Directory to find local aging and elder care resources.
+- [Contact Medicare (Medicare.gov)](https://www.medicare.gov/about-us/contact-medicare): Official ways to contact Medicare, including 1-800-MEDICARE.
+- [AARP Medicare resources](https://www.aarp.org/medicare/): Medicare information and resources from AARP.
 
 ---
 

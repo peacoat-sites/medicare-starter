@@ -84,7 +84,6 @@ The prior authorization requirement is the one that deserves the most attention.
 
 ## Sources
 
-- [Medicare.gov DME coverage page](https://www.medicare.gov/coverage/durable-medical-equipment-dme-coverage): Official coverage rules, supplier lookup tool, and CBA information, current as of July 2026.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): 2026 Part B deductible figures, competitive bidding program details, and CMN requirements.
 - [CMS Competitive Bidding Program documentation](https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/DMEPOSCompetitiveBid): Lists of CBAs and contract suppliers by equipment category.
 - [Medicare & You 2026 Handbook](https://www.medicare.gov/publications/10050-medicare-and-you.pdf): Official annual handbook covering DME cost-sharing and enrollment rules.

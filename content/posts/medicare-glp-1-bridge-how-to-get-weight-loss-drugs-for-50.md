@@ -78,7 +78,6 @@ This is a genuinely historic moment for Medicare coverage. After decades of excl
 - [CMS Press Release: $50 Monthly Access to GLP-1 Medications for Medicare Beneficiaries](https://www.cms.gov/newsroom/press-releases/coming-soon-cms-provide-50-monthly-access-glp-1-medications-medicare-beneficiaries) (May 6, 2026)
 - [GLP-1 Weight-Loss Drug Demonstration Begins July 2026, Medicare Rights Center](https://www.medicarerights.org/medicare-watch/2026/06/04/glp-1-weight-loss-drug-demonstration-begins-july-2026) (June 4, 2026)
 - [Medicare to Launch Weight Loss Drug Option in July with $50 Copay, NPR](https://www.npr.org/2026/05/06/nx-s1-5812662/medicare-bridge-glp1-drugs-copay) (May 6, 2026)
-- [CMS Information for Medicare Beneficiaries, GLP-1 Bridge](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-medicare-beneficiaries) (June 2026)
 
 ---
 

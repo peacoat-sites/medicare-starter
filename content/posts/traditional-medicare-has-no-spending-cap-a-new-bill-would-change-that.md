@@ -67,7 +67,6 @@ The Medicare Cost Cap Act is unlikely to become law this year. But it names a re
 
 ## Sources
 
-- [Senate Finance Committee, Medicare Cost Cap Act Press Release](https://www.finance.senate.gov/ranking-members-news/blunt-rochester-wyden-schumer-lead-legislation-to-cap-medicare-costs-for-seniors) (June 25, 2026)
 - [KFF Health News / CBS News, Democrats To Propose Bill Capping Out-of-Pocket Medicare Costs](https://www.cbsnews.com/news/democrats-medicare-costs-out-of-pocket/) (June 25, 2026)
 - [MedCity News, New Bill Led by Democrats Aims to Cap Medicare Out-of-Pocket Costs](https://medcitynews.com/2026/06/new-bill-led-by-democrats-aims-to-cap-medicare-out-of-pocket-costs/) (June 27, 2026)
 - [The Current GA, New Legislation Targets Out-of-Pocket Costs for Traditional Medicare Enrollees](https://thecurrentga.org/2026/06/25/new-legislation-targets-out-of-pocket-costs-for-traditional-medicare-enrollees/) (June 25, 2026)

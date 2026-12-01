@@ -109,7 +109,7 @@ Don't wait on step 5 if you think there's been a mistake. The process takes time
 - [Social Security Administration (SSA.gov)](https://www.ssa.gov/medicare/): Handles Part A and B enrollment; authoritative source for SEP documentation requirements.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Publishes annual premium and penalty figures, including national base beneficiary premium for Part D.
 - [AARP Medicare Resource Center](https://www.aarp.org/health/medicare-insurance/): Practical state-by-state guides to Medicare Savings Programs, Extra Help, and supplemental coverage options.
-- Kaiser Family Foundation Medicare Policy (KFF.org): Independent research and data on Medicare enrollment trends, penalty impacts, and beneficiary demographics.
+- [KFF: Medicare](https://www.kff.org/topic/medicare/): Research and data on Medicare from KFF.
 
 ---
 

@@ -105,7 +105,6 @@ Same Medicare. Different rules. That asymmetry bothers people when they discover
 - [Social Security Administration, Form SSA-44](https://www.ssa.gov/forms/ssa-44.pdf): The official form for requesting IRMAA reconsideration based on a life-changing event.
 - [CMS IRMAA Determination](https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/Ratebooks-and-Supporting-Data): CMS documentation on income-related premium adjustments.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): Free Medicare counseling resources by state.
-- Kaiser Family Foundation Medicare Policy Research (2025): Annual analyses of Medicare premium trends and beneficiary cost burdens.
 
 ---
 

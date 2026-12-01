@@ -106,8 +106,7 @@ Step four: Check the prior authorization requirements for hearing aids and denta
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official data on Medicare Advantage plan counts, benefit expansion rules, and enrollment figures.
 - [Medicare.gov Plan Compare Tool](https://www.medicare.gov/plan-compare/): The authoritative source for comparing available MA plans by zip code, premium, and benefit type.
 - [Medicare & You 2026 Handbook](https://www.medicare.gov/medicare-and-you): CMS's official annual guide explaining all Medicare coverage categories including MA extra benefits.
-- KFF (Kaiser Family Foundation): Annual Medicare Advantage benefit and enrollment trend analyses, including data on OTC and supplemental benefit availability.
-- JAMA Internal Medicine (2023): Decker, S.L. et al., analysis of supplemental benefit availability across MA plan types and their association with enrollment growth.
+- [KFF: Medicare Research and Data](https://www.kff.org/topic/medicare/): KFF research and data on Medicare, including Medicare Advantage benefit and enrollment trends.
 
 ---
 

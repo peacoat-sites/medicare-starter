@@ -94,10 +94,9 @@ One common mistake is calling Medicare first and hoping the problem resolves fas
 
 ## Sources
 
-- [Office of Medicare Hearings and Appeals (OMHA) Annual Report](https://www.hhs.gov/omha/resources/statistics/annual-report/index.html): Annual statistics on Medicare appeal volumes and overturn rates by level.
-- [Centers for Medicare & Medicaid Services (CMS) Appeals Overview](https://www.cms.gov/Medicare/Appeals-and-Grievances): Official guidance on the five-level appeals process, forms, and timelines.
+- [CMS: Original Medicare (Fee-for-service) Appeals](https://www.cms.gov/medicare/appeals-grievances/fee-for-service): Official CMS guidance on the five-level Original Medicare appeals process.
 - [State Health Insurance Assistance Program (SHIP) National Network](https://www.shiphelp.org/): Free counseling resource for Medicare beneficiaries navigating disputes and appeals.
-- [Medicare.gov: How to Appeal a Medicare Decision](https://www.medicare.gov/claims-appeals/how-do-i-appeal-a-medicare-decision): Plain-language walkthrough of beneficiary appeal rights (current as of July 2026).
+- [Medicare.gov: Filing an appeal](https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals): Official Medicare.gov guidance on beneficiary appeal rights and how to file an appeal.
 - [Medicare Interactive (Medicare Rights Center)](https://www.medicareinteractive.org/): Nonprofit-produced resource with detailed appeal guidance, especially for Part C and Part D denials.
 
 ---

@@ -99,7 +99,7 @@ Medicare will pay for services provided by a licensed physical therapist (PT) or
 
 - [Medicare.gov](https://www.medicare.gov/): Official information on Medicare coverage, including therapy benefits, plan comparison tools, and the current annual therapy cap.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Government agency administering Medicare; publishes policy updates and coverage rules.
-- Physical Therapy Coverage under Medicare Part B (CMS Publication 100-02, Chapter 12): Detailed policy on when and how physical therapy is covered by Original Medicare.
+- [CMS, Medicare Benefit Policy Manual, Chapter 15: Covered Medical and Other Health Services](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.pdf): Policy on Part B coverage of services including physical therapy.
 - [The American Physical Therapy Association (APTA)](https://www.apta.org/): Professional organization offering patient resources on physical therapy and insurance coverage.
 
 ---

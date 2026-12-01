@@ -98,7 +98,7 @@ Third, look at the plan's service area map if it's an HMO. If you split time bet
 
 - [Kaiser Family Foundation: Medicare Advantage 2026 Enrollment Data](https://www.kff.org/medicare/): Annual tracking of MA enrollment by plan type, county, and carrier.
 - [HHS Office of Inspector General (2022): Medicare Advantage Provider Directory Report](https://oig.hhs.gov/): Found that 22% of providers listed in MA directories were unreachable or not accepting new patients at listed locations.
-- [CMS Medicare Managed Care Manual](https://www.cms.gov/regulations-and-guidance): Governs network adequacy standards and continuity-of-care requirements for MA plans.
+- [CMS Medicare Managed Care Manual, Chapter 17-F](https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/mc86c17f.pdf): Official CMS manual chapter covering continuity of care for Medicare Advantage plans.
 - [AARP Public Policy Institute: Rural Access in Medicare Advantage](https://www.aarp.org/ppi/): Documents provider scarcity in rural MA networks.
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare): Official CMS tool for comparing MA plans by doctor and drug coverage.
 

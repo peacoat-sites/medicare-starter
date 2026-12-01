@@ -119,11 +119,11 @@ A worked example: consider a 70-year-old single person in Ohio living on $1,400/
 
 ## Sources
 
-- [Medicare.gov premium information](https://www.medicare.gov/your-medicare-costs/medicare-costs-at-a-glance): Official 2026 Medicare cost figures
+- [Medicare.gov: Medicare Costs](https://www.medicare.gov/basics/costs/medicare-costs): Official Medicare.gov page with 2026 Part A and Part B cost figures.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): 2026 Part B, Part D, and IRMAA premium announcements
 - [Social Security Administration, Form SSA-44](https://www.ssa.gov/forms/ssa-44.pdf): IRMAA life-changing event appeal form
 - [AARP Medicare Resource Center](https://www.aarp.org/health/medicare-insurance/): Plan comparison tools and enrollment guidance
-- Kaiser Family Foundation Medicare Policy Resources: Research on Medicare Advantage enrollment trends and out-of-pocket cost comparisons
+- [KFF: Medicare Research and Data](https://www.kff.org/topic/medicare/): KFF research on Medicare, including Medicare Advantage enrollment trends and costs.
 
 ---
 

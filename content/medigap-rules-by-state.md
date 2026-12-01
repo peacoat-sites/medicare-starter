@@ -64,7 +64,6 @@ As of July 2026, all figures reflect the current plan year. Premium ranges move 
 
 ## Sources
 
-- [Medicare.gov: How to compare Medigap policies](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-policies) (2026)
+- [Medicare.gov: Compare Medigap Plan Benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): Official Medicare page comparing Medigap plan benefits.
 - [KFF: Medigap enrollment and premiums](https://www.kff.org/medicare/) (2025-2026 data)
 - [NAIC: Medicare Supplement Insurance model regulations](https://content.naic.org/) (current)
-- State insurance department consumer guides for CA, OR, NY, CT, WA, MO, and ME (2025-2026 editions)

@@ -122,7 +122,7 @@ Many people in Tom's position skip the comparison because they assume it is not 
 - [Centers for Medicare & Medicaid Services, 2026 Part D Benefit Parameters](https://www.cms.gov/): Annually updated official figures for deductible limits, TrOOP thresholds, and plan bid data
 - [Inflation Reduction Act of 2022, Medicare Drug Price Reform Provisions](https://www.congress.gov/): The federal legislation that introduced the $2,000 out-of-pocket cap, phased in through 2025-2026
 - [Kaiser Family Foundation, Medicare Part D in 2026](https://www.kff.org/): Independent policy analysis of Part D enrollment, costs, and structural changes under the IRA
-- [Social Security Administration, Extra Help Program](https://www.ssa.gov/medicare/part-d): Application and eligibility information for the Low Income Subsidy
+- [Social Security Administration, Extra Help](https://www.ssa.gov/medicare/part-d-extra-help): Application and eligibility information for the Part D Low-Income Subsidy.
 
 ---
 
