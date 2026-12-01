@@ -32,7 +32,7 @@ The Medicare Plan Finder at Medicare.gov is probably the single most useful free
 
 ## What the Medicare Plan Finder Actually Does (and What It Can't Do)
 
-Here's the honest version: the Plan Finder is a comparison tool that shows you Medicare Advantage (MA) plans and Medicare Part D (prescription drug) plans available in your specific zip code. It doesn't show you Medicare Supplement plans, sometimes called Medigap, because those are sold differently and aren't in the same federal database. That's a gap that trips people up constantly.
+Here's the honest version: the Plan Finder is a comparison tool that shows you Medicare Advantage (MA) plans and Medicare Part D (prescription drug) plans available in your specific zip code. It doesn't show you Medicare Supplement plans, sometimes called Medigap, because those are sold differently and aren't in the same federal database. That's a gap that trips people up constantly. For a state-level view of how many plans you can expect to see, our [2027 Medicare Advantage plans by state](/medicare-advantage-plans-by-state/) table summarizes CMS's plan files.
 
 Your zip code matters more than most people realize. Two people living ten miles apart can have dramatically different plan options. In a rural area of central Kansas, for example, you might see four or five Medicare Advantage plans, with one or two HMO (Health Maintenance Organization) options that have narrow networks. Drive into a metro area like Kansas City, and suddenly you're choosing among twenty or thirty plans. The Plan Finder filters all of this automatically based on where you live.
 
