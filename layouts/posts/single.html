@@ -93,7 +93,7 @@
       {{ end }}
     {{ end }}
     <!-- Content with inline Amazon product after 2nd H2 -->
-    <div class="post-content">
+    <div class="post-content{{ with findRE `^\s*<p>[A-Za-z]` .Content 1 }} has-dropcap{{ end }}">
     {{- $content := .Content -}}
     {{- $parts := split $content "</h2>" -}}
     {{- if ge (len $parts) 3 -}}

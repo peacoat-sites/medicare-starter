@@ -116,7 +116,8 @@ ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
 /* Editorial reading: larger body text, drop cap, Inter alternates */
 body { font-feature-settings: "cv11", "ss01"; }
 .post-content { font-size: 1.07rem; line-height: 1.78; }
-.post-content > p:first-child::first-letter { float: left; font-family: var(--serif, Georgia, serif); font-size: 3.5em; line-height: .82; font-weight: 700; padding: .08em .1em 0 0; color: var(--accent); }
+.post-content.has-dropcap > p:first-child:not(.affiliate-note), .post-content.has-dropcap > p.affiliate-note:first-child + p { display: flow-root; }
+.post-content.has-dropcap > p:first-child:not(.affiliate-note)::first-letter, .post-content.has-dropcap > p.affiliate-note:first-child + p::first-letter { float: left; font-family: var(--serif, Georgia, serif); font-size: 3.5em; line-height: .82; font-weight: 700; padding: .08em .1em 0 0; color: var(--accent); }
 .post-content h2 { letter-spacing: -0.012em; scroll-margin-top: 88px; }
 .post-content h3 { scroll-margin-top: 88px; }
 
