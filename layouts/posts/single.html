@@ -8,13 +8,10 @@
      Full layout: featured hero image + header + sidebar + ads
      ════════════════════════════════════════════════════════════ */}}
 
-<div class="post-wrap">
-  {{ $tocRail := .TableOfContents }}
-  {{ if and (templates.Exists "partials/toc.html") $tocRail (gt (len $tocRail) 150) }}
-  <aside class="toc-rail">{{ partial "toc.html" . }}</aside>
-  {{ end }}
-  <article class="post-main">
-
+{{ $hasRail := and (templates.Exists "partials/toc.html") .TableOfContents (gt (len .TableOfContents) 150) }}
+<header class="post-hero{{ if $hasRail }} has-rail{{ end }}">
+  <div class="post-hero-inner">
+  <div class="post-hero-body">
     <!-- Breadcrumb -->
     <nav class="breadcrumb">
       <a href="/">Home</a>
@@ -59,6 +56,17 @@
 .post-main .post-featured-image{margin-top:16px}
       }
     </style>
+  </div>
+  </div>
+</header>
+
+<div class="post-wrap">
+  {{ $tocRail := .TableOfContents }}
+  {{ if and (templates.Exists "partials/toc.html") $tocRail (gt (len $tocRail) 150) }}
+  <aside class="toc-rail">{{ partial "toc.html" . }}</aside>
+  {{ end }}
+  <article class="post-main">
+
 
     <!-- Featured Hero Image — same image shown on the article card -->
     {{ if .Params.image }}

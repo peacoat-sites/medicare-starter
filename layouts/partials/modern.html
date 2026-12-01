@@ -400,3 +400,57 @@ document.addEventListener('DOMContentLoaded', function () {
   .hero-authority.hero-v4, .hero-pill-dot { animation: none; }
 }
 </style>
+<style>/* modern-layer v4b (2026-12): article mini hero, same aurora as the homepage hero but static */
+.post-hero {
+  position: relative; isolation: isolate; overflow: hidden; color: #fff;
+  background:
+    radial-gradient(55% 130% at 10% 0%, color-mix(in srgb, var(--hero-c3) 42%, transparent), transparent 70%),
+    radial-gradient(50% 120% at 86% 8%, color-mix(in srgb, var(--hero-c2) 90%, transparent), transparent 72%),
+    radial-gradient(45% 100% at 64% 110%, color-mix(in srgb, var(--hero-c4) 85%, transparent), transparent 72%),
+    var(--hero-c1);
+}
+.post-hero::before {
+  content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(255,255,255,.15) 1px, transparent 1.3px);
+  background-size: 24px 24px;
+  -webkit-mask-image: radial-gradient(ellipse 50% 90% at 22% 30%, #000 10%, transparent 72%);
+  mask-image: radial-gradient(ellipse 50% 90% at 22% 30%, #000 10%, transparent 72%);
+}
+.post-hero::after {
+  content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.5'/></svg>");
+  opacity: .8; mix-blend-mode: soft-light;
+}
+.post-hero-inner { position: relative; z-index: 1; max-width: var(--max-w); margin: 0 auto; padding: 34px 24px 32px; display: grid; grid-template-columns: minmax(0,1fr) 300px; column-gap: 48px; }
+.post-hero-body { grid-column: 1 / -1; min-width: 0; }
+@media (min-width: 1101px) {
+  .post-hero.has-rail .post-hero-inner { max-width: 1360px; grid-template-columns: 230px minmax(0,1fr) 300px; }
+  .post-hero.has-rail .post-hero-body { grid-column: 2 / -1; }
+}
+@media (max-width: 900px) { .post-hero-inner { display: block; } }
+.post-hero + .post-wrap { padding-top: 30px; }
+:root body .post-hero .breadcrumb { color: rgba(255,255,255,.72) !important; margin: 0 0 14px; }
+:root body .post-hero .breadcrumb :is(a, span) { color: rgba(255,255,255,.72) !important; }
+:root body .post-hero .breadcrumb a { color: rgba(255,255,255,.9) !important; text-decoration: none; }
+:root body .post-hero .breadcrumb a:hover { color: #fff !important; text-decoration: underline; }
+:root body .post-hero .post-cat { display: inline-flex; align-items: center; padding: 5px 12px; margin: 0 0 14px; border-radius: 999px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); color: #fff !important; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+:root body .post-hero .post-title { color: #fff !important; text-wrap: balance; text-shadow: 0 2px 24px rgba(0,0,0,.25); max-width: 920px; margin: 0 0 16px; }
+:root body .post-hero .post-meta { color: rgba(255,255,255,.84) !important; border: 0 !important; padding: 0 !important; margin: 0 !important; }
+:root body .post-hero .post-meta :is(span, a, strong, time, em) { color: inherit !important; }
+:root body .post-hero .post-meta a:hover { color: #fff !important; }
+:root body .post-hero .post-meta img { border-color: rgba(255,255,255,.6) !important; }
+.post-hero .post-share .share-btn { border-color: rgba(255,255,255,.28); }
+:root body .post-hero .post-share::before { color: rgba(255,255,255,.84) !important; }
+@media (max-width: 720px) {
+  .post-hero-inner { padding: 20px 24px 22px; }
+  :root body .post-hero .breadcrumb { flex-wrap: nowrap; white-space: nowrap; overflow: hidden; margin-bottom: 10px; }
+  :root body .post-hero .breadcrumb > * { flex: none; }
+  :root body .post-hero .breadcrumb > :last-child { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  :root body .post-hero .post-cat { margin-bottom: 10px; padding: 4px 10px; }
+  :root body .post-hero .post-title { margin-bottom: 10px; }
+  :root body .post-hero .post-meta { font-size: .8rem; line-height: 1.45; }
+  .post-hero .post-meta .post-meta-main { gap: 2px 10px !important; }
+  .post-hero .post-share:not(.post-share-bottom) { display: none !important; }
+  .post-hero + .post-wrap { padding-top: 16px; }
+}
+</style>
