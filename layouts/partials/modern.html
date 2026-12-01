@@ -309,7 +309,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 <script>/* contrast guard: widgets and embedded post styles hard-code colors; fix boxes that stay light in dark mode and any text below 3:1 */
 (function(){
-  var root=document.querySelector('main')||document.body, dark=matchMedia('(prefers-color-scheme: dark)'), done=[], SKIP=/^(IMG|SVG|INPUT|BUTTON|SELECT|TEXTAREA|OPTION|VIDEO|IFRAME|CANVAS|SCRIPT|STYLE|PATH)$/i;
+  var root, dark=matchMedia('(prefers-color-scheme: dark)'), done=[], SKIP=/^(IMG|SVG|INPUT|BUTTON|SELECT|TEXTAREA|OPTION|VIDEO|IFRAME|CANVAS|SCRIPT|STYLE|PATH)$/i;
   function P(s){var m=s&&s.match(/-?[\d.]+(e-?\d+)?/g);if(!m||m.length<3)return null;var k=s.indexOf('color(')===0?255:1;return[m[0]*k,m[1]*k,m[2]*k,m[3]===undefined?1:+m[3]]}
   function L(c){function f(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)}return .2126*f(c[0])+.7152*f(c[1])+.0722*f(c[2])}
   function mix(t,b){return[t[0]*t[3]+b[0]*(1-t[3]),t[1]*t[3]+b[1]*(1-t[3]),t[2]*t[3]+b[2]*(1-t[3]),1]}
@@ -324,7 +324,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   function reset(){done.forEach(function(d){d[0].style.removeProperty(d[1]);d[0].__cgb=d[0].__cgt=0});done=[];run()}
   var q=0;function later(){if(q)return;q=1;setTimeout(function(){q=0;run()},250)}
-  function start(){(window.requestIdleCallback||setTimeout)(run);new MutationObserver(later).observe(root,{childList:true,subtree:true,characterData:true});if(dark.addEventListener)dark.addEventListener('change',reset)}
+  function start(){root=document.querySelector('main')||document.body;(window.requestIdleCallback||setTimeout)(run);new MutationObserver(later).observe(root,{childList:true,subtree:true,characterData:true});if(dark.addEventListener)dark.addEventListener('change',reset)}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 </script>
