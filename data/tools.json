@@ -58,5 +58,18 @@
       "penalty"
     ],
     "desc": "Every step and deadline for signing up at 65, with a free printable PDF."
+  },
+  {
+    "label": "2027 Plans by State",
+    "url": "/medicare-advantage-plans-by-state/",
+    "icon": "📊",
+    "match": [
+      "medicare advantage",
+      "plan finder",
+      "open enrollment",
+      "star rating",
+      "out-of-pocket maximum"
+    ],
+    "desc": "How many Medicare Advantage plans your state has for 2027, with $0 premiums and MOOP."
   }
 ]
