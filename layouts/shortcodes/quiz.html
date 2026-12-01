@@ -121,3 +121,8 @@
 })();
 </script>
 {{ end }}
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .quiz-email { background: color-mix(in srgb, #fff 10%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>

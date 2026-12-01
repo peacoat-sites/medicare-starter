@@ -175,7 +175,7 @@ body { font-feature-settings: "cv11", "ss01"; }
   :root body :is(h1, h2, h3, h4, h5, h6, label, legend, dt, strong, b, p, li, td, dd, figcaption, blockquote, summary) { color: var(--text); }
   :root body :is(small, time, .post-meta, .post-meta span, .hero-feature-read, .card-meta, .read-time, [class*="meta"], [class$="-sub"], [class*="desc"]:not([class*="btn"])) { color: var(--muted); }
   :root body :is(main, article, aside, section, .container) :is(span, div):not([class*="badge"]):not([class*="label"]):not([class*="btn"]):not([class*="chip"]):not([class*="pill"]):not([class*="tag"]) { color: inherit; }
-  :root body a:not([class*="btn"]):not([class*="cta"]):not([class*="chip"]):not(.hero-feature-card):not(.site-logo) { color: color-mix(in srgb, var(--accent) 62%, #fff); }
+  :root body a:not([class*="btn"]):not([class*="cta"]):not([class*="chip"]):not(.hero-feature-card):not(.site-logo):not(.beams-card-link) { color: color-mix(in srgb, var(--accent) 62%, #fff); }
   :root body :is(.post-content, .about-wrap, .ap-bio) a:not([class]) { color: color-mix(in srgb, var(--accent) 62%, #fff); }
   :root body .site-header a:not([class*="btn"]), :root body .site-footer a:not(.beams-card-link) { color: rgba(255,255,255,.86) !important; }
   @media (min-width: 769px) {
@@ -221,6 +221,13 @@ body { font-feature-settings: "cv11", "ss01"; }
   :root body :is(.toc, .toc-rail) #TableOfContents a { color: var(--text) !important; }
 }
 </style>
+<style>/* contrast + legibility fixes (Dec 2026 scan) */
+@media not (prefers-color-scheme: dark) { :root:root { --stone: #5b6676; } }
+@media (prefers-color-scheme: dark) { :root body .kt > div:first-child { color: color-mix(in srgb, var(--accent) 62%, #fff) !important; } }
+:root body :is(.article-cat, .post-cat, .hero-feature-badge, .hero-feature-cat, .beams-card-label) { font-size: 11px; }
+:root body p.disclaimer { font-size: 12px; }
+</style>
+
 <script type="speculationrules">
 {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/search/*"}},{"not":{"selector_matches":"[rel~=nofollow],[target=_blank]"}}]},"eagerness":"moderate"}]}
 </script>
