@@ -773,6 +773,156 @@ def keyword_to_slug(keyword: str) -> str:
 
 # ── ARTICLE GENERATION ────────────────────────────────────────────────────────
 
+# ── COST-OPTIMIZED LLM CALLS (2026-12) ───────────────────────────────────────
+# Big calls go through the Message Batches API (50% off) and fall back to a normal call if the batch
+# is slow. Sonnet 5.5 / Haiku 5.5 need an explicit effort or they return only a thinking block.
+WRITER_MODEL = "claude-sonnet-5-5"
+_CHEAP_DRAFT_SITES = {"chicken-keeper-guide", "rv-life-guide", "fixitrightway"}
+_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+
+def _draft_model(repo: str) -> str:
+    return "claude-haiku-5-5" if repo in _CHEAP_DRAFT_SITES else WRITER_MODEL
+
+
+def _llm(_batch: bool = True, **kw):
+    import time
+    import types
+    model = kw.get("model", "")
+    if model.endswith("5-5"):
+        kw.setdefault("output_config", {"effort": "low"})
+        kw["max_tokens"] = max(kw.get("max_tokens", 1024), 8000 if "haiku" in model else 4000)
+    client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
+    msg, used_batch = None, False
+    if _batch and os.environ.get("PUBLISH_BATCH", "1") == "1" and "tools" not in kw:
+        try:
+            b = client.messages.batches.create(requests=[{"custom_id": "a", "params": kw}])
+            deadline = time.time() + 45 * 60
+            while b.processing_status != "ended" and time.time() < deadline:
+                time.sleep(20)
+                b = client.messages.batches.retrieve(b.id)
+            if b.processing_status == "ended":
+                for r in client.messages.batches.results(b.id):
+                    if r.result.type == "succeeded":
+                        msg, used_batch = r.result.message, True
+            else:
+                client.messages.batches.cancel(b.id)
+                print("    [llm] batch slow, falling back to a standard call")
+        except Exception as e:
+            print(f"    [llm] batch unavailable ({e}); standard call")
+    if msg is None or not any(getattr(c, "type", "") == "text" for c in msg.content):
+        msg = client.messages.create(**kw)
+    u = msg.usage
+    print(f"    [llm] {model} batch={used_batch} in={u.input_tokens} out={u.output_tokens}")
+    return types.SimpleNamespace(content=[c for c in msg.content if getattr(c, "type", "") == "text"],
+                                 usage=u, stop_reason=msg.stop_reason)
+
+
+def _normalize_faq(content: str) -> str:
+    """Cheap drafts sometimes write FAQs as bare question H2s; fold a trailing run of them under one FAQ heading."""
+    if re.search(r"(?im)^#{2,3}[ \t]*(?:FAQs?\b|Frequently Asked|Common Questions|Questions People|Q\s*&\s*A)", content):
+        return content
+    lines = content.split("\n")
+    qidx = [i for i, l in enumerate(lines) if re.match(r"^## .+\?\s*$", l)]
+    if len(qidx) < 3:
+        return content
+    run = [qidx[-1]]
+    for i in reversed(qidx[:-1]):
+        if any(l.startswith("## ") for l in lines[i + 1:run[0]]):
+            break
+        run.insert(0, i)
+    if len(run) < 3:
+        return content
+    for i in run:
+        lines[i] = "###" + lines[i][2:]
+    lines.insert(run[0], "## Frequently Asked Questions\n")
+    return "\n".join(lines)
+
+
+def _ensure_sources(content: str, sources) -> str:
+    """Topical articles must keep their news source even if the fact-check pass dropped the line."""
+    links = [s for s in (sources or []) if s.get("url")]
+    missing = [s for s in links if s["url"] not in content]
+    if not missing:
+        return content
+    block = "\n".join(f"- [{s.get('title', 'Source')}]({s['url']})" + (f" ({s['published']})" if s.get("published") else "") for s in missing)
+    m = re.search(r"(?im)^## Sources[ \t]*\n", content)
+    if m:
+        return content[:m.end()] + "\n" + block + "\n" + content[m.end():]
+    return content.rstrip() + "\n\n## Sources\n\n" + block + "\n"
+
+
+def _fetch_text(url: str) -> str:
+    import html as _html
+    try:
+        r = requests.get(url, headers={"User-Agent": _UA, "Accept-Language": "en-US,en;q=0.9"}, timeout=20)
+        if r.status_code != 200:
+            return ""
+        h = re.sub(r"(?is)<(script|style|noscript|header|footer|nav|aside)[^>]*>.*?</\1>", " ", r.text)
+        paras = [re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", p))).strip() for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", h)]
+        return "\n".join(p for p in paras if len(p) > 60)[:9000]
+    except Exception:
+        return ""
+
+
+def _feed_brief(scope_lead: str, scope: str, recent_topics, current_date: str):
+    """Free replacement for the web_search radar: Bing News RSS (last week) + the chosen article's own text."""
+    import html as _html
+    import urllib.parse as _up
+    items = []
+    try:
+        r = requests.get("https://www.bing.com/news/search", params={"q": scope_lead, "format": "rss", "qft": 'interval="8"'},
+                         headers={"User-Agent": _UA}, timeout=20)
+        for it in re.findall(r"<item>(.*?)</item>", r.text, re.S):
+            t = _html.unescape((re.search(r"<title>(.*?)</title>", it, re.S) or [None, ""])[1]).strip()
+            link = _html.unescape((re.search(r"<link>(.*?)</link>", it, re.S) or [None, ""])[1]).strip()
+            u = _up.parse_qs(_up.urlparse(link).query).get("url", [link])[0]
+            d = (re.search(r"<pubDate>(.*?)</pubDate>", it) or [None, ""])[1][:16]
+            desc = _html.unescape(re.sub(r"<[^>]+>", "", (re.search(r"<description>(.*?)</description>", it, re.S) or [None, ""])[1]))
+            if t and u.startswith("http") and "msn.com" not in u:
+                items.append({"title": t, "url": u, "published": d, "desc": desc[:240]})
+    except Exception as e:
+        print(f"    [topical] feed error: {e}")
+    if not items:
+        print("    [topical] no feed items")
+        return None
+    listing = "\n".join(f"[{i}] {x['title']} | source: {_up.urlparse(x['url']).netloc.replace('www.', '')} ({x['published']}): {x['desc'][:160]}" for i, x in enumerate(items[:15]))
+    covered = "; ".join(recent_topics) or "none"
+    try:
+        pick = _llm(_batch=False, model="claude-haiku-5-5", max_tokens=2000, messages=[{"role": "user", "content": (
+            f"A U.S. website covers {scope}. Already covered recently: {covered}.\n"
+            "From these news items, list the indices of up to 3 that would make the most useful and genuinely relevant article "
+            "for this site's readers and are not already covered. Only pick items published by established news organizations, recognized trade publications, government agencies or universities (not blogs, aggregators, press-release mills or unrelated sites); if none qualify, reply NONE. Skip celebrity items, crime blotter, and anything outside the U.S. "
+            f"unless clearly relevant to U.S. readers. Reply with only the indices, comma-separated, best first, or NONE.\n\n{listing}")}])
+        idxs = [int(n) for n in re.findall(r"\d+", pick.content[0].text if pick.content else "")][:3]
+    except Exception as e:
+        print(f"    [topical] pick error: {e}")
+        return None
+    for i in idxs:
+        if i >= len(items):
+            continue
+        x = items[i]
+        text = _fetch_text(x["url"])
+        if len(text) < 1500:
+            print(f"    [topical] no fetchable text: {x['url'][:90]}")
+            continue
+        try:
+            b = _llm(_batch=False, model="claude-haiku-5-5", max_tokens=3000, messages=[{"role": "user", "content": (
+                f"Today is {current_date}. From the news article below, write a brief for a website about {scope}. Use ONLY facts "
+                'stated in the article. Output ONLY a JSON object: {"title": "concise specific Title Case headline under 70 characters, '
+                'no em dashes, no clickbait", "angle": "1-2 sentences: the timely hook and why it matters to this site\'s readers", '
+                '"key_facts": ["3-6 concrete facts from the article with numbers, dates, names"], "image_query": "2-4 word concrete photo subject"}'
+                f"\n\nARTICLE ({x['title']}, {x['published']}):\n{text}")}])
+            brief = _parse_json_block(b.content[0].text if b.content else "")
+        except Exception as e:
+            print(f"    [topical] brief error: {e}")
+            continue
+        if brief and brief.get("title") and brief.get("key_facts"):
+            brief["sources"] = [{"title": x["title"], "url": x["url"], "published": x["published"]}]
+            return brief
+    return None
+
+
 def generate_article(keyword: str, site_config: dict, persona: dict, priority: str, voice_style: str = "", stats_mode: bool = False) -> dict:
     client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
 
@@ -900,13 +1050,13 @@ Write with the judgment and practical detail of an experienced practitioner, wit
 **Voice:** Follow the tone in the voice notes (word choice, attitude, pacing). The voice is a style, not a biography: never invent the author's background, clients, tests, or experiences.
 """
 
-    msg = client.messages.create(
-        model="claude-sonnet-4-6",
+    msg = _llm(
+        model=_draft_model(site_config.get("repo", "")),
         max_tokens=4000,
         system=system_prompt,
         messages=[{"role": "user", "content": user_prompt}]
     )
-    content = msg.content[0].text
+    content = _normalize_faq(msg.content[0].text)
 
     title_hint = ""
     if stats_mode and False:  # stats track off: figures pulled from bodies produced misleading titles
@@ -1531,18 +1681,7 @@ When done researching, output ONLY a JSON object (no prose before or after):
   "image_query": "2-4 word hero photo search query"
 }}"""
 
-    try:
-        msg = client.messages.create(
-            model="claude-sonnet-4-6", max_tokens=2500,
-            tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}],
-            messages=[{"role": "user", "content": radar_prompt}],
-        )
-    except Exception as e:
-        print(f"    [topical] radar error: {e}")
-        return None
-
-    brief_text = "".join(getattr(b, "text", "") for b in msg.content if getattr(b, "type", "") == "text")
-    brief = _parse_json_block(brief_text)
+    brief = _feed_brief(scope_lead, comm["scope"], recent_topics, current_date)
     if not brief or not brief.get("title") or not brief.get("key_facts"):
         print("    [topical] no usable brief; skipping")
         return None
@@ -1591,21 +1730,21 @@ TIMELY ANGLE: {brief.get('angle','')}
 CURRENT RESEARCH (real and current, ground every claim in these, invent nothing):
 {facts}
 
-SOURCES (weave 2-3 inline as evidence, then list ALL in a Sources section):
+SOURCES (cite only these; weave them inline as evidence, then list them in a Sources section):
 {src_lines}
 
 Structure:
 1. Open with the timely hook: what's happening now and why the reader should care. No heading.
 2. 3-5 H2 sections of analysis and practical takeaways. Explainer/analysis, NOT a numbered how-to. Where the research above includes figures, costs, or side-by-side options, present one of them as a Markdown table (header row, a | --- | --- | separator, then data rows) rather than only prose. If the research includes 3 or more comparable figures, you may also include one chart block.
 {_CHART_SPEC}
-3. Weave 2-3 sources inline naturally. {_TAKEAWAYS_SPEC}
+3. Cite the source(s) above inline naturally; never add a source that is not listed. {_TAKEAWAYS_SPEC}
 4. A short closing paragraph (no heading).
 5. A final section titled exactly "## Sources" listing every source as: - [title](url) (published date).
 {_site_tools_note()}"""
 
     try:
-        wmsg = client.messages.create(
-            model="claude-sonnet-4-6", max_tokens=4000, system=system,
+        wmsg = _llm(
+            model=WRITER_MODEL, max_tokens=4000, system=system,
             messages=[{"role": "user", "content": user}],
         )
     except Exception as e:
@@ -1630,7 +1769,7 @@ Structure:
     title, description = _sanitize_claims(title), _sanitize_claims(description)
     print(f"    [topical] ok: {title}")
     return {"keyword": title, "content": article_md, "description": description,
-            "image_query": brief.get("image_query") or title, "category": "trending"}
+            "image_query": brief.get("image_query") or title, "category": "trending", "sources": srcs}
 
 
 
@@ -1682,7 +1821,7 @@ def _depersona(content: str, niche: str) -> str:
             "or a personal story, and case studies about specific named readers, clients, or pets. Rewrite them as general guidance "
             "with the same practical meaning, or as a clearly hypothetical example starting 'For example,'. Every replace must be a "
             "complete grammatical sentence. Keep facts, numbers, and markdown unchanged. No em dashes. Return [] if nothing qualifies.\n\nARTICLE:\n" + content)
-        msg = client.messages.create(model="claude-sonnet-4-6", max_tokens=3000, messages=[{"role": "user", "content": prompt}])
+        msg = _llm(model=WRITER_MODEL, max_tokens=3000, messages=[{"role": "user", "content": prompt}])
         m = re.search(r"\[.*\]", msg.content[0].text, re.S)
         edits = json.loads(m.group(0)) if m else []
         applied = 0
@@ -1717,7 +1856,7 @@ def _fact_check(content: str, niche: str) -> str:
             "Do not change style, headings, or anything correct. "
             "Use no em dashes. Return [] if nothing needs fixing. At most 15 edits.\n\n" + SITE_CURRENT_FACTS + " Treat any statement that contradicts these facts as wrong and fix it.\n\nARTICLE:\n" + content
         )
-        msg = client.messages.create(model="claude-sonnet-4-6", max_tokens=3000,
+        msg = _llm(model=WRITER_MODEL, max_tokens=3000,
                                      messages=[{"role": "user", "content": prompt}])
         raw = msg.content[0].text
         m = re.search(r"\[.*\]", raw, re.S)
@@ -1856,6 +1995,8 @@ def publish_site(site_name: str, count: int):
             print(f"    Article: {len(article['content'])} chars")
             article["content"] = _fact_check(article["content"], niche)
             article["content"] = _depersona(article["content"], niche)
+            if topical and topical.get("sources"):
+                article["content"] = _ensure_sources(article["content"], topical["sources"])
 
             # Evergreen: use the article's subject-accurate image query (set post-generation)
             if not topical and not img_query:
