@@ -11,6 +11,10 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
+if re.search(r'^\s*hide_amazon\s*=\s*true', Path('config.toml').read_text(encoding='utf-8') if Path('config.toml').exists() else '', re.M):
+    print('hide_amazon = true: skipping Recommended Resources')
+    sys.exit(0)
+
 AMZN_TAG = 'contentportfo-20'
 
 def amz(asin):
