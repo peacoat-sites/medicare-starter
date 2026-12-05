@@ -865,13 +865,16 @@ def _fetch_text(url: str) -> str:
         return ""
 
 
+_FOREIGN = re.compile(r"\.(?:co\.uk|uk|com\.au|au|co\.nz|nz|ca|ie|in|co\.in|co\.za|za|com\.sg|sg|ph)(?:/|$)|/(?:au|uk|en-gb|en-au|en-ca|ca|nz|in|ie|sg|za|asia|europe)/", re.I)
+
+
 def _feed_brief(scope_lead: str, scope: str, recent_topics, current_date: str):
     """Free replacement for the web_search radar: Bing News RSS (last week) + the chosen article's own text."""
     import html as _html
     import urllib.parse as _up
     items = []
     try:
-        r = requests.get("https://www.bing.com/news/search", params={"q": scope_lead, "format": "rss", "qft": 'interval="8"'},
+        r = requests.get("https://www.bing.com/news/search", params={"q": scope_lead, "format": "rss", "qft": 'interval="8"', "mkt": "en-US", "cc": "US"},
                          headers={"User-Agent": _UA}, timeout=20)
         for it in re.findall(r"<item>(.*?)</item>", r.text, re.S):
             t = _html.unescape((re.search(r"<title>(.*?)</title>", it, re.S) or [None, ""])[1]).strip()
@@ -879,7 +882,7 @@ def _feed_brief(scope_lead: str, scope: str, recent_topics, current_date: str):
             u = _up.parse_qs(_up.urlparse(link).query).get("url", [link])[0]
             d = (re.search(r"<pubDate>(.*?)</pubDate>", it) or [None, ""])[1][:16]
             desc = _html.unescape(re.sub(r"<[^>]+>", "", (re.search(r"<description>(.*?)</description>", it, re.S) or [None, ""])[1]))
-            if t and u.startswith("http") and "msn.com" not in u:
+            if t and u.startswith("http") and "msn.com" not in u and not _FOREIGN.search(u):
                 items.append({"title": t, "url": u, "published": d, "desc": desc[:240]})
     except Exception as e:
         print(f"    [topical] feed error: {e}")
@@ -908,7 +911,8 @@ def _feed_brief(scope_lead: str, scope: str, recent_topics, current_date: str):
             continue
         try:
             b = _llm(_batch=False, model="claude-haiku-5-5", max_tokens=3000, messages=[{"role": "user", "content": (
-                f"Today is {current_date}. From the news article below, write a brief for a website about {scope}. Use ONLY facts "
+                f"Today is {current_date}. From the news article below, write a brief for a U.S. website about {scope}. If the story is about laws, courts, "
+                "programs, markets or events outside the United States, output only {{}}. Use ONLY facts "
                 'stated in the article. Output ONLY a JSON object: {"title": "concise specific Title Case headline under 70 characters, '
                 'no em dashes, no clickbait", "angle": "1-2 sentences: the timely hook and why it matters to this site\'s readers", '
                 '"key_facts": ["3-6 concrete facts from the article with numbers, dates, names"], "image_query": "2-4 word concrete photo subject"}'
