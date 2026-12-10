@@ -35,7 +35,7 @@ Here's how the ratings work, where they mislead, and how to use them without ove
 
 ## What the stars actually measure
 
-The Centers for Medicare & Medicaid Services (CMS) rates plans on dozens of individual measures, then rolls them into an overall score. Plans with drug coverage get one overall rating covering both medical and drug performance. Standalone [Part D plans](/best-medicare-part-d-plans-2026/) (PDPs) are scored on drug-related measures only.
+The Centers for Medicare & Medicaid Services (CMS) rates plans on dozens of individual measures, then rolls them into an overall score. Plans with drug coverage get one overall rating covering both medical and drug performance. Standalone [Part D plans](/medicare-part-d-donut-hole-2026/) (PDPs) are scored on drug-related measures only.
 
 The measures fall into a few buckets. For health plans: preventive screenings and vaccines, management of chronic conditions like diabetes and high blood pressure, member experience surveys, complaints and plan changes, and how well the plan handles appeals and customer service. For drug plans: pharmacy safety, whether members take medicines as prescribed (for example, cholesterol or diabetes drugs), pricing accuracy, and customer service.
 
@@ -62,7 +62,7 @@ A reasonable approach is to treat 4 stars as the floor for a short list, but not
 
 ## Why the ratings matter beyond you
 
-Stars affect plan money. CMS pays quality bonuses to [Medicare Advantage plans](/best-medicare-advantage-plans-2026/) rated 4 stars or higher, and plans often use that money to offer extra benefits or lower premiums. So a higher rating can mean richer perks, though that's a tendency, not a promise.
+Stars affect plan money. CMS pays quality bonuses to [Medicare Advantage plans](/best-medicare-advantage-plans/) rated 4 stars or higher, and plans often use that money to offer extra benefits or lower premiums. So a higher rating can mean richer perks, though that's a tendency, not a promise.
 
 Plans rated 5 stars come with a special perk for you: a once-per-year chance to switch into a 5-star plan outside the normal enrollment windows, via the 5-star SEP. It can be used once per year, so it's an opening if one is available in your area. Availability depends on whether a 5-star plan operates where you live, and many areas have none.
 

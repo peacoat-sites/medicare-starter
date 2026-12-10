@@ -74,7 +74,7 @@ If you're struggling to find someone, Medicare.gov has a provider search tool, a
 
 ## Prescriptions for mental health
 
-Antidepressants, anti-anxiety drugs, and antipsychotics fall under Part D (prescription drug coverage), not Part B. [Part D plans](/best-medicare-part-d-plans-2026/) must cover substantially all drugs in the antidepressant, antipsychotic, and anticonvulsant classes, among other protected classes, which is a protection many other drug categories don't get.
+Antidepressants, anti-anxiety drugs, and antipsychotics fall under Part D (prescription drug coverage), not Part B. [Part D plans](/medicare-part-d-donut-hole-2026/) must cover substantially all drugs in the antidepressant, antipsychotic, and anticonvulsant classes, among other protected classes, which is a protection many other drug categories don't get.
 
 In 2026, Part D has a $2,100 annual out-of-pocket cap and a deductible no higher than $615, depending on the plan. Formularies still differ, so check that your specific medication is on the plan's list, and note its tier and any prior authorization rules. Medicare's online Plan Finder lets you enter your exact drugs.
 

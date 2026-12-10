@@ -39,7 +39,7 @@ Medicare has a rule called "Medicare Secondary Payer." If you're [still working]
 
 Retirement flips it. Once you've stopped working, Medicare is generally primary and the retiree plan is secondary, if it pays anything at all. And here's the misconception: many people believe that "union insurance" counts as the kind of coverage that lets you skip Part B. It doesn't, unless you're covered through current employment (your own or a spouse's). Retiree coverage doesn't qualify for the [Special Enrollment Period](/medicare-special-enrollment-period/), the penalty-free window Medicare gives people who delay Part B because of current-work coverage.
 
-Skipping Part B on the assumption that the union plan has you covered can backfire in two ways. The plan may pay as though you have Part B anyway, leaving you responsible for the portion Medicare would've covered. And you'd face a lifelong late penalty of 10% of the [Part B premium](/medicare-part-d-premium-2026/) for each full 12-month period you could have had it. Pay attention to this if you're approaching 65.
+Skipping Part B on the assumption that the union plan has you covered can backfire in two ways. The plan may pay as though you have Part B anyway, leaving you responsible for the portion Medicare would've covered. And you'd face a lifelong late penalty of 10% of the [Part B premium](/medicare-part-d-premium/) for each full 12-month period you could have had it. Pay attention to this if you're approaching 65.
 
 ## What to find out before you decide
 

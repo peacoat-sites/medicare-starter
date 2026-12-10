@@ -2022,7 +2022,7 @@ def publish_site(site_name: str, count: int):
             print(f"    Image: {'ok' if image else 'none'}")
 
             # Build markdown
-            tags = [w.lower() for w in keyword.split() if len(w) > 3][:5]
+            tags = [t for t in (re.sub(r"[^a-z0-9-]", "", w.lower()) for w in keyword.split()) if len(t) > 3][:5]
             markdown = build_markdown(
                 keyword, article, image,
                 categories=[category],

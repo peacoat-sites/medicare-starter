@@ -4,7 +4,7 @@ hide_title: true
 date: 2026-01-01
 lastmod: 2026-11-26
 draft: false
-description: "About Medicare Starter,  meet Dorothy Chen and learn how we help people navigate Medicare enrollment and coverage."
+description: "About Medicare Starter: meet Dorothy Chen and learn how we help people navigate Medicare enrollment and coverage."
 layout: "about-page"
 author_slug: "dorothy-chen"
 author_name: "Medicare Starter"

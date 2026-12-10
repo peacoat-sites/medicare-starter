@@ -37,7 +37,7 @@ There are a few narrow exceptions, and there are good ways to fill the gap. Let'
 
 The rule is simple: Medicare pays for services in the United States. For this purpose, that means the 50 states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa, and the Northern Mariana Islands. A cruise ship's onboard doctor, a hospital in Mexico, a clinic in Dublin: all outside the lines.
 
-Prescriptions follow the same logic. A [Part D plan](/best-medicare-part-d-plans-2026/) fills drugs at in-network U.S. pharmacies, so a pharmacy abroad won't be reimbursed in most cases.
+Prescriptions follow the same logic. A [Part D plan](/medicare-part-d-donut-hole-2026/) fills drugs at in-network U.S. pharmacies, so a pharmacy abroad won't be reimbursed in most cases.
 
 The exceptions are few. [Medicare.gov](https://www.medicare.gov/) lists them, and they're worth reading closely:
 
@@ -72,7 +72,7 @@ Don't assume. Check your plan's Evidence of Coverage document, or call the numbe
 3. Do I pay the bill up front and file for reimbursement?
 4. Is evacuation covered?
 
-A second wrinkle: [Advantage plans](/best-medicare-advantage-plans-2026/) use networks, and some require you to stay within a service area for more than a few months. If you plan to be abroad for an extended period, ask about their rules on being out of the area. Long absences can lead to disenrollment.
+A second wrinkle: [Advantage plans](/best-medicare-advantage-plans/) use networks, and some require you to stay within a service area for more than a few months. If you plan to be abroad for an extended period, ask about their rules on being out of the area. Long absences can lead to disenrollment.
 
 ## Travel medical insurance: usually the better answer
 

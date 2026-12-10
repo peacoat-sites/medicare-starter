@@ -65,7 +65,7 @@ Whichever place you choose, confirm it accepts Medicare assignment, meaning it a
 
 ## Medicare Advantage is a different game
 
-If you have a [Medicare Advantage plan](/best-medicare-advantage-plans-2026/) (Part C), you still get at least everything Original Medicare covers, but the rules for getting it differ. MRI and CT scans are among the services plans commonly flag for **prior authorization**, meaning the plan has to approve the scan before you have it. Skipping that step can leave you holding the bill.
+If you have a [Medicare Advantage plan](/best-medicare-advantage-plans/) (Part C), you still get at least everything Original Medicare covers, but the rules for getting it differ. MRI and CT scans are among the services plans commonly flag for **prior authorization**, meaning the plan has to approve the scan before you have it. Skipping that step can leave you holding the bill.
 
 Your costs are set by the plan, often a flat copay that can differ for MRI versus a plain X-ray. You also need an in-network imaging facility. The scan being medically necessary isn't enough if the center is out of network, particularly with an HMO.
 
