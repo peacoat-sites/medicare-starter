@@ -1,3 +1,4 @@
+{{- if not (partial "is-legal.html" .) }}
 {{/* Was-this-helpful feedback widget */}}
 <div class="afb" data-afb>
   <span class="afb-q">Was this helpful?</span>
@@ -31,3 +32,4 @@
   })});
 })();
 </script>
+{{- end }}

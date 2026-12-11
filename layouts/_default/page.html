@@ -25,6 +25,7 @@
     </div>
     {{- end }}
 
+    {{- if not (partial "is-legal.html" .) }}
     <div class="post-share post-share-bottom" aria-label="Share this article" style="margin:26px 0 6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span style="font-weight:600;font-size:.92rem;color:var(--muted,#64748b)">Share this article</span>
         <a class="share-btn sb-x" href="https://twitter.com/intent/tweet?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
         <a class="share-btn sb-fb" href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink | urlquery }}" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Share on Facebook"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
@@ -32,6 +33,7 @@
         <a class="share-btn sb-em" href="mailto:?subject={{ .Title | urlquery }}&body=Thought%20you%20might%20find%20this%20helpful%3A%20{{ .Permalink | urlquery }}" target="_blank" rel="noopener" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M1.5 8.67v8.58a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3V8.67l-8.928 5.493a3 3 0 0 1-3.144 0L1.5 8.67Z"/><path d="M22.5 6.908V6.75a3 3 0 0 0-3-3h-15a3 3 0 0 0-3 3v.158l9.714 5.978a1.5 1.5 0 0 0 1.572 0L22.5 6.908Z"/></svg></a>
       </div>
     <style>.post-share-bottom{padding:0;border:0}.post-share{display:inline-flex;align-items:center;gap:8px;flex-shrink:0}.post-share .share-btn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;border:1px solid var(--border,#e7e5e4);color:var(--stone,#78716c);background:transparent;transition:background .15s,color .15s,border-color .15s,transform .15s}.post-share .share-btn:hover{transform:translateY(-1px);opacity:.85}.post-share .sb-x{background:#000;border-color:#000;color:#fff}.post-share .sb-fb{background:#1877f2;border-color:#1877f2;color:#fff}.post-share .sb-rd{background:#ff4500;border-color:#ff4500;color:#fff}.post-share .sb-em{background:#6b7280;border-color:#6b7280;color:#fff}.post-share{margin-top:6px;margin-bottom:18px}</style>
+    {{- end }}
 
     {{ partial "article-feedback.html" . }}
   </article>

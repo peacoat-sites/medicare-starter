@@ -1,0 +1,3 @@
+{{- /* legal/trust pages: no share bar, feedback widget or article AI note (2026-12-11) */ -}}
+{{- $s := path.Base (strings.TrimSuffix "/" .RelPermalink) -}}
+{{- return in (slice "about" "contact" "privacy" "privacy-policy" "terms" "terms-of-service" "terms-of-use" "disclaimer" "editorial-standards" "editorial-policy" "cookie-policy" "cookies" "affiliate-disclosure" "accessibility" "corrections-policy") $s -}}
