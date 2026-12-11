@@ -455,3 +455,46 @@ document.addEventListener('DOMContentLoaded', function () {
   .post-hero + .post-wrap { padding-top: 16px; }
 }
 </style>
+<style>/* modern-layer v5 (2026-12-10): sentence-case pill nav, roomier mobile menu, compact cookie card */
+@media (min-width:769px){
+  .site-nav{gap:2px;align-items:center}
+  .site-nav > a{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.8);padding:8px 12px;border-radius:999px;transition:background .15s,color .15s}
+  .site-nav > a::after{display:none}
+  .site-nav > a:hover{background:rgba(255,255,255,.1);color:#fff}
+  .site-nav > a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff}
+  .site-nav > .nav-tools{margin-right:8px}
+}
+@media (max-width:768px){
+  .site-nav.nav-open{gap:2px !important;padding:12px 16px 18px !important;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+  .site-nav.nav-open > a{font-size:16px;font-weight:500;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.88);padding:12px 14px;border-radius:12px}
+  .site-nav.nav-open > a::after{display:none}
+  .site-nav.nav-open > a:hover,.site-nav.nav-open > a[aria-current="page"]{background:rgba(255,255,255,.1);color:#fff}
+  .site-nav.nav-open > .nav-tools{margin-bottom:6px}
+  .nav-toggle{display:inline-grid !important;place-items:center;width:42px;height:42px;padding:0;border-radius:12px;font-size:0 !important;line-height:0}
+  .nav-toggle::before{content:"";width:20px;height:14px;background:linear-gradient(currentColor 0 0) top/100% 2px no-repeat,linear-gradient(currentColor 0 0) center/100% 2px no-repeat,linear-gradient(currentColor 0 0) bottom/100% 2px no-repeat}
+  .nav-toggle[aria-expanded="true"]::before{width:16px;height:16px;background:linear-gradient(45deg,transparent calc(50% - 1px),currentColor calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1px)),linear-gradient(-45deg,transparent calc(50% - 1px),currentColor calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1px))}
+  .nav-toggle:hover{background:rgba(255,255,255,.1)}
+}
+.cookie-banner{left:16px;right:auto;bottom:16px;width:min(420px,calc(100vw - 32px));box-sizing:border-box;padding:18px 18px 16px;background:var(--primary,#1a2744);border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 24px 60px -10px rgba(0,0,0,.45);animation:ckIn .35s cubic-bezier(.2,.8,.2,1)}
+.cookie-banner-hide{animation:ckOut .3s ease forwards}
+@keyframes ckIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes ckOut{to{opacity:0;transform:translateY(24px)}}
+.cookie-banner-inner{display:block;max-width:none}
+.cookie-text{font-size:13.5px;line-height:1.55;margin:0 0 14px;min-width:0}
+.cookie-actions{display:flex;gap:8px}
+.cookie-btn{flex:1;padding:10px 14px;border-radius:10px;font-size:14px}
+@media (max-width:600px){
+  .cookie-banner{left:10px;right:10px;bottom:10px;width:auto;padding:14px 14px 12px;border-radius:14px}
+  .cookie-text{font-size:13px;margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){.cookie-banner,.cookie-banner-hide{animation:none}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var tg=document.querySelector('.nav-toggle'),nav=document.querySelector('.site-nav');
+if(tg&&nav){if(!nav.id)nav.id='site-nav';tg.setAttribute('aria-controls',nav.id);tg.setAttribute('aria-expanded','false');
+tg.addEventListener('click',function(){setTimeout(function(){tg.setAttribute('aria-expanded',nav.classList.contains('nav-open')?'true':'false')},0)})}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cookie-settings]');if(!a)return;e.preventDefault();var bn=document.getElementById('cookie-banner');if(!bn)return;try{localStorage.removeItem('cookie_consent')}catch(x){}bn.classList.remove('cookie-banner-hide');bn.style.display='block'});
+document.addEventListener('click',function(e){if(!(e.target.closest&&e.target.closest('#cookie-decline')))return;try{(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;var s=document.querySelector('script[src*="gtag/js?id="]');if(s)window['ga-disable-'+s.src.split('id=')[1].split('&')[0]]=true}catch(x){}});
+});
+</script>

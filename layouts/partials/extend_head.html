@@ -38,6 +38,8 @@
 <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 {{ with .Params.image }}<meta name="twitter:image" content="{{ . }}">{{ end }}
 
+{{- /* consent v1 (2026-12-10): honor the cookie banner's Decline before ads or analytics load */ -}}
+<script>try{if(localStorage.getItem('cookie_consent')==='declined'){(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1}}catch(e){}</script>
 {{ with .Site.Params.adsense_id }}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}"
      crossorigin="anonymous" data-overlays="collapsed-bottom"></script>
@@ -51,6 +53,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
+  try{if(localStorage.getItem('cookie_consent')==='declined'){window['ga-disable-{{ . }}']=true}}catch(e){}
   gtag("config", "{{ . }}");
 </script>
 {{ end }}

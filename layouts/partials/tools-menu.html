@@ -1,45 +1,104 @@
+{{- /* tools-menu v2 (2026-12-10): disclosure button + native popover panel. Links are navigation, so no role=menu. */ -}}
 {{- $tools := .Site.Data.tools -}}
 {{- $quiz := .Site.Data.quiz -}}
 {{- if or $tools (and $quiz $quiz.url) -}}
 <div class="nav-tools" data-nav-tools>
-  <button type="button" class="nav-tools-btn" aria-haspopup="true" aria-expanded="false">Tools
-    <svg class="nav-tools-caret" width="9" height="9" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <button type="button" class="nav-tools-btn" popovertarget="nav-tools-panel" aria-controls="nav-tools-panel" aria-expanded="false">
+    <svg class="nt-btn-ic" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="3.5"/></svg>
+    <span>Tools</span>
+    <svg class="nav-tools-caret" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </button>
-  <div class="nav-tools-menu" role="menu">
+  <div id="nav-tools-panel" class="nav-tools-menu nt-panel" popover aria-label="Free tools">
+    <div class="nt-head">
+      <span class="nt-eyebrow">Free tools</span>
+      <button type="button" class="nt-close" popovertarget="nav-tools-panel" popovertargetaction="hide" aria-label="Close tools"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </div>
     {{- with $quiz }}{{- with .url }}
-    <a href="{{ . }}" role="menuitem" class="nt-item nt-quiz" title="{{ $quiz.title }}"><span class="nt-ic">&#10067;</span><span class="nt-label">Take the Quiz</span></a>
+    <a href="{{ . }}" class="nt-item nt-quiz">
+      <span class="nt-ic" aria-hidden="true">&#10067;</span>
+      <span class="nt-txt"><span class="nt-label">Take the Quiz</span>{{ with $quiz.title }}<span class="nt-desc">{{ . }}</span>{{ end }}</span>
+      <svg class="nt-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5L12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
     {{- end }}{{- end }}
-    {{- range $tools }}
-    <a href="{{ .url }}" role="menuitem" class="nt-item"><span class="nt-ic">{{ .icon }}</span><span class="nt-label">{{ .label }}</span></a>
+    <ul class="nt-grid" role="list">
+      {{- range $tools }}
+      <li><a href="{{ .url }}" class="nt-item"><span class="nt-ic" aria-hidden="true">{{ .icon }}</span><span class="nt-txt"><span class="nt-label">{{ .label }}</span>{{ with .desc }}<span class="nt-desc">{{ . }}</span>{{ end }}</span></a></li>
+      {{- end }}
+    </ul>
+    {{- with site.GetPage "/tools" }}
+    <a href="{{ .RelPermalink }}" class="nt-all">All tools and templates <span aria-hidden="true">&rarr;</span></a>
     {{- end }}
   </div>
 </div>
 <style>
 .site-nav .nav-tools{position:relative;display:inline-flex;align-items:center}
-.nav-tools-btn{display:inline-flex;align-items:center;gap:5px;background:none;border:0;cursor:pointer;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.7);padding:0;margin:0;font-family:inherit;line-height:1;transition:color .18s}
-.nav-tools-btn:hover,.nav-tools.open .nav-tools-btn{color:#fff}
-.nav-tools-caret{transition:transform .2s;flex-shrink:0}
-.nav-tools:hover .nav-tools-caret,.nav-tools.open .nav-tools-caret,.nav-tools:focus-within .nav-tools-caret{transform:rotate(180deg)}
-.site-nav .nav-tools-menu{position:absolute;top:calc(100% + 14px);left:0;min-width:236px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.2);padding:6px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .16s,transform .16s,visibility .16s;z-index:300}
-.nav-tools:hover .nav-tools-menu,.nav-tools.open .nav-tools-menu,.nav-tools:focus-within .nav-tools-menu{opacity:1;visibility:visible;transform:none}
-.site-nav .nav-tools-menu .nt-item{display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:8px;color:#1e293b;text-decoration:none;font-size:.9rem;font-weight:600;letter-spacing:0;text-transform:none;white-space:nowrap;transition:background .12s}
-.site-nav .nav-tools-menu .nt-item::after{display:none}
-.site-nav .nav-tools-menu .nt-item:hover{background:#f1f5f9;color:#0f172a}
-.nav-tools-menu .nt-ic{font-size:1.05rem;line-height:1;flex-shrink:0;width:1.2rem;text-align:center}
-.site-nav .nav-tools-menu .nt-quiz{color:var(--accent,#4338ca);border-bottom:1px solid rgba(0,0,0,.08);border-radius:8px 8px 0 0;margin-bottom:3px;padding-bottom:11px}
-.site-nav .nav-tools-menu .nt-quiz:hover{color:var(--accent,#4338ca)}
+.site-nav .nav-tools-btn{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 12px 0 11px;margin:0;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font:inherit;font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1;cursor:pointer;transition:background .15s,border-color .15s}
+.site-nav .nav-tools-btn:hover,.site-nav .nav-tools-btn[aria-expanded="true"]{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.32)}
+.site-nav .nav-tools-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.nt-btn-ic{fill:currentColor;opacity:.9;flex-shrink:0}
+.nt-btn-ic rect:last-child{fill:var(--accent,#c9a84c)}
+.nav-tools-caret{flex-shrink:0;opacity:.75;transition:transform .2s}
+.nav-tools-btn[aria-expanded="true"] .nav-tools-caret{transform:rotate(180deg)}
+.nt-panel{display:none}
+.nt-panel:popover-open,.nav-tools.nt-fallback-open .nt-panel{display:block}
+.site-nav .nt-panel{position:fixed;inset:auto;margin:0;box-sizing:border-box;width:min(600px,calc(100vw - 24px));max-height:calc(100dvh - 90px);overflow:auto;overscroll-behavior:contain;padding:10px;background:var(--surface,#fff);color:var(--text,#0f172a);border:1px solid color-mix(in srgb,var(--text,#0f172a) 11%,transparent);border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 24px 60px -12px rgba(15,23,42,.35);z-index:300;opacity:1;visibility:visible;transform:none;transition:opacity .16s ease,translate .16s ease,overlay .16s allow-discrete,display .16s allow-discrete}
+.nt-panel::backdrop{background:transparent}
+@starting-style{.site-nav .nt-panel:popover-open{opacity:0;translate:0 -6px}}
+.nt-head{display:flex;align-items:center;justify-content:space-between;padding:4px 8px 8px}
+.nt-eyebrow{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted,#64748b)}
+.nt-close{display:none;width:32px;height:32px;align-items:center;justify-content:center;border:0;border-radius:999px;background:color-mix(in srgb,var(--text,#0f172a) 7%,transparent);color:var(--text,#0f172a);cursor:pointer}
+.nt-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.nt-grid li{margin:0;padding:0}
+.site-nav .nt-panel a.nt-item{display:flex;align-items:flex-start;gap:12px;padding:10px;border-radius:11px;color:var(--text,#0f172a);text-decoration:none;font-size:14.5px;font-weight:600;letter-spacing:0;text-transform:none;white-space:normal;line-height:1.3;transition:background .12s}
+.site-nav .nt-panel a::after{display:none}
+.site-nav .nt-panel a.nt-item:hover,.site-nav .nt-panel a.nt-item:focus-visible{background:color-mix(in srgb,var(--accent,#c9a84c) 10%,transparent)}
+.site-nav .nt-panel a:focus-visible{outline:2px solid var(--accent,#c9a84c);outline-offset:-2px}
+.nt-ic{flex-shrink:0;width:38px;height:38px;display:grid;place-items:center;border-radius:10px;font-size:19px;line-height:1;background:color-mix(in srgb,var(--accent,#c9a84c) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent,#c9a84c) 22%,transparent)}
+.nt-txt{display:flex;flex-direction:column;gap:3px;min-width:0;padding-top:1px}
+.nt-desc{font-size:12.5px;font-weight:400;line-height:1.4;color:var(--muted,#64748b);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.site-nav .nt-panel a.nt-quiz{align-items:center;margin:0 0 8px;padding:12px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent,#c9a84c) 16%,transparent),color-mix(in srgb,var(--accent,#c9a84c) 5%,transparent));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent,#c9a84c) 26%,transparent)}
+.site-nav .nt-panel a.nt-quiz:hover{background:color-mix(in srgb,var(--accent,#c9a84c) 20%,transparent)}
+.nt-quiz .nt-txt{flex:1}
+.nt-arrow{flex-shrink:0;color:var(--muted,#64748b);transition:translate .15s}
+.nt-quiz:hover .nt-arrow{translate:3px 0}
+.site-nav .nt-panel a.nt-all{display:block;margin:8px 2px 0;padding:11px 10px 4px;border-top:1px solid color-mix(in srgb,var(--text,#0f172a) 9%,transparent);font-size:13.5px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--text,#0f172a);text-decoration:none}
 @media (max-width:768px){
   .site-nav .nav-tools{display:block;width:100%}
-  .site-nav .nav-tools-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;background:transparent;padding:8px 0 0;min-width:0;display:none}
-  .site-nav .nav-tools.open .nav-tools-menu{display:block}
-  .site-nav .nav-tools-menu .nt-item{color:rgba(255,255,255,.85)}
-  .site-nav .nav-tools-menu .nt-item:hover{background:rgba(255,255,255,.1);color:#fff}
-  .site-nav .nav-tools-menu .nt-quiz{color:#fff;border-bottom:0;margin-bottom:0;padding-bottom:9px}
+  .site-nav .nav-tools-btn{width:100%;height:46px;justify-content:flex-start;font-size:16px;padding:0 14px;border-radius:12px}
+  .site-nav .nav-tools-btn .nav-tools-caret{margin-left:auto}
+  .site-nav .nt-panel{inset:auto 0 0 0;width:100%;max-height:min(82dvh,640px);border-radius:20px 20px 0 0;border-width:1px 0 0;padding:8px 14px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -18px 50px rgba(0,0,0,.3)}
+  .nt-panel::backdrop{background:rgba(8,12,20,.5);transition:opacity .2s allow-discrete}
+  @starting-style{.site-nav .nt-panel:popover-open{opacity:1;translate:0 40px}}
+  .nt-head{padding:10px 4px 10px;position:relative}
+  .nt-head::before{content:"";position:absolute;top:-2px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:4px;background:color-mix(in srgb,var(--text,#0f172a) 18%,transparent)}
+  .nt-close{display:inline-flex}
+  .nt-grid{grid-template-columns:1fr}
+  .site-nav .nt-panel a.nt-item{font-size:16px}
 }
+@media (prefers-reduced-motion:reduce){.site-nav .nt-panel,.nav-tools-caret,.nt-arrow{transition:none}}
 </style>
 <script>
-(function(){var w=document.querySelector('[data-nav-tools]');if(!w)return;var b=w.querySelector('.nav-tools-btn');
-b.addEventListener('click',function(e){e.stopPropagation();var o=w.classList.toggle('open');b.setAttribute('aria-expanded',o);});
-document.addEventListener('click',function(e){if(!w.contains(e.target)){w.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+(function(){
+var w=document.querySelector('[data-nav-tools]');if(!w)return;
+var b=w.querySelector('.nav-tools-btn'),p=w.querySelector('.nt-panel');
+var native=typeof p.showPopover==='function';
+var desk=matchMedia('(min-width:769px)'),hov=matchMedia('(hover:hover) and (pointer:fine)');
+function isOpen(){return native?p.matches(':popover-open'):w.classList.contains('nt-fallback-open')}
+function place(){if(!desk.matches){p.style.left=p.style.top='';return}var r=b.getBoundingClientRect(),pw=p.offsetWidth,x=r.left+r.width/2-pw/2;x=Math.max(12,Math.min(x,innerWidth-pw-12));p.style.left=x+'px';p.style.top=(r.bottom+10)+'px'}
+function show(){if(isOpen())return;if(native)p.showPopover();else{w.classList.add('nt-fallback-open');sync(true)}}
+function hide(){if(!isOpen())return;if(native)p.hidePopover();else{w.classList.remove('nt-fallback-open');sync(false)}}
+function sync(o){b.setAttribute('aria-expanded',o?'true':'false');if(o)place()}
+if(native){p.addEventListener('beforetoggle',function(e){if(e.newState==='open'){p.style.visibility='hidden';requestAnimationFrame(function(){place();p.style.visibility=''})}});p.addEventListener('toggle',function(e){sync(e.newState==='open')})}
+else{b.addEventListener('click',function(e){e.stopPropagation();isOpen()?hide():show()});document.addEventListener('click',function(e){if(!w.contains(e.target))hide()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&isOpen()){hide();b.focus()}})}
+var t,hoverOpened=0;
+function enter(){if(!hov.matches||!desk.matches)return;clearTimeout(t);t=setTimeout(function(){if(!isOpen()){show();hoverOpened=Date.now()}},70)}
+function leave(){if(!hov.matches||!desk.matches)return;clearTimeout(t);t=setTimeout(function(){if(!w.matches(':hover')&&!p.contains(document.activeElement))hide()},240)}
+w.addEventListener('mouseenter',enter);w.addEventListener('mouseleave',leave);
+b.addEventListener('click',function(e){if(Date.now()-hoverOpened<600){e.preventDefault();hoverOpened=0}});
+p.addEventListener('focusout',function(e){if(desk.matches&&e.relatedTarget&&!w.contains(e.relatedTarget))hide()});
+addEventListener('resize',function(){if(isOpen())place()});
+document.addEventListener('DOMContentLoaded',function(){var tg=document.querySelector('.nav-toggle');if(tg)tg.addEventListener('click',function(){hide()});
+document.querySelectorAll('.site-nav > a').forEach(function(a){if(a.pathname!=='/'&&a.pathname===location.pathname)a.setAttribute('aria-current','page')})});
+})();
 </script>
 {{- end -}}

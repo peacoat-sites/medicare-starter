@@ -1,6 +1,6 @@
 [
   {
-    "label": "IRMAA Medicare Calc",
+    "label": "IRMAA Calculator",
     "url": "/irmaa-medicare-calculator/",
     "icon": "🧮",
     "match": [
@@ -11,16 +11,16 @@
   {
     "label": "Cost Estimator",
     "url": "/medicare-cost-estimator/",
-    "icon": "🧮",
+    "icon": "💵",
     "match": [
       "cost"
     ],
     "desc": "Estimate your yearly Medicare costs across premiums, deductibles, and gaps."
   },
   {
-    "label": "Costs Year",
+    "label": "Costs by Year",
     "url": "/medicare-costs-by-year/",
-    "icon": "🧮",
+    "icon": "📈",
     "match": [
       "costs",
       "year"
@@ -30,7 +30,7 @@
   {
     "label": "Enrollment Dates",
     "url": "/medicare-enrollment-dates/",
-    "icon": "🧮",
+    "icon": "📅",
     "match": [
       "enrollment",
       "dates"
