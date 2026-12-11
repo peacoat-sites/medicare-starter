@@ -27,6 +27,7 @@ import csv
 import io
 import hashlib
 import anthropic
+import enrich
 from datetime import datetime, timezone
 
 # ── CONFIG ──────────────────────────────────────────────────────────────────
@@ -1041,7 +1042,7 @@ Loose structure (vary it -- do not make every article identical):
 - When the subject involves costs, numbers, timelines, dosages, or options that differ, present that comparison as a Markdown table (a header row, a separator row of dashes like | --- | --- |, then data rows) instead of burying the figures in prose. A concrete data table with real, specific numbers (price or cost ranges, nutrition or dosage values, side-by-side options, timelines by scenario) is one of the strongest signals of original, useful content. Include one such table whenever the topic genuinely supports it, but never invent a table for a subject that has no natural tabular data.
 - {_TAKEAWAYS_SPEC}
 - Near the end, add a short FAQ: 4-5 real questions readers actually ask, each as an H3 ending in a question mark, with a direct 1-3 sentence answer. (Keep these -- they power our FAQ feature.)
-- Include a "## Sources" section before the FAQ or after the last main section. List 3-5 real, authoritative resources a reader can look up (government agencies, standards bodies, manufacturer documentation, well-known reference organizations). Name the organization and the specific resource. Never invent a paper title, author, or year; if you only know the organization, name just the organization. Format: "- [Source name]: [brief description]".
+- Include a "## Sources" section before the FAQ or after the last main section. List 3-5 real, authoritative resources a reader can look up (government agencies, standards bodies, named manufacturer guides, well-known reference organizations). Name the organization and the specific resource. Every entry must be a specific source a reader could find online; never a generic pointer such as \"your local building department\", \"your state agency\", or \"the manufacturer's data sheet for your product\". Never invent a paper title, author, or year; if you only know the organization, name just the organization. Format: "- [Source name]: [brief description]".
 - Where it genuinely helps, include one or two worked examples, each starting with "**Example:**", using clearly stated assumptions and arithmetic the reader can check. Never present an example as a real person, reader, client, test, or study.
 - Close naturally -- no "Conclusion" or "Summary" heading, and do not restate everything.
 
@@ -2001,6 +2002,11 @@ def publish_site(site_name: str, count: int):
             article["content"] = _depersona(article["content"], niche)
             if topical and topical.get("sources"):
                 article["content"] = _ensure_sources(article["content"], topical["sources"])
+
+            try:
+                article["content"] = enrich.link_sources(article["content"], keyword, ANTHROPIC_API_KEY)
+            except Exception as _se:
+                print(f"    Sources linking skipped ({_se})")
 
             # Evergreen: use the article's subject-accurate image query (set post-generation)
             if not topical and not img_query:
