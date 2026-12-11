@@ -26,8 +26,15 @@ def _sources_span(content):
     m = re.search(r"(?im)^## Sources[ \t]*\n", content)
     if not m:
         return None
-    nxt = re.search(r"(?m)^(#{1,6} |<|\*Photo|---\s*$)", content[m.end():])
-    end = m.end() + nxt.start() if nxt else len(content)
+    pos = end = m.end()
+    for line in content[m.end():].splitlines(keepends=True):
+        s = line.strip()
+        if not s or s.startswith("- ") or (line[:1] in (" ", "\t") and end > m.end()) or (end == m.end() and s.endswith(":") and len(s) < 80):
+            pos += len(line)
+            if s:
+                end = pos
+            continue
+        break
     return m.start(), m.end(), end
 
 
@@ -109,43 +116,56 @@ def link_sources(content, title, api_key, log=print):
         return content
     start, body_start, end = span
     lines = content[body_start:end].splitlines()
+    junk = lambda l: "pexels.com" in l or l.count("[") != l.count("]") or len(l.strip()) < 12
     items = [(n, l) for n, l in enumerate(lines) if l.strip().startswith("- ")]
-    todo = [(n, l.strip()[2:]) for n, l in items if not re.search(r"\]\(https?://", l)]
-    if not todo:
+    todo = [(n, l.strip()[2:]) for n, l in items if not re.search(r"\]\(https?://", l) and not junk(l)]
+    drop = {n for n, l in items if junk(l)}
+    if not todo and not drop:
         return content
-    cl = _client(api_key)
-    m = cl.messages.create(model=FAST_MODEL, max_tokens=4000, output_config={"effort": "low"},
-                           messages=[{"role": "user", "content": _CLASSIFY.format(title=title, items="\n".join(f"[{n}] {t}" for n, t in todo))}])
-    got = {r.get("i"): r for r in (_json("".join(b.text for b in m.content if b.type == "text")) or {}).get("items", [])}
-    linked, need = {}, []
-    for n, t in todo:
-        g = got.get(n, {})
-        if g.get("kind") == "vague":
-            continue
-        u = (g.get("url") or "").strip()
-        if u.startswith("http") and _page_ok(u, g.get("label") or t, False):
-            linked[n] = (u, g.get("label") or "")
-        else:
-            need.append((n, t))
-    if need:
-        for n, (u, lab) in _search(cl, title, need, log).items():
-            if _page_ok(u, lab, True):
-                linked[n] = (u, lab)
+    linked, vague = {}, 0
+    if todo:
+        cl = _client(api_key)
+        m = cl.messages.create(model=FAST_MODEL, max_tokens=4000, output_config={"effort": "low"},
+                               messages=[{"role": "user", "content": _CLASSIFY.format(title=title, items="\n".join(f"[{n}] {t}" for n, t in todo))}])
+        got = {r.get("i"): r for r in (_json("".join(b.text for b in m.content if b.type == "text")) or {}).get("items", [])}
+        if not got:
+            return content
+        need = []
+        for n, t in todo:
+            g = got.get(n, {})
+            if g.get("kind") == "vague":
+                continue
+            u = (g.get("url") or "").strip()
+            if u.startswith("http") and _page_ok(u, g.get("label") or t, False):
+                linked[n] = (u, g.get("label") or "")
+            else:
+                need.append((n, t))
+        for _ in range(2):
+            need = [(n, t) for n, t in need if n not in linked]
+            if not need:
+                break
+            for n, (u, lab) in _search(cl, title, need, log).items():
+                if _page_ok(u, lab, True):
+                    linked[n] = (u, lab)
+        vague = sum(1 for n, _ in todo if got.get(n, {}).get("kind") == "vague")
     keep = []
+    todo_ids = {n for n, _ in todo}
     for n, l in enumerate(lines):
-        if not l.strip().startswith("- ") or re.search(r"\]\(https?://", l):
+        if n in drop:
+            continue
+        if n not in todo_ids:
             keep.append(l)
             continue
         if n not in linked:
             continue
         u, lab = linked[n]
         raw = l.strip()[2:]
-        mm = re.match(r"\[?([^\]:]+?)\]?\s*[:–-]\s+(.*)", raw)
+        mm = re.match(r"\[?([^\]:]+?)\]?\s*[:\u2013-]\s+(.*)", raw)
         name, desc = (mm.group(1), mm.group(2)) if mm else (raw, "")
         lab = re.sub(r"[\[\]]", "", lab or name).strip()
         keep.append(f"- [{lab}]({u})" + (f": {desc.strip()}" if desc.strip() else ""))
     remaining = [l for l in keep if l.strip().startswith("- ")]
-    log(f"    Sources: {len(todo)} unlinked, {len(linked)} linked, {len(todo) - len(linked)} dropped")
+    log(f"    Sources: {len(todo)} unlinked, {len(linked)} linked, {vague} vague, {len(todo) - len(linked) - vague} not found, {len(drop)} junk")
     if not remaining:
-        return content[:start].rstrip() + "\n\n" + content[end:].lstrip()
-    return content[:body_start] + "\n".join(keep).rstrip("\n") + "\n\n" + content[end:].lstrip("\n")
+        return content[:start].rstrip("\n") + "\n\n" + content[end:].lstrip("\n")
+    return content[:body_start] + "\n" + "\n".join(l for l in keep if l.strip()) + "\n" + content[end:]

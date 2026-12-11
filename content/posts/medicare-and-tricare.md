@@ -244,10 +244,6 @@ No. TRICARE Prime isn't available to Medicare-eligible beneficiaries. You transi
 
 ---
 
-## Sources
-
----
-
 *Photo by [Vlada Karpovich](https://www.pexels.com/@vlada-karpovich) on Pexels*
 
 ---
