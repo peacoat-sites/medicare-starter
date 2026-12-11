@@ -59,6 +59,7 @@ Routine eye exams, glasses and contacts are all excluded under Original Medicare
 
 Here's where I want to give you actual numbers, because "it depends" doesn't help you plan.
 
+{{< ib "ranges" >}}
 | Service | Typical Out-of-Pocket Cost (No Coverage) | What Medicare Pays | Your Cost With Part B |
 |---|---|---|---|
 | Routine eye exam | $100–$250 | $0 | $100–$250 |
@@ -69,6 +70,7 @@ Here's where I want to give you actual numbers, because "it depends" doesn't hel
 | Cataract surgery (per eye) | $3,000–$5,000 | 80% after deductible | ~$600–$1,000 |
 | Post-cataract glasses (basic) | $150–$300 | 80% of approved amount | ~$30–$60 |
 | Macular degeneration injection | $1,500–$2,500/injection | 80% after deductible | ~$300–$500/injection |
+{{< /ib >}}
 
 A couple of things I want to flag about that table. The cataract surgery numbers assume you're choosing standard lenses. If you opt for premium intraocular lenses (the kind that correct astigmatism or reduce your need for reading glasses), Medicare pays the standard amount and you pay the upgrade difference, which can be $1,500–$3,000 extra per eye. Plenty of surgeons are happy to upsell you in the pre-op appointment. Know that going in.
 

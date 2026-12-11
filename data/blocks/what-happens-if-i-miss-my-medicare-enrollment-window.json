@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Fix a missed Medicare enrollment",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Review your situation at Medicare.gov",
+   "Gather proof of employer coverage",
+   "",
+   "Enroll in Part D",
+   "Request penalty reconsideration"
+  ],
+  "watch": {
+   "5": "Don't wait on step 5 if you think there's been a mistake. The process takes time and you want to start it quickly."
+  }
+ }
+}

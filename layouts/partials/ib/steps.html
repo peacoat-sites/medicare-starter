@@ -1,0 +1,23 @@
+{{- $b := .b -}}
+{{- $page := .page -}}
+{{- $items := slice -}}
+{{- range split .inner "\n" -}}
+  {{- $l := trim . " \t\r" -}}
+  {{- with findRESubmatch `^\d+[.)]\s+(.+)$` $l 1 -}}{{- $items = $items | append (index (index . 0) 1) -}}{{- end -}}
+{{- end -}}
+{{- if lt (len $items) 2 -}}
+{{- $page.RenderString (dict "display" "block") .inner -}}
+{{- else -}}
+{{- $titles := $b.titles | default slice -}}
+{{- $useT := eq (len $titles) (len $items) -}}
+{{- $watch := $b.watch | default dict -}}
+<section class="ib ib-steps" data-ib="steps" data-key="{{ .key }}">
+<div class="ib-head"><div><p class="ib-title">{{ $b.title }}</p>{{ with $b.sub }}<p class="ib-sub">{{ . }}</p>{{ end }}</div><div class="ib-meter" aria-hidden="true"><svg viewBox="0 0 44 44"><circle class="ib-mt" cx="22" cy="22" r="19"/><circle class="ib-mp" cx="22" cy="22" r="19" pathLength="100"/></svg><span class="ib-mc">0/{{ len $items }}</span></div></div>
+<ol class="ib-list">
+{{- range $i, $it := $items }}
+<li class="ib-step"><span class="ib-num">{{ add $i 1 }}</span><div class="ib-body">{{ if $useT }}{{ with index $titles $i }}<p class="ib-st">{{ . }}</p>{{ end }}{{ end }}<div class="ib-tx">{{ $page.RenderString $it }}</div>{{ with index $watch (string (add $i 1)) }}<p class="ib-watch"><b>Keep in mind:</b> {{ . }}</p>{{ end }}</div></li>
+{{- end }}
+</ol>
+<button type="button" class="ib-reset" hidden>Clear my progress</button>
+</section>
+{{- end -}}

@@ -1,0 +1,22 @@
+{{- $b := .b -}}
+{{- $key := .key -}}
+{{- $start := $b.start -}}
+{{- if and $start (index $b.nodes $start) -}}
+<section class="ib ib-decide" data-ib="decide" data-start="{{ $start }}" data-key="{{ $key }}">
+<p class="ib-title">{{ $b.title }}</p>{{ with $b.intro }}<p class="ib-sub">{{ . }}</p>{{ end }}
+<div class="ib-trail" hidden></div>
+<div class="ib-nodes" aria-live="polite">
+{{- range $id, $n := $b.nodes }}
+<div class="ib-node{{ if eq $id $start }} on{{ end }}{{ with $n.tone }} ib-out ib-{{ . }}{{ end }}" id="ib-{{ $key }}-{{ $id }}" data-id="{{ $id }}">
+{{- if $n.options }}
+<p class="ib-q" tabindex="-1">{{ $n.q }}</p>{{ with $n.hint }}<p class="ib-hint">{{ . }}</p>{{ end }}
+<ul class="ib-opts">{{ range $n.options }}<li><a class="ib-opt" href="#ib-{{ $key }}-{{ .next }}" data-next="{{ .next }}">{{ .label }}</a></li>{{ end }}</ul>
+{{- else }}
+<p class="ib-tag">{{ $n.tag }}</p><p class="ib-q" tabindex="-1">{{ $n.title }}</p><p class="ib-ans">{{ $n.text }}</p>{{ with $n.cost }}<p class="ib-cost">{{ . }}</p>{{ end }}
+<a class="ib-restart" href="#ib-{{ $key }}-{{ $start }}">Start over</a>
+{{- end }}
+</div>
+{{- end }}
+</div>
+</section>
+{{- end -}}

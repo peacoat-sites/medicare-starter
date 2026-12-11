@@ -95,11 +95,13 @@ One more option worth knowing: if you have very limited income and resources, yo
 
 If you've missed your window, here's the practical sequence:
 
+{{< ib "steps" >}}
 1. Go to [Medicare.gov](https://www.medicare.gov/) and review your specific situation. Their "When can I sign up?" tool is actually pretty good for walking through whether you have an SEP or not.
 2. Gather documentation of any employer health coverage you had during the delay period. If you qualify for an SEP, you'll need proof: a letter from your employer confirming you had group coverage, and the date it ended.
 3. Contact Social Security, since they handle Part A and B enrollment even though they're separate agencies. You can apply online at ssa.gov, by phone at 1-800-772-1213, or in person at your local office.
 4. For Part D, contact the plan directly during an open enrollment period, or use the Medicare Plan Finder at Medicare.gov to compare plans.
 5. If you believe a penalty was applied incorrectly, you can request reconsideration. This is worth doing, especially if you have documentation of qualifying coverage that wasn't initially recognized.
+{{< /ib >}}
 
 Don't wait on step 5 if you think there's been a mistake. The process takes time and you want to start it quickly.
 

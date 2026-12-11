@@ -54,6 +54,7 @@ Picture someone who sold a late spouse's business in 2024, a one-time event that
 
 The table below shows current IRMAA brackets for 2026. These are per-person figures, not per-household.
 
+{{< ib "ranges" >}}
 | 2024 Individual MAGI | 2024 Joint MAGI | Monthly Part B Premium (2026) | Monthly Part D Surcharge (2026) |
 |---|---|---|---|
 | Up to $109,000 | Up to $218,000 | $202.90 | $0 |
@@ -62,6 +63,7 @@ The table below shows current IRMAA brackets for 2026. These are per-person figu
 | $171,001–$205,000 | $342,001–$410,000 | $527.50 | $60.40 |
 | $205,001–$499,999 | $410,001–$749,999 | $649.20 | $83.30 |
 | $500,000 and above | $750,000 and above | $689.90 | $91.00 |
+{{< /ib >}}
 
 *Source: CMS 2026 Medicare premium and IRMAA schedules.*
 

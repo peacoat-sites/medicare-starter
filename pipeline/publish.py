@@ -2018,6 +2018,11 @@ def publish_site(site_name: str, count: int):
             article["content"] = _render_charts(article["content"])
             article["content"] = _inject_internal_links(article["content"], published, _prefix)
             article["content"] = _scrub_slop(article["content"])
+            _blocks = None
+            try:
+                article["content"], _blocks = enrich.add_blocks(article["content"], keyword if topical else (article.get("title") or keyword), repo, ANTHROPIC_API_KEY, model=(enrich.BLOCK_MODEL if ymyl else enrich.FAST_MODEL))
+            except Exception as _be:
+                print(f"    Blocks skipped ({_be})")
 
             # Fetch image
             image = fetch_image(img_query, used_img_ids)
@@ -2042,7 +2047,14 @@ def publish_site(site_name: str, count: int):
             # Commit
             markdown  = normalize_amazon_tags(markdown)
             filename  = keyword_to_slug(keyword) + ".md"
-            committed = commit_to_github(repo, filename, markdown, f"Add: {keyword}")
+            committed = False
+            if _blocks:
+                try:
+                    committed = enrich.commit_files(GITHUB_ORG, repo, {f"content/posts/{filename}": markdown, f"data/blocks/{filename[:-3]}.json": json.dumps(_blocks, indent=1, ensure_ascii=False) + "\n"}, f"Add: {keyword}", GITHUB_TOKEN)
+                except Exception as _ce:
+                    print(f"    Blocks commit failed ({_ce})")
+            if not committed:
+                committed = commit_to_github(repo, filename, markdown, f"Add: {keyword}")
             print(f"    Commit: {'ok' if committed else 'FAILED'}")
             if committed:
                 new_urls.append(f"https://{site['domain']}{_prefix}{keyword_to_slug(keyword)}/")

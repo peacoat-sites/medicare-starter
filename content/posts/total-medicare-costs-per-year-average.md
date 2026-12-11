@@ -65,6 +65,7 @@ For example, someone might sell a rental property in one year, causing their inc
 
 As of 2026, IRMAA brackets break down like this for Part B:
 
+{{< ib "ranges" >}}
 | Individual Income (2024 tax return) | Monthly Part B Premium |
 |---|---|
 | Up to $109,000 | $202.90 |
@@ -72,6 +73,7 @@ As of 2026, IRMAA brackets break down like this for Part B:
 | $137,001 to $171,000 | $405.80 |
 | $171,001 to $205,000 | $527.50 |
 | Above $500,000 | $689.90 |
+{{< /ib >}}
 
 Part D has its own IRMAA surcharge stacked on top. A couple with combined income above $218,000 in 2024 is paying a meaningful surcharge on both parts right now, today, in 2026.
 

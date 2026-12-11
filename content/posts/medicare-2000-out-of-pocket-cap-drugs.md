@@ -59,11 +59,13 @@ If you take an expensive specialty medication, you might hit your $2,100 cap in 
 
 To enroll:
 
+{{< ib "steps" >}}
 1. **Contact your Part D plan directly.** Call the member services number on your insurance card or log into your plan's online portal. The enrollment process happens at the plan level, not through Medicare centrally.
 2. **Ask specifically about the Medicare Prescription Payment Plan.** Use that exact name, because not every customer service rep will recognize it by a casual description.
 3. **Review the monthly payment estimate.** Your plan will calculate installments based on your projected costs. Review the numbers and make sure you understand what you'll owe each month.
 4. **Confirm enrollment before your next prescription.** Once enrolled, the installment arrangement starts with your next covered drug transaction.
 5. **Check the billing each month.** Like any installment plan, you'll want to verify payments are accurate and that your cap tracking is updating correctly.
+{{< /ib >}}
 
 You can opt in or out at certain points during the year, though rules apply to timing. Ask your plan specifically about deadlines.
 

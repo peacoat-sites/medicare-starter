@@ -1,0 +1,29 @@
+{{- $b := .b -}}
+{{- $page := .page -}}
+{{- $rows := slice -}}
+{{- range split .inner "\n" -}}
+  {{- $l := trim . " \t\r" -}}
+  {{- if and (hasPrefix $l "|") (not (findRE `^\|[\s:|-]+\|?$` $l)) -}}
+    {{- $cells := slice -}}
+    {{- range split (strings.TrimSuffix "|" (strings.TrimPrefix "|" $l)) "|" -}}{{- $cells = $cells | append (trim . " ") -}}{{- end -}}
+    {{- $rows = $rows | append (dict "c" $cells) -}}
+  {{- end -}}
+{{- end -}}
+{{- $cols := $b.cols | default slice -}}
+{{- if or (lt (len $rows) 3) (not $cols) -}}
+{{- $page.RenderString (dict "display" "block") .inner -}}
+{{- else -}}
+{{- $hdr := (index $rows 0).c -}}
+<section class="ib ib-ranges" data-ib="ranges">
+<p class="ib-title">{{ $b.title }}</p>{{ with $b.sub }}<p class="ib-sub">{{ . }}</p>{{ end }}
+{{- if gt (len $cols) 1 }}<p class="ib-key">{{ range $k, $c := $cols }}<span><i class="ib-sw ib-s{{ $k }}"></i>{{ index $hdr (int $c) | plainify }}</span>{{ end }}</p>{{ end }}
+<div class="ib-rwrap"><table class="ib-rt">
+<thead><tr>{{ range $hdr }}<th>{{ $page.RenderString . }}</th>{{ end }}</tr></thead>
+<tbody>
+{{- range after 1 $rows }}
+<tr>{{ range $j, $c := .c }}{{ $k := -1 }}{{ range $n, $x := $cols }}{{ if eq (int $x) $j }}{{ $k = $n }}{{ end }}{{ end }}<td data-l="{{ index $hdr $j | plainify }}"{{ if ge $k 0 }} class="ib-v ib-s{{ $k }}"{{ end }}>{{ $page.RenderString $c }}{{ if ge $k 0 }}<span class="ib-bar" aria-hidden="true"><i></i></span>{{ end }}</td>{{ end }}</tr>
+{{- end }}
+</tbody></table></div>
+<p class="ib-scale" aria-hidden="true"></p>
+</section>
+{{- end -}}

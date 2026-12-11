@@ -1,0 +1,11 @@
+{{- /* interactive blocks v1 (2026-12): {{< ib "steps|ranges" >}}markdown{{< /ib >}} or {{< ib "decide" />}}; spec in data/blocks/<file>.json, inner markdown is the fallback */ -}}
+{{- $type := .Get 0 -}}
+{{- $key := .Page.File.ContentBaseName -}}
+{{- $b := false -}}
+{{- with site.Data.blocks -}}{{- with index . $key -}}{{- $b = index . $type -}}{{- end -}}{{- end -}}
+{{- if and $b (templates.Exists (printf "partials/ib/%s.html" $type)) -}}
+  {{- if not (.Page.Store.Get "ib_assets") -}}{{- .Page.Store.Set "ib_assets" true -}}{{- partial "ib/assets.html" . -}}{{- end -}}
+  {{- partial (printf "ib/%s.html" $type) (dict "b" $b "inner" .Inner "page" .Page "key" $key) -}}
+{{- else -}}
+  {{- with .Inner -}}{{- $.Page.RenderString (dict "display" "block") . -}}{{- end -}}
+{{- end -}}

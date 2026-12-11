@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Enroll in the Prescription Payment Plan",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Ask about the payment plan",
+   "Review the monthly estimate",
+   "",
+   "Check billing monthly"
+  ],
+  "watch": {
+   "1": "You can opt in or out at certain points during the year, though rules apply to timing. Ask your plan specifically about deadlines."
+  }
+ }
+}
