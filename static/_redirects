@@ -85,3 +85,7 @@
 /irmaa-calculator /irmaa-medicare-calculator/ 301
 /posts/medicare-part-b-explained/ /medicare-part-b-explained/ 301
 /posts/medicare-part-b-explained /medicare-part-b-explained/ 301
+
+# 2026-12-11 GA4 dead-end 301s
+/medicare-for-disabled-people%20with%20ssi /medicare-for-disabled-people/ 301
+/medicare-for-disabled-people%20with%20ssi/ /medicare-for-disabled-people/ 301
