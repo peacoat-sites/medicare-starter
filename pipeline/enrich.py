@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import time
 
@@ -13,6 +14,39 @@ _STOP = set("the and for with from that this your their guide guidance about int
 
 def _client(api_key):
     return anthropic.Anthropic(api_key=api_key, max_retries=4)
+
+
+BATCH = os.environ.get("PUBLISH_BATCH", "1") == "1"
+
+
+def _create(cl, log=print, **kw):
+    """Message Batches API (50% off tokens; search fees unchanged), falling back to a standard call. Logs usage like publish.py's _llm."""
+    msg, used = None, False
+    if BATCH:
+        try:
+            b = cl.messages.batches.create(requests=[{"custom_id": "a", "params": kw}])
+            deadline = time.time() + 30 * 60
+            while b.processing_status != "ended" and time.time() < deadline:
+                time.sleep(15)
+                b = cl.messages.batches.retrieve(b.id)
+            if b.processing_status == "ended":
+                for r in cl.messages.batches.results(b.id):
+                    if r.result.type == "succeeded":
+                        msg, used = r.result.message, True
+                    else:
+                        log(f"    [llm] batch result {r.result.type}; standard call")
+            else:
+                cl.messages.batches.cancel(b.id)
+                log("    [llm] batch slow; standard call")
+        except Exception as e:
+            log(f"    [llm] batch unavailable ({e}); standard call")
+    if msg is None:
+        msg = cl.messages.create(**kw)
+    u = msg.usage
+    stu = getattr(u, "server_tool_use", None)
+    n = (getattr(stu, "web_search_requests", 0) or 0) if stu else 0
+    log(f"    [llm] {kw.get('model')} batch={used} in={u.input_tokens} out={u.output_tokens}" + (f" searches={n}" if n else ""))
+    return msg
 
 
 def _json(text):
@@ -91,7 +125,7 @@ def _search(cl, title, todo, log):
     msgs = [{"role": "user", "content": _SEARCH.format(title=title, items="\n".join(f"[{i}] {t}" for i, t in todo))}]
     urls, m = set(), None
     for _ in range(5):
-        m = cl.messages.create(model=SEARCH_MODEL, max_tokens=6000, thinking={"type": "between_tools"}, output_config={"effort": "low"},
+        m = _create(cl, log, model=SEARCH_MODEL, max_tokens=6000, thinking={"type": "between_tools"}, output_config={"effort": "low"},
                                messages=msgs, tools=[{"type": "web_search_20260209", "name": "web_search", "max_uses": len(todo) + 1}])
         for b in m.content:
             if b.type == "web_search_tool_result" and isinstance(b.content, list):
@@ -125,7 +159,7 @@ def link_sources(content, title, api_key, log=print):
     linked, vague = {}, 0
     if todo:
         cl = _client(api_key)
-        m = cl.messages.create(model=FAST_MODEL, max_tokens=4000, output_config={"effort": "low"},
+        m = _create(cl, log, model=FAST_MODEL, max_tokens=4000, output_config={"effort": "low"},
                                messages=[{"role": "user", "content": _CLASSIFY.format(title=title, items="\n".join(f"[{n}] {t}" for n, t in todo))}])
         got = {r.get("i"): r for r in (_json("".join(b.text for b in m.content if b.type == "text")) or {}).get("items", [])}
         if not got:
@@ -364,7 +398,7 @@ def add_blocks(content, title, repo, api_key, log=print, model=BLOCK_MODEL):
     ts = "\n".join(f"[{n}] under \"{c['heading']}\": header {c['rows'][0]}, numeric columns {c['numeric']}, first row {c['rows'][1]}" for n, c in enumerate(tables)) or "(none)"
     prompt = _PLAN.format(title=title, lists=ls, tables=ts, headings=json.dumps(headings), decide_rule=_DECIDE_ON if allow_decide else _DECIDE_OFF, article=content[:24000])
     cl = _client(api_key)
-    m = cl.messages.create(model=model, max_tokens=8000, output_config={"effort": "low", "format": {"type": "json_schema", "schema": _SCHEMA}},
+    m = _create(cl, log, model=model, max_tokens=8000, output_config={"effort": "low", "format": {"type": "json_schema", "schema": _SCHEMA}},
                            messages=[{"role": "user", "content": prompt}])
     plan = _json("".join(b.text for b in m.content if b.type == "text")) or {}
     spec, edits, notes = {}, [], []
@@ -433,3 +467,41 @@ def commit_files(org, repo, files, message, token):
             return True
         time.sleep(3 * (attempt + 1))
     return False
+
+
+# ── homepage how-to player (2026-12) ─────────────────────────────────────────
+_HOME = """Turn this article into a short animated how-to for the website's homepage. Visitors watch it play step by step, then click through to the full article.
+
+ARTICLE TITLE: {title}
+
+Return:
+- "title": "How to ..." naming the task the article teaches, at most 60 characters, sentence case.
+- "steps": 4 or 5 steps in the order a reader does them. Each step has:
+  - "icon": one name from this list that best pictures the step: {icons}
+  - "title": 2 to 5 words, imperative ("Shut off the power").
+  - "text": one plain sentence, at most 22 words, restating what the article says to do in that step.
+Use only what the article states. No number, product, cost or claim the article lacks. No em dashes. No hype.
+
+ARTICLE:
+{article}"""
+_HOME_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["title", "steps"], "properties": {
+    "title": _S, "steps": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["icon", "title", "text"],
+                                                      "properties": {"icon": _S, "title": _S, "text": _S}}}}}
+
+
+def home_howto(content, title, icons, api_key, model=BLOCK_MODEL):
+    cl = _client(api_key)
+    m = _create(cl, print, model=model, max_tokens=3000, output_config={"effort": "low", "format": {"type": "json_schema", "schema": _HOME_SCHEMA}},
+                           messages=[{"role": "user", "content": _HOME.format(title=title, icons=", ".join(icons), article=content[:24000])}])
+    d = _json("".join(b.text for b in m.content if b.type == "text")) or {}
+    steps = d.get("steps") or []
+    if not 4 <= len(steps) <= 5:
+        return None, "step count"
+    if any(s.get("icon") not in icons for s in steps):
+        return None, "bad icon"
+    extra = _nums(" ".join([d.get("title", "")] + [s["title"] + " " + s["text"] for s in steps])) - _nums(content)
+    if extra:
+        return None, f"numbers not in article: {sorted(extra)}"
+    if any(len(s["text"].split()) > 26 or len(s["title"].split()) > 6 for s in steps):
+        return None, "too long"
+    return {"title": _clean(d["title"], 70), "steps": [{"icon": s["icon"], "title": _clean(s["title"], 50), "text": _clean(s["text"], 200)} for s in steps]}, ""
