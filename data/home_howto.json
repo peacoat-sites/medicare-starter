@@ -1,0 +1,31 @@
+{
+ "title": "How to find your best Medicare Part D plan",
+ "steps": [
+  {
+   "icon": "list-checks",
+   "title": "List your prescriptions",
+   "text": "Write down the exact name, dosage, and monthly amount for every prescription you take, including everyday maintenance drugs."
+  },
+  {
+   "icon": "search",
+   "title": "Search Medicare Plan Finder",
+   "text": "Go to Medicare.gov, enter your ZIP code, choose your coverage type, and enter every drug from your list."
+  },
+  {
+   "icon": "calculator",
+   "title": "Sort by total cost",
+   "text": "Sort by lowest drug plus premium cost, not just lowest premium, because the total reflects your specific medications."
+  },
+  {
+   "icon": "map-pin",
+   "title": "Check pharmacies and ratings",
+   "text": "For your top two or three plans, confirm your pharmacy is in network and preferred, and review each plan's star rating."
+  },
+  {
+   "icon": "calendar-check",
+   "title": "Repeat every Open Enrollment",
+   "text": "Run this comparison each year from October 15 through December 7, since plans change their formularies and costs annually."
+  }
+ ],
+ "url": "/comparing-medicare-part-d-plans/"
+}

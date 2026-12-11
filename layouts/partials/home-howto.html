@@ -1,0 +1,36 @@
+{{- /* homepage how-to player v1 (2026-12): spec in data/home_howto.json, icons in data/icons.json (Lucide, ISC) */ -}}
+{{- with site.Data.home_howto -}}
+{{- $h := . -}}
+{{- $icons := site.Data.icons -}}
+<script>document.documentElement.classList.add('hh-js')</script>
+<link rel="stylesheet" href="/ib/home.css?v=1">
+<section class="hh" aria-labelledby="hh-title" data-hh>
+<div class="hh-in">
+<div class="hh-copy">
+<p class="hh-kicker"><span class="hh-dot" aria-hidden="true"></span>Quick how-to &middot; {{ len $h.steps }} steps</p>
+<h2 class="hh-title" id="hh-title">{{ $h.title }}</h2>
+<ol class="hh-list">
+{{- range $i, $s := $h.steps }}
+<li class="hh-li{{ if eq $i 0 }} on{{ end }}"><button type="button" class="hh-sb" data-i="{{ $i }}"><span class="hh-sn">{{ add $i 1 }}</span><span class="hh-sl">{{ $s.title }}</span><span class="hh-bar" aria-hidden="true"><i></i></span></button></li>
+{{- end }}
+</ol>
+<a class="hh-cta" href="{{ $h.url }}">Read the full guide <span aria-hidden="true">&rarr;</span></a>
+</div>
+<div class="hh-stage">
+<div class="hh-glow" aria-hidden="true"></div>
+<div class="hh-scenes">
+{{- range $i, $s := $h.steps }}
+<div class="hh-scene{{ if eq $i 0 }} on{{ end }}" data-i="{{ $i }}">
+<span class="hh-num" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>
+<span class="hh-icw" aria-hidden="true"><svg class="hh-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{{ index $icons $s.icon | safeHTML }}</svg></span>
+<p class="hh-st">{{ $s.title }}</p>
+<p class="hh-tx">{{ $s.text }}</p>
+</div>
+{{- end }}
+</div>
+<button type="button" class="hh-pp" aria-label="Pause" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="hh-i-pause" d="M8 5v14M16 5v14"/><path class="hh-i-play" d="M7 4.5v15l12-7.5z"/></svg></button>
+</div>
+</div>
+</section>
+<script src="/ib/home.js?v=1" defer></script>
+{{- end -}}
