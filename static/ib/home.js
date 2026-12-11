@@ -1,4 +1,4 @@
-/* homepage how-to player v1 (2026-12) */
+/* homepage how-to player v2 (2026-12-11): an explicit Play overrides the hover/focus pause */
 (function () {
   var sec = document.querySelector('[data-hh]');
   if (!sec) return;
@@ -6,11 +6,11 @@
   var lis = [].slice.call(sec.querySelectorAll('.hh-li'));
   var scenes = [].slice.call(sec.querySelectorAll('.hh-scene'));
   var pp = sec.querySelector('.hh-pp'), cta = sec.querySelector('.hh-cta');
-  var cur = 0, inView = false, hover = false, focus = false, userPaused = reduce, finished = false, started = false;
+  var cur = 0, inView = false, hover = false, focus = false, userPaused = reduce, userPlay = false, finished = false, started = false;
   scenes.forEach(function (s) { s.querySelectorAll('.hh-ic > *').forEach(function (e) { e.setAttribute('pathLength', '1'); }); });
   function dur(i) { return 4200 + 26 * scenes[i].querySelector('.hh-tx').textContent.length; }
   function sync() {
-    var play = inView && !hover && !focus && !userPaused && !finished && !document.hidden;
+    var play = inView && !userPaused && !finished && !document.hidden && (userPlay || (!hover && !focus));
     sec.classList.toggle('playing', play);
     if (play) started = true;
     pp.setAttribute('aria-label', finished ? 'Replay' : play ? 'Pause' : 'Play');
@@ -29,7 +29,7 @@
     if (!reduce) { sec.classList.remove('anim'); void sec.offsetWidth; sec.classList.add('anim'); }
   }
   lis.forEach(function (li, k) {
-    li.querySelector('.hh-sb').addEventListener('click', function () { finished = false; show(k); sync(); });
+    li.querySelector('.hh-sb').addEventListener('click', function () { finished = false; userPlay = false; show(k); sync(); });
     li.querySelector('.hh-bar i').addEventListener('animationend', function () {
       if (k !== cur) return;
       if (cur < lis.length - 1) { show(cur + 1); }
@@ -39,8 +39,9 @@
   });
   pp.hidden = reduce;
   pp.addEventListener('click', function () {
-    if (finished) { finished = false; userPaused = false; show(0); }
-    else userPaused = sec.classList.contains('playing');
+    if (finished) { finished = false; userPaused = false; userPlay = true; show(0); }
+    else if (sec.classList.contains('playing')) { userPaused = true; userPlay = false; }
+    else { userPaused = false; userPlay = true; }
     sync();
   });
   sec.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hover = true; sync(); } });
