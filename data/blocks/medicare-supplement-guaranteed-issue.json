@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Use a guaranteed issue right",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "4": "What can go wrong: an agent treats your application as a normal one and your health answers get used against you.",
+   "5": "Another trap is a policy that starts later than your old one ends, which leaves a gap."
+  }
+ }
+}
