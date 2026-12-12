@@ -89,3 +89,8 @@
 # 2026-12-11 GA4 dead-end 301s
 /medicare-for-disabled-people%20with%20ssi /medicare-for-disabled-people/ 301
 /medicare-for-disabled-people%20with%20ssi/ /medicare-for-disabled-people/ 301
+# 2026-12-12: old URLs still requested (GA4 404 report)
+/tags/covered/ / 301
+/tags/covered / 301
+/tags/thresholds/ / 301
+/tags/thresholds / 301
