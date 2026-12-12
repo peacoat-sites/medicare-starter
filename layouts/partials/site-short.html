@@ -1,0 +1,53 @@
+{{/* Our own YouTube Short for this article, from data/shorts.json (matched on path).
+     Click-to-load facade: self-hosted poster, no YouTube iframe/JS until the reader clicks. */}}
+{{ $p := .RelPermalink }}
+{{ range site.Data.shorts }}{{ if eq .path $p }}
+<div class="sshort" data-sshort="{{ .id }}">
+  <button type="button" class="sshort-face" aria-label="Play the {{ .secs }}-second video: {{ .title }}">
+    <img src="{{ .poster | relURL }}" alt="" width="360" height="640" loading="lazy" decoding="async">
+    <span class="sshort-btn" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+  </button>
+  <div class="sshort-body">
+    <span class="sshort-kicker"><svg width="18" height="13" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="6" fill="#FF0000"/><path d="M11.2 6l6.6 4-6.6 4z" fill="#fff"/></svg>Prefer to watch?</span>
+    <p class="sshort-title">{{ .title }}</p>
+    <p class="sshort-meta">{{ .steps }} steps in {{ .secs }} seconds</p>
+    <button type="button" class="sshort-play">Play the video</button>
+  </div>
+</div>
+{{ $ld := dict "@context" "https://schema.org" "@type" "VideoObject" "name" .title "description" .description "thumbnailUrl" (slice (.poster | absURL)) "uploadDate" .upload_date "duration" .duration "contentUrl" (printf "https://www.youtube.com/shorts/%s" .id) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+<style>
+.sshort{display:flex;align-items:center;gap:18px;max-width:560px;margin:0 0 30px;padding:14px;border:1px solid rgba(127,127,127,.22);border-radius:16px}
+.sshort-face{position:relative;flex:0 0 104px;aspect-ratio:9/16;padding:0;border:0;border-radius:11px;overflow:hidden;background:#111;cursor:pointer}
+.sshort-face img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.sshort-face:hover img{transform:scale(1.04)}
+.sshort-btn{position:absolute;inset:0;margin:auto;width:44px;height:44px;border-radius:50%;background:rgba(17,17,17,.72);color:#fff;display:flex;align-items:center;justify-content:center;pointer-events:none;transition:background .2s}
+.sshort-face:hover .sshort-btn{background:var(--accent,#4338ca)}
+.sshort-body{min-width:0}
+.sshort-kicker{display:flex;align-items:center;gap:7px;font-size:.7rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted,#64748b)}
+.sshort-title{margin:7px 0 3px;font-size:1.02rem;font-weight:700;line-height:1.3}
+.sshort-meta{margin:0 0 11px;font-size:.85rem;color:var(--muted,#64748b)}
+.sshort-play{border:0;border-radius:999px;padding:8px 16px;background:var(--accent,#4338ca);color:#fff;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.sshort.on{flex-direction:column}
+.sshort.on .sshort-body{display:none}
+.sshort-frame{display:block;width:min(100%,340px);aspect-ratio:9/16;border:0;border-radius:12px}
+</style>
+<script>
+(function(){
+  var box=document.querySelector('.sshort');if(!box)return;
+  function play(){
+    if(box.classList.contains('on'))return;
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+box.getAttribute('data-sshort')+'?autoplay=1&rel=0&playsinline=1';
+    f.title=box.querySelector('.sshort-title').textContent;
+    f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+    f.setAttribute('allowfullscreen','');
+    f.className='sshort-frame';
+    box.classList.add('on');
+    box.querySelector('.sshort-face').replaceWith(f);
+  }
+  box.querySelector('.sshort-face').addEventListener('click',play);
+  box.querySelector('.sshort-play').addEventListener('click',play);
+})();
+</script>
+{{ end }}{{ end }}

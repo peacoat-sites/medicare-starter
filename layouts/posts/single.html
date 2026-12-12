@@ -100,6 +100,8 @@
       </div>
       {{ end }}
     {{ end }}
+    <!-- Our own YouTube Short for this article (data/shorts.json) -->
+    {{ partial "site-short.html" . }}
     <!-- Content with inline Amazon product after 2nd H2 -->
     <div class="post-content{{ with findRE `^\s*<p>[A-Za-z]` .Content 1 }} has-dropcap{{ end }}">
     {{- $content := .Content -}}
