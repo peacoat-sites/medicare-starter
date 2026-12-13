@@ -111,3 +111,6 @@
 /tags/related / 301
 /tags/surcharge/ / 301
 /tags/surcharge / 301
+# 2026-12-13: merged duplicate hearing-aid page into the main one
+/medicare-hearing-aid-coverage-cost/ /does-medicare-cover-hearing-aids/ 301
+/medicare-hearing-aid-coverage-cost /does-medicare-cover-hearing-aids/ 301

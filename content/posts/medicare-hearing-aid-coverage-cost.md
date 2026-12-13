@@ -1,7 +1,7 @@
 ---
 title: "What Medicare Really Covers for Hearing Aids"
 date: 2026-06-05T12:21:46.593529+00:00
-draft: false
+draft: true
 description: "Learn what Medicare covers for hearing aids, how much you can expect to pay out of pocket, and ways to reduce your hearing care costs."
 image: "/img/heroes/11340544.jpg"
 categories: ["Medicare Costs"]
