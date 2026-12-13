@@ -1,0 +1,69 @@
+{{- $d := site.Data.plan_prompts -}}
+{{- if and $d $d.plans -}}
+{{- $ref := .Params.claude_referral -}}
+<section class="pwc" aria-labelledby="pwc-h">
+<style>
+.pwc{max-width:1180px;margin:28px auto;padding:0 20px}
+.pwc-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:26px;padding:26px;border-radius:18px;background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.pwc-k{font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#4338ca);margin:0 0 6px}
+.pwc h2{font-size:1.45rem;line-height:1.25;margin:0 0 8px;color:var(--text,#0f172a)}
+.pwc-sub{color:var(--muted,#64748b);font-size:.95rem;margin:0 0 14px;line-height:1.5}
+.pwc-chips{display:flex;flex-wrap:wrap;gap:8px}
+.pwc-chip{font:inherit;font-size:.88rem;padding:8px 13px;border-radius:999px;border:1px solid var(--border,#e2e8f0);background:var(--surface2,#f8fafc);color:var(--text,#0f172a);cursor:pointer}
+.pwc-chip[aria-pressed=true]{background:var(--accent,#4338ca);border-color:var(--accent,#4338ca);color:#fff}
+.pwc-f{display:block;font-size:.84rem;font-weight:600;color:var(--text,#0f172a);margin:0 0 10px}
+.pwc-f input{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:9px 11px;border-radius:9px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);color:var(--text,#0f172a);font:inherit;font-weight:400}
+.pwc-prev{white-space:pre-wrap;max-height:150px;overflow:auto;font:400 .78rem/1.5 ui-monospace,Menlo,Consolas,monospace;padding:11px 12px;border-radius:10px;background:var(--surface2,#f8fafc);border:1px solid var(--border,#e2e8f0);color:var(--muted,#475569);margin:4px 0 12px}
+.pwc-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pwc-go,.pwc-copy{font:inherit;font-size:.92rem;font-weight:600;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none}
+.pwc-go{background:var(--accent,#4338ca);color:#fff;border:1px solid var(--accent,#4338ca)}
+.pwc-copy{background:transparent;color:var(--text,#0f172a);border:1px solid var(--border,#cbd5e1)}
+.pwc-note{font-size:.78rem;color:var(--muted,#64748b);margin:12px 0 0;line-height:1.5}
+.pwc-note a{color:inherit}
+article .pwc{padding:0;margin:22px 0}article .pwc-card{grid-template-columns:1fr;gap:16px}article .pwc h2{display:none}
+@media(max-width:820px){.pwc-card{grid-template-columns:1fr;padding:20px}}
+</style>
+<div class="pwc-card" id="pwc">
+  <div>
+    <p class="pwc-k">{{ $d.kicker | default "Plan it with Claude" }}</p>
+    <h2 id="pwc-h">{{ $d.title }}</h2>
+    <p class="pwc-sub">{{ $d.intro }}</p>
+    <div class="pwc-chips" role="group" aria-label="Choose a plan">
+      {{- range $i, $p := $d.plans }}
+      <button type="button" class="pwc-chip" data-k="{{ $p.key }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ $p.label }}</button>
+      {{- end }}
+    </div>
+  </div>
+  <div>
+    <div id="pwc-fields"></div>
+    <div class="pwc-prev" id="pwc-prev" aria-label="Prompt preview"></div>
+    <div class="pwc-btns">
+      <a class="pwc-go" id="pwc-go" href="https://claude.ai/new" target="_blank" rel="noopener">Open in Claude &rarr;</a>
+      <button type="button" class="pwc-copy" id="pwc-copy">Copy prompt</button>
+    </div>
+    <p class="pwc-note">Opens Claude with this prompt filled in (free account works); nothing is sent until you press enter there. The prompt also works in ChatGPT, Gemini or Copilot.{{ with $d.note }} {{ . }}{{ end }}{{ with $ref }} New to Claude? <a href="{{ . }}" rel="sponsored noopener" target="_blank">Start with a guest pass</a> (my referral link; I may get account credit if you subscribe).{{ end }}</p>
+  </div>
+</div>
+<script>
+(function(){
+  var P={{ $d.plans | jsonify | safeJS }},root=document.getElementById('pwc');if(!root)return;
+  var cur=P[0],vals={},KEY='pwc-v1';
+  try{vals=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  var fb=document.getElementById('pwc-fields'),pv=document.getElementById('pwc-prev'),go=document.getElementById('pwc-go');
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function text(){var t=cur.prompt;cur.fields.forEach(function(f){var v=(vals[f.k]||'').trim();t=t.split('{'+f.k+'}').join(v||'(not specified, ask me)')});return t}
+  function build(){var t=text();pv.textContent=t;go.href='https://claude.ai/new?q='+encodeURIComponent(t)}
+  function render(){fb.innerHTML=cur.fields.map(function(f){return '<label class="pwc-f">'+esc(f.l)+'<input data-k="'+f.k+'" placeholder="'+esc(f.ph)+'" value="'+esc(vals[f.k]||'')+'"></label>'}).join('');build()}
+  function track(a){try{var g=window['gt'+'ag'];g&&g('event','plan_claude',{plan_action:a,plan_key:cur.key})}catch(e){}}
+  fb.addEventListener('input',function(e){var k=e.target.getAttribute('data-k');if(!k)return;vals[k]=e.target.value;try{localStorage.setItem(KEY,JSON.stringify(vals))}catch(x){}build()});
+  root.querySelectorAll('.pwc-chip').forEach(function(b){b.addEventListener('click',function(){
+    root.querySelectorAll('.pwc-chip').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
+    cur=P.filter(function(p){return p.key===b.getAttribute('data-k')})[0];render()})});
+  go.addEventListener('click',function(){track('open')});
+  document.getElementById('pwc-copy').addEventListener('click',function(){var b=this,t=text();
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy prompt'},1500)});track('copy')});
+  render();
+})();
+</script>
+</section>
+{{- end -}}

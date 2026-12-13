@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a personal Medicare plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a step-by-step plan built around your situation, explained in plain English the way a good Medicare counselor would lay it out.",
+  "note": "This plan is a starting point, not advice: confirm dates, costs and rules with Medicare.gov, Social Security, your State Health Insurance Assistance Program (SHIP), or a licensed Medicare agent before you enroll or change coverage.",
+  "plans": [
+    {
+      "key": "enroll",
+      "label": "Enroll in Medicare on time",
+      "fields": [
+        {
+          "k": "birth",
+          "l": "Birth month and year",
+          "ph": "March 1960"
+        },
+        {
+          "k": "work",
+          "l": "Current health coverage",
+          "ph": "Still working, employer plan with about 200 employees"
+        },
+        {
+          "k": "ss",
+          "l": "Social Security status",
+          "ph": "Not collecting yet, plan to wait until 67"
+        },
+        {
+          "k": "state",
+          "l": "State",
+          "ph": "Ohio"
+        }
+      ],
+      "prompt": "Act as an experienced, neutral Medicare counselor helping me enroll in Medicare for the first time without missing a deadline or paying avoidable penalties.\n\nAbout me:\n- Birth month and year: {birth}\n- Current health coverage: {work}\n- Social Security status: {ss}\n- State: {state}\n\nGive me:\n1. Whether I appear to be eligible, and my Initial Enrollment Period start and end dates worked out from my birth month, with the calculation shown so I can check it.\n2. For each of Part A, Part B and Part D, whether I should likely take it at my first chance or delay it given my current coverage, and what late-enrollment penalty or coverage gap risk comes with each choice.\n3. A dated timeline from today through the end of my enrollment window: what to do, who to contact (Social Security, my employer's benefits team, Medicare), and in what order.\n4. A list of documents and information to gather, plus 6 questions to ask my employer's HR about how their plan works with Medicare. Do not ask me to share my Social Security or Medicare number.\n5. A plain-English overview of my choices after Parts A and B (Original Medicare with Medigap and Part D, or Medicare Advantage), and which timing rules matter most so I do not lose options.\n6. A short list of situations in my case that need a licensed agent, SHIP counselor, or Social Security to confirm, such as an HSA, COBRA, retiree coverage or a working spouse.\n\nAsk me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me to check Medicare.gov, ssa.gov or my state's SHIP for current numbers and official confirmation."
+    },
+    {
+      "key": "compare",
+      "label": "Choose Medigap or Medicare Advantage",
+      "fields": [
+        {
+          "k": "now",
+          "l": "Your current coverage",
+          "ph": "Just turned 65, or Original Medicare only, or Advantage plan"
+        },
+        {
+          "k": "care",
+          "l": "Doctors, hospitals and prescriptions you use",
+          "ph": "Cardiologist at a local health system, 3 daily medications"
+        },
+        {
+          "k": "budget",
+          "l": "Budget and comfort with risk",
+          "ph": "Prefer predictable costs, can handle a surprise bill of $3,000"
+        },
+        {
+          "k": "where",
+          "l": "State and county",
+          "ph": "Maricopa County, Arizona; spend winters in Florida"
+        }
+      ],
+      "prompt": "Act as a neutral Medicare counselor who does not earn commission, helping me decide between Original Medicare with a Medigap (Medicare Supplement) plan and a Medicare Advantage plan.\n\nAbout me:\n- Current coverage: {now}\n- Doctors, hospitals and prescriptions I use: {care}\n- Budget and comfort with risk: {budget}\n- State and county: {where}\n\nGive me:\n1. A side-by-side comparison in plain English of how each path works for me: monthly costs, what I pay when I use care, out-of-pocket limits, provider networks, prior authorization, travel or second-home coverage, and extras like dental, vision and hearing.\n2. A decision framework that weighs my care needs, budget and travel pattern, with a clear statement of what would tip me toward each option.\n3. The costs I need to add up for each path (premiums, deductibles, copays, Part D) laid out as a worksheet I can fill in with real quotes. Do not guess the amounts.\n4. The timing rules that could lock me in or out, including the Medigap open enrollment period, guaranteed issue rights, medical underwriting, and the trial right if I am switching from Advantage to Original Medicare.\n5. 8 questions to ask any plan or agent, and how to verify that my doctors, hospitals and drugs are covered before I enroll.\n6. Where my situation would call for a licensed agent or my SHIP counselor, and the exact official tools to use (Medicare Plan Finder, Medicare.gov, my state SHIP).\n\nAsk me up to 3 questions first if something important is missing. Do not invent figures, prices, plan names or rules; tell me where to check."
+    },
+    {
+      "key": "medigap",
+      "label": "Pick a Medigap plan",
+      "fields": [
+        {
+          "k": "start",
+          "l": "Age and when Part B starts or started",
+          "ph": "64, Part B starts June 1"
+        },
+        {
+          "k": "plans",
+          "l": "Plans you are considering",
+          "ph": "Plan G and Plan N, not sure which"
+        },
+        {
+          "k": "usage",
+          "l": "How much care you use",
+          "ph": "A few doctor visits a year, one specialist, rarely hospitalized"
+        },
+        {
+          "k": "state",
+          "l": "State",
+          "ph": "Texas"
+        }
+      ],
+      "prompt": "Act as a neutral Medicare Supplement (Medigap) counselor helping me choose a plan and shop for it wisely.\n\nAbout me:\n- Age and Part B timing: {start}\n- Plans I am considering: {plans}\n- How much care I use: {usage}\n- State: {state}\n\nGive me:\n1. A plain-English explanation of what the plans I named cover and what they leave to me, including Part B excess charges, copays and the deductible, with a note on Plan F availability.\n2. A break-even worksheet comparing the plans for my expected usage, with blanks for the premiums and deductibles I will get from quotes. Do not guess the amounts. Include the high-deductible Plan G option and when it could make sense.\n3. An explanation of my Medigap open enrollment period, guaranteed issue rights and medical underwriting, with the dates that apply to me and what could happen if I miss the window.\n4. How to compare quotes fairly: community-rated, issue-age and attained-age pricing, how rate increases work, discounts, and why a lowest first-year price can cost more later.\n5. A step-by-step shopping plan: where to get quotes, how many to compare, 8 questions for insurers, and how to check a company's reputation and complaint record through my state insurance department.\n6. Where I should talk to a licensed agent or my SHIP counselor, such as pre-existing health conditions, a move to another state, or a plan I already hold.\n\nAsk me up to 3 questions first if something important is missing. Do not invent figures, prices, company rankings or rules; tell me where to check on Medicare.gov and with my state insurance department."
+    },
+    {
+      "key": "drugs",
+      "label": "Check my drug coverage",
+      "fields": [
+        {
+          "k": "drugs",
+          "l": "Your prescriptions",
+          "ph": "Eliquis, metformin, atorvastatin; one brand-name drug is expensive"
+        },
+        {
+          "k": "pharmacy",
+          "l": "Pharmacy you use",
+          "ph": "Local independent pharmacy, or mail order"
+        },
+        {
+          "k": "plan",
+          "l": "Current drug coverage",
+          "ph": "Standalone Part D plan, Advantage plan with drugs, or none yet"
+        },
+        {
+          "k": "income",
+          "l": "Income situation",
+          "ph": "Fixed income, may qualify for help, not sure"
+        }
+      ],
+      "prompt": "Act as a neutral Medicare Part D counselor helping me find the right drug coverage and lower what I pay for prescriptions.\n\nAbout me:\n- My prescriptions: {drugs}\n- Pharmacy I use: {pharmacy}\n- Current drug coverage: {plan}\n- Income situation: {income}\n\nGive me:\n1. A checklist of what to gather before comparing plans (drug names, doses, quantities, pharmacy details) and how to enter them in the Medicare Plan Finder.\n2. A plain-English walkthrough of how Part D costs work: premium, deductible, the initial coverage phase and the yearly out-of-pocket cap, with a reminder to confirm the current-year numbers on Medicare.gov. Do not state dollar amounts you are not sure of.\n3. A comparison worksheet for the plans I will see: formulary tier for each of my drugs, prior authorization, step therapy, quantity limits, preferred versus standard pharmacy pricing, and total estimated yearly cost.\n4. Which programs I should ask about based on my income: Extra Help (Low-Income Subsidy), Medicare Savings Programs, and state pharmacy assistance, and how to apply.\n5. The key dates for changing plans, including Annual Enrollment, Special Enrollment Periods, and late-enrollment penalty rules if I have gone without drug coverage.\n6. 6 questions to ask a plan, my pharmacist or my SHIP counselor, plus anything about my medications that I should raise with my doctor or pharmacist instead of deciding on my own.\n\nAsk me up to 3 questions first if something important is missing. Do not invent figures, prices, drug tiers or rules; tell me where to check, and do not suggest changing any medication."
+    }
+  ]
+}
