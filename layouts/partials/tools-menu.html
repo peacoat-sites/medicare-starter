@@ -21,9 +21,9 @@
     </a>
     {{- end }}{{- end }}
     <ul class="nt-grid" role="list">
-      {{- range $tools }}
+      {{- range $tools }}{{ if ne .panel false }}
       <li><a href="{{ .url }}" class="nt-item"><span class="nt-ic" aria-hidden="true">{{ .icon }}</span><span class="nt-txt"><span class="nt-label">{{ .label }}</span>{{ with .desc }}<span class="nt-desc">{{ . }}</span>{{ end }}</span></a></li>
-      {{- end }}
+      {{- end }}{{ end }}
     </ul>
     {{- with site.GetPage "/tools" }}
     <a href="{{ .RelPermalink }}" class="nt-all">All tools and templates <span aria-hidden="true">&rarr;</span></a>
