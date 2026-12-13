@@ -5,7 +5,7 @@ draft: false
 description: "Compare Medicare and employer insurance coverage options. Learn how to coordinate benefits, avoid penalties, and choose the best plan for your health needs and "
 image: "/img/heroes/4887926.jpg"
 categories: ["Special Situations"]
-tags: ["Medicare", "and", "employer", "insurance"]
+tags: ["employer coverage", "late enrollment penalty", "enrollment"]
 slug: "medicare-and-employer-insurance"
 author: "Frank Thompson"
 author_slug: "frank-thompson"

@@ -5,7 +5,7 @@ draft: false
 description: "Medicare physical therapy coverage depends on your plan type. See how pre-authorization works, what happens when PT is denied, and paperwork you need."
 image: "/img/heroes/24193871.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "physical", "therapy", "coverage"]
+tags: ["prior authorization", "claims and appeals", "original medicare"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

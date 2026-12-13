@@ -5,7 +5,7 @@ draft: false
 description: "Learn which MRI and CT scans Medicare covers, approval requirements, and out-of-pocket costs for Part B beneficiaries."
 image: "/img/heroes/7089010.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "imaging", "coverage", "scan"]
+tags: ["original medicare", "prior authorization", "part b"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

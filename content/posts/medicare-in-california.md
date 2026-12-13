@@ -5,7 +5,7 @@ draft: false
 description: "Medicare in California varies by ZIP code. See Original Medicare, Advantage options, Part D, California programs that cut costs, and how to enroll."
 image: "/img/heroes/8083429.jpg"
 categories: ["State Medicare Resources"]
-tags: ["Medicare", "California"]
+tags: ["state plans", "medicare advantage", "part d"]
 slug: "medicare-in-california"
 affiliate_disclosure: true
 faqs:

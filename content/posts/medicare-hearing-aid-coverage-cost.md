@@ -5,7 +5,7 @@ draft: false
 description: "Learn what Medicare covers for hearing aids, how much you can expect to pay out of pocket, and ways to reduce your hearing care costs."
 image: "/img/heroes/11340544.jpg"
 categories: ["Medicare Costs"]
-tags: ["Medicare", "hearing", "coverage", "cost"]
+tags: ["hearing aids", "out-of-pocket costs"]
 slug: "medicare-hearing-aid-coverage-cost"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: false
 description: "Learn how Medicare and Medicaid coordination varies by state, including eligibility rules, coverage gaps, and enrollment requirements for dual-eligible benefici"
 image: "/img/heroes/7821684.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "medicaid", "coordination", "state"]
+tags: ["medicaid", "state plans", "eligibility"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

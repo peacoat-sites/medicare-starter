@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Part A covers hospital stays, skilled nursing, and hospice care, while Part B covers doctor visits, outpatient services, and preventive care for senior"
 image: "/img/heroes/18459702.jpg"
 categories: ["Medicare Basics"]
-tags: ["what", "does", "medicare", "part", "cover"]
+tags: ["part a", "part b", "hospital care"]
 slug: "what-does-medicare-part-a-and-b-cover-for-seniors"
 affiliate_disclosure: true
 faqs:

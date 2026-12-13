@@ -6,7 +6,7 @@ draft: false
 description: "Medicare Arizona plans vary by zip code. See Original Medicare vs. Advantage, the snowbird problem, Part D coverage, and help from the Arizona SHIP."
 image: "/img/heroes/8376222.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "arizona"]
+tags: ["state plans", "medicare advantage", "original medicare"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

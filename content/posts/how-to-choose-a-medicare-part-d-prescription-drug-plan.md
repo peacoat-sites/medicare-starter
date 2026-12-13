@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to compare Medicare Part D plans by reviewing drug formularies, premiums, copays, and pharmacy networks to find the best coverage for your needs."
 image: "/img/heroes/7277984.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["choose", "medicare", "part", "prescription", "drug"]
+tags: ["part d", "plan networks", "prescription drugs"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

@@ -5,7 +5,7 @@ draft: false
 description: "Medicare launches the ACCESS Model, using wearables and telehealth to improve chronic care management. Learn how this initiative transforms patient outcomes and"
 image: "/img/heroes/5942025.jpg"
 categories: ["trending"]
-tags: ["medicare", "access", "model", "launches:", "wearables"]
+tags: ["policy changes", "preventive care"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

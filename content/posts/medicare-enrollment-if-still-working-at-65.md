@@ -5,7 +5,7 @@ draft: false
 description: "Still working at 65? Learn when to enroll in Medicare, how employer coverage interacts, and how to avoid costly late penalties."
 image: "/img/heroes/6172477.jpg"
 categories: ["Enrollment Periods"]
-tags: ["medicare", "enrollment", "still", "working"]
+tags: ["employer coverage", "enrollment", "late enrollment penalty"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

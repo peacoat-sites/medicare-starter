@@ -5,7 +5,7 @@ draft: false
 description: "Learn what the 2026 Medicare Trustees Report reveals about the future of your benefits, funding outlook, and what changes could mean for your healthcare coverag"
 image: "/img/heroes/7433859.jpg"
 categories: ["trending"]
-tags: ["what", "2026", "medicare", "trustees", "report"]
+tags: ["policy changes", "original medicare"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

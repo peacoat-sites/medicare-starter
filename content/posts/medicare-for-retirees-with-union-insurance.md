@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare coordinates with union retiree health insurance, what coverage you get, and how to avoid gaps when you retire."
 image: "/img/heroes/8439698.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "retirees", "with", "union", "insurance"]
+tags: ["employer coverage", "eligibility"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

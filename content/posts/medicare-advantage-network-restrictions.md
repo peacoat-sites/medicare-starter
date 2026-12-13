@@ -6,7 +6,7 @@ draft: false
 description: "Understand Medicare Advantage network limits, copay structures, and how restricted provider lists affect your healthcare costs and coverage options."
 image: "/img/heroes/8376153.jpg"
 categories: ["Medicare Advantage"]
-tags: ["medicare", "advantage", "network", "restrictions"]
+tags: ["plan networks", "medicare advantage", "out-of-pocket costs"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

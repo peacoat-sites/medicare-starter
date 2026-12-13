@@ -6,7 +6,7 @@ draft: false
 description: "Discover how Florida seniors can access $202.90 monthly savings and other assistance programs to reduce healthcare costs and premiums."
 image: "/img/heroes/7545337.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "savings", "programs", "income", "seniors"]
+tags: ["low income assistance", "state plans", "premiums"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

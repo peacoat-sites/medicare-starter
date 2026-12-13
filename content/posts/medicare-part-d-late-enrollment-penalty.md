@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the Medicare Part D late enrollment penalty works, why it applies, how much it costs, and how to avoid paying more for prescription drug coverage."
 image: "/img/heroes/8962475.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["Medicare", "Part", "late", "enrollment", "penalty"]
+tags: ["late enrollment penalty", "part d", "prescription drugs"]
 slug: "medicare-part-d-late-enrollment-penalty"
 affiliate_disclosure: true
 faqs:

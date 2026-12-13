@@ -5,7 +5,7 @@ draft: false
 description: "Official 2027 Medicare IRMAA brackets from CMS: income limits from your 2025 tax return, Part B and Part D surcharges, the 2026 table, and how to appeal."
 image: "/img/heroes/8962520.jpg"
 categories: ["Medicare Costs"]
-tags: ["IRMAA", "Medicare", "Part B", "Part D", "2027"]
+tags: ["irmaa", "part b", "part d"]
 slug: "irmaa-medicare-surcharge"
 affiliate_disclosure: true
 faqs:

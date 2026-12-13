@@ -5,7 +5,7 @@ draft: false
 description: "How to apply for Medicare in Texas: see Parts A and B basics, Advantage and Medigap choices, Part D, and the enrollment timing traps to avoid."
 image: "/img/heroes/15033397.jpg"
 categories: ["State Medicare Resources"]
-tags: ["Medicare", "Texas"]
+tags: ["state plans", "enrollment", "medigap"]
 slug: "medicare-in-texas"
 affiliate_disclosure: true
 faqs:

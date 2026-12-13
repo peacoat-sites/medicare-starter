@@ -6,7 +6,7 @@ draft: false
 description: "Learn how Medicare's coverage gaps work and what you'll pay out-of-pocket. Understand the 20% coinsurance and find ways to protect yourself."
 image: "/img/heroes/7477690.jpg"
 categories: ["Medicare Basics"]
-tags: ["medicare", "coverage", "gaps"]
+tags: ["out-of-pocket costs", "original medicare", "medigap"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

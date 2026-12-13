@@ -5,7 +5,7 @@ draft: false
 description: "Learn what Medicare Part A covers, including hospital stays, skilled nursing care, and hospice. Find out costs, eligibility, and how to enroll in this guide."
 image: "/img/heroes/5439169.jpg"
 categories: ["Medicare Basics"]
-tags: ["Medicare", "Part", "explained"]
+tags: ["part a", "hospital care", "original medicare"]
 slug: "medicare-part-a-explained"
 affiliate_disclosure: true
 faqs:

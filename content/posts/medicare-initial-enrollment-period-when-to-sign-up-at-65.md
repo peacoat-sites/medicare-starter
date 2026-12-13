@@ -5,7 +5,7 @@ draft: false
 description: "Sign up for Medicare during your Initial Enrollment Period at 65 to avoid penalties. Learn key dates, deadlines, and how to enroll with confidence."
 image: "/img/heroes/3783200.jpg"
 categories: ["Enrollment Periods"]
-tags: ["medicare", "initial", "enrollment", "period", "when"]
+tags: ["enrollment", "eligibility", "late enrollment penalty"]
 slug: "medicare-initial-enrollment-period-when-to-sign-up-at-65"
 affiliate_disclosure: true
 faqs:

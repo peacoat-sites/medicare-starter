@@ -5,7 +5,7 @@ draft: false
 description: "Switching from Medicare Advantage to Original Medicare: learn eligibility rules, enrollment periods, coverage differences, and key factors to consider before ma"
 image: "/img/heroes/8439682.jpg"
 categories: ["Medicare Advantage"]
-tags: ["switching", "from", "Medicare", "Advantage", "original"]
+tags: ["switching plans", "medicare advantage", "original medicare"]
 slug: "switching-from-medicare-advantage-to-original-medicare"
 affiliate_disclosure: true
 faqs:

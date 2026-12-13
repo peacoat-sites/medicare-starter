@@ -6,7 +6,7 @@ draft: false
 description: "Learn the Medicare appeals process step-by-step, from initial review to hearings. Know your rights and deadlines for fighting claim denials."
 image: "/img/heroes/7088483.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "appeals", "process"]
+tags: ["claims and appeals", "original medicare"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

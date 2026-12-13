@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare Part C works, what it covers, and how it differs from Original Medicare. Find out if an Advantage plan is the right choice for you."
 image: "/img/heroes/5466243.jpg"
 categories: ["Medicare Basics"]
-tags: ["Medicare", "Part", "explained"]
+tags: ["medicare advantage", "original medicare"]
 slug: "medicare-part-c-explained"
 affiliate_disclosure: true
 faqs:

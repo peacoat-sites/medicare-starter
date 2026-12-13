@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare formulary changes affect your prescription coverage, which drugs may be impacted, and what steps to take if your medication is affected."
 image: "/img/heroes/7277984.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["medicare", "drug", "formulary", "change"]
+tags: ["prescription drugs", "part d", "policy changes"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

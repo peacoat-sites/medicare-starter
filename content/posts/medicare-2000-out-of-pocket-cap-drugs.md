@@ -5,7 +5,7 @@ draft: false
 description: "Medicare's annual out-of-pocket drug cap is now $2,100. Learn how this landmark change reduces costs for beneficiaries and which medications qualify under"
 image: "/img/heroes/5242813.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["Medicare", "$2000", "pocket", "drugs"]
+tags: ["out-of-pocket costs", "prescription drugs", "part d"]
 slug: "medicare-2000-out-of-pocket-cap-drugs"
 affiliate_disclosure: true
 faqs:

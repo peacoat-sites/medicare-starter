@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare works, including eligibility, coverage options, and costs. Discover Parts A, B, C, and D to choose the right plan for your healthcare needs."
 image: "/img/heroes/4175028.jpg"
 categories: ["Medicare Basics"]
-tags: ["does", "Medicare", "work"]
+tags: ["original medicare", "part a", "part b", "part d"]
 slug: "how-does-medicare-work"
 affiliate_disclosure: true
 faqs:

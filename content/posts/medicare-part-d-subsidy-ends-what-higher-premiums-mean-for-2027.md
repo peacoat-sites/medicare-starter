@@ -5,7 +5,7 @@ draft: false
 description: "The Part D premium stabilization program ends December 31, 2026. What the projected 2027 premium jump means and what to do before open enrollment closes."
 image: "/img/heroes/4968388.jpg"
 categories: ["trending"]
-tags: ["medicare", "part d", "premiums", "open enrollment"]
+tags: ["part d", "premiums", "policy changes"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

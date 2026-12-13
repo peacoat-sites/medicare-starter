@@ -6,7 +6,7 @@ draft: false
 description: "CMS proposes significant Medicare payment cuts for 2027. Learn how these changes may affect your healthcare costs, coverage options, and access to medical servi"
 image: "/img/heroes/6129035.jpg"
 categories: ["trending"]
-tags: ["proposes", "medicare", "cuts", "2027:", "what"]
+tags: ["policy changes", "part b", "out-of-pocket costs"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

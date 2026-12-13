@@ -5,7 +5,7 @@ draft: false
 description: "Sanders and Wyden propose a gradual strategy to expand Medicare coverage, detailing phase-by-phase implementation plans to extend benefits and reach more Americ"
 image: "/img/heroes/9697590.jpg"
 categories: ["trending"]
-tags: ["sanders", "wyden", "outline", "phased", "path"]
+tags: ["policy changes", "original medicare", "eligibility"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

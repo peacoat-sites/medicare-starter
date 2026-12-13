@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Supplement Plan N explained: how it compares with Plans G and F, the Part B excess charge question, typical costs, and how to apply."
 image: "/img/heroes/5466281.jpg"
 categories: ["Medigap Plans"]
-tags: ["Medicare", "supplement", "Plan", "explained"]
+tags: ["medigap", "out-of-pocket costs", "premiums"]
 slug: "medicare-supplement-plan-n-explained"
 affiliate_disclosure: true
 faqs:

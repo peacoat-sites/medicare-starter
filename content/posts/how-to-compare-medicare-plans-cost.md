@@ -5,7 +5,7 @@ draft: false
 description: "A Medicare plan comparison that goes beyond premiums: the numbers that matter, how to run them, often forgotten costs, and where to get free help."
 image: "/img/heroes/7731335.jpg"
 categories: ["Medicare Costs"]
-tags: ["compare", "medicare", "plans", "cost"]
+tags: ["out-of-pocket costs", "premiums", "part d"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

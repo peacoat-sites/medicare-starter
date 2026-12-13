@@ -6,7 +6,7 @@ draft: false
 description: "Your Part D drug plan premium is changing in 2027. Learn what to expect, how it impacts your costs, and what steps you should take now to prepare."
 image: "/img/heroes/8441808.jpg"
 categories: ["trending"]
-tags: ["your", "part", "drug", "plan", "premium"]
+tags: ["part d", "premiums", "policy changes"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

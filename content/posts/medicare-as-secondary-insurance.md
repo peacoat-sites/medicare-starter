@@ -5,7 +5,7 @@ draft: false
 description: "Medicare can be secondary insurance and pays after your other insurer. See the basic rules, how claims are processed, and the working past 65 decision."
 image: "/img/heroes/32642485.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "secondary", "insurance"]
+tags: ["employer coverage", "eligibility", "claims and appeals"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

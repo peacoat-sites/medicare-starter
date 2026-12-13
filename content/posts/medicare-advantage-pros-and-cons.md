@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Advantage offers an alternative to Original Medicare with potential cost savings and extra benefits, but may include network restrictions and higher ou"
 image: "/img/heroes/7821684.jpg"
 categories: ["Medicare Advantage"]
-tags: ["Medicare", "Advantage", "pros", "cons"]
+tags: ["medicare advantage", "plan networks", "out-of-pocket costs"]
 slug: "medicare-advantage-pros-and-cons"
 affiliate_disclosure: true
 faqs:

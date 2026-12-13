@@ -6,7 +6,7 @@ draft: false
 description: "CMS set the 2027 Part B premium at $209.40 a month, up $6.50, with a $292 deductible. See the 2027 IRMAA tiers, Part D changes and what to do before December 7."
 image: "/img/heroes/4386366.jpg"
 categories: ["trending"]
-tags: ["Medicare", "2027", "premiums", "IRMAA"]
+tags: ["premiums", "part b", "irmaa", "part d"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

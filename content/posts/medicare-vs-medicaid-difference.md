@@ -5,7 +5,7 @@ draft: false
 description: "Learn the key differences between Medicare and Medicaid including eligibility, coverage, costs, and who qualifies for each federal health program."
 image: "/img/heroes/8383896.jpg"
 categories: ["Medicare Basics"]
-tags: ["medicare", "medicaid", "difference"]
+tags: ["medicaid", "eligibility", "original medicare"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

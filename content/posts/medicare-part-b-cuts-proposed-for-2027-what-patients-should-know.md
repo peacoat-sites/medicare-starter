@@ -6,7 +6,7 @@ draft: false
 description: "Medicare Part B payment cuts proposed for 2027 could affect your healthcare costs. Learn what these changes mean for your benefits and coverage options."
 image: "/img/heroes/12599544.jpg"
 categories: ["trending"]
-tags: ["medicare", "part", "cuts", "proposed", "2027:"]
+tags: ["part b", "policy changes", "premiums"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

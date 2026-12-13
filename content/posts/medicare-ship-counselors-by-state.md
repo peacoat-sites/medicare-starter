@@ -6,7 +6,7 @@ draft: false
 description: "Find out how many SHIP counselors serve your state and get free Medicare insurance guidance from trained local advisors."
 image: "/img/heroes/7551645.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "ship", "counselors", "state"]
+tags: ["state plans", "enrollment"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

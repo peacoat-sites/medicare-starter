@@ -5,7 +5,7 @@ draft: false
 description: "Medicare now covers GLP-1 drugs like Ozempic for eligible beneficiaries. Learn what the new bridge program means for your costs, coverage, and next steps."
 image: "/img/heroes/4661296.jpg"
 categories: ["trending"]
-tags: ["medicare", "glp-1", "bridge", "live:", "what"]
+tags: ["glp-1 bridge", "prescription drugs", "policy changes"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

@@ -5,7 +5,7 @@ draft: false
 description: "Compare Medicare Supplement Plan G vs Plan N costs, coverage, and benefits to find the best fit for your healthcare needs and budget."
 image: "/img/heroes/5583966.jpg"
 categories: ["Medigap Plans"]
-tags: ["Plan", "Plan", "Medicare", "supplement"]
+tags: ["medigap", "premiums", "out-of-pocket costs"]
 slug: "plan-g-vs-plan-n-medicare-supplement"
 affiliate_disclosure: true
 faqs:

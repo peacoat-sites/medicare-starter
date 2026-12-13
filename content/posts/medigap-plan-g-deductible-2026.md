@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Supplement Plan G deductible for 2026. Learn about current costs, coverage details, and how Plan G compares to other Medigap options."
 image: "/img/heroes/7821554.jpg"
 categories: ["Medigap Plans"]
-tags: ["Medigap", "Plan", "deductible", "2026"]
+tags: ["medigap", "deductible", "out-of-pocket costs"]
 slug: "medigap-plan-g-deductible"
 affiliate_disclosure: true
 faqs:

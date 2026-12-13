@@ -6,7 +6,7 @@ draft: false
 description: "The Part D late enrollment penalty is 1% of the base premium ($38.99 in 2026) per uncovered month and lasts for life. See how creditable coverage avoids it."
 image: "/img/heroes/8441861.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["medicare", "part", "creditable", "coverage"]
+tags: ["late enrollment penalty", "part d"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

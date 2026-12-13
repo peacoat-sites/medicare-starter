@@ -6,7 +6,7 @@ draft: false
 description: "Discover which additional benefits Medicare Advantage plans offer beyond Original Medicare, including dental, vision, hearing, and wellness services."
 image: "/img/heroes/5622025.jpg"
 categories: ["Medicare Advantage"]
-tags: ["medicare", "advantage", "extra", "benefits"]
+tags: ["medicare advantage", "dental coverage", "vision care"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

@@ -5,7 +5,7 @@ draft: false
 description: "Self-employed people handle Medicare enrollment alone. See what to sign up for, Original Medicare vs. Advantage, timing, and premium costs on income."
 image: "/img/heroes/5749140.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "self", "employed", "people"]
+tags: ["enrollment", "medicare advantage", "premiums"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

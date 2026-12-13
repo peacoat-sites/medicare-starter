@@ -6,7 +6,7 @@ draft: false
 description: "CMS proposed rule aims to reduce hospital outpatient costs for seniors, potentially lowering out-of-pocket expenses and improving access to affordable healthcar"
 image: "/img/heroes/236380.jpg"
 categories: ["trending"]
-tags: ["proposed", "rule", "would", "hospital", "outpatient"]
+tags: ["hospital care", "out-of-pocket costs", "policy changes"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

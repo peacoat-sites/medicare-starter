@@ -6,7 +6,7 @@ draft: false
 description: "ACO copay waivers could reduce your Original Medicare costs at A office. Learn how these changes may lower your out-of-pocket expenses."
 image: "/img/heroes/39192333.jpg"
 categories: ["trending"]
-tags: ["copay", "waivers:", "original", "medicare", "soon"]
+tags: ["original medicare", "out-of-pocket costs", "policy changes"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

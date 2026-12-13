@@ -6,7 +6,7 @@ draft: false
 description: "Learn if you can deduct Medicare premiums from your taxes, eligibility requirements, and steps to claim this potential tax benefit."
 image: "/img/heroes/7247409.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "premium", "deduction"]
+tags: ["premiums", "policy changes", "eligibility"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

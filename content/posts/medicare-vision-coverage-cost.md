@@ -6,7 +6,7 @@ draft: false
 description: "Medicare vision coverage is limited: Original Medicare skips routine eye exams, glasses and contacts. See costs, Advantage benefits and standalone plans."
 image: "/img/heroes/7179233.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "vision", "coverage", "cost"]
+tags: ["vision care", "medicare advantage", "original medicare"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

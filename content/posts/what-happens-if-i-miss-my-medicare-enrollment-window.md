@@ -6,7 +6,7 @@ draft: false
 description: "Missing your Medicare enrollment window can trigger penalties and coverage gaps. Learn exactly what happens next and how to get covered as soon as possible."
 image: "/img/heroes/7734569.jpg"
 categories: ["Enrollment Periods"]
-tags: ["what", "happens", "miss", "medicare", "enrollment"]
+tags: ["enrollment", "late enrollment penalty", "eligibility"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

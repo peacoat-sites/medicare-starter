@@ -5,7 +5,7 @@ draft: false
 description: "Wondering if Medicare covers 100 percent of your costs? Learn what Medicare pays, what you owe, and how to fill coverage gaps with supplemental insurance."
 image: "/img/heroes/7688191.jpg"
 categories: ["Medicare Costs"]
-tags: ["does", "Medicare", "cover", "percent"]
+tags: ["out-of-pocket costs", "original medicare", "medigap"]
 slug: "does-medicare-cover-100-percent"
 affiliate_disclosure: true
 faqs:

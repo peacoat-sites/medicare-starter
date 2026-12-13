@@ -6,7 +6,7 @@ draft: false
 description: "Find out exactly what Medicare covers for eye exams, which plans include vision benefits, and how to avoid unexpected out-of-pocket costs."
 image: "/img/heroes/5996597.jpg"
 categories: ["Does Medicare Cover"]
-tags: ["does", "medicare", "cover", "exams"]
+tags: ["vision care", "medicare advantage", "out-of-pocket costs"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

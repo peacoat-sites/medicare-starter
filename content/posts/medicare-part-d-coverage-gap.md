@@ -5,7 +5,7 @@ draft: false
 description: "The Medicare coverage gap is a Part D spending phase where your drug costs change. See the four phases, the 2025 change, and ways to lower costs."
 image: "/img/heroes/12512675.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["Medicare", "Part", "coverage"]
+tags: ["part d", "prescription drugs", "out-of-pocket costs"]
 slug: "medicare-part-d-coverage-gap"
 affiliate_disclosure: true
 faqs:

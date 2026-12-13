@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare's star rating system works, what the ratings mean, and how to use them to choose the best health plan for your needs."
 image: "/img/heroes/8569643.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "star", "rating", "system", "explained"]
+tags: ["medicare advantage", "switching plans"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

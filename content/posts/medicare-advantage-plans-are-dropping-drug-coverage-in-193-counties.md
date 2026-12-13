@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Advantage plans are eliminating drug coverage in 193 counties. Learn how this change affects seniors' prescription costs and what alternatives exist."
 image: "/img/heroes/8529634.jpg"
 categories: ["trending"]
-tags: ["medicare", "advantage", "plans", "dropping", "drug"]
+tags: ["medicare advantage", "prescription drugs", "policy changes"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how a new bill proposes to add an out-of-pocket spending cap to traditional Medicare, potentially saving seniors thousands in annual healthcare costs."
 image: "/img/heroes/8376153.jpg"
 categories: ["trending"]
-tags: ["traditional", "medicare", "spending", "cap.", "bill"]
+tags: ["out-of-pocket costs", "policy changes", "original medicare"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

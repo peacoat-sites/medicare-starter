@@ -6,7 +6,7 @@ draft: false
 description: "Understand Medicare cost sharing including deductibles, copayments, and coinsurance. Learn what you'll pay for Part A, Part B, and prescription drugs."
 image: "/img/heroes/7545281.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "cost", "sharing", "explained"]
+tags: ["deductible", "out-of-pocket costs", "part a"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

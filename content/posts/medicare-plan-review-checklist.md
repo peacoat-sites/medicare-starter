@@ -6,7 +6,7 @@ draft: false
 description: "Use this Medicare plan review checklist to compare coverage options, costs, and benefits during open enrollment season."
 image: "/img/heroes/8123888.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "plan", "review", "checklist"]
+tags: ["open enrollment", "switching plans", "out-of-pocket costs"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

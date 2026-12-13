@@ -5,7 +5,7 @@ draft: false
 description: "Medicare may soon cover GLP-1 drugs for weight loss. Learn what the proposed coverage means for beneficiaries, key deadlines, and how to prepare before July 1."
 image: "/img/heroes/6823665.jpg"
 categories: ["trending"]
-tags: ["medicare", "glp-1", "bridge:", "what", "beneficiaries"]
+tags: ["glp-1 bridge", "policy changes", "prescription drugs"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

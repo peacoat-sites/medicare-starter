@@ -5,7 +5,7 @@ draft: false
 description: "Learn what Medicare prescription drug costs look like in 2026, including Part D premiums, deductibles, and the changes affecting your out-of-pocket spending."
 image: "/img/heroes/15525818.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["Medicare", "prescription", "drug", "costs", "2026"]
+tags: ["prescription drugs", "part d", "premiums"]
 slug: "medicare-prescription-drug-costs"
 affiliate_disclosure: true
 faqs:

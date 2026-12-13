@@ -6,7 +6,7 @@ draft: false
 description: "Medicare does not cover assisted living. See what it does cover, the real costs involved, what actually pays for assisted living and what Medigap won't fix."
 image: "/img/heroes/16364306.jpg"
 categories: ["Does Medicare Cover"]
-tags: ["does", "medicare", "cover", "assisted", "living"]
+tags: ["home health care", "out-of-pocket costs", "medigap"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

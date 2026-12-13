@@ -5,7 +5,7 @@ draft: false
 description: "Compare 2026 Medicare Part D premium costs, coverage changes, and ways to lower your monthly drug plan expenses with updated pricing and enrollment details."
 image: "/img/heroes/8899976.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["Medicare", "Part", "premium", "2026"]
+tags: ["part d", "premiums", "prescription drugs"]
 slug: "medicare-part-d-premium"
 affiliate_disclosure: true
 faqs:

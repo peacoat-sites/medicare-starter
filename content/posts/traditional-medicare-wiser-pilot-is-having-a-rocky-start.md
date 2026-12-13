@@ -6,7 +6,7 @@ draft: false
 description: "Traditional Medicare WISeR Pilot faces early challenges in implementation. Learn about the obstacles affecting this healthcare initiative and what's next for be"
 image: "/img/heroes/6129454.jpg"
 categories: ["trending"]
-tags: ["traditional", "medicare", "wiser", "pilot", "having"]
+tags: ["prior authorization", "original medicare", "policy changes"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

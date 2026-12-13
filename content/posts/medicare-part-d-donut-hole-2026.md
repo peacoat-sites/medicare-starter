@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the Medicare Part D donut hole works in 2026, including coverage gap thresholds, out-of-pocket costs, and how to save on prescription drugs."
 image: "/img/heroes/8376161.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["medicare", "part", "donut", "hole", "2026"]
+tags: ["part d", "prescription drugs", "out-of-pocket costs"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

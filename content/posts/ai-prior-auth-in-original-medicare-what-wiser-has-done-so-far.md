@@ -6,7 +6,7 @@ draft: false
 description: "Discover how WISeR is transforming prior authorization in Original Medicare using AI, streamlining approvals, reducing delays, and improving outcomes for patien"
 image: "/img/heroes/8376320.jpg"
 categories: ["trending"]
-tags: ["prior", "auth", "original", "medicare:", "what"]
+tags: ["prior authorization", "original medicare", "claims and appeals"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

@@ -5,7 +5,7 @@ draft: false
 description: "Find out why your Medicare Advantage doctor may now be out of network, what it means for your coverage, and the steps you can take to protect your healthcare ac"
 image: "/img/heroes/9893512.jpg"
 categories: ["trending"]
-tags: ["your", "medicare", "advantage", "doctor", "have"]
+tags: ["plan networks", "medicare advantage", "switching plans"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

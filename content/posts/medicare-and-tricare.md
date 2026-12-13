@@ -5,7 +5,7 @@ draft: false
 description: "TRICARE and Medicare work together for military retirees. See how coordination of benefits, TRICARE for Life, and Medicare Advantage affect your costs."
 image: "/img/heroes/4990545.jpg"
 categories: ["Special Situations"]
-tags: ["Medicare", "and", "TRICARE"]
+tags: ["eligibility", "medicare advantage", "original medicare"]
 slug: "medicare-and-tricare"
 author: "Susan Park"
 author_slug: "susan-park"

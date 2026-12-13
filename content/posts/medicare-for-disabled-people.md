@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare works for disabled people, including eligibility, coverage options, and how to enroll before turning 65 due to a qualifying disability."
 image: "/img/heroes/11030158.jpg"
 categories: ["Medicare Basics"]
-tags: ["medicare", "disabled", "people"]
+tags: ["eligibility", "enrollment"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

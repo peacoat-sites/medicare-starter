@@ -4,7 +4,7 @@ title: "Is a Medicare Advantage Plan Right for You? Take the Quiz"
 description: "A quick 7-question quiz to see how well a Medicare Advantage plan fits your habits, priorities, and preferences. For education only, not insurance or medical advice."
 slug: "is-medicare-advantage-right-for-you"
 date: 2026-05-27T10:00:00+00:00
-tags: ["medicare advantage", "medicare basics", "plan comparison", "medicare quiz", "choosing coverage"]
+tags: ["medicare advantage", "enrollment"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

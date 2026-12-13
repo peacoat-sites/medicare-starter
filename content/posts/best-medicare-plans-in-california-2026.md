@@ -5,7 +5,7 @@ draft: false
 description: "California Medicare plans compared: the big Medicare Advantage players, Original Medicare with Medigap, and Part D choices, plus a practical way to choose."
 image: "/img/heroes/8174433.jpg"
 categories: ["State Medicare Resources"]
-tags: ["best", "Medicare", "plans", "California", "2026"]
+tags: ["medicare advantage", "medigap", "part d"]
 slug: "best-medicare-plans-in-california"
 affiliate_disclosure: true
 faqs:

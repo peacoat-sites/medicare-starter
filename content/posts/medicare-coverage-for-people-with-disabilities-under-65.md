@@ -6,7 +6,7 @@ draft: false
 description: "Learn how 24 million disabled Americans under 65 access Medicare coverage, eligibility requirements, and what benefits are available before age 65."
 image: "/img/heroes/6285378.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "coverage", "people", "with", "disabilities"]
+tags: ["eligibility", "original medicare"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

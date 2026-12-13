@@ -5,7 +5,7 @@ draft: false
 description: "CMS proposes expanding Medicare drug price negotiations permanently, potentially lowering costs for millions. Learn what this means for patients, insurers, and "
 image: "/img/heroes/4386176.jpg"
 categories: ["trending"]
-tags: ["proposes", "making", "medicare", "drug", "price"]
+tags: ["drug prices", "policy changes", "prescription drugs"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

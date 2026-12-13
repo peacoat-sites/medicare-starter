@@ -5,7 +5,7 @@ draft: false
 description: "Compare Medicare Part D plans side by side to find the best prescription drug coverage for your needs. Learn costs, formularies, and how to choose the right pla"
 image: "/img/heroes/15525816.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["comparing", "Medicare", "Part", "plans"]
+tags: ["part d", "prescription drugs", "premiums"]
 slug: "comparing-medicare-part-d-plans"
 affiliate_disclosure: true
 faqs:

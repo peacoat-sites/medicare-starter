@@ -5,7 +5,7 @@ draft: false
 description: "You can sign up for Medicare during a seven month window around your 65th birthday. See who must enroll, the IRMAA trap, and the steps in order."
 image: "/img/heroes/7867665.jpg"
 categories: ["Enrollment Periods"]
-tags: ["Medicare", "enrollment"]
+tags: ["enrollment", "irmaa", "late enrollment penalty"]
 slug: "medicare-enrollment-at-65"
 affiliate_disclosure: true
 faqs:

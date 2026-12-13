@@ -5,7 +5,7 @@ draft: false
 description: "Medicare now covers GLP-1 weight-loss drugs like Ozempic and Wegovy. Learn what the new coverage means, who qualifies, and how to access these medications today"
 image: "/img/heroes/4210550.jpg"
 categories: ["trending"]
-tags: ["medicare", "covers", "weight-loss", "drugs:", "glp-1"]
+tags: ["glp-1 bridge", "eligibility", "prescription drugs"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

@@ -6,7 +6,7 @@ draft: false
 description: "Medicare Advantage supplemental benefits like the OTC credit cover more than aspirin. See what it covers, how much it is worth, and where to spend it."
 image: "/img/heroes/8667534.jpg"
 categories: ["Medicare Advantage"]
-tags: ["medicare", "advantage", "benefits"]
+tags: ["medicare advantage", "out-of-pocket costs"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

@@ -6,7 +6,7 @@ draft: false
 description: "Learn how recent Medicare enrollment period changes affect your coverage. Important deadlines and options for 2024 explained."
 image: "/img/heroes/8123895.jpg"
 categories: ["Enrollment Periods"]
-tags: ["medicare", "enrollment", "period", "changes"]
+tags: ["enrollment", "policy changes"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

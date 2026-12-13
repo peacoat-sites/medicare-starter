@@ -5,7 +5,7 @@ draft: false
 description: "Medicare's obesity drug coverage begins July 1. Learn how GLP-1 medications like semaglutide can help seniors manage weight and improve health outcomes with new"
 image: "/img/heroes/6941102.jpg"
 categories: ["trending"]
-tags: ["medicare's", "obesity", "drug", "breakthrough", "launches"]
+tags: ["glp-1 bridge", "prescription drugs", "policy changes"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

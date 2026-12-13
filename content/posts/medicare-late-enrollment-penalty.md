@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the Medicare late enrollment penalty works, why it happens, and how to avoid costly surcharges added to your monthly premiums for Part A, B, and D."
 image: "/img/heroes/7926955.jpg"
 categories: ["Enrollment Periods"]
-tags: ["Medicare", "late", "enrollment", "penalty"]
+tags: ["late enrollment penalty", "premiums", "part d"]
 slug: "medicare-late-enrollment-penalty"
 affiliate_disclosure: true
 faqs:

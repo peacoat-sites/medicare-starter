@@ -6,7 +6,7 @@ draft: false
 description: "Medicare costs per month in 2027: Part B is $209.40, Part A is free for most people, plus Part D and Medigap. See 2026 vs. 2027 amounts, IRMAA and ways to pay less."
 image: "/img/heroes/8123820.jpg"
 categories: ["Costs and Penalties"]
-tags: ["Medicare", "costs", "premiums", "2027"]
+tags: ["premiums", "part b", "irmaa"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

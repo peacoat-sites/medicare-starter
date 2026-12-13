@@ -5,7 +5,7 @@ draft: false
 description: "Learn about the Medicare deductible amounts for 2026, including Part A and Part B costs, and how they affect your out-of-pocket healthcare expenses."
 image: "/img/heroes/5234501.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "deductible", "2026"]
+tags: ["deductible", "part a", "part b"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

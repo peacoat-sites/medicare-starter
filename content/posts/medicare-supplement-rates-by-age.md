@@ -6,7 +6,7 @@ draft: false
 description: "See typical Medigap Plan G premiums at ages 65 to 85 under community, issue-age and attained-age rating, and why your enrollment window matters."
 image: "/img/heroes/8439676.jpg"
 categories: ["Medigap Plans"]
-tags: ["medicare", "supplement", "rates"]
+tags: ["medigap", "premiums", "enrollment"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

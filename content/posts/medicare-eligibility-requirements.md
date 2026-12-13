@@ -5,7 +5,7 @@ draft: false
 description: "Learn who qualifies for Medicare, including age requirements, disability criteria, and citizenship rules. Find out if you're eligible and how to enroll today."
 image: "/img/heroes/5098043.jpg"
 categories: ["Medicare Basics"]
-tags: ["Medicare", "eligibility", "requirements"]
+tags: ["eligibility", "enrollment", "original medicare"]
 slug: "medicare-eligibility-requirements"
 affiliate_disclosure: true
 faqs:

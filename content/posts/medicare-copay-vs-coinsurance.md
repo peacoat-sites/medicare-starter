@@ -5,7 +5,7 @@ draft: false
 description: "Understand the difference between Medicare copays and coinsurance. Learn how each affects your healthcare costs and budget planning."
 image: "/img/heroes/8439677.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "copay", "coinsurance"]
+tags: ["out-of-pocket costs", "deductible", "original medicare"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

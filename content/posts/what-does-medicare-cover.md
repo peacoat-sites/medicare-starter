@@ -5,7 +5,7 @@ draft: false
 description: "Medicare covers hospital stays, doctor visits, preventive care, and more. Learn exactly what's included in each part of Medicare and what costs you may still ow"
 image: "/img/heroes/8413340.jpg"
 categories: ["Medicare Basics"]
-tags: ["what", "does", "Medicare", "cover"]
+tags: ["part a", "part b", "preventive care"]
 slug: "what-does-medicare-cover"
 affiliate_disclosure: true
 faqs:

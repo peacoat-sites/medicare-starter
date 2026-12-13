@@ -5,7 +5,7 @@ draft: false
 description: "Discover how low income seniors can reduce Medicare costs through savings programs, Medicaid, and extra help benefits that cover premiums, deductibles, and copa"
 image: "/img/heroes/14599250.jpg"
 categories: ["Medicare Costs"]
-tags: ["Medicare", "cost", "income", "seniors"]
+tags: ["low income assistance", "medicaid", "premiums"]
 slug: "medicare-cost-for-low-income-seniors"
 affiliate_disclosure: true
 faqs:

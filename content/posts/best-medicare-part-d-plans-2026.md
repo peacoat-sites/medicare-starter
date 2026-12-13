@@ -5,7 +5,7 @@ draft: false
 description: "The best Medicare Part D plan depends on your drugs, not just the premium. See the 2026 changes, what to compare side by side, and how Extra Help works."
 image: "/img/heroes/9155926.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["best", "Medicare", "Part", "plans", "2026"]
+tags: ["part d", "prescription drugs", "low income assistance"]
 slug: "best-medicare-part-d-plans"
 affiliate_disclosure: true
 faqs:

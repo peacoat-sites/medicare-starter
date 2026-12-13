@@ -5,7 +5,7 @@ draft: false
 description: "Medicare begins drug price negotiations in 2028. Learn how this policy change impacts beneficiary costs, medication access, and what you need to know now."
 image: "/img/heroes/31406894.jpg"
 categories: ["trending"]
-tags: ["medicare", "drug", "price", "negotiation", "heads"]
+tags: ["drug prices", "policy changes", "prescription drugs"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

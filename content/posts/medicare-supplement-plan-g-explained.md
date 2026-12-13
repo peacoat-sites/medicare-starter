@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Supplement Plan G explained: what it covers, how much it costs, how it compares with Plan F, and when to enroll for Medigap."
 image: "/img/heroes/5466280.jpg"
 categories: ["Medigap Plans"]
-tags: ["Medicare", "supplement", "Plan", "explained"]
+tags: ["medigap", "out-of-pocket costs", "premiums"]
 slug: "medicare-supplement-plan-g-explained"
 affiliate_disclosure: true
 faqs:

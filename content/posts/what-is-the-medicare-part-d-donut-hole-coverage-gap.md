@@ -6,7 +6,7 @@ draft: false
 description: "Learn how Medicare Part D's donut hole works, when you enter the coverage gap, and strategies to reduce your prescription drug costs during this period."
 image: "/img/heroes/12585200.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["what", "medicare", "part", "donut", "hole"]
+tags: ["part d", "prescription drugs", "out-of-pocket costs"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

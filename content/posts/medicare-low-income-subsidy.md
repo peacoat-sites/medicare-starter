@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare Low Income Subsidy helps cover prescription drug costs for eligible beneficiaries, reducing premiums, deductibles, and copays."
 image: "/img/heroes/8949852.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["medicare", "income", "subsidy"]
+tags: ["low income assistance", "prescription drugs", "premiums"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

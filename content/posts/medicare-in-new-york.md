@@ -5,7 +5,7 @@ draft: false
 description: "Explore Medicare options in New York, including eligibility, enrollment periods, plan types, and state-specific programs to help you maximize your healthcare be"
 image: "/img/heroes/35167760.jpg"
 categories: ["State Medicare Resources"]
-tags: ["Medicare", "York"]
+tags: ["state plans", "eligibility", "enrollment"]
 slug: "medicare-in-new-york"
 affiliate_disclosure: true
 faqs:

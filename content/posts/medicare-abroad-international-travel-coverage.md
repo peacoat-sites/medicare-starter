@@ -5,7 +5,7 @@ draft: false
 description: "Learn what Medicare covers outside the US, emergency care options, and how to stay protected while traveling internationally."
 image: "/img/heroes/4173212.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "abroad", "international", "travel", "coverage"]
+tags: ["original medicare", "hospital care", "out-of-pocket costs"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

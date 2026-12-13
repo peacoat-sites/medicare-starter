@@ -6,7 +6,7 @@ draft: false
 description: "Learn how your Medicare coverage changes when you relocate to another state, including plan options and enrollment deadlines for retirees."
 image: "/img/heroes/4554240.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "retirees", "moving", "another", "state"]
+tags: ["switching plans", "enrollment", "state plans"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

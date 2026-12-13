@@ -6,7 +6,7 @@ draft: false
 description: "Original Medicare expands prior authorization requirements in six states. Learn which states are affected and how this impacts your healthcare coverage and clai"
 image: "/img/heroes/8441787.jpg"
 categories: ["trending"]
-tags: ["original", "medicare", "requires", "prior", "authorization"]
+tags: ["prior authorization", "original medicare", "policy changes"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

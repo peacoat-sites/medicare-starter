@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Open Enrollment runs October 15 to December 7. See which plan changes you can make, which ones you can't, and how to compare coverage before it ends."
 image: "/img/heroes/636246.jpg"
 categories: ["Enrollment Periods"]
-tags: ["Medicare", "Open", "Enrollment", "Period"]
+tags: ["open enrollment", "switching plans", "medicare advantage"]
 slug: "medicare-open-enrollment-period"
 affiliate_disclosure: true
 faqs:

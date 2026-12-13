@@ -6,7 +6,7 @@ draft: false
 description: "Medicare GLP-1 Bridge helps eligible seniors access $50 weight-loss medications. Learn who qualifies, coverage details, and how to apply for this program today."
 image: "/img/heroes/8657369.jpg"
 categories: ["trending"]
-tags: ["medicare", "glp-1", "bridge:", "qualifies", "weight-loss"]
+tags: ["glp-1 bridge", "eligibility", "prescription drugs"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

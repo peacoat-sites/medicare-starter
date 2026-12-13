@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Advantage out of pocket maximum limits your annual healthcare costs. Learn how deductibles, copays, and coinsurance apply to your coverage."
 image: "/img/heroes/5849566.jpg"
 categories: ["Medicare Advantage"]
-tags: ["Medicare", "Advantage", "pocket", "maximum"]
+tags: ["medicare advantage", "out-of-pocket costs", "deductible"]
 slug: "medicare-advantage-out-of-pocket-maximum"
 affiliate_disclosure: true
 faqs:

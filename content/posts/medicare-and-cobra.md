@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare and COBRA work together, which to choose first, and how coordinating both coverages can affect your healthcare costs and benefits."
 image: "/img/heroes/7163938.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "cobra"]
+tags: ["employer coverage", "enrollment", "eligibility"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

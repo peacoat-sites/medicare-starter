@@ -6,7 +6,7 @@ draft: false
 description: "Medicare GLP-1 Bridge program helps eligible beneficiaries access weight loss medications. Learn about eligibility requirements, copay costs, and important limi"
 image: "/img/heroes/13466255.jpg"
 categories: ["trending"]
-tags: ["medicare", "glp-1", "bridge", "works:", "eligibility,"]
+tags: ["glp-1 bridge", "prescription drugs", "out-of-pocket costs"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

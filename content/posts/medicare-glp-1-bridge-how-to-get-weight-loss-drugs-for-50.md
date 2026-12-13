@@ -5,7 +5,7 @@ draft: false
 description: "Medicare doesn't cover GLP-1s for weight loss, but a bridge program may help you get Ozempic or Wegovy for around $50 per month. Here's how it works."
 image: "/img/heroes/11162129.jpg"
 categories: ["trending"]
-tags: ["medicare", "glp-1", "bridge:", "weight-loss", "drugs"]
+tags: ["glp-1 bridge", "prescription drugs", "out-of-pocket costs"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

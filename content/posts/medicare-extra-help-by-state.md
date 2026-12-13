@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare Extra Help benefits vary by state. Find eligibility requirements, income limits, and how to apply for prescription drug cost assistance near "
 image: "/img/heroes/6919776.jpg"
 categories: ["State Medicare Resources"]
-tags: ["Medicare", "Extra", "Help", "state"]
+tags: ["low income assistance", "eligibility", "prescription drugs"]
 slug: "medicare-extra-help-by-state"
 affiliate_disclosure: true
 faqs:

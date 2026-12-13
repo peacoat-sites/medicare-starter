@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Coverage Ending for 300,000 Legal Immigrants in February. Learn about eligibility changes, what immigrants need to know, and available alternatives."
 image: "/img/heroes/6918479.jpg"
 categories: ["trending"]
-tags: ["medicare", "coverage", "ending", "300,000", "legal"]
+tags: ["eligibility", "policy changes"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

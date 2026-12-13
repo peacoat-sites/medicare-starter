@@ -6,7 +6,7 @@ draft: false
 description: "Find out if you can skip Medicare while still working, how employer coverage interacts with it, and when enrolling could save you money."
 image: "/img/heroes/3931597.jpg"
 categories: ["Enrollment Periods"]
-tags: ["need", "medicare", "still", "working"]
+tags: ["employer coverage", "enrollment", "part b"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

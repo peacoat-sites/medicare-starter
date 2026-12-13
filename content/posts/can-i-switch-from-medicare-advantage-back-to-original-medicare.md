@@ -5,7 +5,7 @@ draft: false
 description: "Yes, you can switch from Medicare Advantage back to Original Medicare. Learn when you can make the switch and what steps to take."
 image: "/img/heroes/7163956.jpg"
 categories: ["Medicare Advantage"]
-tags: ["switch", "from", "medicare", "advantage", "back"]
+tags: ["switching plans", "medicare advantage", "original medicare"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

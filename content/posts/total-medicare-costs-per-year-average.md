@@ -6,7 +6,7 @@ draft: false
 description: "The average cost for Medicare tops $7,000 a year out of pocket, per KFF. See monthly costs, IRMAA and three real-world cost scenarios."
 image: "/img/heroes/27086488.jpg"
 categories: ["Medicare Costs"]
-tags: ["total", "medicare", "costs", "year", "average"]
+tags: ["out-of-pocket costs", "premiums", "irmaa"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

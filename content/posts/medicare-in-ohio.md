@@ -6,7 +6,7 @@ draft: false
 description: "Medicare in Ohio comes down to Original Medicare vs. Medicare Advantage, Part D plans, and state help like OSHIIP and Medicare Savings Programs."
 image: "/img/heroes/7969726.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "ohio"]
+tags: ["state plans", "medicare advantage", "part d"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

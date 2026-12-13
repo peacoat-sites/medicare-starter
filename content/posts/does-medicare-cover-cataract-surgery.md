@@ -6,7 +6,7 @@ draft: false
 description: "Learn what Medicare covers for cataract surgery, including costs, copays, and out-of-pocket expenses you may face."
 image: "/img/heroes/12104186.jpg"
 categories: ["Does Medicare Cover"]
-tags: ["does", "medicare", "cover", "cataract", "surgery"]
+tags: ["original medicare", "out-of-pocket costs", "part b"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

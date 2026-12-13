@@ -5,7 +5,7 @@ draft: false
 description: "Understand your Medicare Summary of Benefits including coverage details, costs, and what services are included in your plan for the coming year."
 image: "/img/heroes/7731331.jpg"
 categories: ["Medicare Basics"]
-tags: ["medicare", "summary", "benefits"]
+tags: ["out-of-pocket costs", "medicare advantage"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

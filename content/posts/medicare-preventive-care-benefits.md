@@ -5,7 +5,7 @@ draft: false
 description: "Learn which preventive services Medicare covers with zero copay or coinsurance. See what screenings and exams you can get free."
 image: "/img/heroes/39192361.jpg"
 categories: ["Medicare Basics"]
-tags: ["medicare", "preventive", "care", "benefits"]
+tags: ["preventive care", "out-of-pocket costs"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

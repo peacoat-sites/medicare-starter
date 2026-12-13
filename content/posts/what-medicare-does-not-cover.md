@@ -5,7 +5,7 @@ draft: false
 description: "Medicare has coverage gaps that can cost you. Learn what services Medicare does not cover, including dental, vision, hearing, and long-term care, so you can pla"
 image: "/img/heroes/5583972.jpg"
 categories: ["Medicare Basics"]
-tags: ["what", "Medicare", "does", "cover"]
+tags: ["dental coverage", "vision care", "hearing aids"]
 slug: "what-medicare-does-not-cover"
 affiliate_disclosure: true
 faqs:

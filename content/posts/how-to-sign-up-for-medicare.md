@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to sign up for Medicare step by step, including when to enroll, which parts to choose, and how to avoid late enrollment penalties."
 image: "/img/heroes/8441870.jpg"
 categories: ["Enrollment Periods"]
-tags: ["sign", "medicare"]
+tags: ["enrollment", "late enrollment penalty", "part b"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

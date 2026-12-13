@@ -6,7 +6,7 @@ draft: false
 description: "Medicare in North Carolina offers over 70 Advantage plans. See what Medicare covers, Medigap options, Part D drug plans, and rural NC considerations."
 image: "/img/heroes/6927554.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "north", "carolina"]
+tags: ["state plans", "medigap", "medicare advantage"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

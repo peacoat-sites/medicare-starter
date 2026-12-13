@@ -6,7 +6,7 @@ draft: false
 description: "Explore how Medicare supplement high deductible Plan G works, compare costs and coverage gaps, and determine if it's right for your healthcare needs."
 image: "/img/heroes/7926696.jpg"
 categories: ["Medigap Plans"]
-tags: ["medicare", "supplement", "high", "deductible", "plan"]
+tags: ["medigap", "deductible", "premiums"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

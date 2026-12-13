@@ -5,7 +5,7 @@ draft: false
 description: "Still working at 65? Learn how Medicare coordinates with employer insurance, when to enroll, and how to avoid costly penalties while keeping your coverage."
 image: "/img/heroes/18459194.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "people", "still", "working"]
+tags: ["employer coverage", "enrollment", "late enrollment penalty"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

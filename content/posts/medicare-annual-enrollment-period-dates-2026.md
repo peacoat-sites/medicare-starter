@@ -5,7 +5,7 @@ draft: false
 description: "Compare 2026 Medicare Annual Enrollment Period dates, deadlines, and coverage changes. Learn when AEP starts, what you can change, and how to pick the right pla"
 image: "/img/heroes/17668838.jpg"
 categories: ["Enrollment Periods"]
-tags: ["Medicare", "Annual", "Enrollment", "Period", "dates"]
+tags: ["open enrollment", "enrollment", "switching plans"]
 slug: "medicare-annual-enrollment-period-dates"
 affiliate_disclosure: true
 faqs:

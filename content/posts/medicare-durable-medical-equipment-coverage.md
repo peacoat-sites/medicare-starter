@@ -6,7 +6,7 @@ draft: false
 description: "Learn which durable medical equipment Medicare covers, how to qualify, what you pay, and how to find Medicare-approved suppliers near you."
 image: "/img/heroes/6010887.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "durable", "medical", "equipment", "coverage"]
+tags: ["original medicare", "out-of-pocket costs", "part b"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

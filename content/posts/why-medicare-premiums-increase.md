@@ -6,7 +6,7 @@ draft: false
 description: "Medicare premiums rise when CMS projects higher program costs, and IRMAA adds surcharges for higher earners based on income from two years ago. Here's how it works."
 image: "/img/heroes/8123820.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "premiums", "increase"]
+tags: ["premiums", "irmaa", "policy changes"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

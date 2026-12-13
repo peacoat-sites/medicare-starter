@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Advantage is an alternative to Original Medicare offered by private insurers. Learn how these plans work, what they cover, and if one is right for you."
 image: "/img/heroes/8123888.jpg"
 categories: ["Medicare Advantage"]
-tags: ["does", "Medicare", "Advantage", "work"]
+tags: ["medicare advantage", "original medicare", "plan networks"]
 slug: "how-does-medicare-advantage-work"
 affiliate_disclosure: true
 faqs:

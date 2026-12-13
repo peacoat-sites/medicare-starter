@@ -5,7 +5,7 @@ draft: false
 description: "Compare Medigap Plan G vs Plan N costs, coverage, and out-of-pocket expenses to find the best Medicare supplement insurance for your healthcare needs and budget"
 image: "/img/heroes/7947744.jpg"
 categories: ["Medigap Plans"]
-tags: ["medigap", "plan", "plan", "comparison"]
+tags: ["medigap", "out-of-pocket costs", "premiums"]
 slug: "medigap-plan-g-vs-plan-n-comparison"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Advantage vs Original Medicare: Compare coverage options, costs, and benefits to find the right plan for your healthcare needs and budget."
 image: "/img/heroes/7821730.jpg"
 categories: ["Medicare Advantage"]
-tags: ["Medicare", "Advantage", "original", "Medicare"]
+tags: ["medicare advantage", "original medicare", "premiums"]
 slug: "medicare-advantage-vs-original-medicare"
 affiliate_disclosure: true
 faqs:

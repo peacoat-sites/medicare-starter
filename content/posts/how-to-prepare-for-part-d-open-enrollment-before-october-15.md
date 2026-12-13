@@ -6,7 +6,7 @@ draft: false
 description: "Prepare for Medicare Part D Open Enrollment starting October 15. Learn key steps to review plans, compare costs, and switch coverage to save money on prescripti"
 image: "/img/heroes/8123888.jpg"
 categories: ["trending"]
-tags: ["prepare", "part", "open", "enrollment", "before"]
+tags: ["open enrollment", "part d", "switching plans"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

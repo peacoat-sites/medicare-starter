@@ -5,7 +5,7 @@ draft: false
 description: "Learn what the 2026 Medicare Trustees Report reveals about program funding, benefit changes, and what it means for current and future Medicare beneficiaries."
 image: "/img/heroes/6667802.jpg"
 categories: ["trending"]
-tags: ["what", "2026", "medicare", "trustees", "report"]
+tags: ["policy changes", "original medicare"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

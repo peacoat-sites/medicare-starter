@@ -6,7 +6,7 @@ draft: false
 description: "Learn how prior authorization affects Medicare Advantage coverage, approval rates, and what patients need to know about claim delays."
 image: "/img/heroes/6129658.jpg"
 categories: ["Medicare Advantage"]
-tags: ["medicare", "advantage", "prior", "authorization"]
+tags: ["prior authorization", "medicare advantage", "claims and appeals"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

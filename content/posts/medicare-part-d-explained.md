@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare Part D works, what prescription drugs it covers, costs involved, and how to choose the right plan to save money on your medications."
 image: "/img/heroes/5466245.jpg"
 categories: ["Medicare Basics"]
-tags: ["Medicare", "Part", "explained"]
+tags: ["part d", "prescription drugs", "switching plans"]
 slug: "medicare-part-d-explained"
 affiliate_disclosure: true
 faqs:

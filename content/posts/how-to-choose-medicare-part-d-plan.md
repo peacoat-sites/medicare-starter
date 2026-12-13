@@ -5,7 +5,7 @@ draft: false
 description: "Compare Medicare Part D plans by checking your drug formulary, monthly premiums, deductibles, and pharmacy network to find the best coverage at the lowest cost."
 image: "/img/heroes/8657374.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["choose", "Medicare", "Part", "plan"]
+tags: ["part d", "deductible", "plan networks"]
 slug: "how-to-choose-medicare-part-d-plan"
 affiliate_disclosure: true
 faqs:

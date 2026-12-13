@@ -6,7 +6,7 @@ draft: false
 description: "Understand Medicare hospital daily costs, including deductibles, copayments, and what coverage includes for inpatient stays."
 image: "/img/heroes/6010874.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "hospital", "cost"]
+tags: ["hospital care", "deductible", "out-of-pocket costs"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

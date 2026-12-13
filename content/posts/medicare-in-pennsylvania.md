@@ -6,7 +6,7 @@ draft: false
 description: "Medicare in Pennsylvania includes state help like PACE and PACENET, free APPRISE counseling, and Medicare Savings Programs that can cover your premium."
 image: "/img/heroes/4173244.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "pennsylvania"]
+tags: ["state plans", "low income assistance", "premiums"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

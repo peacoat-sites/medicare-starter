@@ -6,7 +6,7 @@ draft: false
 description: "Learn what Medicare's Annual Notice of Change means for your coverage, costs, and plan options. Key deadlines and next steps explained."
 image: "/img/heroes/8424515.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "annual", "notice", "change", "explained"]
+tags: ["policy changes", "open enrollment", "medicare advantage"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

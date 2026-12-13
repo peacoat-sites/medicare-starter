@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Part B costs $209.40 a month in 2027 with a $292 deductible. See the official CMS figures, 2026 amounts, IRMAA tiers, penalties and how to pay less."
 image: "/img/heroes/10149288.jpg"
 categories: ["Medicare Costs"]
-tags: ["Medicare", "Part B", "premium", "deductible", "2027"]
+tags: ["part b", "premiums", "irmaa"]
 slug: "medicare-part-b-premium"
 affiliate_disclosure: true
 faqs:

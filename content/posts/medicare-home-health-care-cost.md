@@ -6,7 +6,7 @@ draft: false
 description: "Understand Medicare home health care coverage, out-of-pocket costs, and eligibility requirements. Get answers to common questions about home care expenses."
 image: "/img/heroes/8949828.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "home", "health", "care", "cost"]
+tags: ["home health care", "out-of-pocket costs", "eligibility"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

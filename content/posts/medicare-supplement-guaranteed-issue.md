@@ -5,7 +5,7 @@ draft: false
 description: "Learn when you're guaranteed the right to buy a Medigap policy without medical underwriting and what protections apply."
 image: "/img/heroes/8439687.jpg"
 categories: ["Medigap Plans"]
-tags: ["medicare", "supplement", "guaranteed", "issue"]
+tags: ["medigap", "eligibility", "enrollment"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

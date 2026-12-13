@@ -819,6 +819,22 @@ def _llm(_batch: bool = True, **kw):
                                  usage=u, stop_reason=msg.stop_reason)
 
 
+def _pick_tags(title: str, description: str) -> list:
+    """2-4 reader-facing tags from the site's fixed vocabulary (data/tag_vocab.json)."""
+    try:
+        vocab = json.loads(open("data/tag_vocab.json", encoding="utf-8").read())["tags"]
+        r = _llm(_batch=False, model="claude-haiku-5-5", max_tokens=300, messages=[{"role": "user", "content": (
+            f"Tag vocabulary: {json.dumps(vocab)}\n\nArticle: {title}\n{description[:300]}\n\n"
+            "Pick the 2 to 4 vocabulary tags that best describe what this article is about, most relevant first. "
+            "Use only vocabulary tags. Reply with only a JSON array of strings.")}])
+        t = r.content[0].text if r.content else "[]"
+        picked = json.loads(t[t.find("["): t.rfind("]") + 1])
+        return [x for x in picked if x in vocab][:4]
+    except Exception as e:
+        print(f"    [tags] {e}")
+        return []
+
+
 def _normalize_faq(content: str) -> str:
     """Cheap drafts sometimes write FAQs as bare question H2s; fold a trailing run of them under one FAQ heading."""
     if re.search(r"(?im)^#{2,3}[ \t]*(?:FAQs?\b|Frequently Asked|Common Questions|Questions People|Q\s*&\s*A)", content):
@@ -2033,7 +2049,7 @@ def publish_site(site_name: str, count: int):
             print(f"    Image: {'ok' if image else 'none'}")
 
             # Build markdown
-            tags = [t for t in (re.sub(r"[^a-z0-9-]", "", w.lower()) for w in keyword.split()) if len(t) > 3][:5]
+            tags = _pick_tags(article.get("title") or keyword, article.get("description", ""))
             markdown = build_markdown(
                 keyword, article, image,
                 categories=[category],

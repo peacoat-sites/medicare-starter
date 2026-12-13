@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Extra Help can cut prescription drug costs to almost nothing. See who qualifies, how to apply, what it covers, and what to do if denied."
 image: "/img/heroes/7567600.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["Medicare", "Extra", "Help", "program"]
+tags: ["low income assistance", "eligibility", "prescription drugs"]
 slug: "medicare-extra-help-program"
 affiliate_disclosure: true
 faqs:

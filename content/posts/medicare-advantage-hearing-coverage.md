@@ -5,7 +5,7 @@ draft: false
 description: "Learn what hearing services and devices Medicare Advantage plans cover, including exams, aids, and out-of-pocket costs you should know."
 image: "/img/heroes/6923501.jpg"
 categories: ["Medicare Advantage"]
-tags: ["medicare", "advantage", "hearing", "coverage"]
+tags: ["hearing aids", "medicare advantage", "out-of-pocket costs"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

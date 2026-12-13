@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the Medicare Part B late enrollment penalty works, how much it costs, and how to avoid permanent premium increases when signing up."
 image: "/img/heroes/7731373.jpg"
 categories: ["Enrollment Periods"]
-tags: ["medicare", "part", "late", "enrollment", "penalty"]
+tags: ["part b", "late enrollment penalty", "premiums"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

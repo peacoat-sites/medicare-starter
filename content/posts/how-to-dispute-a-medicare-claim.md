@@ -6,7 +6,7 @@ draft: false
 description: "Learn the Medicare claims dispute process, key deadlines, and step-by-step instructions to appeal denied or incorrect charges effectively."
 image: "/img/heroes/8428049.jpg"
 categories: ["Medicare Costs"]
-tags: ["dispute", "medicare", "claim"]
+tags: ["claims and appeals", "original medicare"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

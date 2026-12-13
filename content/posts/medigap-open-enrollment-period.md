@@ -5,7 +5,7 @@ draft: false
 description: "Medigap open enrollment period explained: Learn your enrollment windows, deadlines, coverage options, and how to switch plans without penalties or waiting perio"
 image: "/img/heroes/5478468.jpg"
 categories: ["Medigap Plans"]
-tags: ["Medigap", "open", "enrollment", "period"]
+tags: ["medigap", "switching plans", "open enrollment"]
 slug: "medigap-open-enrollment-period"
 affiliate_disclosure: true
 faqs:

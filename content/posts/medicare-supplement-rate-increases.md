@@ -5,7 +5,7 @@ draft: false
 description: "Learn why Medicare supplement rates increase, how often they change, and what steps you can take to find lower premiums and keep your coverage affordable."
 image: "/img/heroes/7734574.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "supplement", "rate", "increases"]
+tags: ["medigap", "premiums", "policy changes"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

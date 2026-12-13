@@ -6,7 +6,7 @@ draft: false
 description: "Chemo bills can top $100,000, so what does Medicare actually cover? See how Parts B and D split it, real out-of-pocket numbers, and where Medigap helps."
 image: "/img/heroes/6436246.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "cost", "chemotherapy"]
+tags: ["part b", "part d", "medigap"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

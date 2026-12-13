@@ -6,7 +6,7 @@ draft: false
 description: "Original Medicare rarely covers hearing aids. Learn what Parts A, B, C, and D cover, plus your best options for affordable hearing care."
 image: "/img/heroes/8972559.jpg"
 categories: ["Does Medicare Cover"]
-tags: ["does", "medicare", "cover", "hearing", "aids"]
+tags: ["hearing aids", "original medicare", "medicare advantage"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

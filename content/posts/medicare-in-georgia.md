@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to enroll in Medicare in Georgia, understand coverage options, find local resources, and avoid common enrollment mistakes."
 image: "/img/heroes/5790828.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "georgia"]
+tags: ["state plans", "enrollment"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

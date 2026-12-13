@@ -5,7 +5,7 @@ draft: false
 description: "Learn when to enroll in Medicare, including key deadlines, enrollment windows, and how to avoid costly late penalties for Part A, B, and D."
 image: "/img/heroes/8530728.jpg"
 categories: ["Enrollment Periods"]
-tags: ["when", "enroll", "medicare"]
+tags: ["enrollment", "open enrollment", "late enrollment penalty"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

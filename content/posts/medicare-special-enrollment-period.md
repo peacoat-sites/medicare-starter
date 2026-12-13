@@ -5,7 +5,7 @@ draft: false
 description: "Learn about Medicare Special Enrollment Periods, when you qualify, key deadlines, and how to avoid coverage gaps or late penalties when signing up outside open "
 image: "/img/heroes/8441782.jpg"
 categories: ["Enrollment Periods"]
-tags: ["Medicare", "Special", "Enrollment", "Period"]
+tags: ["enrollment", "switching plans", "late enrollment penalty"]
 slug: "medicare-special-enrollment-period"
 affiliate_disclosure: true
 faqs:

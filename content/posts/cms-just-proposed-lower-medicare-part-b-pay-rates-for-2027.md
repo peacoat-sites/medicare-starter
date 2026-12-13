@@ -5,7 +5,7 @@ draft: false
 description: "CMS proposed lower Medicare Part B payment rates for 2027. Learn how the changes may impact healthcare providers and what physicians need to know about the cuts"
 image: "/img/heroes/6129115.jpg"
 categories: ["trending"]
-tags: ["just", "proposed", "lower", "medicare", "part"]
+tags: ["policy changes", "part b"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

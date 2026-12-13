@@ -5,7 +5,7 @@ draft: false
 description: "Learn what Medicare covers for home hospital beds, eligibility requirements, and how to get a bed approved by your insurance."
 image: "/img/heroes/15792555.jpg"
 categories: ["Does Medicare Cover"]
-tags: ["does", "medicare", "cover", "hospital", "home"]
+tags: ["home health care", "eligibility", "part b"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

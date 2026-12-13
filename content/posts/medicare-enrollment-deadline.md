@@ -5,7 +5,7 @@ draft: false
 description: "Missing your Medicare enrollment deadline can mean permanent penalties and coverage gaps. Learn key dates, enrollment windows, and how to avoid costly mistakes."
 image: "/img/heroes/7723784.jpg"
 categories: ["Enrollment Periods"]
-tags: ["Medicare", "enrollment", "deadline"]
+tags: ["enrollment", "late enrollment penalty", "eligibility"]
 slug: "medicare-enrollment-deadline"
 affiliate_disclosure: true
 faqs:

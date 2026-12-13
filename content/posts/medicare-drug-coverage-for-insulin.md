@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare covers insulin through Part B and Part D, what costs to expect, and how the $35 monthly cap may help you save on this essential diabetes medi"
 image: "/img/heroes/8670196.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["Medicare", "drug", "coverage", "insulin"]
+tags: ["prescription drugs", "part d", "part b"]
 slug: "medicare-drug-coverage-for-insulin"
 affiliate_disclosure: true
 faqs:

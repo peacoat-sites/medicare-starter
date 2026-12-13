@@ -5,7 +5,7 @@ draft: false
 description: "Find out exactly when Medicare starts, including key enrollment ages, eligibility dates, and important deadlines to avoid coverage gaps or costly late penalties"
 image: "/img/heroes/5583974.jpg"
 categories: ["Medicare Basics"]
-tags: ["when", "does", "Medicare", "start"]
+tags: ["eligibility", "enrollment", "late enrollment penalty"]
 slug: "when-does-medicare-start"
 affiliate_disclosure: true
 faqs:

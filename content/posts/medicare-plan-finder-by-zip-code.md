@@ -5,7 +5,7 @@ draft: false
 description: "The Medicare.gov Plan Finder lets you find a plan by zip code. Get the steps, how to read results, and how Part D-only searches work."
 image: "/img/heroes/5647209.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "plan", "finder", "code"]
+tags: ["switching plans", "plan networks", "part d"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

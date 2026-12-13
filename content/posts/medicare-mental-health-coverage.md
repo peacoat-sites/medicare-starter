@@ -5,7 +5,7 @@ draft: false
 description: "Learn what mental health services Medicare covers, including therapy, psychiatry, and counseling. Find out costs, limitations, and how to access care."
 image: "/img/heroes/8560692.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "mental", "health", "coverage"]
+tags: ["original medicare", "out-of-pocket costs"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

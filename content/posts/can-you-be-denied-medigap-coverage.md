@@ -6,7 +6,7 @@ draft: false
 description: "Learn when Medigap insurers can deny coverage, what protections exist, and your rights if rejected for supplemental insurance."
 image: "/img/heroes/8439662.jpg"
 categories: ["Medigap Plans"]
-tags: ["denied", "medigap", "coverage"]
+tags: ["medigap", "eligibility"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

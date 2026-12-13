@@ -5,7 +5,7 @@ draft: false
 description: "Medicare physician pay cuts proposed for 2027 could affect your healthcare access and quality. Learn what changes are coming and how they may impact your care."
 image: "/img/heroes/5593720.jpg"
 categories: ["trending"]
-tags: ["medicare", "physician", "cuts", "proposed", "2027:"]
+tags: ["policy changes", "part b"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

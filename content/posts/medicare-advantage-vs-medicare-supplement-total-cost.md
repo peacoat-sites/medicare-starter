@@ -5,7 +5,7 @@ draft: false
 description: "Compare Medicare Advantage vs Medicare Supplement total costs including premiums, copays, and out-of-pocket maximums to find your best coverage value."
 image: "/img/heroes/8441861.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "advantage", "medicare", "supplement", "total"]
+tags: ["medicare advantage", "medigap", "premiums"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

@@ -5,7 +5,7 @@ draft: false
 description: "Original Medicare doesn't offer Medicare dental coverage for routine care. See what Advantage dental covers, how to compare benefits and other options."
 image: "/img/heroes/6627353.jpg"
 categories: ["Medicare Advantage"]
-tags: ["Medicare", "Medicare Advantage", "dental", "coverage"]
+tags: ["dental coverage", "medicare advantage", "original medicare"]
 slug: "medicare-advantage-dental-coverage"
 affiliate_disclosure: true
 faqs:

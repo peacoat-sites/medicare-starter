@@ -6,7 +6,7 @@ draft: false
 description: "Medicare Part D Drug Prices Drop for 15 Drugs in 2027: Learn which medications are getting more affordable and how this impacts your prescription costs."
 image: "/img/heroes/27241051.jpg"
 categories: ["trending"]
-tags: ["medicare", "part", "drug", "prices", "drop"]
+tags: ["part d", "drug prices", "prescription drugs"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

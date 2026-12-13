@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare works in Florida, including coverage options, enrollment periods, costs, and tips for finding the best plan for Florida residents."
 image: "/img/heroes/8949916.jpg"
 categories: ["State Medicare Resources"]
-tags: ["medicare", "florida"]
+tags: ["state plans", "enrollment", "medicare advantage"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

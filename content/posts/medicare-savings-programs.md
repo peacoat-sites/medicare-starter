@@ -5,7 +5,7 @@ draft: false
 description: "Medicare Savings Programs help pay Part A and B premiums, deductibles, and copays. Learn who qualifies and how to apply for extra help today."
 image: "/img/heroes/6964111.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "savings", "programs"]
+tags: ["low income assistance", "eligibility", "premiums"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

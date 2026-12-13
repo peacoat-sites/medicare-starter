@@ -5,7 +5,7 @@ draft: false
 description: "Medicare beneficiaries can access weight-loss drugs like GLP-1s for just $50 per month starting July 1. Learn what's covered, who qualifies, and how to enroll."
 image: "/img/heroes/47073.jpg"
 categories: ["trending"]
-tags: ["medicare", "will", "cover", "weight-loss", "drugs"]
+tags: ["glp-1 bridge", "prescription drugs", "eligibility"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

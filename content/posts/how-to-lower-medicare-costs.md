@@ -5,7 +5,7 @@ draft: false
 description: "Discover practical ways to lower your Medicare costs, from choosing the right plan to using preventive benefits and comparing drug coverage options."
 image: "/img/heroes/7545281.jpg"
 categories: ["Medicare Costs"]
-tags: ["lower", "medicare", "costs"]
+tags: ["out-of-pocket costs", "preventive care", "prescription drugs"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

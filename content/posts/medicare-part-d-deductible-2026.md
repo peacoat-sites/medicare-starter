@@ -5,7 +5,7 @@ draft: false
 description: "Learn what the 2026 Medicare Part D deductible is, how it affects your prescription drug costs, and ways to minimize out-of-pocket expenses."
 image: "/img/heroes/4210615.jpg"
 categories: ["Part D Drug Coverage"]
-tags: ["medicare", "part", "deductible", "2026"]
+tags: ["part d", "deductible", "prescription drugs"]
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"

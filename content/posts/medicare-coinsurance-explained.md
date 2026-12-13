@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare coinsurance works, what percentage you pay after meeting your deductible, and how to reduce your out-of-pocket healthcare costs."
 image: "/img/heroes/7735621.jpg"
 categories: ["Medicare Costs"]
-tags: ["medicare", "coinsurance", "explained"]
+tags: ["out-of-pocket costs", "deductible", "original medicare"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"

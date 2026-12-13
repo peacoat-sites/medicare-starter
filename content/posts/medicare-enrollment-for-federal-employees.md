@@ -6,7 +6,7 @@ draft: false
 description: "Learn how federal employees can enroll in Medicare, including timing, coverage options, and coordination with FEHB benefits."
 image: "/img/heroes/7163944.jpg"
 categories: ["Enrollment Periods"]
-tags: ["medicare", "enrollment", "federal", "employees"]
+tags: ["enrollment", "employer coverage", "eligibility"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

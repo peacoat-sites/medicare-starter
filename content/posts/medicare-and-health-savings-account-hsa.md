@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare and HSA rules interact, what you can contribute, and how to avoid penalties when transitioning between plans."
 image: "/img/heroes/47327.jpg"
 categories: ["Special Situations"]
-tags: ["medicare", "health", "savings", "account"]
+tags: ["enrollment", "out-of-pocket costs", "late enrollment penalty"]
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"

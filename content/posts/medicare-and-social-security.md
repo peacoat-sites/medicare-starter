@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Medicare and Social Security work together, eligibility requirements, enrollment tips, and how to maximize your retirement benefits."
 image: "/img/heroes/17244243.jpg"
 categories: ["Medicare Basics"]
-tags: ["medicare", "social", "security"]
+tags: ["enrollment", "eligibility", "premiums"]
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
