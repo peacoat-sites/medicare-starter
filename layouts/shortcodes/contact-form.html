@@ -85,7 +85,7 @@
     var subject=document.getElementById('cf-subject').value.trim();
     var msg=document.getElementById('cf-message').value.trim();
     // Open mailto: as functional fallback, then show success
-    var mailto='mailto:brenishs@gmail.com?subject='+encodeURIComponent('[Contact Form] '+subject)
+    var mailto='mailto:contact@medicarestarter.com?subject='+encodeURIComponent('[Contact Form] '+subject)
       +'&body='+encodeURIComponent('From: '+name+' <'+email+'>\n\n'+msg);
     window.location.href=mailto;
     setTimeout(function(){
