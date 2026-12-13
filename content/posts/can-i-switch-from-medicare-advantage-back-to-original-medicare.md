@@ -1,5 +1,5 @@
 ---
-title: "Your Right To Switch From Medicare Advantage Back"
+title: "Your Right to Switch Back From Medicare Advantage"
 date: 2026-07-07T16:41:50.417053+00:00
 draft: false
 description: "Yes, you can switch from Medicare Advantage back to Original Medicare. Learn when you can make the switch and what steps to take."

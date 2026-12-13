@@ -1,5 +1,5 @@
 ---
-title: "5 Legal Ways To Cut Your Medicare Expenses"
+title: "5 Legal Ways to Cut Your Medicare Expenses"
 date: 2026-07-01T16:36:25.130131+00:00
 draft: false
 description: "Discover practical ways to lower your Medicare costs, from choosing the right plan to using preventive benefits and comparing drug coverage options."

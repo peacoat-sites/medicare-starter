@@ -1,5 +1,5 @@
 ---
-title: "Medicare Medicaid Coordination by State: Key Coverage Differences"
+title: "Medicare and Medicaid Coordination by State: Key Coverage Differences"
 date: 2026-07-17T15:23:54.697784+00:00
 lastmod: 2026-11-26
 draft: false

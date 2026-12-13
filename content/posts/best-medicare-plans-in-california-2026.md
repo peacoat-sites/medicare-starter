@@ -1,5 +1,5 @@
 ---
-title: "Best Medicare Plans In California"
+title: "Best Medicare Plans in California"
 date: 2026-06-04T12:25:47.186927+00:00
 draft: false
 description: "California Medicare plans compared: the big Medicare Advantage players, Original Medicare with Medigap, and Part D choices, plus a practical way to choose."

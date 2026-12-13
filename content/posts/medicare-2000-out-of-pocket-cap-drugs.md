@@ -1,5 +1,5 @@
 ---
-title: "How The $2,000 Drug Cap Works For Medicare"
+title: "How the $2,000 Drug Cap Works for Medicare"
 date: 2026-05-21T07:48:15.069702+00:00
 draft: false
 description: "Medicare's annual out-of-pocket drug cap is now $2,100. Learn how this landmark change reduces costs for beneficiaries and which medications qualify under"

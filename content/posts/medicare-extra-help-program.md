@@ -1,5 +1,5 @@
 ---
-title: "Who Qualifies For Medicare Extra Help?"
+title: "Who Qualifies for Medicare Extra Help?"
 date: 2026-05-24T23:38:53.590249+00:00
 draft: false
 description: "Medicare Extra Help can cut prescription drug costs to almost nothing. See who qualifies, how to apply, what it covers, and what to do if denied."
