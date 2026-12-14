@@ -1,8 +1,8 @@
 ---
-title: "Plan G Medicare Supplement: Coverage Details Decoded"
+title: "What Is Medicare Plan G? Coverage, Costs, and Enrollment"
 date: 2026-05-25T14:16:54.004273+00:00
 draft: false
-description: "Medicare Supplement Plan G explained: what it covers, how much it costs, how it compares with Plan F, and when to enroll for Medigap."
+description: "Medicare Plan G is a Medigap policy that covers nearly everything Original Medicare leaves, except the Part B deductible. See coverage, costs and enrollment."
 image: "/img/heroes/5466280.jpg"
 categories: ["Medigap Plans"]
 tags: ["medigap", "out-of-pocket costs", "premiums"]
@@ -23,11 +23,11 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 ---
-Your neighbor just had a three-day hospital stay and paid almost nothing out of pocket. No surprise bills. No stressful phone calls with the insurance company afterward. She shrugs and says, "I have Plan G."
+**Medicare Plan G is a Medigap (Medicare Supplement) policy that pays most of what Original Medicare leaves behind, so you only cover the Part B deductible ($283 in 2026).** After that, it picks up the Part A deductible, Part B coinsurance, Part B excess charges, skilled nursing facility coinsurance, and hospice copayments. Benefits are standardized, so the same Plan G differs between companies in price and service, not in coverage.
 
-If you keep hearing that name while shopping for Medicare coverage, you're in the right place. Medicare Supplement Plan G is one of the most popular Medigap policies sold in the United States right now, and there's a real reason for that. Here's exactly what it covers, what it costs, and whether it makes sense for your situation.
+This article explains what Plan G covers, how it compares with Plan F, what drives premiums, when the Medigap Open Enrollment Period starts, and who may be better served by Medicare Advantage instead.
 
 ## What Medicare Supplement Insurance Actually Does
 

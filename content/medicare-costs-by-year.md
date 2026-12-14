@@ -1,15 +1,18 @@
 ---
 title: "Medicare Costs 2027: Premiums and Deductibles vs. 2026"
 date: 2026-01-03
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "How much are Medicare premiums in 2027? Part B is $209.40 a month with a $292 deductible, per CMS. See what changed from 2026 and how Part B moved by year."
+description: "Most people pay $209.40 a month for Part B in 2027, and Part A is $0 with 40 quarters of work. See the deductibles, IRMAA surcharge and yearly changes."
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
+slug: "medicare-costs-by-year"
 ---
 
-Every fall, the Centers for Medicare & Medicaid Services (CMS) announces the next year's standard Medicare costs. The 2027 amounts came out on November 17, 2026. Here they are next to 2026, so you can see what went up and by how much.
+**The standard Part B premium is $209.40 a month in 2027, and Part A costs $0 for most people.** Part A is free with at least 40 quarters of Medicare-taxed work (yours or a spouse's); with fewer quarters it is $328 or $597 a month. The Part B deductible is $292, and higher earners pay an income-related surcharge (IRMAA) on top of the premium.
+
+The rest of this article explains what each 2027 figure means, including the Part A hospital deductible and the IRMAA brackets. It also compares Part B premiums and deductibles year by year since 2015 and points to free SHIP counseling for questions about your own situation.
 
 {{< medicare-costs >}}
 

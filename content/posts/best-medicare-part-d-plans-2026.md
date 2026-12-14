@@ -1,8 +1,8 @@
 ---
-title: "How to Choose the Right Medicare Part D Plan"
+title: "How to Choose the Best Medicare Part D Plan for Your Drugs"
 date: 2026-05-25T16:06:12.216608+00:00
 draft: false
-description: "The best Medicare Part D plan depends on your drugs, not just the premium. See the 2026 changes, what to compare side by side, and how Extra Help works."
+description: "The best Medicare Part D plan is the one that covers your drugs at the lowest total yearly cost, not the lowest premium. See 2026 changes and Extra Help."
 image: "/img/heroes/9155926.jpg"
 categories: ["Part D Drug Coverage"]
 tags: ["part d", "prescription drugs", "low income assistance"]
@@ -23,11 +23,11 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 ---
-When a Part D plan sends a notice that a blood pressure medication is jumping from a $10 copay to $47 starting January 1st, the person receiving it often doesn't realize they didn't change anything - the plan did. With about six weeks until the change takes effect, many people discover they have options they didn't know about. A common reaction is surprise that switching is allowed.
+**The best Medicare Part D plan is the one that covers your specific drugs at the lowest total yearly cost, not the one with the lowest premium.** Plans are regional, so the right choice depends on your medications, your pharmacy and where you live. Open Enrollment runs October 15 through December 7, and switching plans is allowed every year.
 
-You can switch. Every year. And there are real reasons to pay attention every year during Open Enrollment, which runs October 15 through December 7.
+The rest of this article explains what Part D is, the 2026 changes including the $2,100 out-of-pocket cap, and a step-by-step way to compare plans in Medicare's Plan Finder. It also covers what to check beyond the basics and how Extra Help can lower costs for people with limited income.
 
 ## What Part D Actually Is (And Why the Details Matter More Than the Premium)
 

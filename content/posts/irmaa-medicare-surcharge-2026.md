@@ -2,7 +2,7 @@
 title: "Medicare IRMAA 2027 Brackets: Income Limits and Surcharges"
 date: 2026-06-08T17:30:42.502025+00:00
 draft: false
-description: "Official 2027 Medicare IRMAA brackets from CMS: income limits from your 2025 tax return, Part B and Part D surcharges, the 2026 table, and how to appeal."
+description: "IRMAA brackets start at $112,000 for single filers and $224,000 for joint filers in 2027, from 2025 income. See Part B and D surcharges and how to appeal."
 image: "/img/heroes/8962520.jpg"
 categories: ["Medicare Costs"]
 tags: ["irmaa", "part b", "part d"]
@@ -23,11 +23,11 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen is a benefits counselor who has helped hundreds of seniors navigate Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 ---
-If your 2025 income was above $112,000 on a single tax return or $224,000 on a joint return, you'll pay more than the standard Medicare premium in 2027. That extra charge is IRMAA, the Income-Related Monthly Adjustment Amount. It lifts the Part B premium from the standard $209.40 a month to as much as $711.80, and it adds $15.40 to $96.40 a month to your Part D drug coverage.
+**IRMAA applies in 2027 if your 2025 income was above $112,000 on a single return or $224,000 on a joint return.** The surcharge raises the Part B premium from the standard $209.40 a month to as high as $711.80, and adds $15.40 to $96.40 a month for Part D. Each threshold is a cliff, so going $1 over puts you in the whole next tier.
 
-CMS published the 2027 brackets on November 17, 2026. Social Security mails IRMAA notices near the end of the year, and the new amounts start with your January premium.
+Below are the full 2027 and 2026 bracket tables, a yearly cost for each tier, and how the two-year income lookback works. The article also covers how one-time income like Roth conversions can trigger IRMAA, how to appeal with Form SSA-44, and how the charge is paid.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">2027 IRMAA is based on your 2025 tax return; 2026 IRMAA used your 2024 return.</li><li style="margin:5px 0">For 2027, IRMAA starts above $112,000 (single) or $224,000 (joint).</li><li style="margin:5px 0">Part B runs from $209.40 (standard) to $711.80 a month in 2027.</li><li style="margin:5px 0">Going $1 over a threshold puts you in the whole next tier.</li><li style="margin:5px 0">If retirement or another life-changing event cut your income, you can appeal with Form SSA-44.</li></ul></div>
 

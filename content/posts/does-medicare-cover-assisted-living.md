@@ -1,9 +1,9 @@
 ---
 title: "Does Medicare Cover Assisted Living? What Pays Instead"
 date: 2026-07-14T15:39:26.756459+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Medicare does not cover assisted living. See what it does cover, the real costs involved, what actually pays for assisted living and what Medigap won't fix."
+description: "Medicare does not cover assisted living, only limited skilled nursing care after a hospital stay. See what Medicaid, VA benefits and insurance may pay."
 image: "/img/heroes/16364306.jpg"
 categories: ["Does Medicare Cover"]
 tags: ["home health care", "out-of-pocket costs", "medigap"]
@@ -26,11 +26,9 @@ faqs:
     a: "Medicare Part A covers care in a certified skilled nursing facility only after a qualifying inpatient hospital stay of at least 3 consecutive days, and only when you need skilled nursing or therapy services. It covers 100% of costs for the first 20 days, then requires a daily coinsurance payment ($217 per day in 2026) for days 21 through 100, after which coverage ends."
 ---
 
-Many seniors who need long-term care assume Medicare will pay for their assisted living facility. When that assumption turns out to be wrong, it isn't a small inconvenience. It's a financial crisis that families had no idea was coming.
+**No, Medicare does not cover assisted living.** It treats assisted living as housing and custodial care (help with bathing, dressing, and eating) rather than medical care. Medicare Part A pays for a skilled nursing facility only after a qualifying hospital stay of at least 3 days, and only for up to 100 days. Medigap and Medicare Advantage plans do not cover residential assisted living either.
 
-A common misconception is that Medicare covers assisted living facilities. It does not. Medicare doesn't cover assisted living. Full stop.
-
-That's the answer, and you don't have to read to the end to find it. But the *why* behind it, and the ways you can actually get help paying for care, are where this gets genuinely complicated and genuinely important.
+The rest of this article explains what Medicare does cover, what assisted living typically costs, and what can pay instead. That includes Medicaid waivers (which vary by state and often have waiting lists), long-term care insurance, and VA benefits.
 
 ## What Medicare Actually Covers (and the Line It Won't Cross)
 

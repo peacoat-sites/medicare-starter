@@ -2,7 +2,7 @@
 title: "How Much Is Medicare Part B? 2027 Premium, Deductible and IRMAA"
 date: 2026-06-10T17:32:54.824048+00:00
 draft: false
-description: "Medicare Part B costs $209.40 a month in 2027 with a $292 deductible. See the official CMS figures, 2026 amounts, IRMAA tiers, penalties and how to pay less."
+description: "Medicare Part B costs $209.40 a month in 2027 with a $292 deductible, plus 20% coinsurance. See IRMAA tiers, late penalties and ways to pay less."
 image: "/img/heroes/10149288.jpg"
 categories: ["Medicare Costs"]
 tags: ["part b", "premiums", "irmaa"]
@@ -23,11 +23,11 @@ author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-11-24T18:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-The standard Medicare Part B premium is $209.40 a month in 2027, and the annual deductible is $292. CMS announced both on November 17, 2026. In 2026 they were $202.90 and $283. After you meet the deductible, you generally pay 20% of the Medicare-approved amount for doctor visits and outpatient care.
+**The standard Medicare Part B premium is $209.40 a month in 2027, with a $292 annual deductible.** After the deductible, you generally pay 20% of the Medicare-approved amount for doctor visits and outpatient care, with no yearly cap in Original Medicare. Your own premium can be higher if your income is above the IRMAA limits or you signed up late, and lower if a state program pays it.
 
-That's the amount most people pay. Your own number can be higher if your income is above the IRMAA limits or you signed up late, and lower if a state program picks up the premium.
+The rest of this article compares 2026 and 2027 costs, explains what you pay after the deductible, and lists the IRMAA income tiers. It also covers late enrollment penalties, Medicare Savings Programs and how the premium is paid.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">2027 Part B: $209.40 a month and a $292 deductible (2026: $202.90 and $283).</li><li style="margin:5px 0">After the deductible you usually pay 20%, with no yearly cap in Original Medicare.</li><li style="margin:5px 0">Higher earners pay IRMAA: $293.10 to $711.80 a month in 2027, based on 2025 income.</li><li style="margin:5px 0">Signing up late adds a permanent 10% for each full year you went without Part B.</li><li style="margin:5px 0">Medicare Savings Programs can pay the premium for people with limited income.</li></ul></div>
 

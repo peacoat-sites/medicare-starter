@@ -1,9 +1,9 @@
 ---
-title: "Medicare in Arizona: Coverage Options and Enrollment"
+title: "Medicare in Arizona: Plans, Coverage, and Enrollment Help"
 date: 2026-08-13T15:08:42.174532+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Medicare Arizona plans vary by zip code. See Original Medicare vs. Advantage, the snowbird problem, Part D coverage, and help from the Arizona SHIP."
+description: "Medicare in Arizona follows federal rules, but plan choices vary by county and zip code. Compare Original Medicare and Advantage, Part D, and free SHIP help."
 image: "/img/heroes/8376222.jpg"
 categories: ["State Medicare Resources"]
 tags: ["state plans", "medicare advantage", "original medicare"]
@@ -26,11 +26,9 @@ faqs:
     a: "Your Medicare eligibility doesn't change. But if you're in a Medicare Advantage plan, your plan's network may not cover you well in both locations. Some national PPO (Preferred Provider Organization) plans offer broader geographic coverage. If Arizona is your primary residence, your plan enrollment should reflect your Arizona county. If you're unsure, Arizona SHIP can help you think through the best approach for your specific situation."
 ---
 
-Most people moving to Arizona for retirement assume Medicare works the same here as everywhere else. And in the big strokes, sure, it does. But the details matter, and Arizona's Medicare landscape has some important quirks worth understanding.
+**Medicare in Arizona follows the same federal rules as the rest of the country, but the plans available depend on the county and even the zip code.** Metro areas such as Maricopa County have 40+ Medicare Advantage plans, and $0-premium options are widely available, while rural counties like Graham have about five. In those rural areas, Original Medicare with a Medigap policy may fit better. Seasonal residents face an added issue, since a plan tied to a home state may not cover routine care in Arizona.
 
-The plan landscape varies dramatically across Arizona, not just between cities, but between zip codes within the same city. A person in Scottsdale might have 40-plus [Medicare Advantage](/medicare-advantage-vs-supplement-cost-comparison/) (MA) plans to choose from, while someone 45 miles east in Globe might have five options.
-
-Arizona has become one of the most competitive Medicare Advantage markets in the country, which is genuinely good news for most beneficiaries, but it also means more chances to pick the wrong plan.
+The rest of this article compares Original Medicare and Medicare Advantage, explains the snowbird problem, covers Part D drug plans and Extra Help, and shows how to get free counseling through Arizona's SHIP program.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Arizona has one of the largest Medicare Advantage plan markets in the U.S., with 40+ plan options in major metro areas as of 2026.</li><li style="margin:5px 0">$0-premium Medicare Advantage plans are widely available in most Arizona counties.</li><li style="margin:5px 0">Arizona's SHIP program (called SHIP Arizona, run through the Arizona Department of Insurance) offers free one-on-one counseling.</li><li style="margin:5px 0">Part D drug plan costs vary dramatically by county; always use Medicare.gov's Plan Finder before enrolling.</li><li style="margin:5px 0">Snowbirds spending 6+ months in Arizona may need to update their Medicare plan to reflect their primary residence.</li></ul></div>
 

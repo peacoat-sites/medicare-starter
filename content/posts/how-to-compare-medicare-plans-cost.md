@@ -1,8 +1,8 @@
 ---
-title: "Compare Medicare Plans Side-by-Side for Lower Costs"
+title: "How to Do a Medicare Plan Comparison That Shows Real Costs"
 date: 2026-06-28T15:25:06.511990+00:00
 draft: false
-description: "A Medicare plan comparison that goes beyond premiums: the numbers that matter, how to run them, often forgotten costs, and where to get free help."
+description: "Compare Medicare plans by total yearly cost, not premium alone. See which numbers matter, how to run them, hidden costs, and where to get free help."
 image: "/img/heroes/7731335.jpg"
 categories: ["Medicare Costs"]
 tags: ["out-of-pocket costs", "premiums", "part d"]
@@ -23,14 +23,12 @@ faqs:
    a: "Many do offer some dental and vision benefits, but the coverage varies enormously. Some plans offer meaningful benefits; others offer limited preventive care only with significant restrictions on major procedures. Always read the actual plan documents, not just the marketing summary, before counting on those benefits in your cost comparison."
  - q: "Should I use an insurance broker to compare plans, or do it myself?"
    a: "An independent broker who works with multiple carriers can be genuinely helpful, and their services are typically free to you (they're paid by commissions from the plans). The key word is 'independent.' A captive agent who sells only one company's plans can't give you a full comparison. For a truly unbiased perspective, pair a broker with a SHIP counselor consultation."
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Most people spend more time picking a Netflix plan than comparing their Medicare options. That pattern is common, and it is costly. The stakes here aren't $15 a month. They're your savings, your health, and whether you can afford to see the doctors you trust.
+**A Medicare plan comparison should rank plans by total estimated annual cost, not monthly premium, and the right choice depends on your health, medications, and doctors.** Original Medicare has no out-of-pocket maximum, while Medicare Advantage plans cap yearly spending (as high as $9,250 in-network in 2026). A $0-premium plan can cost more than a higher-premium plan in a bad year, though for a healthy person the reverse can be true.
 
-Here's an assumption worth challenging right out of the gate: most seniors believe the plan with the lowest premium is the cheapest plan. It's almost never true. The premium is just one number on a page full of numbers, and focusing on it alone is one of the most expensive mistakes people make year after year.
-
-Here is how to compare Medicare plan costs step by step, including the parts most articles skip entirely.
+The rest of the article covers the cost numbers to compare, how to use the Medicare.gov Plan Finder and model both a typical year and a bad year, and three worked examples. It also covers easily forgotten costs such as networks and dental coverage, and where to get free help from SHIP counselors.
 
 ## The Numbers That Actually Matter (And the Ones That Don't)
 

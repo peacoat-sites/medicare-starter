@@ -1,9 +1,9 @@
 ---
-title: "Does Medicare Pay for Hearing Aids? What Is Actually Covered"
+title: "Does Medicare Pay for Hearing Aids? Coverage Explained"
 date: 2026-07-10T16:31:38.447930+00:00
-lastmod: 2026-12-13
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "No. Original Medicare, Part D and Medigap do not pay for hearing aids. Many Medicare Advantage plans do, often $500 to $2,500 a year. Here is how to cut the cost."
+description: "No, Original Medicare does not pay for hearing aids, but many Medicare Advantage plans and VA benefits do. See what is covered and how to lower the cost."
 image: "/img/heroes/8972559.jpg"
 categories: ["Does Medicare Cover"]
 tags: ["hearing aids", "original medicare", "medicare advantage"]
@@ -26,13 +26,9 @@ faqs:
     a: "Congress has considered expanding Medicare hearing coverage in several legislative sessions, and some proposals have come close. As of December 2026, no such expansion has been enacted into law. Bills such as the Medicare Hearing Aid Coverage Act have been reintroduced but have not passed. The situation is worth monitoring, since advocacy on this issue has intensified alongside growing research on the health consequences of untreated hearing loss."
 ---
 
-**Short answer: no.** Original Medicare (Part A and Part B) does not pay for hearing aids or the exams to fit them, and neither do Part D or Medigap. Part B covers a diagnostic hearing exam only when your doctor orders it for a medical reason. The ways to get help paying are:
+**No, Original Medicare does not pay for hearing aids.** Parts A and B exclude hearing aids and routine hearing exams, and Part D and Medigap do not cover them either. Part B pays for a diagnostic hearing exam only when a doctor orders it for a medical reason. Help depends on the plan or your situation: many Medicare Advantage plans include a hearing benefit, often $500 to $2,500 a year, and veterans may qualify for VA hearing aids.
 
-- **A Medicare Advantage plan with a hearing benefit**, often $500 to $2,500 a year toward devices
-- **VA hearing benefits** if you are a veteran
-- **Over-the-counter hearing aids**, roughly $200 to $1,500 a pair, for mild to moderate loss
-
-Most people assume Medicare covers hearing aids the way it covers a hip replacement or a round of chemotherapy. It doesn't, and that gap costs older Americans real money. Here is where things stand as of December 2026.
+This article explains what Original Medicare does and does not say, how Medicare Advantage hearing benefits work and where they fall short, how over-the-counter hearing aids change the cost, and what to check in plan documents before buying.
 
 ## What Original Medicare Says (and Doesn't Say)
 
