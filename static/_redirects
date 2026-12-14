@@ -114,3 +114,8 @@
 # 2026-12-13: merged duplicate hearing-aid page into the main one
 /medicare-hearing-aid-coverage-cost/ /does-medicare-cover-hearing-aids/ 301
 /medicare-hearing-aid-coverage-cost /does-medicare-cover-hearing-aids/ 301
+# 2026-12-14: old URLs still requested (GA4 404 report)
+/tags/path/ / 301
+/tags/path / 301
+/tags/phased/ / 301
+/tags/phased / 301
