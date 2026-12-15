@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Check a SNP before you enroll",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "4": "If your preferred specialists aren't in network, the extras won't make up for it.",
+   "1": "And if your Medicaid status could change soon, ask how the plan handles a loss of eligibility before you enroll."
+  }
+ }
+}
