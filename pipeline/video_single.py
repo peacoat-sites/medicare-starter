@@ -21,7 +21,7 @@ import requests
 ANTHROPIC_KEY        = os.environ["ANTHROPIC_API_KEY"]
 EL_KEY               = os.environ["ELEVENLABS_API_KEY"]
 EL_VOICE_ID          = os.environ["ELEVENLABS_VOICE_ID"]
-SHOTSTACK_KEY        = os.environ.get("SHOTSTACK_API_KEY", "4vmNf0jK4NPFeeVJarsLrnKvgUvRSgglLCiasYS8")
+SHOTSTACK_KEY        = os.environ.get("SHOTSTACK_API_KEY", "")
 PEXELS_KEY           = os.environ["PEXELS_API_KEY"]
 GOOGLE_CLIENT_ID     = os.environ["GOOGLE_CLIENT_ID"]
 GOOGLE_CLIENT_SECRET = os.environ["GOOGLE_CLIENT_SECRET"]
