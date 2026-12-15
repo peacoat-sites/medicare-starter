@@ -5,7 +5,7 @@ draft: false
 description: "Learn which Medicare Advantage special needs plans fit your situation, eligibility requirements, and how they differ from standard MA plans."
 image: ""
 categories: ["Medicare Advantage"]
-tags: []
+tags: ["medicare advantage", "medicaid", "eligibility"]
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"

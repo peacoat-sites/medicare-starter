@@ -828,7 +828,7 @@ def _pick_tags(title: str, description: str) -> list:
             "Pick the 2 to 4 vocabulary tags that best describe what this article is about, most relevant first. "
             "Use only vocabulary tags. Reply with only a JSON array of strings.")}])
         t = r.content[0].text if r.content else "[]"
-        picked = json.loads(t[t.find("["): t.rfind("]") + 1])
+        picked = json.JSONDecoder().raw_decode(t[t.find("["):])[0]
         return [x for x in picked if x in vocab][:4]
     except Exception as e:
         print(f"    [tags] {e}")
