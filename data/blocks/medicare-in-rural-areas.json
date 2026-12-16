@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Check a plan's network",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Enter your ZIP code",
+   "Search provider directories",
+   "Call the billing office",
+   "Confirm your emergency hospital",
+   "Check pharmacy and therapy distance"
+  ],
+  "watch": {
+   "3": "What can go wrong: a directory says \"in-network\" but the doctor has since dropped the plan."
+  }
+ }
+}
