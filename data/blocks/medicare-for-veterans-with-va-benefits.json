@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Coordinate Medicare with VA coverage",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Look up your enrollment period",
+   "Enroll through Social Security",
+   "Complete form CMS-L564 if delaying",
+   "",
+   "Get free help"
+  ],
+  "watch": {
+   "1": "If you skip Part B when you're first eligible and have no other creditable coverage, the penalty is 10% of the standard premium for every full 12 months you could have had it.",
+   "3": "If you're still working and covered by an employer's group health plan, you may be able to delay without penalty, since that coverage can count.",
+   "4": "Also, if you drop VA drug coverage later, keep documentation."
+  }
+ }
+}
