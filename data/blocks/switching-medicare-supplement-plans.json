@@ -1,0 +1,19 @@
+{
+ "steps": {
+  "title": "Switch your Medigap plan",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "4": "Your current policy stays in force, as long as you didn't cancel it.",
+   "3": "A misstatement can give the insurer grounds to cancel later, right when you need the coverage.",
+   "5": "Switching to a plan with fewer benefits is easy. Switching back is not, since you'd face underwriting again."
+  }
+ }
+}
