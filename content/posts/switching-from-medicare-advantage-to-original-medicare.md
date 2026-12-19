@@ -1,5 +1,5 @@
 ---
-title: "When To Drop Medicare Advantage For Original Medicare"
+title: "When to Drop Medicare Advantage for Original Medicare"
 date: 2026-05-26T03:02:03.043906+00:00
 draft: false
 description: "Switching from Medicare Advantage to Original Medicare: learn eligibility rules, enrollment periods, coverage differences, and key factors to consider before ma"

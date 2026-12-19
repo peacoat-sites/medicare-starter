@@ -1,5 +1,5 @@
 ---
-title: "How To Navigate The Medicare Part D Coverage Gap"
+title: "How to Navigate the Medicare Part D Coverage Gap"
 date: 2026-05-29T13:50:32.184846+00:00
 draft: false
 description: "The Medicare coverage gap is a Part D spending phase where your drug costs change. See the four phases, the 2025 change, and ways to lower costs."
