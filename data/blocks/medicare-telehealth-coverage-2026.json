@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Set up a Medicare telehealth visit",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Ask about Medicare billing",
+   "",
+   "Gather your cards and readings",
+   "Check your billing notice"
+  ],
+  "watch": {
+   "2": "The thing that can go wrong most often is a surprise bill from an out-of-network provider, usually on an Advantage plan. Ask before, not after."
+  }
+ }
+}
