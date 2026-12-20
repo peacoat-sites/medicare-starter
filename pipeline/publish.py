@@ -325,6 +325,11 @@ PORTFOLIO_VOICES = [
     },
 ]
 
+# fresh-audit gates (2026-12-20)
+_FP_DIRECTIVE = re.compile(r"[^.]*(?:'I|\bI'll\b|\bI've\b|what surprised me|here's what I|personally been through|sat across|genuine(?:ly)? (?:investigation|got curious)|[Dd]iscovery language|position the article|went deep)[^.]*\.\s*")
+for _v in PORTFOLIO_VOICES:
+    _v["style"] = re.sub(r"\.(?=[A-Z])", ". ", _FP_DIRECTIVE.sub("", _v.get("style", ""))).strip() + " Write in neutral second or third person. Never use first person, never claim personal experience, investigation or conversations."
+
 # ── AMAZON AFFILIATE PRODUCTS (by niche key) ─────────────────────────────────
 # ASINs verified as real, high-review products in each category.
 # Replace tracking tag after Amazon Associates approval.
@@ -584,6 +589,8 @@ def inject_affiliate_links(content: str, niche: str) -> str:
     compact product box at the end. Max 3 products per article.
     Only runs when AMAZON_TRACKING_ID is set.
     """
+    if _SENSITIVE_RX.search(content[:3000]):
+        return content
     if not AMAZON_TRACKING_ID:
         return content
 
@@ -1015,6 +1022,9 @@ Writing rules (follow every one):
 - Answer the reader's main question within the first three sentences, then go deeper. No warm-up paragraph.
 - Add something the top search results usually lack: a decision rule ("if X, do Y"), a worked calculation with stated assumptions, the exact order of steps with what can go wrong at each, or who should NOT do this and why.
 - Never invent personal anecdotes, clients, patients, reader emails, conversations, or events, and never claim the author did, saw, tested, or experienced anything specific. General professional judgment is fine ("a common mistake is...", "most people in this situation..."). If a scenario helps, label it clearly as a hypothetical, starting the paragraph with "**Illustration:**". Make sections practical with concrete, verifiable detail instead (real form names, official deadlines, where to call).
+- Never write in the first person (no "I", "I'll be honest", "let me walk you through", "what surprised me", "here's what I tell people"). Any example about a person must be clearly hypothetical and start with "For example, suppose"; never give an example person a name, a city and an outcome as if it happened.
+- Only attribute a statistic to a named organization if the Sources section links that organization's specific report. Otherwise state the point without the figure or the name.
+- The title and meta description may only use place names, numbers and deadlines that appear in the article body.
 - Only name a study, report, survey, rule, or statistic you are confident actually exists, with its correct source. Medicare figures (premiums, deductibles, limits, dates) must be official CMS/Medicare.gov values you are sure of; if unsure, explain the idea and point readers to Medicare.gov instead of stating a number. Never invent figures.
 - CURRENT 2026 MEDICARE FIGURES (CMS): Part B premium $202.90/month, Part B deductible $283, Part A deductible $1,736 per benefit period, hospital coinsurance $434/day (days 61-90) and $868/day (lifetime reserve), SNF $217/day (days 21-100), Part A buy-in $311 or $565/month, Part D out-of-pocket cap $2,100 and maximum deductible $615. 2026 IRMAA starts above $109,000 single / $218,000 joint (2024 income); tiers $109k/$137k/$171k/$205k/$500k single with Part B totals $284.10/$405.80/$527.50/$649.20/$689.90. Never present 2024 or 2025 amounts ($185, $257, $1,676, $2,000 cap, $106,000 threshold) as current; label any prior-year figure with its year. Announced for 2027 (CMS, November 17, 2026): Part B premium $209.40, Part B deductible $292, Part A deductible $1,776; use these only when the article is about 2027. Medigap Plans K and L (CMS): 2026 out-of-pocket limits are $8,000 (K) and $4,000 (L); both pay 100% of Part A hospital coinsurance and the extra 365 days; K pays 50% and L pays 75% of the Part A deductible, Part B coinsurance, Part A hospice, SNF coinsurance and the first 3 pints of blood; neither covers the Part B deductible, Part B excess charges or foreign travel.
 - Never use em dashes (-- or ---). Use commas, colons, parentheses, or a new sentence.
@@ -1136,6 +1146,7 @@ Write with the judgment and practical detail of an experienced practitioner, wit
         image_query = _derive_image_query(keyword)
 
     title, description = _sanitize_claims(title), _sanitize_claims(description)
+    title, description = _ground_meta(title, description, content)
     return {"content": content, "title": title, "description": description, "image_query": image_query}
 
 _BANNED_WORDS = (
@@ -1172,6 +1183,8 @@ _CHART_CSS = (
 )
 
 def _scrub_slop(content: str) -> str:
+    content = re.sub(r"(?m)^(\s*(?:[-*]|\d+\.)?\s*\*\*[^*\n]{2,40}?)\*\*[ \t]*\u2014[ \t]*", r"\1:** ", content)
+    content = re.sub(r"(?m)^As of [A-Z][a-z]+ \d{4},[ \t]*\n", "", content)
     c = re.sub(r"[ \t]*\u2014[ \t]*", ", ", content)
     c = re.sub(r" ,[ \t]+", ", ", c)
     c = re.sub(r"(?<=\w) -- (?=\w)", ", ", c)
@@ -1737,6 +1750,9 @@ When done researching, output ONLY a JSON object (no prose before or after):
 
 You are writing a TIMELY, topical article (not an evergreen how-to). Today is {current_date}. The current year is {current_year}. Never reference a year later than {current_year}.
 {voice_note}
+- Never write in the first person (no "I", "I'll be honest", "let me walk you through", "what surprised me", "here's what I tell people"). Any example about a person must be clearly hypothetical and start with "For example, suppose"; never give an example person a name, a city and an outcome as if it happened.
+- Only attribute a statistic to a named organization if the Sources section links that organization's specific report. Otherwise state the point without the figure or the name.
+- The title and meta description may only use place names, numbers and deadlines that appear in the article body.
 Length target: 900-1400 words.
 
 {_TOPICAL_RULES}{ymyl_note}
@@ -1788,6 +1804,7 @@ Structure:
         description = (brief.get("angle", "") or title)[:155]
 
     title, description = _sanitize_claims(title), _sanitize_claims(description)
+    title, description = _ground_meta(title, description, article_md)
     print(f"    [topical] ok: {title}")
     return {"keyword": title, "content": article_md, "description": description,
             "image_query": brief.get("image_query") or title, "category": "trending", "sources": srcs}
@@ -1829,16 +1846,100 @@ _PERSONA_RX = re.compile(
     r"|\bI(?:'ve| have)? (?:seen|treated|worked with|handled|helped|coached|trained|inspected|installed|underwritten|adjusted|counseled) (?:hundreds|thousands|dozens|countless|so many)\b"
     r"|\bin my (?:experience|career|practice)\b|\bearly in my career\b|^\s*\**Scenario\b")
 
+
+# fresh-audit gates (2026-12-20)
+_VOICE_RX = re.compile(
+    r"\b(?:I'll be (?:honest|straight|blunt|frank|direct)|I will be honest|[Ll]et me (?:tell|be honest|be clear|explain|walk|give you)|[Ww]hat surprised me|I want you to|[Hh]ere's what I|I've (?:seen|watched|talked|spoken|worked|helped|heard)|I (?:always|usually|often) (?:tell|recommend|advise)|[Ii]n my (?:experience|years|work)|than I expected)\b"
+    r"|\b(?:[Aa]|[Oo]ne|[Aa]nother) (?:\d+-year-old |[A-Z][a-z]+ )?(?:reader|client|homeowner|driver|patient|owner|family|couple|retiree|woman|man|veteran|policyholder|claimant|keeper|borrower|buyer|founder|developer)\b[^.\n]{0,60}\b(?:in|from|near) [A-Z][a-z]+(?![^.\n]*(?:hypothetical|for example|suppose|imagine))"
+    r"|\b[Rr]eal (?:scenario|example|case story)\b|\breader named\b")
+
+def _voice_hit(content: str) -> bool:
+    for m in _VOICE_RX.finditer(content):
+        s0 = max(content.rfind(".", 0, m.start()), content.rfind("\n", 0, m.start())) + 1
+        if not re.search(r"(?i)hypothetical|for example|for instance|suppose|imagine|say you", content[s0:m.end() + 120]):
+            return True
+    return False
+
+
+_ORG_RX = re.compile(r"(?:Institute|Association|Council|Bureau|Department|Administration|University|Journal|Research|CDC|NHTSA|IIHS|Verisk|IBHS|NAIC|FEMA|NerdWallet|Bankrate|J\.D\. Power|Consumer Reports|Gallup|Pew|RAND|Harvard|Stanford|Mayo Clinic|AVMA|AAHA|ASPCA|CMS|IRS|SBA|CFPB|NREL|SEIA)")
+_STATVERB_RX = re.compile(r"\b(?:according to|data from|reports? that|found that|shows? that|survey|study|studies|analysis)\b", re.I)
+_SENSITIVE_RX = re.compile(r"(?i)depress|antidepress|suicid|self-harm|anxiety|panic|ptsd|trauma|grief|mental health|psychiatr|bipolar|eating disorder|addiction|overdose|cancer|chemo|dementia|seizure|poison|toxic|emergency")
+
+
+def _stat_gate(content: str, niche: str) -> str:
+    """Gate: statistics credited to a named organization without a link to that organization get the figure and attribution removed. Fails open."""
+    linked = " ".join(re.findall(r"\[[^\]]*\]\(([^)]+)\)", content)).lower() + " " + " ".join(re.findall(r"\[([^\]]*)\]\(", content)).lower()
+    hits = []
+    for sent in re.split(r"(?<=[.!?])\s+", content):
+        if "](" in sent or not re.search(r"\d", sent) or not _STATVERB_RX.search(sent):
+            continue
+        orgs = _ORG_RX.findall(sent)
+        if orgs and not any(o.lower().replace(".", "") in linked.replace(".", "") for o in orgs):
+            hits.append(sent.strip())
+    if not hits:
+        return content
+    try:
+        prompt = (f"These sentences from a {niche} article credit a statistic to a named organization, but the article does not link that organization's report. "
+                  "For each, return a rewrite that keeps the practical point but removes the specific figure and the organization's name, or \"\" to delete it if nothing useful remains. "
+                  "Do not add new facts. No em dashes. Return ONLY a JSON array of {\"find\": <sentence copied exactly>, \"replace\": <rewrite>}.\n\n" + "\n".join(f"- {h}" for h in hits[:15]))
+        msg = _llm(model=WRITER_MODEL, max_tokens=2000, messages=[{"role": "user", "content": prompt}])
+        m = re.search(r"\[.*\]", msg.content[0].text, re.S)
+        edits = json.loads(m.group(0)) if m else []
+        applied = 0
+        for e in edits[:15]:
+            f, r = e.get("find", ""), e.get("replace", "")
+            if f and isinstance(r, str) and content.count(f) == 1:
+                content = content.replace(f, r)
+                applied += 1
+        print(f"    Stat gate: {applied}/{len(hits)} unlinked attributed stats fixed")
+    except Exception as ex:
+        print(f"    Stat gate skipped: {ex}")
+    return content
+
+
+_US_STATES = ("Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming")
+
+
+def _ground_meta(title: str, description: str, content: str):
+    """Title and description may only use states and figures that appear in the body."""
+    body = content.lower()
+    for st in re.findall(_US_STATES, title or ""):
+        if st.lower() not in body:
+            title = re.sub(rf"\s*(?:in|for) {st}\b", "", title).strip(" :,-")
+    bad = [n for n in re.findall(r"\d[\d,.]*%?", description or "") if n.rstrip(".,") not in content]
+    if bad:
+        parts = [s for s in re.split(r"(?<=[.!?])\s+", description) if not any(b in s for b in bad)]
+        if parts:
+            description = " ".join(parts)
+    return title, description
+
+
+def _dedupe_sentences(content: str) -> str:
+    def fix(par):
+        ss = re.split(r"(?<=[.!?])\s+", par)
+        out = []
+        for s in ss:
+            k = re.sub(r"\W+", " ", s).strip().lower()
+            if out and len(k) > 25:
+                pk = re.sub(r"\W+", " ", out[-1]).strip().lower()
+                if k in pk or pk in k:
+                    if len(k) > len(pk):
+                        out[-1] = s
+                    continue
+            out.append(s)
+        return " ".join(out)
+    return "\n".join(fix(l) if l and not l.lstrip().startswith(("#", "|", "-", "*", "<", "{{")) else l for l in content.split("\n"))
+
 def _depersona(content: str, niche: str) -> str:
     """Gate: if first-person professional experience survived the fact-check, rewrite only those sentences. Fails open."""
-    if not _PERSONA_RX.search(content):
+    if not _PERSONA_RX.search(content) and not _voice_hit(content):
         return content
     try:
         client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
         prompt = (
             f"This {niche} article is published under a pen name with no professional license or career history. Return ONLY a JSON array of "
             "edits, each {\"find\": <one complete sentence copied exactly>, \"replace\": <rewritten complete sentence, or \"\" to delete>}. "
-            "Edit only sentences where the writer claims personal professional experience, credentials, clients, patients, cases, "
+            "Edit only sentences that use first-person voice (such as 'I'll be honest', 'let me walk you through', 'I always tell people', 'what surprised me'), that describe an example person in a named place as if it really happened, or where the writer claims personal professional experience, credentials, clients, patients, cases, "
             "or a personal story, and case studies about specific named readers, clients, or pets. Rewrite them as general guidance "
             "with the same practical meaning, or as a clearly hypothetical example starting 'For example,'. Every replace must be a "
             "complete grammatical sentence. Keep facts, numbers, and markdown unchanged. No em dashes. Return [] if nothing qualifies.\n\nARTICLE:\n" + content)
@@ -2023,6 +2124,7 @@ def publish_site(site_name: str, count: int):
                 article["content"] = enrich.link_sources(article["content"], keyword, ANTHROPIC_API_KEY)
             except Exception as _se:
                 print(f"    Sources linking skipped ({_se})")
+            article["content"] = _stat_gate(article["content"], niche)
 
             # Evergreen: use the article's subject-accurate image query (set post-generation)
             if not topical and not img_query:
@@ -2033,7 +2135,7 @@ def publish_site(site_name: str, count: int):
             article["content"] = _render_takeaways(article["content"])
             article["content"] = _render_charts(article["content"])
             article["content"] = _inject_internal_links(article["content"], published, _prefix)
-            article["content"] = _scrub_slop(article["content"])
+            article["content"] = _dedupe_sentences(_scrub_slop(article["content"]))
             _blocks = None
             try:
                 article["content"], _blocks = enrich.add_blocks(article["content"], keyword if topical else (article.get("title") or keyword), repo, ANTHROPIC_API_KEY, model=(enrich.BLOCK_MODEL if ymyl else enrich.FAST_MODEL))
