@@ -46,8 +46,8 @@ Plan G is nearly complete coverage. Here's what it picks up after Medicare pays 
 - **Part A hospital coinsurance and hospital costs** up to an additional 365 days after Medicare benefits are exhausted
 - **Part A hospice care coinsurance or copayments**
 - **Part A deductible** ($1,736 per benefit period in 2026)
-- **Part B coinsurance or copayment**, that 20 percent mentioned above
-- **Part B excess charges**, amounts a non-participating provider can charge above Medicare's approved amount
+- **Part B coinsurance or copayment:** That 20 percent mentioned above
+- **Part B excess charges:** Amounts a non-participating provider can charge above Medicare's approved amount
 - **Skilled nursing facility care coinsurance**
 - **Foreign travel emergency care** (up to plan limits, typically 80 percent after a small deductible, with a lifetime maximum)
 - **Blood (first 3 pints)**

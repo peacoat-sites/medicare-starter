@@ -10,7 +10,7 @@
       {{ if .Params.image }}<img src="{{ .Params.image }}" alt="{{ .Title }}" class="ra-thumb" loading="lazy" />{{ end }}
       <div class="ra-body">
         <h4 class="ra-title">{{ .Title }}</h4>
-        <span class="ra-time">{{ (int (math.Round (div .WordCount 450.0))) }} min read</span>
+        <span class="ra-time">{{ .ReadingTime }} min read</span>
       </div>
     </a>
     {{- end -}}

@@ -35,7 +35,7 @@ Single-payer is the term for a system where one public program, rather than many
 Today's Medicare is for most people 65 and older, and for some younger people with disabilities. It's a mix of parts:
 
 - **Part A** (hospital insurance) and **Part B** (medical insurance) make up Original Medicare.
-- **Part C**, called Medicare Advantage, is an alternative run by private insurers.
+- **Part C:** Called Medicare Advantage, is an alternative run by private insurers.
 - **Part D** covers prescription drugs.
 
 A single-payer plan would, broadly, aim to bring everyone under one public program. The details vary by proposal, and the specifics aren't yet known. Watch for those details as bills are introduced.

@@ -42,7 +42,7 @@ Medicare is federal health insurance, run primarily by [the Centers for Medicare
 
 **Part B** covers doctor visits, outpatient procedures, preventive services like flu shots and cancer screenings, durable medical equipment, and most other things you'd use without being admitted to a hospital. Part B always costs you monthly. In 2026, the standard premium is $202.90, though higher-income beneficiaries pay more through something called IRMAA (Income-Related Monthly Adjustment Amount).
 
-**Part C**, also called Medicare Advantage, is an alternative way to get your Medicare benefits. You enroll in a private insurance plan approved by Medicare instead of getting coverage directly from the federal government. These plans must cover everything Original Medicare covers, and most throw in prescription drug coverage. More on that in a moment.
+**Part C:** Also called Medicare Advantage, is an alternative way to get your Medicare benefits. You enroll in a private insurance plan approved by Medicare instead of getting coverage directly from the federal government. These plans must cover everything Original Medicare covers, and most throw in prescription drug coverage. More on that in a moment.
 
 **Part D** is prescription drug coverage offered through private insurers. You add it to Original Medicare (Parts A and B) if you don't pick a Medicare Advantage plan that already includes drugs. Go 63 or more days without Part D or other creditable drug coverage after you first become eligible, and you'll face a late enrollment penalty that is added to your monthly premium for as long as you have Part D.
 

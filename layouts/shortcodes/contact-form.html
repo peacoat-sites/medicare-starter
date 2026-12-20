@@ -1,4 +1,5 @@
 <div class="cf-wrap" id="cf-wrap">
+  <p class="cf-direct">Prefer to write directly? Email <a href="mailto:contact@medicarestarter.com">contact@medicarestarter.com</a>.</p>
   <form class="cf-form" id="cf-form" novalidate>
     <div class="cf-row cf-row-2">
       <div class="cf-field">
@@ -19,7 +20,7 @@
       <textarea class="cf-input cf-textarea" id="cf-message" name="message" placeholder="Write your message here..." rows="6" required></textarea>
     </div>
     <button type="submit" class="cf-submit" id="cf-submit">
-      <span class="cf-submit-text">Send Message</span>
+      <span class="cf-submit-text">Open in your email app</span>
       <span class="cf-submit-spinner" style="display:none" aria-hidden="true">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10" stroke-dasharray="31.4" stroke-dashoffset="10"/></svg>
       </span>
@@ -29,13 +30,14 @@
     <div class="cf-success-icon" aria-hidden="true">
       <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
     </div>
-    <h3 class="cf-success-title">Message sent</h3>
-    <p class="cf-success-msg">Thanks for reaching out. We read every message and aim to reply within 2&ndash;3 business days.</p>
+    <h3 class="cf-success-title">Your email app should now be open</h3>
+    <p class="cf-success-msg">Press send there to deliver your message. If nothing opened, email us at <a href="mailto:contact@medicarestarter.com">contact@medicarestarter.com</a>. We aim to reply within 2 to 3 business days.</p>
   </div>
 </div>
 
 <style>
 .cf-wrap{max-width:580px}
+.cf-direct{margin:0 0 18px;font-size:.95rem}
 .cf-form{display:flex;flex-direction:column;gap:16px}
 .cf-row-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:480px){.cf-row-2{grid-template-columns:1fr}}

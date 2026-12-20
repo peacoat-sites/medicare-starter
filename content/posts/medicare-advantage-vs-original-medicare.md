@@ -35,7 +35,7 @@ Let's establish the basics first.
 
 **Original Medicare** is the federal insurance program run directly by the government since 1965. Part A covers hospital stays, skilled nursing facilities, and some home health care. Part B covers doctor visits, outpatient services, and preventive care. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) sets the rules. If you want the full picture, our breakdown of [how Medicare works](/how-does-medicare-work/) explains how the pieces fit together.
 
-**Medicare Advantage**, officially Part C, is completely different. Private insurance companies sell these plans, and they must cover everything Original Medicare does. But they can add extras like dental, vision, hearing, and gym memberships. Most bundle in Part D prescription coverage too. The government pays private insurers a fixed amount per member to handle your care. You're technically still in Medicare, but a private company manages it instead of the federal government.
+**Medicare Advantage:** Officially Part C, is completely different. Private insurance companies sell these plans, and they must cover everything Original Medicare does. But they can add extras like dental, vision, hearing, and gym memberships. Most bundle in Part D prescription coverage too. The government pays private insurers a fixed amount per member to handle your care. You're technically still in Medicare, but a private company manages it instead of the federal government.
 
 Neither is universally better. That's the honest answer, and anyone claiming otherwise is usually selling something.
 

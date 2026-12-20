@@ -51,7 +51,7 @@ But not all dental coverage works the same way. There's a massive gap between "p
 
 A filling? A crown? A root canal? Dentures? You pay for those yourself unless the plan specifically covers them.
 
-**Comprehensive coverage**, less common in lower-premium plans, adds:
+**Comprehensive coverage:** Less common in lower-premium plans, adds:
 - Basic restorative work like fillings
 - Major services like crowns, bridges, root canals
 - Partial or full dentures

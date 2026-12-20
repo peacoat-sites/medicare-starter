@@ -7,7 +7,7 @@
       {{ if .Params.image }}<img src="{{ .Params.image }}" alt="{{ .Title }}" class="rai-thumb" loading="lazy" />{{ end }}
       <div class="rai-body">
         <h4 class="rai-title">{{ .Title }}</h4>
-        <span class="rai-time">{{ (int (math.Round (div .WordCount 450.0))) }} min read</span>
+        <span class="rai-time">{{ .ReadingTime }} min read</span>
       </div>
     </a>
     {{ end }}

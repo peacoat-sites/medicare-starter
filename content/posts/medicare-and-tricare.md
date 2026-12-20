@@ -60,7 +60,7 @@ Think of it like this: Medicare pays first for most services. TRICARE for Life c
 
 1. **Medicare pays first** as your primary insurance for covered services
 2. **TRICARE for Life pays second**, handling Medicare's cost-sharing (deductibles, co-pays, co-insurance)
-3. **You pay very little**, often $0, depending on the service
+3. **You pay very little:** Often $0, depending on the service
 
 Consider a $1,000 procedure. Medicare pays $800. TRICARE for Life covers the remaining $200. Your bill: $0. This wraparound is one of the most valuable benefits available to military retirees, period.
 
