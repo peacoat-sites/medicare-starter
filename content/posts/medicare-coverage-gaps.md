@@ -54,7 +54,7 @@ Also worth knowing: if a provider doesn't accept Medicare assignment (meaning th
 
 ## The Services Medicare Barely Touches
 
-Routine dental care, most vision care, and hearing aids. These three categories cover a huge portion of what seniors actually need, and Original Medicare almost entirely excludes them.
+Routine dental care, most vision care, and [hearing aids](/does-medicare-cover-hearing-aids/). These three categories cover a huge portion of what seniors actually need, and Original Medicare almost entirely excludes them.
 
 Part A will pay for dental work that's incidental to a covered inpatient procedure (say, examining your mouth before heart surgery). Part B covers some eye exams for diabetic retinopathy or glaucoma, and pays for eyeglasses after certain cataract surgeries. That's essentially it. No cleanings, no fillings, no dentures, no routine eye exams, no hearing aids. The gap here is enormous in both health and financial terms.
 

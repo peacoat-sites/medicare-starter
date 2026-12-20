@@ -59,7 +59,7 @@ For treatment, Part B covers medically necessary outpatient services. Regular do
 
 Outpatient mental health care surprises people. Medicare covers individual and group therapy, psychiatric evaluations, medication management. The same 80/20 cost split applies. Too many seniors skip it assuming Medicare won't pay. It will.
 
-What Part B doesn't cover matters just as much. Routine dental, vision exams for glasses, hearing aids, most cosmetic procedures. Original Medicare excludes all of that. These gaps are real, and you should plan for them.
+What Part B doesn't cover matters just as much. Routine dental, vision exams for glasses, [hearing aids](/does-medicare-cover-hearing-aids/), most cosmetic procedures. Original Medicare excludes all of that. These gaps are real, and you should plan for them.
 
 ## Part D: Prescription Drug Coverage
 

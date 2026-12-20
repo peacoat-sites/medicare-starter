@@ -1,9 +1,9 @@
 ---
-title: "Does Medicare Pay for Hearing Aids? Coverage Explained"
+title: "Does Medicare Pay for Hearing Aids? What Covers Them Instead"
 date: 2026-07-10T16:31:38.447930+00:00
 lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "No, Original Medicare does not pay for hearing aids, but many Medicare Advantage plans and VA benefits do. See what is covered and how to lower the cost."
+description: "Original Medicare pays nothing toward hearing aids. Medicare Advantage benefits of $500 to $2,500 a year, VA coverage and OTC pairs from about $200 can close the gap."
 image: "/img/heroes/8972559.jpg"
 categories: ["Does Medicare Cover"]
 tags: ["hearing aids", "original medicare", "medicare advantage"]
