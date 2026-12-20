@@ -9,9 +9,8 @@
     {{ end }}
     {{ if gt $score $bestScore }}{{ $bestScore = $score }}{{ $best = . }}{{ end }}
   {{ end }}
-  {{ if not $best }}{{ $best = index $tools (mod (hash.FNV32a .RelPermalink) (len $tools)) }}{{ end }}
-  {{ $title := $best.label }}
-  {{ with site.GetPage (strings.TrimSuffix "/" $best.url) }}{{ $title = replaceRE `\s*[:,(].*$` "" .Title }}{{ end }}
+  {{ $title := "" }}{{ with $best }}{{ $title = .label }}{{ end }}
+  {{ with and $best (site.GetPage (strings.TrimSuffix "/" $best.url)) }}{{ $title = replaceRE `\s*[:,(].*$` "" .Title }}{{ end }}
   {{ if $best }}
   <aside class="rt-card" aria-label="Related tool">
     <div class="rt-ic" aria-hidden="true">{{ $best.icon }}</div>
