@@ -78,7 +78,7 @@
     <!-- Top CTA (affiliate) -->
     {{ partial "cta-box.html" . }}
 
-    {{ if and (not .IsHome) (gt .WordCount 600) .TableOfContents }}
+    {{ if and (not .IsHome) (gt .WordCount 600) (gt (len .TableOfContents) 150) }}
     <div class="toc">
       <span class="toc-label">In this article</span>
       {{ .TableOfContents }}

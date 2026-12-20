@@ -14,14 +14,9 @@
       {{ $np := len (where site.RegularPages "Section" "posts") }}<div class="hero-pill"><span class="hero-pill-dot" aria-hidden="true"></span>{{ if ge $np 20 }}{{ mul (div $np 10) 10 }}+ free guides{{ else }}Free guides{{ end }} &middot; Updated {{ site.Lastmod.Format "January 2006" }}</div>
       {{ $tag := .Site.Params.tagline | default .Site.Title }}<h1 class="hero-auth-title{{ if gt (len $tag) 42 }} hero-auth-title-long{{ end }}">{{ $tag }}</h1>
       <p class="hero-auth-sub">{{ .Site.Params.description }}</p>
-      <form class="hero-search" action="/search/" method="get" role="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-        <input type="search" name="q" placeholder="Search guides and tools" aria-label="Search articles" autocomplete="off">
-        <button type="submit">Search</button>
-      </form>
-      <div class="hero-auth-actions"><a href="/posts/" class="hero-browse">Or browse all articles &rarr;</a></div>
+      <div class="hero-auth-actions"><a href="/posts/" class="hero-browse-btn">Browse all guides</a></div>
       {{ with site.Data.tools }}{{ with where . "spotlight" true }}{{ with index . 0 }}
-      <a href="{{ .url }}" class="hero-data"><span class="hero-data-ic" aria-hidden="true">{{ .icon }}</span><span class="hero-data-body"><span class="hero-data-kicker">New original data</span><span class="hero-data-title">{{ .label }}</span><span class="hero-data-desc">{{ .desc }}</span></span><span class="hero-data-go" aria-hidden="true">&rarr;</span></a>
+      <a href="{{ .url }}" class="hero-data"><span class="hero-data-ic" aria-hidden="true">{{ .icon }}</span><span class="hero-data-body"><span class="hero-data-kicker">Updated data</span><span class="hero-data-title">{{ .label }}</span><span class="hero-data-desc">{{ .desc }}</span></span><span class="hero-data-go" aria-hidden="true">&rarr;</span></a>
       {{ end }}{{ end }}{{ end }}
       {{ with .Site.Data.tools }}{{ if . }}
       <div class="hero-tools">
@@ -62,7 +57,7 @@
               <div class="hero-feature-body">
                 <div class="hero-feature-labels">
                   {{ if $p.Params.featured_depth }}
-                  <span class="hero-feature-badge hero-feature-badge-depth">⭐ Data-Backed Guide</span>
+                  <span class="hero-feature-badge hero-feature-badge-depth">Based on public data</span>
                   {{ else }}
                   <span class="hero-feature-label">Latest</span>
                   {{ end }}
@@ -222,7 +217,7 @@
           <div class="hte-card">
             <div class="hte-ic" aria-hidden="true">{{ $tool.icon }}</div>
             <div class="hte-main">
-              <span class="hte-kicker">Free interactive tool</span>
+              <span class="hte-kicker">Free tool</span>
               <div class="hte-title">{{ $tool.label }}</div>
               <p class="hte-sub">{{ $tool.desc | default "A free interactive tool. Get results tailored to your situation in under a minute." }}</p>
             </div>
