@@ -552,3 +552,6 @@
 /tags/york / 301
 /tags/your/ / 301
 /tags/your / 301
+# auto 2026-12-20: old URLs still requested (GA4 404 report)
+/tags/medicare/page/11/ / 301
+/tags/medicare/page/11 / 301
