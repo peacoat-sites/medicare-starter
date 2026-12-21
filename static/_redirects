@@ -558,3 +558,6 @@
 # auto 2026-12-21: old URLs still requested (GA4 404 report)
 /tags/pros/ / 301
 /tags/pros / 301
+# old URLs still requested (GA4, 2026-12-21)
+/tags/sanders/ / 301
+/tags/sanders / 301
