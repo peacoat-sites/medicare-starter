@@ -34,7 +34,7 @@ The rest of this article compares Original Medicare and Medicare Advantage, expl
 
 ## What Arizona's Medicare Landscape Actually Looks Like
 
-Maricopa County (metro Phoenix) is a Medicare Advantage goldmine, and I don't use that word lightly. As of this year, beneficiaries there can choose from plans offered by UnitedHealthcare, Humana, Aetna, Blue Cross Blue Shield of Arizona, Cigna, Devoted Health, and several others. The competition keeps premiums low and benefits surprisingly rich. Some $0-premium plans include dental, vision, hearing, and even over-the-counter (OTC) allowances of $75 to $150 per quarter. That's not universal, and it won't last forever as the regulatory environment shifts, but right now it's real.
+Maricopa County (metro Phoenix) is a Medicare Advantage goldmine, and that word is not used lightly. As of this year, beneficiaries there can choose from plans offered by UnitedHealthcare, Humana, Aetna, Blue Cross Blue Shield of Arizona, Cigna, Devoted Health, and several others. The competition keeps premiums low and benefits surprisingly rich. Some $0-premium plans include dental, vision, hearing, and even over-the-counter (OTC) allowances of $75 to $150 per quarter. That's not universal, and it won't last forever as the regulatory environment shifts, but right now it's real.
 
 Pima County (Tucson) and Yavapai County (Prescott area) also have robust plan availability. Rural counties like Greenlee, La Paz, and Graham are a different story. There, [Original Medicare](/original-medicare-now-requires-prior-authorization-in-six-states/) (Parts A and B) plus a Medigap supplement may actually be the stronger choice, not because Advantage plans are bad in principle, but because limited provider networks in rural areas can create real headaches when you need a specialist two hours away.
 
@@ -42,7 +42,7 @@ Here's a warning worth heeding: Arizona's large independent hospital systems don
 
 ## Original Medicare vs. Medicare Advantage in Arizona
 
-Let me lay out the basic comparison honestly, because I find that most articles either oversell Advantage or treat it like a scam. Neither is accurate.
+The basic comparison is laid out below, because most articles either oversell Advantage or treat it like a scam. Neither is accurate.
 
 | Feature | Original Medicare (Parts A + B) | Medicare Advantage (Part C) |
 |---|---|---|
@@ -63,7 +63,7 @@ Arizona draws a large number of seasonal residents every winter, and many of the
 
 If you spend January through April in Scottsdale and the rest of the year in Minnesota, your Medicare Advantage plan is probably attached to your Minnesota county. That plan may have zero in-network providers in Arizona except for emergency care. Which means that nagging knee, the routine cardiology follow-up, the dermatology check, all of it has to wait until you drive back north, or you pay out-of-network rates that can be eye-watering.
 
-The fix depends on where you actually sleep most nights. Medicare uses your permanent residence (the address on your driver's license and tax return, typically) to determine your county of enrollment. If Arizona is your primary home, your plan should reflect that. If you're truly split, some national Medicare Advantage plans (UnitedHealthcare AARP plans, for instance) offer broader geographic networks specifically designed for snowbirds. Worth looking at, though I'd verify current network details directly with the plan rather than assuming last year's structure still holds.
+The fix depends on where you actually sleep most nights. Medicare uses your permanent residence (the address on your driver's license and tax return, typically) to determine your county of enrollment. If Arizona is your primary home, your plan should reflect that. If you're truly split, some national Medicare Advantage plans (UnitedHealthcare AARP plans, for instance) offer broader geographic networks specifically designed for snowbirds. Worth looking at, though current network details are best verified directly with the plan rather than assuming last year's structure still holds.
 
 Scenario: A retired teacher from Illinois spends seven months in Tucson and five months in Springfield. She enrolled in an Illinois HMO (Health Maintenance Organization) before retiring. She arrives in Tucson in November with a respiratory infection. → She calls her plan, discovers urgent care visits are covered but follow-up specialist visits are not in-network. → She ends up paying $380 out of pocket for two specialist visits that would have cost her a $20 copay under an Arizona plan. She switches during the next AEP.
 
@@ -109,7 +109,7 @@ Scenario: A 68-year-old recently divorced woman in Flagstaff, new to Medicare, c
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, this site earns a small commission from qualifying purchases at no extra cost to you. Only products that support the topics covered in this article are recommended.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

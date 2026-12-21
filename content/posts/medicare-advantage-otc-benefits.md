@@ -23,14 +23,12 @@ faqs:
   - q: "How do I find out what my OTC benefit actually is?"
     a: "Call the member services number on your plan ID card and ask specifically about your OTC benefit: the dollar amount, the credit period, eligible item categories, and approved retailers. You can also look up the Summary of Benefits document for your plan at Medicare.gov. Don't rely on the marketing brochure, it usually gives you the headline number without the restrictions."
   - q: "Can I use my OTC benefit for someone else in my household?"
-    a: "Generally, no. The benefit is tied to your enrollment and is meant for your personal health supplies. Some plans explicitly prohibit use for non-enrolled household members. That said, I don't have strong data on how vigorously this is monitored in practice, but it's the plan's stated rule and worth knowing."
+    a: "Generally, no. The benefit is tied to your enrollment and is meant for your personal health supplies. Some plans explicitly prohibit use for non-enrolled household members. That said, there is limited data on how vigorously this is monitored in practice, but it's the plan's stated rule and worth knowing."
 ---
 
 Most people hear "OTC benefit" from their [Medicare Advantage plan](/medicare-advantage-plan-exits-are-accelerating-into-2027/) and picture a $10 monthly credit toward aspirin and bandages. That's wrong in a way that costs real money.
 
 The OTC (over-the-counter) benefit built into many [Medicare Advantage](/medicare-advantage-vs-medicare-supplement-total-cost/) (MA) plans is often one of the most underused, least-understood perks in the entire package. Many people who have this benefit never use the full amount. Credits tend to expire because nobody explained what "OTC benefit" actually covers, where to spend it, or that it doesn't roll over.
-
-Let me fix that.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">OTC benefits in Medicare Advantage plans range from roughly $25 to over $150 per month, depending on the plan.</li><li style="margin:5px 0">Credits typically expire quarterly or monthly, unused funds rarely roll over, so timing matters.</li><li style="margin:5px 0">Eligible items go well beyond medicine: vitamins, dental care products, some food items, and fitness supplies often qualify.</li><li style="margin:5px 0">You spend the benefit through a plan-issued card, a catalog, or specific retail partners, not any store you choose.</li></ul></div>
 
@@ -70,13 +68,13 @@ Most plans use one of three delivery mechanisms:
 
 **An online or mailed catalog.** You order from a curated list; items ship to your door. This is often the best option if you have mobility issues or don't live near a participating retailer. The catalog items are pre-approved, so you can't accidentally buy something ineligible. Delivery usually takes 7 to 10 business days, so plan ahead.
 
-**A plan's mobile app.** Increasingly common. Some plans let you scan barcodes in-store to check eligibility before you hit the register. That's genuinely helpful, and I wish more plans offered it.
+**A plan's mobile app.** Increasingly common. Some plans let you scan barcodes in-store to check eligibility before you hit the register. That's helpful, and more plans offering it would benefit members.
 
 Watch for one common problem: the card balance doesn't always display correctly at checkout. Keep a running total yourself, or call your plan's OTC benefit line (it's a separate number from general member services) to check your balance before a big trip.
 
 ## What Actually Determines the Value
 
-Here's a claim I'll commit to: the OTC benefit alone should never be the reason you pick a Medicare Advantage plan. But it can be the tiebreaker between two otherwise equivalent plans, and it's often overlooked during that comparison.
+A claim worth stating plainly: the OTC benefit alone should never be the reason to pick a Medicare Advantage plan. But it can be the tiebreaker between two otherwise equivalent plans, and it's often overlooked during that comparison.
 
 The real value calculation involves three factors: the dollar amount, the eligible item list, and the credit frequency. A plan that gives you $150 a month but has a narrow eligible item list and no rollover can be worth less in practice than a plan giving $75 a month with a broad list and flexible spending. Do the math for your specific situation.
 
@@ -111,7 +109,7 @@ Set a recurring calendar reminder. Every month or every quarter, check your bala
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

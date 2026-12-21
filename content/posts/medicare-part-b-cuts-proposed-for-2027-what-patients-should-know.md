@@ -50,7 +50,7 @@ Consider a patient whose orthopedic surgeon stops accepting Medicare assignment:
 
 When payment rates drop sharply, the opt-out calculation changes. Practices in high-cost areas like major cities or medically underserved rural regions feel the squeeze most. Specialties like dermatology and orthopedic surgery, which have significant Medicare patient populations and high overhead costs, are particularly vulnerable.
 
-Here's what this means practically for you. If your dermatologist or orthopedic surgeon stops accepting Medicare assignment, your out-of-pocket costs can jump. If they opt out entirely, Medicare won't cover their services at all, unless it's an emergency. Checking whether your doctors are still participating providers is something I recommend doing at Medicare.gov's Care Compare tool at least once a year, and now is a very good time.
+Here's what this means practically for you. If your dermatologist or orthopedic surgeon stops accepting Medicare assignment, your out-of-pocket costs can jump. If they opt out entirely, Medicare won't cover their services at all, unless it's an emergency. Checking whether your doctors are still participating providers is recommended at least once a year, using Medicare.gov's Care Compare tool, and now is a very good time.
 
 ## This Is a Proposed Rule, Not a Final One
 
@@ -72,7 +72,7 @@ Third, if you have a Medicare Supplement plan (also called Medigap), review what
 
 Fourth, if you want to weigh in, contact your members of Congress before the end of the year, when temporary payment patches are typically decided.
 
-The payment fight between Congress, CMS, and the medical community has been grinding along for decades. What's different in 2026 is that the cumulative effect of years of below-inflation payments is pushing more practices toward a tipping point. I don't say that to alarm you. I say it because knowing what's coming is how you protect yourself. Talk to your doctors, check your coverage, and consider contacting your representatives while Congress can still act. A knowledgeable friend would tell you the same thing.
+The payment fight between Congress, CMS, and the medical community has been grinding along for decades. What's different in 2026 is that the cumulative effect of years of below-inflation payments is pushing more practices toward a tipping point. This is not meant to alarm anyone. Knowing what's coming is how beneficiaries protect themselves. Talk to your doctors, check your coverage, and consider contacting your representatives while Congress can still act.
 
 ---
 
@@ -94,7 +94,7 @@ The payment fight between Congress, CMS, and the medical community has been grin
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

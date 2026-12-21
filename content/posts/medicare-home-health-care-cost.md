@@ -28,7 +28,7 @@ faqs:
 
 Most people assume Medicare pays nothing for home health care. That assumption costs real money.
 
-The truth is Medicare Part A and Part B both cover home health services, and when you qualify, the coverage is genuinely generous. We're talking skilled nursing visits, physical therapy, occupational therapy, speech therapy, medical social services, and home health aide visits. Home health services themselves carry no copay and no deductible, though durable medical equipment carries 20% coinsurance.
+The truth is Medicare Part A and Part B both cover home health services, and when you qualify, the coverage is generous. Covered services include skilled nursing visits, physical therapy, occupational therapy, speech therapy, medical social services, and home health aide visits. Home health services themselves carry no copay and no deductible, though durable medical equipment carries 20% coinsurance.
 
 But the qualifying conditions are strict, the covered services have hard limits, and the gap between what Medicare covers and what families actually need is often enormous. That gap is where the real cost conversation starts.
 
@@ -74,13 +74,13 @@ Situations like the second and third are far more common than the first. Many fa
 
 If someone has a Medicare Advantage plan (Part C) instead of Original Medicare, the rules can be meaningfully different. Many Advantage plans, not all, cover supplemental benefits that Original Medicare excludes: in-home support services, adult day programs, meal delivery after hospitalization, even personal emergency response devices.
 
-The catch: benefits vary wildly by plan and by zip code. A plan in Maricopa County, Arizona might cover 25 hours per month of homemaker services. The same plan's equivalent in rural Montana might offer none. You genuinely cannot assume.
+The catch: benefits vary wildly by plan and by zip code. A plan in Maricopa County, Arizona might cover 25 hours per month of homemaker services. The same plan's equivalent in rural Montana might offer none. Coverage cannot be assumed.
 
 Before assuming your Advantage plan covers something, call the plan directly, get the specific benefit in writing, and confirm with the agency you're considering. Families sometimes make care decisions based on benefits that a customer service rep described incorrectly. [Medicare.gov](https://www.medicare.gov/) has a plan finder that lists supplemental benefits by plan, and it's worth pulling the actual Evidence of Coverage document rather than trusting a summary.
 
 ## Finding an Agency and What It Actually Costs to Do It Right
 
-Not all Medicare-certified home health agencies are equal in quality. Medicare's Care Compare tool (on Medicare.gov) publishes quality ratings for certified agencies, including patient survey results and outcome data. I'd use it. Low ratings on "communication" and "timely care initiation" are worth watching most closely, as they tend to predict problems faster than clinical outcome scores.
+Not all Medicare-certified home health agencies are equal in quality. Medicare's Care Compare tool (on Medicare.gov) publishes quality ratings for certified agencies, including patient survey results and outcome data. Using it is a sensible step. Low ratings on "communication" and "timely care initiation" are worth watching most closely, as they tend to predict problems faster than clinical outcome scores.
 
 When you call an agency, ask four specific things: Are you Medicare-certified? Do you run background checks on aides and what does that process include? What's your minimum hours per shift? And what's your policy when an aide calls out sick? That last question is where bad agencies reveal themselves.
 
@@ -90,11 +90,11 @@ The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/
 
 ## Medicaid: The Safety Net Most People Miss Until It's Too Late
 
-Here's where I want to be direct: if cost is a genuine hardship, Medicaid-funded home care is the resource most families don't explore until assets are nearly exhausted. That's a planning failure, and it happens constantly.
+If cost is a genuine hardship, Medicaid-funded home care is the resource most families don't explore until assets are nearly exhausted. That's a planning failure, and it happens constantly.
 
-Medicaid pays for long-term custodial home care for people who meet income and asset limits, which vary by state. Most states also have Home and Community Based Services (HCBS) waiver programs that fund non-medical home care specifically to keep people out of nursing facilities. Waitlists for these waivers can be long, sometimes years. I don't say that to discourage anyone. I say it because the time to apply is before you desperately need the benefit, not after.
+Medicaid pays for long-term custodial home care for people who meet income and asset limits, which vary by state. Most states also have Home and Community Based Services (HCBS) waiver programs that fund non-medical home care specifically to keep people out of nursing facilities. Waitlists for these waivers can be long, sometimes years. This is not meant to discourage anyone. The point is that the time to apply is before the benefit is desperately needed, not after.
 
-I don't have reliable national data on average waiver wait times broken down by state. The range is genuinely too wide to summarize honestly. Your state Medicaid office and local Area Agency on Aging can give you a real number for your county.
+Reliable national data on average waiver wait times broken down by state is not available. The range is too wide to summarize honestly. Your state Medicaid office and local Area Agency on Aging can give you a real number for your county.
 
 ## Sources
 
@@ -112,7 +112,7 @@ I don't have reliable national data on average waiver wait times broken down by 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

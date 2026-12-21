@@ -34,7 +34,7 @@ These two programs are deeply connected, but they work on completely different r
 
 ## How They're Connected (And Where People Get Confused)
 
-Here's the part most people don't realize: you don't have to be receiving Social Security benefits to get Medicare. And you don't have to be 65 to get Social Security. Medicare was created in 1965 and Social Security in 1935, both are administered with federal oversight, and your Social Security earnings record is what Medicare uses to determine your Part A (hospital insurance) premium, but they're genuinely separate systems.
+Here's the part most people don't realize: you don't have to be receiving Social Security benefits to get Medicare. And you don't have to be 65 to get Social Security. Medicare was created in 1965 and Social Security in 1935, both are administered with federal oversight, and your Social Security earnings record is what Medicare uses to determine your Part A (hospital insurance) premium, but they're separate systems.
 
 Social Security is an income program. It replaces a portion of your pre-retirement wages when you retire, become disabled, or die and leave behind eligible survivors. Medicare is a health insurance program. It covers hospital stays, doctor visits, prescription drugs, and more, starting mostly at 65 (with earlier eligibility if you have a qualifying disability or certain conditions like [End-Stage Renal Disease](/medicare-eligibility-requirements/)).
 
@@ -54,7 +54,7 @@ Here's where Medicare enters the picture: if you claim Social Security early, at
 
 A common mistake is claiming Social Security early in hopes it will qualify you for Medicare sooner. It doesn't. That mistake can mean years of high premiums you didn't budget for.
 
-The flip side is also true. If you delay Social Security past 65, you must still enroll in Medicare at 65 (unless you have qualifying employer coverage, which I'll get to). Plenty of people assume they can just wait on everything together. That's where the late penalty trap springs.
+The flip side is also true. If you delay Social Security past 65, you must still enroll in Medicare at 65 (unless you have qualifying employer coverage, which is covered below). Plenty of people assume they can just wait on everything together. That's where the late penalty trap springs.
 
 **For example:** if you delay Social Security to 70 to maximize your benefit but don't have employer coverage at 65 and forget to enroll in Medicare Part B, signing up three years late triggers a penalty. Part B penalties are 10% of the premium for each 12-month period you're late. That penalty applies for the rest of your life. At 2026 rates, that's roughly an extra $61/month on top of the standard Part B premium of $202.90/month. Over 20 years of retirement, that's over $14,000 extra.
 
@@ -85,7 +85,7 @@ That automatic deduction is actually convenient for most people. The premium com
 
 ## The IRMAA Trap and How to Fight Back
 
-I want to spend a moment on IRMAA because it blindsides people who did everything right.
+IRMAA deserves a closer look because it blindsides people who did everything right.
 
 IRMAA applies to both Part B and Part D premiums. If your modified adjusted gross income (MAGI) from two years ago was above $109,000 for an individual (2026 thresholds, roughly), you'll pay more. A lot more. The top tier can push your Part B premium to $689.90/month, per person.
 
@@ -99,7 +99,7 @@ You can download Form SSA-44 directly from ssa.gov and submit it to your local S
 
 ## If You're Still Working Past 65
 
-This is where the rules get genuinely complicated, and I'll be honest: even some HR departments get this wrong.
+This is where the rules get complicated, and even some HR departments get this wrong.
 
 If you're working past 65 and covered by employer insurance, you may be able to delay Part B without penalty. But whether your employer coverage is "primary" or "secondary" depends on how many employees your company has. If your employer has 20 or more employees, your employer plan is primary. Medicare would be secondary. In that case, you can safely delay Part B.
 
@@ -135,7 +135,7 @@ For Medicare-specific information, [Medicare.gov](https://www.medicare.gov/) has
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

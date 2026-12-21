@@ -48,11 +48,11 @@ There are actually several windows when you can drop your Medicare Advantage (MA
 
 There are also **Special Enrollment Periods (SEPs)** triggered by specific life events: moving out of your plan's service area, losing coverage due to a plan withdrawing from your area, qualifying for Extra Help (low-income subsidy), or moving into or out of a nursing facility. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) maintains the full list of qualifying SEP triggers, and it's worth checking if you think any apply to you.
 
-One thing I tell people clearly: if you miss these windows, you're generally stuck until the next one opens. That's not meant to scare you. It's meant to make sure you calendar the dates right now.
+One thing worth stating clearly: if you miss these windows, you're generally stuck until the next one opens. That's not meant to scare anyone. It's meant to make sure the dates get calendared right now.
 
 ## The Medigap Problem (This Is the Part People Miss)
 
-This is where people get genuinely hurt, and it deserves more attention than it usually gets.
+This is where people get hurt, and it deserves more attention than it usually gets.
 
 When you first enrolled in Medicare Part B, you had what's called a "guaranteed issue" right to buy a Medicare Supplement policy (commonly called Medigap) without medical underwriting. That window is gone once you've been in Medicare Advantage. In most states, when you [switch back to Original Medicare](/switching-from-medicare-advantage-to-original-medicare/), insurance companies can review your health history and deny you Medigap coverage, or charge you significantly more, based on preexisting conditions.
 
@@ -60,7 +60,7 @@ A few states (California, Connecticut, Maine, Massachusetts, Missouri, New York,
 
 For example, someone switching back to Original Medicare at 71 after their plan's network dropped a key provider might qualify for a Plan G Medigap policy at around $180 a month if they're in good health. However, those with diabetes, heart disease, or a recent cancer diagnosis may face quotes of $400 a month or denial altogether. Original Medicare without any supplement means you're on the hook for 20% of Part B costs after the $283 annual deductible, with no cap, which can be devastating in a serious illness.
 
-I don't say this to discourage you. I say it because you need this information before you switch, not after.
+This is not meant to discourage anyone. It is included because this information is needed before switching, not after.
 
 **Scenario example:**
 Consider a retired teacher, age 68, in Colorado. She is frustrated with prior authorizations on her rheumatology care and switches back to Original Medicare during the January Open Enrollment Period. She applies for Plan G Medigap with well-controlled rheumatoid arthritis on her record. Two carriers might deny her and a third might approve her at a higher premium. She could still be glad she switched, but the shopping process could take weeks and nearly derail her timeline.
@@ -105,7 +105,7 @@ As of July 2026, CMS continues to allow most of this process to be completed onl
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

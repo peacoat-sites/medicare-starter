@@ -30,7 +30,7 @@ Many people hear "donut hole" and picture some minor inconvenience, like a small
 
 For example, someone managing rheumatoid arthritis with a brand-name biologic might see monthly drug costs jump from about $47 to over $400 after crossing into what Medicare calls the "[coverage gap](/medicare-part-d-coverage-gap/)." Without warning from a plan, people may skip doses trying to make medications last.
 
-The donut hole is real, it still matters in 2026, and the rules around it have changed enough in the last couple of years that a lot of the old information floating around the internet is flat-out wrong. Let me tell you what's actually true right now.
+The donut hole is real, it still matters in 2026, and the rules around it have changed enough in the last couple of years that a lot of the old information floating around the internet is flat-out wrong. Here is what's actually true right now.
 
 ---
 
@@ -78,7 +78,7 @@ What *does* count: your deductible payments, your co-pays and coinsurance during
 
 What does *not* count: your monthly Part D premium (that's separate from drug costs), costs for drugs that aren't on your plan's formulary (the list of covered drugs), costs for drugs you buy outside your plan at non-network pharmacies, and the portion your plan pays toward your drugs.
 
-The formulary point is one that catches people off guard constantly. If your drug isn't covered by your plan, every dollar you spend on it is essentially invisible to Medicare's accounting. It doesn't count. This is a strong argument for reviewing your plan's formulary every single Open Enrollment period. I can't say that firmly enough.
+The formulary point is one that catches people off guard constantly. If your drug isn't covered by your plan, every dollar you spend on it is essentially invisible to Medicare's accounting. It doesn't count. This is a strong argument for reviewing your plan's formulary every single Open Enrollment period. That point cannot be stated too firmly.
 
 **A worked example:**
 Margaret, 71, takes Eliquis (apixaban) for atrial fibrillation and two generic medications. Her plan has a $615 deductible. She uses a preferred network pharmacy.
@@ -91,9 +91,9 @@ Result: She reaches $2,100 in true out-of-pocket costs by mid-April. From mid-Ap
 
 ## The Medicare Extra Help Program: If You're Struggling, Please Read This
 
-I cannot write about Part D costs without mentioning Extra Help (also called the Low Income Subsidy, or LIS). It's a federal program that covers most or all of your Part D costs, including premiums, deductibles, and co-pays, if your income and resources fall below certain thresholds.
+Any discussion of Part D costs has to mention Extra Help (also called the Low Income Subsidy, or LIS). It's a federal program that covers most or all of your Part D costs, including premiums, deductibles, and co-pays, if your income and resources fall below certain thresholds.
 
-What most people don't realize is how many people qualify and don't know it. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) estimates that hundreds of thousands of eligible people aren't enrolled. If your income is below about 150% of the federal poverty level (the exact threshold adjusts annually), you should absolutely check. The application is through the Social Security Administration, and you can start at [Medicare.gov](https://www.medicare.gov/). For 2026, people who receive Extra Help pay drug copays of no more than $5.10 for generics and $12.65 for brand-name drugs, which makes drug costs genuinely manageable for lower-income beneficiaries.
+What most people don't realize is how many people qualify and don't know it. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) estimates that hundreds of thousands of eligible people aren't enrolled. If your income is below about 150% of the federal poverty level (the exact threshold adjusts annually), you should absolutely check. The application is through the Social Security Administration, and you can start at [Medicare.gov](https://www.medicare.gov/). For 2026, people who receive Extra Help pay drug copays of no more than $5.10 for generics and $12.65 for brand-name drugs, which makes drug costs manageable for lower-income beneficiaries.
 
 If you're helping a parent or spouse figure this out and they've been quietly skipping doses because of cost: please look into Extra Help this week. Not next month.
 
@@ -132,7 +132,7 @@ Many people in Tom's position skip the comparison because they assume it is not 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, this site earns a small commission from qualifying purchases at no extra cost to you. Only products that support the topics covered in this article are featured.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -20,15 +20,15 @@ CMS (the Centers for Medicare and Medicaid Services) officially launched the ACC
 
 ## What's Actually Different About How Providers Get Paid
 
-Here's the part that makes ACCESS genuinely new. Under normal Medicare, providers get paid for doing things: office visits, tests, procedures. Volume drives revenue. That system has frustrated patients and doctors alike for decades, and it does very little to reward a doctor who spends an hour helping you finally get your blood sugar under control.
+Here's the part that makes ACCESS new. Under normal Medicare, providers get paid for doing things: office visits, tests, procedures. Volume drives revenue. That system has frustrated patients and doctors alike for decades, and it does very little to reward a doctor who spends an hour helping you finally get your blood sugar under control.
 
 ACCESS flips that. Participating providers receive what CMS calls Outcome-Aligned Payments, or OAPs. These are recurring payments tied to real, measurable health improvements in their patients. The CMS Innovation Center has specifically cited a 10 mmHg reduction in blood pressure as an example of the kind of concrete benchmark that could trigger a payment. That means your provider has a direct financial reason to care whether your numbers actually improve, not just whether you showed up for an appointment.
 
-The technology piece, the wearable devices and telehealth check-ins, is the mechanism that makes tracking those outcomes possible between office visits. Instead of waiting three months to find out your blood pressure is still too high, a connected cuff can flag a problem in real time. That's genuinely useful for people managing conditions that shift day to day.
+The technology piece, the wearable devices and telehealth check-ins, is the mechanism that makes tracking those outcomes possible between office visits. Instead of waiting three months to find out your blood pressure is still too high, a connected cuff can flag a problem in real time. That's useful for people managing conditions that shift day to day.
 
 ## More Than 150 Organizations Are Already In, and Some May Be New to You
 
-As of May 27, 2026, CMS had accepted more than 150 health care organizations into the first launch cohort, according to the [ACCESS Model Accepted Applicants list](https://www.cms.gov/priorities/innovation/access-model-accepted-applicants) published on the CMS website. Here's something I want you to pay attention to: many of these organizations had not previously served Medicare beneficiaries. That's unusual, and it's worth a moment of thought.
+As of May 27, 2026, CMS had accepted more than 150 health care organizations into the first launch cohort, according to the [ACCESS Model Accepted Applicants list](https://www.cms.gov/priorities/innovation/access-model-accepted-applicants) published on the CMS website. Many of these organizations had not previously served Medicare beneficiaries. That's unusual, and it's worth a moment of thought.
 
 New entrants to Medicare can be excellent, innovative, and patient-centered. They can also be less experienced with Medicare's rules and patient expectations. What most people don't realize is that "accepted into the ACCESS Model" is not the same as a full-throated CMS endorsement of every organization's quality. CMS has committed to publishing a public directory of ACCESS participants along with their risk-adjusted outcomes, which will help you and your regular doctor compare options over time. That directory is something worth bookmarking once it's fully populated.
 
@@ -44,7 +44,7 @@ The [CMS Innovation Center's ACCESS Model page](https://www.cms.gov/priorities/i
 
 ## The Honest Limitations Worth Knowing
 
-I don't want to oversell this. ACCESS is a promising model, but it's new, and ten years is a long runway for a reason. CMS is testing whether outcome-based payments actually improve health and reduce costs at scale. That's not guaranteed. Some of the participating organizations will perform better than others. Some technologies, like remote blood pressure monitors or app-based symptom tracking, work beautifully for some people and feel overwhelming for others, especially if reliable internet access or smartphone comfort isn't a given.
+This should not be oversold. ACCESS is a promising model, but it's new, and ten years is a long runway for a reason. CMS is testing whether outcome-based payments actually improve health and reduce costs at scale. That's not guaranteed. Some of the participating organizations will perform better than others. Some technologies, like remote blood pressure monitors or app-based symptom tracking, work beautifully for some people and feel overwhelming for others, especially if reliable internet access or smartphone comfort isn't a given.
 
 There are also populations the program may not reach as easily. Rural beneficiaries, people with limited English proficiency, and those with cognitive challenges may face real barriers to using the telehealth and wearable components effectively. CMS has said equity is a goal of the model, and the ATI Advisory analysis from December 2025 noted that the program's design includes attention to underserved populations, but implementation is where those intentions get tested.
 
@@ -74,7 +74,7 @@ The ACCESS Model is a meaningful shift in how Original Medicare pays for chronic
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

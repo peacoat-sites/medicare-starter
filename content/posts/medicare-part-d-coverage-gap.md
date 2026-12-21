@@ -25,13 +25,13 @@ author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
 lastmod: 2026-11-26
 ---
-You fill your prescription at the pharmacy, hand over your Medicare Part D card, and then the cashier tells you your cost just jumped significantly. Nothing about your health changed. Nothing about your plan changed. You've simply crossed an invisible spending threshold, and now you're in what Medicare calls the coverage gap. For millions of people, this moment is genuinely shocking, and I want to make sure you understand exactly what happened, why it happened, and what you can do about it.
+You fill your prescription at the pharmacy, hand over your Medicare Part D card, and then the cashier tells you your cost just jumped significantly. Nothing about your health changed. Nothing about your plan changed. You've simply crossed an invisible spending threshold, and now you're in what Medicare calls the coverage gap. For millions of people, this moment is shocking, so it helps to understand exactly what happened, why it happened, and what can be done about it.
 
 ## What the Coverage Gap Actually Is (And Where It Came From)
 
 Medicare Part D is the prescription drug benefit, it either comes standalone or as part of a Medicare Advantage plan, and it was designed with a specific cost structure in mind. That structure has four distinct phases in any given calendar year: the deductible phase, the initial coverage phase, the coverage gap, and then catastrophic coverage.
 
-The coverage gap no longer exists. Since 2025, the Inflation Reduction Act eliminated the gap and replaced it with an annual out-of-pocket cap, which is $2,100 in 2026. Once you reach that cap, you pay nothing more for covered drugs for the rest of the year. Before 2025, people in the gap paid a much larger percentage of their drug costs themselves. Here's the genuinely good news: thanks to the [Inflation Reduction Act](/medicare-2000-out-of-pocket-cap-drugs/), your yearly out-of-pocket drug spending is now capped at $2,100, and the old coverage gap threshold of $5,030 no longer applies. That's a meaningful improvement over where things stood just a few years ago.
+The coverage gap no longer exists. Since 2025, the Inflation Reduction Act eliminated the gap and replaced it with an annual out-of-pocket cap, which is $2,100 in 2026. Once you reach that cap, you pay nothing more for covered drugs for the rest of the year. Before 2025, people in the gap paid a much larger percentage of their drug costs themselves. Here's the good news: thanks to the [Inflation Reduction Act](/medicare-2000-out-of-pocket-cap-drugs/), your yearly out-of-pocket drug spending is now capped at $2,100, and the old coverage gap threshold of $5,030 no longer applies. That's a meaningful improvement over where things stood just a few years ago.
 
 The term "donut hole" came about because the original 2003 law that created Medicare Part D literally left a hole in coverage between the initial coverage phase and catastrophic coverage. You'd have decent coverage, then a gap with much higher costs, then protection again once your spending got high enough. The Inflation Reduction Act has been steadily closing that hole. 2025 brought the most dramatic change yet: a hard cap on out-of-pocket drug costs, set at $2,000 in its first year and $2,100 in 2026.
 
@@ -56,7 +56,7 @@ Not every Part D plan charges the maximum deductible, either. Some plans waive i
 
 Since January 1, 2025, the Inflation Reduction Act has put a hard cap on what you pay out of pocket for Part D drugs in a calendar year: $2,000 in 2025 and $2,100 in 2026. Once you've hit $2,100, your covered drugs cost you nothing for the rest of the year.
 
-This is the most significant change to Medicare Part D since the benefit launched in 2006. For people who take expensive specialty medications, people managing cancer, rheumatoid arthritis, multiple sclerosis, or other chronic conditions, this change is potentially life-changing. I don't say that lightly.
+This is the most significant change to Medicare Part D since the benefit launched in 2006. For people who take expensive specialty medications, people managing cancer, rheumatoid arthritis, multiple sclerosis, or other chronic conditions, this change is potentially life-changing.
 
 The coverage gap as a distinct phase disappeared in 2025. You move from initial coverage directly to the catastrophic phase once you hit the $2,100 cap in 2026. The financial cliff that people used to fall off of is now much more gradual.
 
@@ -90,7 +90,7 @@ Knowing you're in the gap is one thing. Knowing what to do about it is another.
 
 **Look into Extra Help, also called the Low Income Subsidy (LIS).** If your income and assets are below certain thresholds, Extra Help is a federal program that can dramatically reduce your Part D premiums, deductibles, and copays, and it essentially eliminates the coverage gap for people who qualify. You can apply through Social Security at ssa.gov or through your State Medicaid office. Extra Help is among the most underused benefits in Medicare, so it's worth checking whether you qualify.
 
-**Contact your State Health Insurance Assistance Program.** [SHIP](https://www.shiphelp.org/) offers free, unbiased counseling from trained volunteers who can review your specific situation, go through your drug list, and help you figure out whether a different Part D plan would save you money. This is a free service, and I recommend it to everyone who is confused or frustrated about their drug costs.
+**Contact your State Health Insurance Assistance Program.** [SHIP](https://www.shiphelp.org/) offers free, unbiased counseling from trained volunteers who can review your specific situation, go through your drug list, and help you figure out whether a different Part D plan would save you money. This is a free service, and it is a useful resource for anyone who is confused or frustrated about their drug costs.
 
 **Review your drug list with your pharmacist.** Pharmacists are an underutilized resource. They can often identify therapeutic alternatives, split-dose options, or mail-order savings that your prescriber might not be aware of. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) also has solid guidance on working with pharmacists to reduce costs.
 
@@ -121,7 +121,7 @@ The coverage gap frustrated Medicare beneficiaries for nearly two decades. If yo
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -50,7 +50,7 @@ Part D covers prescription drugs, either through a standalone plan or through a 
 
 The standard Part D deductible rises to $700 in 2027. That's an $85 jump, and it's the figure Kiplinger flagged as one of the more significant cost shifts for the coming year. Not every Part D plan charges the full deductible, but many do, particularly for brand-name drugs. If you're on expensive medications, compare deductible structures carefully before December 7.
 
-The annual out-of-pocket cap for Part D also increases to $2,400 in 2027. This cap was introduced as part of the Inflation Reduction Act reforms and is genuinely protective for people with high drug costs. Even at $2,400, it's a ceiling that many beneficiaries in past years never had. If your medications are costly, hitting the cap means Medicare picks up 100% of covered drug costs for the rest of the year.
+The annual out-of-pocket cap for Part D also increases to $2,400 in 2027. This cap was introduced as part of the Inflation Reduction Act reforms and is protective for people with high drug costs. Even at $2,400, it's a ceiling that many beneficiaries in past years never had. If your medications are costly, hitting the cap means Medicare picks up 100% of covered drug costs for the rest of the year.
 
 ## Part A: The Hospital Coverage Numbers
 
@@ -94,7 +94,7 @@ These numbers are now official. The deadline is close. Taking an hour this week 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

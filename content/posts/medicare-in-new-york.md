@@ -14,9 +14,9 @@ faqs:
   - q: "Does Medicare cover home care in New York?"
     a: "Original Medicare covers skilled home health care (like nursing visits or physical therapy) when it's medically necessary and ordered by a doctor, and you're considered homebound. It does not cover custodial home care, meaning help with bathing, dressing, or meals if that's the only care you need. New York Medicaid programs, including the Consumer Directed Personal Assistance Program (CDPAP) and Managed Long Term Care (MLTC), fill this gap for people who qualify based on income and medical need."
   - q: "What's the difference between HIICAP and a Medicare insurance broker in New York?"
-    a: "HIICAP counselors are certified, state-trained, and don't sell anything. They'll help you compare plans, understand your rights, and apply for savings programs at no cost. A broker earns a commission when you enroll in a plan. Brokers aren't bad, some are excellent and genuinely helpful, but their incentives are different. For unbiased comparison help, start with HIICAP. For enrollment help across many plans, a good independent broker can be efficient and useful."
+    a: "HIICAP counselors are certified, state-trained, and don't sell anything. They'll help you compare plans, understand your rights, and apply for savings programs at no cost. A broker earns a commission when you enroll in a plan. Brokers aren't bad, and some are excellent and helpful, but their incentives are different. For unbiased comparison help, start with HIICAP. For enrollment help across many plans, a good independent broker can be efficient and useful."
   - q: "Is Medicare Advantage or Medigap better for someone who lives part of the year in Florida?"
-    a: "This is a really common situation in New York. Most Medicare Advantage HMO plans will not cover you for routine care when you're outside their New York service area. PPO Advantage plans cover more out-of-network care but usually at higher cost-sharing. If you genuinely split time between states for months at a time, a Medigap plan (which works with any doctor who accepts Medicare, anywhere in the country) is almost always the stronger choice. Original Medicare plus a Plan G gives you coast-to-coast coverage without network restrictions."
+    a: "This is a really common situation in New York. Most Medicare Advantage HMO plans will not cover you for routine care when you're outside their New York service area. PPO Advantage plans cover more out-of-network care but usually at higher cost-sharing. If you split time between states for months at a time, a Medigap plan (which works with any doctor who accepts Medicare, anywhere in the country) is almost always the stronger choice. Original Medicare plus a Plan G gives you coast-to-coast coverage without network restrictions."
   - q: "When can I first enroll in Medicare in New York?"
     a: "Your Initial Enrollment Period (IEP) starts 3 months before the month you turn 65, includes your birthday month, and runs for 3 months after. That's a 7-month window. If you miss it and don't have qualifying employer coverage, you'll face late enrollment penalties: 10% added to your Part B premium for each 12-month period you delayed, and that penalty is permanent. Enroll on time, or make sure you have documented proof of creditable employer coverage if you're delaying."
 author: "Nancy Davis"
@@ -27,7 +27,7 @@ lastmod: 2026-11-26
 ---
 New York has some of the most generous Medicare rules in the country, and many people living here never take advantage of them. Plenty of seniors in this state can end up overpaying, sometimes by hundreds of dollars a month, simply because nobody explained what New York does differently. This guide covers those differences.
 
-Let me be direct: Medicare itself is a federal program, the same basic structure whether you live in Manhattan or Montana. But New York layers on state rules, state-funded assistance programs, and consumer protections that can dramatically change what you pay and what you're entitled to. If you moved here from another state, or if you first enrolled in Medicare years ago without getting good local advice, there's a real chance you're leaving money on the table.
+Medicare itself is a federal program, the same basic structure whether you live in Manhattan or Montana. But New York layers on state rules, state-funded assistance programs, and consumer protections that can dramatically change what you pay and what you're entitled to. If you moved here from another state, or if you first enrolled in Medicare years ago without getting good local advice, there's a real chance you're leaving money on the table.
 
 ## Original Medicare: What You're Starting With
 
@@ -35,7 +35,7 @@ Medicare has two core parts. Part A covers hospital stays, skilled nursing facil
 
 These two parts together still leave significant gaps. There's no cap on out-of-pocket costs under Original Medicare alone. The Part A deductible in 2026 is $1,736 per benefit period (not per year), and a benefit period can span more than one hospital stay. Part B has a $283 annual deductible and then covers 80% of approved costs, leaving you responsible for the other 20% with no ceiling. For someone dealing with a serious illness, that 20% can spiral into tens of thousands of dollars fast.
 
-This is why most New Yorkers need to choose something beyond Original Medicare: either a Medicare Supplement plan (also called Medigap) or a Medicare Advantage plan. And here's where New York's rules start working in your favor in ways that genuinely surprise people.
+This is why most New Yorkers need to choose something beyond Original Medicare: either a Medicare Supplement plan (also called Medigap) or a Medicare Advantage plan. And here's where New York's rules start working in your favor in ways that surprise people.
 
 ## New York's Medigap Rules Are Unlike Almost Anywhere Else
 
@@ -54,7 +54,7 @@ The practical consequence is significant. If you've been on Medicare Advantage a
 
 Switching from an Advantage plan to a Medigap Plan G can significantly reduce total out-of-pocket costs for people in their late 70s with serious health conditions. That option is legally protected here. Take advantage of it.
 
-The most popular Medigap plans in New York right now are Plan G and Plan N. Plan G covers almost everything Original Medicare doesn't, except the Part B deductible ($283 in 2026). Plan N covers most of the same things but requires small copays for some office visits and doesn't cover Part B excess charges. Plan G tends to run roughly $150 to $300 per month in New York depending on the insurer and your borough or county, though prices vary enough that shopping around genuinely matters. Plan N runs lower, often in the $100 to $200 range.
+The most popular Medigap plans in New York right now are Plan G and Plan N. Plan G covers almost everything Original Medicare doesn't, except the Part B deductible ($283 in 2026). Plan N covers most of the same things but requires small copays for some office visits and doesn't cover Part B excess charges. Plan G tends to run roughly $150 to $300 per month in New York depending on the insurer and your borough or county, though prices vary enough that shopping around matters. Plan N runs lower, often in the $100 to $200 range.
 
 One thing worth knowing: New York also still offers Plan C and Plan F to people who became eligible for Medicare before January 1, 2020. These plans cover the Part B deductible too, making them the most comprehensive available, but they're no longer sold to new Medicare enrollees. If you were already enrolled before 2020, you can still buy one. Ask specifically about this if you enrolled before that cutoff.
 
@@ -82,7 +82,7 @@ New York also has its own Elderly Pharmaceutical Insurance Coverage program, cal
 
 ## Help Paying for Medicare in New York
 
-This section is where I get a little fired up, because the programs here are genuinely good and genuinely underused.
+The programs in this section are good and underused.
 
 If your income and assets are limited, you may qualify for one or more programs that reduce what you pay for Medicare significantly. At the federal level, Extra Help (also called the Low Income Subsidy) can eliminate or sharply reduce your Part D costs. The Medicare Savings Programs (MSPs) can cover your Part B premium, and sometimes Part A premiums and cost-sharing too.
 
@@ -109,7 +109,7 @@ If you're just starting Medicare in New York, the single most useful thing you c
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

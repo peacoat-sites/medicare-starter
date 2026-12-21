@@ -85,7 +85,7 @@ Here's the honest answer. If your employer has 20 or more employees, your group 
 
 But, and this matters a lot: if you don't enroll in Part B when you're first eligible, you'll face a late enrollment penalty when you eventually do sign up. That penalty is 10% added to your Part B premium for every 12-month period you were eligible but didn't enroll, and it's permanent. So the decision isn't just "do I need it now?" It's "when will I retire, and what's the cost of waiting?" The [special enrollment period](/medicare-and-cobra/) that lets you sign up without penalty after leaving employer coverage has a deadline: 8 months from the end of the month your employment ends or the month your employer coverage ends, whichever comes first. Miss it and you're paying a penalty for the rest of your life.
 
-I'd generally say: if you're within a year or two of retirement, go ahead and enroll. If you're 63 and planning to work until 70, talk to a State Health Insurance Assistance Program (SHIP) counselor, a free service offered in every state, before you decide.
+The general guidance is: if you're within a year or two of retirement, go ahead and enroll. If you're 63 and planning to work until 70, talk to a State Health Insurance Assistance Program (SHIP) counselor, a free service offered in every state, before you decide.
 
 ---
 
@@ -121,7 +121,7 @@ The coordination of benefits rules exist because Congress didn't want Medicare p
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

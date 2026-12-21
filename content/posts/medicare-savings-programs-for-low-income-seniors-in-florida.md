@@ -44,7 +44,7 @@ The Part B premium alone tells most of the story. At $202.90 per month in 2026 (
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Annual savings by MSP tier (2026)</div><div class="sc-row"><span class="sc-label">QMB (Full)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$4,200</span></div><div class="sc-row"><span class="sc-label">SLMB (Part B only)</span><span class="sc-track"><span class="sc-bar" style="width:53%"></span></span><span class="sc-val">$2,220</span></div><div class="sc-row"><span class="sc-label">QI (Part B only)</span><span class="sc-track"><span class="sc-bar" style="width:53%"></span></span><span class="sc-val">$2,220</span></div><div class="sc-row"><span class="sc-label">QDWI (Part A)</span><span class="sc-track"><span class="sc-bar" style="width:12%"></span></span><span class="sc-val">$505</span></div><div class="sc-src">Source: CMS 2026 Medicare Savings Program data</div></div>
 
-The QMB figure is estimated conservatively, it covers premiums, deductibles, and cost-sharing, so actual savings vary by how much care you use. I don't have a precise average, so I'll call it roughly $4,200 for a typical Medicare user, though for someone with chronic conditions it can easily run higher.
+The QMB figure is estimated conservatively, it covers premiums, deductibles, and cost-sharing, so actual savings vary by how much care you use. No precise average is available, so a rough figure is $4,200 for a typical Medicare user, though for someone with chronic conditions it can easily run higher.
 
 ## The Four Tiers, Explained Plainly
 
@@ -61,7 +61,7 @@ This is where people often get tangled. There isn't "one" Medicare Savings Progr
 
 QMB is the most valuable option available. If you qualify, providers are prohibited by federal law from billing you cost-sharing amounts. Many people don't realize this and end up paying copays they legally don't owe.
 
-The QI tier is worth flagging separately: it's federally funded on a first-come, first-served basis each year. Spots can technically run out. In practice Florida usually has adequate funding, but I always tell people don't wait until December to apply.
+The QI tier is worth flagging separately: it's federally funded on a first-come, first-served basis each year. Spots can technically run out. In practice Florida usually has adequate funding, but applicants are always advised not to wait until December to apply.
 
 ## The Asset Rule Change Nobody Told You About
 
@@ -93,11 +93,11 @@ Dorothy, 75, in Orlando, income $1,620/month, had $18,000 in savings (would have
 
 ## The Extra Help Connection
 
-I'd be doing you a disservice if I didn't flag this explicitly. Enrolling in any Medicare Savings Program automatically qualifies you for Extra Help, which is the federal subsidy for Part D (prescription drug) costs. You don't fill out a separate application. The Social Security Administration receives the notification from the state.
+This point is worth flagging explicitly. Enrolling in any Medicare Savings Program automatically qualifies you for Extra Help, which is the federal subsidy for Part D (prescription drug) costs. You don't fill out a separate application. The Social Security Administration receives the notification from the state.
 
 Extra Help can reduce Part D drug costs by up to $5,400 per year, according to [the Centers for Medicare & Medicaid Services](https://www.cms.gov/). For someone on multiple brand-name medications, savings can be substantial.
 
-The copays under full Extra Help in 2026 are $5.10 for generics and $12.65 for brand-name drugs. Compare that to what many Part D plans charge without Extra Help, which can easily be $45 to $90 per branded medication per month, and you understand why I call this the hidden multiplier of the MSP programs.
+The copays under full Extra Help in 2026 are $5.10 for generics and $12.65 for brand-name drugs. Compare that to what many Part D plans charge without Extra Help, which can easily be $45 to $90 per branded medication per month, and it becomes clear why this is often called the hidden multiplier of the MSP programs.
 
 ## Sources
 
@@ -119,7 +119,7 @@ The copays under full Extra Help in 2026 are $5.10 for generics and $12.65 for b
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

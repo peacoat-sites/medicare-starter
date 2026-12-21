@@ -41,7 +41,7 @@ The declining value from 2025 to 2026 is itself telling. The subsidy was already
 
 ## The Good News You Shouldn't Overlook
 
-Before you panic, some genuinely important protections are staying in place. The annual out-of-pocket cap on drug costs, which started at $2,000 in 2025 under the Inflation Reduction Act and is $2,100 in 2026, continues into 2027 and rises to $2,400. So does the $35 monthly cap on insulin for Medicare beneficiaries. And the Medicare [drug price negotiation](/medicare-drug-price-negotiation-heads-to-2028-what-beneficiaries-shoul/) program is expanding: 10 drugs already have negotiated prices, and 15 additional drugs will gain negotiated prices in 2027. If any of those 25 drugs are in your medicine cabinet, you may actually pay less for those specific medications even as the premium itself rises.
+Before panicking, it helps to know that some important protections are staying in place. The annual out-of-pocket cap on drug costs, which started at $2,000 in 2025 under the Inflation Reduction Act and is $2,100 in 2026, continues into 2027 and rises to $2,400. So does the $35 monthly cap on insulin for Medicare beneficiaries. And the Medicare [drug price negotiation](/medicare-drug-price-negotiation-heads-to-2028-what-beneficiaries-shoul/) program is expanding: 10 drugs already have negotiated prices, and 15 additional drugs will gain negotiated prices in 2027. If any of those 25 drugs are in your medicine cabinet, you may actually pay less for those specific medications even as the premium itself rises.
 
 The out-of-pocket cap is especially significant for people on expensive specialty drugs. A premium increase of even $20 to $30 per month could be completely offset by catastrophic cost protection if you're someone who previously spent thousands out of pocket annually.
 
@@ -51,7 +51,7 @@ You can't compare 2027 plans yet because they aren't published. But August is ex
 
 Start with your drug list. Pull together every prescription you take, including the exact dosage, the form (tablet, capsule, injection), and how often you fill it. Don't go from memory. Look at your pharmacy bottles or your current plan's explanation of benefits. Include over-the-counter drugs your doctor has written prescriptions for, because those sometimes qualify for Part D coverage.
 
-Next, know your preferred pharmacies. Medicare.gov's plan comparison tool, which I'd strongly encourage everyone to use, lets you enter your specific drugs and your pharmacy to generate a true total annual cost estimate, not just the premium. That number is what actually matters.
+Next, know your preferred pharmacies. Medicare.gov's plan comparison tool, which is strongly encouraged for everyone, lets you enter your specific drugs and your pharmacy to generate a true total annual cost estimate, not just the premium. That number is what actually matters.
 
 Finally, check whether you qualify for Extra Help (also called the Low Income Subsidy or LIS). Extra Help is a federal program that reduces Part D premiums, deductibles, and copays for people with limited income and resources. The income and asset thresholds were expanded in recent years, and many people who previously didn't qualify now do. You can apply through Social Security at ssa.gov or call 1-800-772-1213.
 
@@ -83,7 +83,7 @@ The stakes this fall are real. But the timeline is also workable. Use August to 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -42,7 +42,7 @@ What most people don't realize is that there are programs designed to help lower
 
 ## Medicare Advantage Costs Are Affecting Everyone
 
-Here's the part of the report that frustrates me, because it's a cost that hits every beneficiary and almost nobody talks about it at the kitchen table. Medicare pays more to cover people enrolled in [Medicare Advantage](/your-medicare-advantage-doctor-may-have-just-gone-out-of-network/), the private insurance alternative to Original Medicare, than it would cost to cover those same people in traditional Medicare, and analysts say that gap adds up to tens of billions of dollars a year.
+Here's the part of the report that stands out, because it's a cost that hits every beneficiary and almost nobody talks about it at the kitchen table. Medicare pays more to cover people enrolled in [Medicare Advantage](/your-medicare-advantage-doctor-may-have-just-gone-out-of-network/), the private insurance alternative to Original Medicare, than it would cost to cover those same people in traditional Medicare, and analysts say that gap adds up to tens of billions of dollars a year.
 
 The Georgetown Medicare Policy Initiative put it bluntly in their June 2026 analysis: these overpayments are a significant driver of the financial stress on the trust fund. The Bipartisan Policy Center's breakdown of the report echoes that concern, noting that the structural way Medicare Advantage plans are paid creates persistent upward pressure on the program's finances.
 
@@ -84,7 +84,7 @@ Many people lose money by staying on autopilot with their Medicare coverage year
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

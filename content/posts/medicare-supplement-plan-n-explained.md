@@ -18,7 +18,7 @@ faqs:
  - q: "Is Plan N available in all 50 states?"
    a: "Plan N is available in most states, but Massachusetts, Minnesota, and Wisconsin have their own standardized Medigap systems that work differently from the rest of the country. If you live in one of those three states, work with a local broker who knows the state-specific options. In all other states, Plan N should be available from multiple carriers."
  - q: "Are there any situations where Plan N is clearly the wrong choice?"
-   a: "Yes. If you regularly see providers who don't accept Medicare assignment, Plan N's lack of excess charge coverage can turn into real out-of-pocket expenses. Also, if you find yourself visiting the doctor frequently, say 12 or more times a year, the $20 copays can accumulate until they approach or exceed the premium savings over Plan G. Run the math for your actual usage pattern. There's no shame in choosing the more comprehensive plan if the numbers support it. The honest truth about Plan N is that it's a genuinely strong plan for the right person, and a poor fit for someone else. What makes i"
+   a: "Yes. If you regularly see providers who don't accept Medicare assignment, Plan N's lack of excess charge coverage can turn into real out-of-pocket expenses. Also, if you find yourself visiting the doctor frequently, say 12 or more times a year, the $20 copays can accumulate until they approach or exceed the premium savings over Plan G. Run the math for your actual usage pattern. There's no shame in choosing the more comprehensive plan if the numbers support it. The reality about Plan N is that it's a strong plan for the right person, and a poor fit for someone else. What makes i"
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
@@ -31,7 +31,7 @@ You're standing in the pharmacy checkout line, prescription in hand, and you sud
 
 Medicare supplement insurance, also called Medigap, is private insurance that wraps around your Original Medicare (Parts A and B) to cover costs that Medicare leaves on your plate. Think of Original Medicare as a generous but imperfect umbrella. It covers a lot, but it still leaves gaps like copays, coinsurance, and the Part B deductible. A Medigap plan fills those gaps, either fully or partially depending on which plan letter you choose.
 
-Plan N is one of ten standardized Medigap plans available in most states. Standardized means that a Plan N sold by Aetna covers the exact same benefits as a Plan N sold by Mutual of Omaha. The only real differences between carriers are the monthly premium and their customer service reputation. That's genuinely helpful when you're shopping.
+Plan N is one of ten standardized Medigap plans available in most states. Standardized means that a Plan N sold by Aetna covers the exact same benefits as a Plan N sold by Mutual of Omaha. The only real differences between carriers are the monthly premium and their customer service reputation. That's helpful when you're shopping.
 
 So what does Plan N cover? Here's the core package:
 
@@ -93,7 +93,7 @@ If every provider you use accepts assignment, as it's called in Medicare languag
 
 ## What Plan N Typically Costs and Who Sells It
 
-Premium ranges vary significantly by age, gender, tobacco use, location, and the pricing method the insurance company uses. I can't give you a "typical" monthly cost that will be accurate for your situation. What I can tell you is that Plan N premiums are consistently and meaningfully lower than Plan G premiums from the same carrier, often by $20 to $60 per month.
+Premium ranges vary significantly by age, gender, tobacco use, location, and the pricing method the insurance company uses. A "typical" monthly cost that will be accurate for every situation cannot be given. What can be said is that Plan N premiums are consistently and meaningfully lower than Plan G premiums from the same carrier, often by $20 to $60 per month.
 
 That savings adds up. Over a full year, even $30 per month in premium savings is $360 back in your pocket. Whether that offsets any copays you pay under Plan N depends entirely on how often you go to the doctor.
 
@@ -138,7 +138,7 @@ Buying a Medigap plan doesn't have to be complicated, but it does require some t
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

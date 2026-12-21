@@ -27,7 +27,7 @@ The situation might seem straightforward at first glance: greedy insurers cuttin
 
 Medicare Advantage plans, often called MA plans, are private insurance alternatives to [Original Medicare](/traditional-medicare-has-no-spending-cap-a-new-bill-would-change-that/). The federal government pays these insurers a fixed amount per enrollee, and the insurers then contract with hospitals and doctors to provide care. The tension has been building for years over how much those insurers pay providers and, critically, how often they deny or delay prior authorizations, which are approvals required before a hospital can perform certain procedures or admit a patient.
 
-Health systems say they're spending enormous resources fighting claim denials and fighting to get patients the care they need. The insurers say they're managing costs to keep premiums low. Both things can be true at once, and the research here is genuinely mixed on who carries more of the blame. What isn't mixed is the outcome: hospitals are deciding the contracts aren't worth it, and patients are caught in the middle.
+Health systems say they're spending enormous resources fighting claim denials and fighting to get patients the care they need. The insurers say they're managing costs to keep premiums low. Both things can be true at once, and the research here is mixed on who carries more of the blame. What isn't mixed is the outcome: hospitals are deciding the contracts aren't worth it, and patients are caught in the middle.
 
 The scale of insurer pullback is significant too. [KFF's 2026 enrollment analysis](https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/) found that UnitedHealthcare and Humana, the two largest MA insurers, now offer plans in about 80% of U.S. counties, down from nearly 90% the year before. UnitedHealth Group projected a decline in its Medicare Advantage enrollment for 2026, driven by benefit cuts and deliberate plan exits from certain markets.
 
@@ -35,7 +35,7 @@ The scale of insurer pullback is significant too. [KFF's 2026 enrollment analysi
 
 Here's where it gets personal. If your doctor or hospital just went out of network, you have a few options, and none of them are painless.
 
-You could stay in your current plan and pay out-of-network rates, which in many MA plans means paying substantially more, or in HMO-style plans, potentially paying the full cost yourself. You could try to find a new in-network doctor, which is genuinely hard when you have an established relationship or a complex condition. Or you could look at switching plans or leaving Medicare Advantage altogether.
+You could stay in your current plan and pay out-of-network rates, which in many MA plans means paying substantially more, or in HMO-style plans, potentially paying the full cost yourself. You could try to find a new in-network doctor, which is hard when you have an established relationship or a complex condition. Or you could look at switching plans or leaving Medicare Advantage altogether.
 
 Many people don't realize they may have the right to switch outside the standard enrollment windows. When a plan is terminated or when a provider contract change leaves you without a primary care physician in network, you may qualify for a Special Enrollment Period, commonly called an SEP. This gives you a window to join a different MA plan or return to Original Medicare. If your doctor just left your plan's network, ask the plan or 1-800-MEDICARE whether the change qualifies you for an SEP, and do it soon, since these windows are limited.
 
@@ -51,7 +51,7 @@ If you've received a notice that your plan is being discontinued or your provide
 
 ## The Bigger Question About Medicare Advantage
 
-I want to be careful not to tell you Medicare Advantage is bad. For many people, it still delivers real value through dental, vision, and hearing benefits that Original Medicare doesn't cover, plus prescription drug coverage bundled in. Tens of millions of people are satisfied with their plans.
+This article does not claim that Medicare Advantage is bad. For many people, it still delivers real value through dental, vision, and hearing benefits that Original Medicare doesn't cover, plus prescription drug coverage bundled in. Tens of millions of people are satisfied with their plans.
 
 But 2026 is revealing something the industry has been quietly aware of for a while: the business model under current reimbursement rates is under serious strain. When marquee institutions like Mayo Clinic and Mass General Brigham decide the contracts aren't worth signing, that's a signal worth taking seriously. The network you enrolled in three years ago may look very different today.
 
@@ -77,7 +77,7 @@ If you're unsure where you stand, the State Health Insurance Assistance Program,
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

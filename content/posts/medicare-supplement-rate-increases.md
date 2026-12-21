@@ -56,7 +56,7 @@ Three ways insurers price Medigap plans exist, and this is where most coverage c
 
 **Attained-age-rated** plans are the most common, and the riskiest for long-term budgeting. Your premium climbs with every birthday on top of whatever [medical trend increase](/how-much-does-medicare-cost-per-month/) the insurer applies. When you're 70 it's manageable. By 78 or 80, you can be paying substantially more than you would on a community-rated plan that started at the same price.
 
-Here's my contrarian take on this: most people pick plans primarily based on the current monthly premium, and that instinct is backwards. The rating method is a better predictor of your five-year cost than today's rate. A community-rated plan priced $30 higher per month at enrollment can easily save you thousands over a decade. Run the math before you assume the cheaper option is cheaper.
+A contrarian view: most people pick plans primarily based on the current monthly premium, and that instinct is backwards. The rating method is a better predictor of five-year cost than today's rate. A community-rated plan priced $30 higher per month at enrollment can easily save thousands over a decade. Running the math before assuming the cheaper option is cheaper is worthwhile.
 
 ## What "Filed and Approved" Really Means for Your Wallet
 
@@ -115,7 +115,7 @@ The catch: if your plan G rate is rising because your insurer is having block-ag
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

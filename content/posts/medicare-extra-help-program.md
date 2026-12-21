@@ -63,7 +63,7 @@ A few groups get automatic enrollment. If you're enrolled in Medicaid, receive S
 
 ## How to Apply for Extra Help
 
-The application process is genuinely straightforward, and most people can finish it in about 30 minutes.
+The application process is straightforward, and most people can finish it in about 30 minutes.
 
 **Option 1: Apply online at SSA.gov**
 Go to ssa.gov/extrahelp. The online form takes 15 to 30 minutes. You'll provide information about your income, assets, and household size. You don't need to upload documents upfront.
@@ -165,7 +165,7 @@ The truth is, Extra Help is one of the most underused benefits in all of Medicar
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

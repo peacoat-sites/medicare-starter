@@ -28,13 +28,13 @@ faqs:
 
 Many people turning 65 miss a window, pick the wrong period, or get hit with a late-[enrollment penalty](/medicare-part-d-late-enrollment-penalty/) that follows them for the rest of their lives. Misunderstanding a single enrollment rule can result in a permanent late-enrollment penalty added to Part B premiums for life.
 
-The [enrollment period](/medicare-special-enrollment-period/) changes that have rolled out over the past several years have genuinely improved things for some people. But the rules are still layered, the exceptions are real, and the window that matters most depends entirely on your situation. Let me walk you through what's actually changed, what the penalties look like, and how to avoid being one of the people who gets it wrong.
+The [enrollment period](/medicare-special-enrollment-period/) changes that have rolled out over the past several years have improved things for some people. But the rules are still layered, the exceptions are real, and the window that matters most depends entirely on your situation. What follows covers what has actually changed, what the penalties look like, and how to avoid being one of the people who gets it wrong.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Your Initial Enrollment Period (IEP) spans 7 months: 3 months before, your birth month, and 3 months after turning 65.</li><li style="margin:5px 0">Missing your IEP without qualifying employer coverage triggers a Part B penalty of 10% per 12-month gap, permanently.</li><li style="margin:5px 0">The General Enrollment Period (Jan 1-Mar 31) now starts coverage the first day of the month after you sign up, instead of waiting until July 1.</li><li style="margin:5px 0">The Medicare Advantage Open Enrollment Period (Jan 1-Mar 31) lets you switch plans or return to Original Medicare once per year.</li><li style="margin:5px 0">A Special Enrollment Period can protect you if you have creditable employer coverage, but only if you enroll within 8 months of losing it.</li></ul></div>
 
 ## The Periods Most People Confuse
 
-There are six distinct enrollment periods in Medicare, and many people have trouble naming them accurately. That's not a knock on anyone. The names are genuinely confusing, and the rules overlap in ways that seem designed to trip you up. A good habit is to match your situation to one period before you act: turning 65, leaving employer coverage, missing your window, or changing a plan you already have.
+There are six distinct enrollment periods in Medicare, and many people have trouble naming them accurately. That's not a knock on anyone. The names are confusing, and the rules overlap in ways that seem designed to trip you up. A good habit is to match your situation to one period before you act: turning 65, leaving employer coverage, missing your window, or changing a plan you already have.
 
 Here's the full picture, current as of July 2026:
 
@@ -107,7 +107,7 @@ The practical upshot: enroll in the three months before your birthday month when
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -28,7 +28,7 @@ faqs:
 
 Most people come to Medicare expecting one number. One bill. One monthly charge that's simple and predictable. What they find instead is a system with four parts, multiple premium tiers, income adjustments, and a dizzying array of supplemental options that can make your total monthly cost anywhere from almost nothing to well over $500. That gap is real, and it's why so many people feel blindsided.
 
-You might be wondering: "Okay, but what will I actually pay?" The honest answer: it depends on which parts of Medicare you have, what your income was two years ago, and whether you've bought any additional coverage. Let me walk you through each layer, because once you see the full picture, it starts to make sense.
+You might be wondering: "Okay, but what will I actually pay?" The honest answer: it depends on which parts of Medicare you have, what your income was two years ago, and whether you've bought any additional coverage. Walking through each layer helps, because once the full picture is visible, it starts to make sense.
 
 The good news is that most people pay less than they expect for the basics. The part that catches people off guard is everything layered on top.
 
@@ -137,7 +137,7 @@ A worked example: consider a 70-year-old single person in Ohio living on $1,400/
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

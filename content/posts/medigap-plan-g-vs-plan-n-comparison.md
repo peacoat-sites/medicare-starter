@@ -27,8 +27,6 @@ lastmod: 2026-11-26
 ---
 Most people choosing between Medigap Plan G and Plan N aren't struggling with the Medicare basics anymore. They've done the reading. What gets them stuck is a deceptively simple question: "Is the cheaper plan actually worth it, or will I regret saving that money?"
 
-That's exactly the right question to ask. I'm going to walk you through it the way I would if you were sitting across from me.
-
 ## What These Two Plans Actually Cover (And What Separates Them)
 
 | Coverage Item | Plan G | Plan N |
@@ -50,7 +48,7 @@ Plan G is about as close to comprehensive coverage as you can get in today's Med
 - Part A coinsurance and hospital costs up to an additional 365 days after Medicare benefits run out
 - Part A hospice care coinsurance or copayments
 - Part B (outpatient insurance) coinsurance or copayments
-- [Part B excess charges](/medicare-supplement-plan-n-explained/) (I'll explain this in a moment)
+- [Part B excess charges](/medicare-supplement-plan-n-explained/) (explained below)
 - Skilled nursing facility care coinsurance
 - The first three pints of blood
 - 80% of foreign travel emergency costs, up to plan limits
@@ -87,7 +85,7 @@ My honest assessment: if you're in a major metropolitan area with many specialis
 
 ## Who Plan N Actually Works Well For
 
-Plan N isn't a bad deal. For some people, it's genuinely the right choice.
+Plan N isn't a bad deal. For some people, it's the right choice.
 
 Plan N can deliver long-term savings for those in decent health who see their primary care doctor a few times yearly, whose specialists accept Medicare assignment, and who have a small emergency fund for occasional copays. It works well for active, healthy retirees who want catastrophic coverage (both plans provide this equally) without paying for comprehensive coverage they don't use.
 
@@ -105,7 +103,7 @@ People with a history of cancer often choose Plan G. Not because they expect rec
 
 One overlooked timing issue: if you enroll during your Medigap Open Enrollment Period (the six-month window starting when you turn 65 and join Part B), insurers can't charge you more based on health history. That's when locking in Plan G at a reasonable rate makes the most sense. Start with Plan N and later want to switch? You may face medical underwriting and could be denied or hit with significantly higher rates.
 
-The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free one-on-one counseling for exactly this kind of decision. These are trained volunteer counselors, not salespeople earning commission. It's one of the genuinely useful resources for Medicare beneficiaries. Most people don't even know it exists.
+The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free one-on-one counseling for exactly this kind of decision. These are trained volunteer counselors, not salespeople earning commission. It's one of the useful resources for Medicare beneficiaries. Most people don't even know it exists.
 
 ## A Practical Way to Think Through Your Decision
 
@@ -132,7 +130,7 @@ If Plan N still comes out ahead or roughly equal in the second scenario, it's pr
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

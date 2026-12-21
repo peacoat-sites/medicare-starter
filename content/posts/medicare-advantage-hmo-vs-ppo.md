@@ -31,7 +31,7 @@ It's October, and you're sitting at your kitchen table staring at a pile of Medi
 
 Before we compare HMOs and PPOs, let's make sure we're on the same page about what Medicare Advantage (MA) is. Medicare Advantage is also called Medicare Part C. It's an alternative way to get your Medicare coverage through a private insurance company instead of the federal government directly. These plans must cover everything Original Medicare covers (Parts A and B), and most of them add extra benefits like dental, vision, and prescription drug coverage.
 
-If you want a deeper foundation, reading up on [how Medicare Advantage works](/how-does-medicare-advantage-work/) before you compare plan types is genuinely helpful.
+If you want a deeper foundation, reading up on [how Medicare Advantage works](/how-does-medicare-advantage-work/) before you compare plan types is helpful.
 
 The HMO versus PPO distinction matters because it determines the actual rules you'll live by. Which doctors you can see. How you get referrals. What happens when you go out of network. How much paperwork you'll deal with. These aren't abstract differences. For some people they're dealbreakers.
 
@@ -128,7 +128,7 @@ Choosing between an HMO and a PPO inside Medicare Advantage comes down to your d
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

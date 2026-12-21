@@ -66,7 +66,7 @@ For people who are evaluating what a coverage gap would actually cost, our [Medi
 
 ## The Broader Policy Moment
 
-This situation is genuinely unprecedented. Medicare has added eligible groups over the decades. It has changed premiums, benefits, and rules. It has never, until now, sent termination notices to people already enrolled in the program. That distinction matters because the people receiving these letters built their lives, their medical care, and in some cases their survival around the assumption that their coverage was stable.
+This situation is unprecedented. Medicare has added eligible groups over the decades. It has changed premiums, benefits, and rules. It has never, until now, sent termination notices to people already enrolled in the program. That distinction matters because the people receiving these letters built their lives, their medical care, and in some cases their survival around the assumption that their coverage was stable.
 
 Whether or not you agree with the policy itself, the administrative reality right now is that tens of thousands of people may lose coverage who actually remain eligible, simply because a government database has outdated information. The appeal window is short. The documentation requirement is real. And February 1 will not move.
 
@@ -92,7 +92,7 @@ If you received a notice, treat it as urgent. If someone in your family received
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

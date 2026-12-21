@@ -57,7 +57,7 @@ If Medicare itself still feels fuzzy, our guide on [how Medicare works](/how-doe
 
 Here's the evaluation framework to consider when comparing carriers. Reputation alone isn't enough. Four specific factors matter.
 
-**AM Best financial strength rating.** AM Best rates insurance companies exclusively. You want A (Excellent) or better. A- is acceptable. B+ raises red flags for me on a long-term policy.
+**AM Best financial strength rating.** AM Best rates insurance companies exclusively. A rating of A (Excellent) or better is the target. A- is acceptable. B+ raises red flags on a long-term policy.
 
 **NAIC complaint ratio.** The National Association of Insurance Commissioners publishes a complaint index for every insurer at naic.org. A score of 1.0 is the industry median. Anything above 1.0 means more complaints than average. Look it up before you sign.
 
@@ -69,7 +69,7 @@ The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes M
 
 ## The Companies That Consistently Rank at the Top
 
-There's no single "best" Medigap company for everyone. What I can tell you is which carriers keep showing up when you apply the framework above.
+There's no single "best" Medigap company for everyone. What can be said is which carriers keep showing up when the framework above is applied.
 
 **AARP/UnitedHealthcare.** Largest Medigap insurer in the country by enrollment. AARP's the brand. UnitedHealthcare underwrites the policies. Strong AM Best ratings, plans available all 50 states, household discounts typically 5-11%. Their catch: higher base premiums than some competitors in many markets. They use community-rated pricing in most states, which can actually benefit you as you age.
 
@@ -142,7 +142,7 @@ AARP's Medicare resource center at [AARP](https://www.aarp.org/health/medicare-i
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

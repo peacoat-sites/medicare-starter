@@ -15,7 +15,7 @@ slug: "aco-copay-waivers-original-medicare-may-soon-cost-less-at-the-doctor"
 affiliate_disclosure: true
 ---
 
-Something quiet happened on November 4, 2026, and most Medicare beneficiaries haven't heard about it yet. Buried inside the Centers for Medicare and Medicaid Services (CMS) final rule for the CY 2027 Physician Fee Schedule is a provision that could genuinely change what you pay at the doctor's office, starting as soon as April 1, 2027. If your doctor belongs to an Accountable Care Organization (ACO, a group of doctors and hospitals that coordinate your care and share in Medicare savings), that ACO may soon have the power to reduce or even eliminate your Part B copays entirely.
+Something quiet happened on November 4, 2026, and most Medicare beneficiaries haven't heard about it yet. Buried inside the Centers for Medicare and Medicaid Services (CMS) final rule for the CY 2027 Physician Fee Schedule is a provision that could change what you pay at the doctor's office, starting as soon as April 1, 2027. If your doctor belongs to an Accountable Care Organization (ACO, a group of doctors and hospitals that coordinate your care and share in Medicare savings), that ACO may soon have the power to reduce or even eliminate your Part B copays entirely.
 
 Part B is the piece of Original [Medicare that covers](/what-does-medicare-cover/) outpatient care: doctor visits, lab tests, preventive services, outpatient surgeries, and more. Right now, the standard deal is that Medicare pays 80% and you pay 20%. No cap. That 20% adds up fast, and it is a common reason people consider Medicare Advantage (MA, the private managed-care alternative) over Original Medicare. MA plans often layer in lower copays at the point of care. This new ACO copay waiver rule is a direct answer to that. CMS is giving Original Medicare a tool to compete on cost without pushing beneficiaries into a private network.
 
@@ -56,7 +56,7 @@ CMS designed the MSSP so that ACOs only get to keep savings after meeting qualit
 
 For years, one of the clearest advantages of MA over Original Medicare was predictable, lower costs at the point of care. MA plans set fixed copays, say $20 for a primary care visit, $50 for a specialist, while Original Medicare left you facing 20% of whatever the service cost. If you're seeing multiple specialists or getting frequent outpatient services, that 20% adds up to real money.
 
-This new waiver option narrows that gap considerably. If your ACO gets approved and chooses to waive your Part B copay for office visits, your out-of-pocket cost at the doctor could drop to zero. Original Medicare, without the [network restrictions](/medicare-advantage-network-restrictions/) of MA. That's a genuinely different value proposition than existed even six months ago.
+This new waiver option narrows that gap considerably. If your ACO gets approved and chooses to waive your Part B copay for office visits, your out-of-pocket cost at the doctor could drop to zero. Original Medicare, without the [network restrictions](/medicare-advantage-network-restrictions/) of MA. That's a different value proposition than existed even six months ago.
 
 That said, MA plans still offer benefits Original Medicare doesn't, like dental, vision, and hearing coverage. And not every ACO will apply for the waiver right away. Some may wait to see how early adopters manage the financial impact. The honest answer heading into 2027 is that your experience will depend heavily on who your ACO is, whether they apply, and what level of waiver they offer. If you want to get a clearer picture of your overall Medicare cost exposure right now, a tool like the [Medicare Cost Estimator](/medicare-cost-estimator/) can help you map out premiums, deductibles, and gaps across your current coverage.
 
@@ -88,7 +88,7 @@ The broader picture here is that CMS is actively trying to make Original Medicar
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

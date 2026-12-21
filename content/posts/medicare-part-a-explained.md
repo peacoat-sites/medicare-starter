@@ -25,7 +25,7 @@ author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen is a benefits counselor who has helped hundreds of seniors navigate Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
 lastmod: 2026-11-26
 ---
-You're 64, six months from retirement, and someone asks: "Do you have hospital coverage?" You pause. Medicare's coming, sure, but the details feel foggy. Part A rings a bell, but what does it actually cover? Will you pay for it? What happens if you miss a deadline? That fog is more common than you'd think, and it costs people real money. Let me walk you through Medicare Part A so you can step into retirement actually knowing what you have.
+You're 64, six months from retirement, and someone asks: "Do you have hospital coverage?" You pause. Medicare's coming, sure, but the details feel foggy. Part A rings a bell, but what does it actually cover? Will you pay for it? What happens if you miss a deadline? That fog is more common than you'd think, and it costs people real money. This guide walks through Medicare Part A so you can step into retirement actually knowing what you have.
 
 ## What Medicare Part A Actually Covers
 
@@ -128,7 +128,7 @@ Medicare Part A is your hospital coverage foundation, and for most people it cos
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

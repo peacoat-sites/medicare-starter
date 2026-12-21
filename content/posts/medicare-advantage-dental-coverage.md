@@ -128,7 +128,7 @@ If you sign up for a Medicare Advantage plan and realize the dental coverage fal
 
 **Dental discount plans.** These aren't insurance. They're membership programs where you pay an annual fee for access to reduced rates at participating dentists. Good if you're uninsurable for dental or want to supplement weak Medicare Advantage dental benefits.
 
-**Federally Qualified Health Centers (FQHCs).** Community health centers offer dental services on a sliding-fee scale based on income. For people on fixed incomes, this can be genuinely affordable. Find a center near you at the Health Resources & Services Administration website.
+**Federally Qualified Health Centers (FQHCs).** Community health centers offer dental services on a sliding-fee scale based on income. For people on fixed incomes, this can be affordable. Find a center near you at the Health Resources & Services Administration website.
 
 **Dental schools.** Accredited dental schools offer real dental procedures performed by supervised students at significantly reduced costs. Quality tends to be high because instructors review every step of the work.
 
@@ -136,7 +136,7 @@ If you sign up for a Medicare Advantage plan and realize the dental coverage fal
 
 ---
 
-Dental health matters as much at 65 as it did at 35. Research increasingly ties oral health to overall health, including heart disease and diabetes risk. The best move right now is to pull your plan's Summary of Benefits, see what dental services are actually covered, and compare it against your real dental needs. If you're not yet enrolled or considering a switch, Medicare.gov's plan finder is one of the most genuinely useful free resources available. Use it. Your future self, sitting in the dentist's chair without getting shocked by the bill, will be grateful.
+Dental health matters as much at 65 as it did at 35. Research increasingly ties oral health to overall health, including heart disease and diabetes risk. The best move right now is to pull your plan's Summary of Benefits, see what dental services are actually covered, and compare it against your real dental needs. If you're not yet enrolled or considering a switch, Medicare.gov's plan finder is one of the most useful free resources available. Use it. Your future self, sitting in the dentist's chair without getting shocked by the bill, will be grateful.
 
 ---
 
@@ -152,7 +152,7 @@ Dental health matters as much at 65 as it did at 35. Research increasingly ties 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

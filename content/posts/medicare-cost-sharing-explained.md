@@ -68,7 +68,7 @@ One thing worth knowing: Medicare sets "approved amounts" for services. If your 
 
 Medigap, also called Medicare Supplement Insurance, is private insurance designed specifically to cover Original Medicare's cost sharing gaps. There are standardized plan letters (Plan G is the most popular, since Plan F can't be bought by people who became eligible for Medicare on or after January 1, 2020). Plan G, for example, covers everything Plan F covers except the Part B deductible, so you pay that annual $283 and the plan picks up most other cost sharing.
 
-I'll be direct: for people with significant health needs or those who want predictable costs, a Medigap policy is usually worth the premium. The tradeoff is real money every month, which vary widely depending on your age, location, and the insurer. But if you need frequent specialist visits or a hospitalization, it pays for itself quickly.
+For people with significant health needs or those who want predictable costs, a Medigap policy is usually worth the premium. The tradeoff is real money every month, which vary widely depending on your age, location, and the insurer. But if you need frequent specialist visits or a hospitalization, it pays for itself quickly.
 
 Consider a hypothetical 70-year-old woman in Ohio who has a hip replacement done outpatient plus six months of follow-up care. Total Medicare-approved costs run $85,000. Without Medigap: 20% coinsurance puts her share at $17,000 (ignoring her deductible). With Plan G: she pays her $283 Part B deductible, and Plan G covers the rest. Net out-of-pocket difference: roughly $16,717 (the $17,000 coinsurance minus the $283 deductible).
 
@@ -115,7 +115,7 @@ Drug tiers matter enormously. A generic statin might cost you $5 per fill. A spe
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

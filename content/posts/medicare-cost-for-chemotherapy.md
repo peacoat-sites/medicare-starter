@@ -40,13 +40,13 @@ Here's the structural thing that trips people up. Medicare doesn't treat all che
 
 Intravenous (IV) chemotherapy administered in a [hospital outpatient](/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/) department or a doctor's office is covered under **Medicare Part B** (Medical Insurance). You'll pay 20% of the Medicare-approved amount after your annual Part B deductible, which sits at $283 in 2026. No annual out-of-pocket maximum. That 20% can get brutal fast when you're receiving expensive infusion drugs like rituximab, since the Medicare-approved amount per session can run into the thousands of dollars depending on the drug and dosage.
 
-Oral chemotherapy, the kind you take as a pill or capsule at home, is a different story. Those drugs are covered under **Medicare Part D** ([Prescription Drug](/medicare-prescription-drug-costs/) Coverage). The specific cost depends entirely on which plan you're enrolled in and which tier the drug falls on in that plan's formulary (the approved drug list). Some oral chemo drugs, like capecitabine (Xeloda) or temozolomide (Temodar), can land on specialty tiers with coinsurance rates of 25% to 33%. Before 2025, there was no cap on how much you could spend under Part D. Starting in 2025, thanks to the Inflation Reduction Act, an annual out-of-pocket maximum took effect under Part D, beginning at $2,000 that year and rising to $2,100 in 2026. That's a genuinely significant protection that didn't exist just a few years ago.
+Oral chemotherapy, the kind you take as a pill or capsule at home, is a different story. Those drugs are covered under **Medicare Part D** ([Prescription Drug](/medicare-prescription-drug-costs/) Coverage). The specific cost depends entirely on which plan you're enrolled in and which tier the drug falls on in that plan's formulary (the approved drug list). Some oral chemo drugs, like capecitabine (Xeloda) or temozolomide (Temodar), can land on specialty tiers with coinsurance rates of 25% to 33%. Before 2025, there was no cap on how much you could spend under Part D. Starting in 2025, thanks to the Inflation Reduction Act, an annual out-of-pocket maximum took effect under Part D, beginning at $2,000 that year and rising to $2,100 in 2026. That's a significant protection that didn't exist just a few years ago.
 
 The split matters because your coverage strategy has to address both parts. Say you have excellent Medigap coverage for your infusions. That does nothing for a take-home chemo pill, which falls under Part D. If your plan places that pill on the highest specialty tier, the cost can come as a shock. Check the formulary tier for every oral drug before you fill the first prescription.
 
 ## The Real Numbers: What You Might Actually Pay
 
-Let me put some concrete figures on this. These are based on current Medicare reimbursement data and cost structures as of August 2026.
+Concrete figures help illustrate this. These are based on current Medicare reimbursement data and cost structures as of August 2026.
 
 | Scenario | Medicare Coverage | Your Potential Cost |
 |---|---|---|
@@ -72,17 +72,17 @@ A few worked examples show how the numbers play out in real life:
 
 The most common Medigap mistake is waiting until after a diagnosis to think about it. By then, in most states, insurers can deny you coverage or charge higher premiums based on your health history. The guaranteed issue window, when you can't be turned down, is typically the six months immediately following your enrollment in Part B. If you are approaching that date, compare plans now rather than later.
 
-Medigap Plan G is the one I'd look at most carefully for cancer coverage. It covers the Part B coinsurance (that unlimited 20%), the Part A deductible, and several other gaps. Plan N is another option, slightly cheaper, but it retains some copays. Plan F, which covered the Part B deductible too, is no longer available to people who became Medicare-eligible after January 1, 2020.
+Medigap Plan G is the one to look at most carefully for cancer coverage. It covers the Part B coinsurance (that unlimited 20%), the Part A deductible, and several other gaps. Plan N is another option, slightly cheaper, but it retains some copays. Plan F, which covered the Part B deductible too, is no longer available to people who became Medicare-eligible after January 1, 2020.
 
-The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes standardized plan comparison information, and [Medicare.gov](https://www.medicare.gov/medigap-supplemental-insurance-plans) has a tool where you can compare Medigap plans available in your ZIP code. I'd use it. The premium differences between insurers for the same plan letter can be $50 to $100 a month, and they're covering identical benefits by law.
+The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes standardized plan comparison information, and [Medicare.gov](https://www.medicare.gov/medigap-supplemental-insurance-plans) has a tool where you can compare Medigap plans available in your ZIP code. Using it is worthwhile. The premium differences between insurers for the same plan letter can be $50 to $100 a month, and they're covering identical benefits by law.
 
 ## Medicare Advantage and Chemotherapy: Proceed Carefully
 
 Medicare Advantage plans (Part C) can look attractive on paper, often $0 monthly premium and extra benefits like dental and vision. What surprises many people facing a cancer diagnosis inside an Advantage plan is the network restriction. Your oncologist, the cancer center you want, may not be in-network. And switching back to Original Medicare outside of specific enrollment windows is not always straightforward.
 
-That said, Advantage plans do have annual out-of-pocket maximums, which Original Medicare lacks for Part B. For some people in some plans, this can actually provide meaningful cost protection. The research here is genuinely mixed. A 2022 JAMA Oncology study found that cancer patients on Medicare Advantage had similar survival outcomes to those on Original Medicare but reported more access barriers. I don't have clean numbers on how costs compare across all cancer types and all Advantage plans, so I won't pretend I do.
+That said, Advantage plans do have annual out-of-pocket maximums, which Original Medicare lacks for Part B. For some people in some plans, this can actually provide meaningful cost protection. The research here is mixed. A 2022 JAMA Oncology study found that cancer patients on Medicare Advantage had similar survival outcomes to those on Original Medicare but reported more access barriers. Clean numbers on how costs compare across all cancer types and all Advantage plans are not available, so no firm comparison is offered here.
 
-What I'd suggest: if you're enrolled in Medicare Advantage and get a serious cancer diagnosis, immediately check whether your preferred oncologist and cancer center are in-network. If they're not, check your enrollment window options.
+A sensible approach: if you're enrolled in Medicare Advantage and get a serious cancer diagnosis, immediately check whether your preferred oncologist and cancer center are in-network. If they're not, check your enrollment window options.
 
 ## Sources
 
@@ -104,7 +104,7 @@ What I'd suggest: if you're enrolled in Medicare Advantage and get a serious can
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

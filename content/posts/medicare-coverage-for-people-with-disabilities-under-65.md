@@ -21,7 +21,7 @@ faqs:
   - q: "What happens to my Medicare if I go back to work?"
     a: "This is one of the most underused protections in the program. Social Security has an extended period called the 'Extended Period of Medicare Coverage' (sometimes called the 93-month rule) that lets many SSDI beneficiaries keep Medicare for up to 93 months after they return to substantial work. After that, if you're still working, you may be able to buy into Medicare (called 'Medicare as a Secondary Payer') as a premium. Don't just assume your coverage ends the day you go back to work."
   - q: "Is Medicare Advantage a good option for people under 65 with disabilities?"
-    a: "It depends, and there is no single answer for everyone. Medicare Advantage plans can offer lower out-of-pocket costs and added benefits like dental or vision, which are real gaps in Original Medicare. The tradeoff is network restrictions and prior authorization requirements that can be genuinely burdensome for people managing complex, chronic conditions, because a delayed approval can interrupt treatment you need regularly. If you're considering Medicare Advantage, look hard at the plan's drug formulary and its process for approving ongoing treatments, check that your current doctors and specialists are in the network, and ask which of your regular services need prior authorization."
+    a: "It depends, and there is no single answer for everyone. Medicare Advantage plans can offer lower out-of-pocket costs and added benefits like dental or vision, which are real gaps in Original Medicare. The tradeoff is network restrictions and prior authorization requirements that can be burdensome for people managing complex, chronic conditions, because a delayed approval can interrupt treatment you need regularly. If you're considering Medicare Advantage, look hard at the plan's drug formulary and its process for approving ongoing treatments, check that your current doctors and specialists are in the network, and ask which of your regular services need prior authorization."
   - q: "If I get Medicare before 65, do I get another enrollment period when I turn 65?"
     a: "Yes. When you turn 65, you get a new Initial Enrollment Period (IEP) specifically for turning 65. This is the window that triggers federal Medigap Open Enrollment protections, which under-65 disability beneficiaries don't automatically have. Mark your 65th birthday carefully: the Medigap open enrollment window is only six months, starting the first month you are both 65 and enrolled in Part B. Missing it means potentially dealing with medical underwriting for supplemental coverage for the rest of your life."
 ---
@@ -30,7 +30,7 @@ Millions of Americans under age 65 are currently enrolled in Medicare. That surp
 
 The under-65 population often faces confusion about Medicare eligibility, missed deadlines, and preventable financial harm. When someone is approved for [Social Security](/medicare-and-social-security/) Disability Insurance (SSDI) and Medicare kicks in automatically, many beneficiaries don't understand what coverage they have or how to use it. That's what this article is for.
 
-Let me walk you through how this actually works, what it costs, what the traps are, and what most people in this situation don't think to ask until it's too late.
+This section covers how this works, what it costs, what the traps are, and what most people in this situation don't think to ask until it's too late.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">You qualify for Medicare after 24 months of receiving SSDI payments, not 24 months after approval.</li><li style="margin:5px 0">People with ALS (Lou Gehrig's disease) get Medicare immediately, with no waiting period at all.</li><li style="margin:5px 0">In 2026, the standard Part B premium is $202.90/month ($209.40 in 2027); lower-income beneficiaries may qualify for help paying it.</li><li style="margin:5px 0">If you have End-Stage Renal Disease (ESRD), you qualify regardless of age or disability status after a 3-month waiting period.</li><li style="margin:5px 0">Missing your enrollment window can mean permanent premium penalties, so the timeline is not optional.</li></ul></div>
 
@@ -52,7 +52,7 @@ Here are the three situations where the standard wait doesn't apply:
 
 Same benefits, same structure. Medicare doesn't give you a different product because you're under 65. You get Part A (hospital insurance), Part B (medical insurance), and access to Part D ([prescription drug](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) coverage). What's different is the cost in some situations and a handful of rules around supplemental coverage.
 
-Part A is typically premium-free if you or a spouse has enough work credits (40 quarters of Social Security-taxed work). For most people on SSDI, they or their parent or spouse has met that threshold. Part B has a monthly premium, and as of July 2026, the standard amount is $202.90/month. If your income is low enough, a program called the [Medicare Savings](/medicare-savings-programs/) Program (MSP) can pay that premium for you. I'd encourage anyone reading this who is on a fixed disability income to check eligibility at their state Medicaid office, because a significant portion of beneficiaries qualify and simply don't know it.
+Part A is typically premium-free if you or a spouse has enough work credits (40 quarters of Social Security-taxed work). For most people on SSDI, they or their parent or spouse has met that threshold. Part B has a monthly premium, and as of July 2026, the standard amount is $202.90/month. If your income is low enough, a program called the [Medicare Savings](/medicare-savings-programs/) Program (MSP) can pay that premium for you. Anyone on a fixed disability income is encouraged to check eligibility at their state Medicaid office, because a significant portion of beneficiaries qualify and simply don't know it.
 
 What most people don't realize: Medicare covers many of the same things for under-65 beneficiaries that it does for seniors: hospitalizations, doctor visits, outpatient therapy, durable medical equipment, mental health services, home health care, and more. Dental, vision, and hearing are the notable gaps. Those gaps hurt younger beneficiaries especially hard, because a 42-year-old with a disability often has decades ahead of them without routine dental coverage.
 
@@ -60,7 +60,7 @@ What most people don't realize: Medicare covers many of the same things for unde
 
 ## The Medigap Problem Nobody Warns You About
 
-This is the part that makes me genuinely frustrated on behalf of younger beneficiaries, because the system is unfair and almost nobody tells you going in.
+This is the part that is frustrating for younger beneficiaries, because the system is unfair and almost nobody tells you going in.
 
 Medicare Supplement plans (also called Medigap) are private insurance policies that fill in Medicare's cost-sharing gaps: deductibles, coinsurance, things like that. For people who turn 65, there's a federally guaranteed 6-month Medigap Open Enrollment Period during which insurers cannot deny you coverage or charge you more due to health status. That protection is iron-clad for seniors.
 
@@ -101,7 +101,7 @@ Worked example: A 44-year-old woman on SSDI decided Part D wasn't worth it since
 
 ---
 
-The system is complicated. I won't pretend otherwise. But the most expensive thing a younger Medicare beneficiary can do is assume the rules that apply to their retired neighbor also apply to them, because often they don't. If you're not sure where to start, the SHIP program in your state offers free one-on-one counseling from trained volunteers, and it's genuinely one of the best-kept secrets in Medicare. Use it.
+The system is complicated, and pretending otherwise does not help. But the most expensive thing a younger Medicare beneficiary can do is assume the rules that apply to their retired neighbor also apply to them, because often they don't. If you're not sure where to start, the SHIP program in your state offers free one-on-one counseling from trained volunteers, and it's one of the best-kept secrets in Medicare. Use it.
 
 *Photo: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) via Pexels*
 
@@ -113,7 +113,7 @@ The system is complicated. I won't pretend otherwise. But the most expensive thi
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

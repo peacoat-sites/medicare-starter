@@ -18,7 +18,7 @@ faqs:
  - q: "Can an insurer charge me more because I smoke or have a pre-existing condition during my OEP?"
    a: "During your Medigap OEP, insurers cannot deny you coverage or charge more because of pre-existing conditions. However, some states allow tobacco surcharges, where smokers pay a higher premium. That's legal even during the open enrollment window. Ask any insurer you're considering whether they apply tobacco rating."
  - q: "How much does Medigap cost, and is it worth it?"
-   a: "Premiums vary widely based on your location, the plan letter you choose, the insurer's pricing method, and your age. There's no single 'typical' cost that applies universally. What I can say is that for people who use medical services regularly or have chronic conditions, a Medigap plan frequently pays for itself. The how much does Medigap cost guide on this site walks through the factors that influence pricing so you can build a realistic estimate for your situation."
+   a: "Premiums vary widely based on your location, the plan letter you choose, the insurer's pricing method, and your age. There's no single 'typical' cost that applies universally. For people who use medical services regularly or have chronic conditions, a Medigap plan frequently pays for itself. The how much does Medigap cost guide on this site walks through the factors that influence pricing so you can build a realistic estimate for your situation."
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
@@ -140,7 +140,7 @@ Your Medigap Open Enrollment Period is a one-time gift, and it costs you nothing
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

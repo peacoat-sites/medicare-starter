@@ -40,13 +40,13 @@ You might be wondering whether Medicare is even supposed to be expensive. Isn't 
 
 Here's the honest answer: Medicare covers a lot, but it was never designed to cover everything. Original Medicare, meaning Part A (hospital insurance) and Part B (medical insurance), has premiums, deductibles, and coinsurance that can add up fast. As of 2026, the standard Part B premium is around $202.90 per month, but higher earners pay significantly more through what's called IRMAA (Income-Related Monthly Adjustment Amount). Add a Part D (prescription drug) plan, maybe a Medigap (Medicare Supplement) policy, and you can easily hit $400 to $600 a month before you've seen a single doctor.
 
-That's not a complaint about Medicare; I think it's genuinely one of the most valuable programs ever created. But it does mean that "just signing up" without thinking strategically can cost you thousands of dollars a year that you didn't need to spend.
+That's not a complaint about Medicare; it is one of the most valuable programs ever created. But it does mean that "just signing up" without thinking strategically can cost you thousands of dollars a year that you didn't need to spend.
 
 ---
 
 ## Start Here: Check Whether You Qualify for Help
 
-Before we talk about plan optimization or drug cost tricks, I want to make sure you haven't missed something much bigger. There are federal and state programs specifically designed to reduce Medicare costs for people with limited income and resources, and they go dramatically underused. These programs go underused, and many eligible people never enroll.
+Before getting into plan optimization or drug cost tricks, it is worth making sure nothing much bigger has been missed. There are federal and state programs specifically designed to reduce Medicare costs for people with limited income and resources, and they go dramatically underused. Many eligible people never enroll.
 
 The big one is the [Extra Help program](/medicare-extra-help-program/) (also called the Low Income Subsidy, or LIS). It helps pay for Part D prescription drug costs, including premiums, deductibles, and copays. Depending on your income and assets, it could meaningfully lower your annual drug costs. You apply through Social Security at ssa.gov or call 1-800-772-1213.
 
@@ -54,7 +54,7 @@ There's also the [Medicare Savings Program (MSP)](/medicare-savings-programs/), 
 
 Don't rule yourself out too quickly. Say a single retiree gets about $1,600 a month from Social Security and assumes that's too much for help. Several states set Medicare Savings Program income limits above the federal minimum or disregard some income, so check your state's limits before deciding. If you qualify for the Qualified Medicare Beneficiary (QMB) program, it pays your Part B premium ($202.90 a month in 2026, or $2,434.80 a year) and most Medicare cost-sharing.
 
-The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) can connect you with a free local counselor who'll go through all of this with you at no charge. I genuinely can't recommend SHIP enough. These are trained volunteers with no financial stake in what you choose.
+The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) can connect you with a free local counselor who'll go through all of this with you at no charge. SHIP is a highly valuable resource. These are trained volunteers with no financial stake in what you choose.
 
 ---
 
@@ -62,7 +62,7 @@ The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/
 
 This is where the real money is, and where the most mistakes happen.
 
-A lot of people pick a [Medicare Advantage plan (Part C)](/medicare-advantage-vs-medicare-supplement-total-cost/) because the $0 premium is appealing. I understand that. But a $0 premium plan isn't necessarily a $0 cost plan. Network restrictions, prior authorization requirements, and higher out-of-pocket limits can cost you far more than a modest premium would have, especially if you have a serious illness.
+A lot of people pick a [Medicare Advantage plan (Part C)](/medicare-advantage-vs-medicare-supplement-total-cost/) because the $0 premium is appealing. That appeal is understandable. But a $0 premium plan isn't necessarily a $0 cost plan. Network restrictions, prior authorization requirements, and higher out-of-pocket limits can cost far more than a modest premium would have, especially with a serious illness.
 
 Conversely, some people buy the most expensive Medigap plan (Plan G is currently the most comprehensive for new enrollees) without doing the math on whether it makes sense for their health situation. If you're relatively healthy and rarely use medical services, a lower-premium supplement or even a Medicare Advantage plan with good cost-sharing might save you money.
 
@@ -114,7 +114,7 @@ One more thing: if a large Roth conversion or a property sale temporarily spiked
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

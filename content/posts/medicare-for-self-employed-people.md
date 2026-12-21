@@ -64,8 +64,6 @@ Medicare has four moving parts, and self-employed people need to think about all
 
 ## Original Medicare vs. Medicare Advantage: The Real Tradeoff
 
-Here's where I'm going to take a position, because most coverage of this topic refuses to.
-
 For self-employed people who have traveled for work, who live in multiple states seasonally, or who simply value flexibility, original Medicare with a Medigap supplement is almost always the better choice. Medicare Advantage plans are typically built around networks. If your rheumatologist is out of network, you're paying full price or switching doctors. Original Medicare lets you see any doctor or specialist in the country who accepts Medicare, which is the vast majority of providers.
 
 The downside is real: a good Medigap policy costs money. A Plan G (the most popular option as of this year) runs somewhere in the range of $100-$200/month depending on your age, gender, location, and the insurer. That's on top of Part B. So you're looking at real monthly costs.
@@ -110,7 +108,7 @@ Also: the Part B premium is tax-deductible for self-employed individuals. So is 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

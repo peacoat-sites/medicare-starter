@@ -54,7 +54,7 @@ A common mistake is assuming that a doctor who "accepts Medicare" will be covere
 
 A doctor can accept Medicare (meaning they take traditional Medicare patients) but not be contracted with your specific MA plan. These are completely separate agreements. For example, you might have a longtime doctor who is Medicare-certified but not in your plan's network, leaving you responsible for the full cost of the visit.
 
-The only way to know for certain is to call the doctor's office directly and ask: "Do you accept [Plan Name] from [Insurance Company]?" Not "do you take Medicare," not "are you in-network for Medicare Advantage." Get specific. I'd also recommend calling the insurance company itself to confirm, because provider directories, particularly online ones, can be notoriously out of date. CMS (the Centers for Medicare & Medicaid Services) has actually cited provider directory accuracy as an ongoing compliance issue, and HHS Office of Inspector General reviews have found inaccurate provider listings in MA directories.
+The only way to know for certain is to call the doctor's office directly and ask: "Do you accept [Plan Name] from [Insurance Company]?" Not "do you take Medicare," not "are you in-network for Medicare Advantage." Get specific. It is also advisable to call the insurance company itself to confirm, because provider directories, particularly online ones, can be notoriously out of date. CMS (the Centers for Medicare & Medicaid Services) has cited provider directory accuracy as an ongoing compliance issue, and HHS Office of Inspector General reviews have found inaccurate provider listings in MA directories.
 
 ## How Networks Shrink (and What To Do When Yours Does)
 
@@ -68,7 +68,7 @@ If your doctor leaves your network mid-year, you generally have a few protection
 
 **Mid-year Special Enrollment Period (SEP):** Losing access to your primary care doctor due to a network change can trigger an SEP that lets you switch plans outside of Open Enrollment. Check Medicare.gov or call 1-800-MEDICARE to verify your eligibility.
 
-**SHIP counselors** are a free resource most people never use. The State Health Insurance Assistance Program ([SHIP](https://www.shiphelp.org/)) has counselors in every state who can help you sort through your options without trying to sell you anything. I can't recommend them enough.
+**SHIP counselors** are a free resource most people never use. The State Health Insurance Assistance Program ([SHIP](https://www.shiphelp.org/)) has counselors in every state who can help you sort through your options without trying to sell you anything. They are a highly valuable resource.
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"></div>
 
@@ -110,7 +110,7 @@ Third, look at the plan's service area map if it's an HMO. If you split time bet
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -18,7 +18,7 @@ faqs:
  - q: "Can I drop COBRA early if I decide to switch to Medicare?"
    a: "Yes. COBRA participants can cancel at any time. There's no penalty for dropping COBRA. If you realize you should have enrolled in Medicare sooner, dropping COBRA and enrolling in Medicare mid-stream is possible, but it won't retroactively fix any late enrollment penalties you've already incurred. Act quickly if you think you've made a mistake."
  - q: "Is COBRA ever a better deal than Medicare?"
-   a: "In a few specific situations, yes. If your COBRA plan has very low premiums because your former employer was unusually generous, or if you need coverage for a procedure that's already in process and your providers don't accept Medicare, it might make short-term sense to rely on COBRA. But this is genuinely unusual. For most people turning 65, Medicare plus a Medigap or Advantage plan will offer better long-term value than COBRA alone."
+   a: "In a few specific situations, yes. If your COBRA plan has very low premiums because your former employer was unusually generous, or if you need coverage for a procedure that's already in process and your providers don't accept Medicare, it might make short-term sense to rely on COBRA. But this is unusual. For most people turning 65, Medicare plus a Medigap or Advantage plan will offer better long-term value than COBRA alone."
  - q: "What if I don't have Medicare Part A yet when my COBRA starts?"
    a: "If you haven't enrolled in Part A and you're taking COBRA, COBRA acts as your primary insurance. Once you enroll in Part A (and Part B), Medicare becomes primary and COBRA becomes secondary. The shift happens automatically based on enrollment dates. Keep your COBRA administrator informed of your Medicare enrollment dates so claims get coordinated correctly."
  - q: "My employer never told me about the COBRA and Medicare interaction. Is that normal?"
@@ -35,7 +35,7 @@ Medicare doesn't advertise this loudly enough. When you turn 65 or otherwise bec
 
 COBRA is not a qualifying reason.
 
-Let me say that again, because this is where people get into trouble. Enrolling in COBRA after you leave a job does not give you a Special Enrollment Period for Medicare. It doesn't pause your Initial Enrollment Period. If you're already 65 (or turning 65 soon) and you take COBRA instead of signing up for Medicare, you may be letting that window close without even realizing it.
+To restate the point, because this is where people get into trouble: enrolling in COBRA after you leave a job does not give you a Special Enrollment Period for Medicare. It doesn't pause your Initial Enrollment Period. If you're already 65 (or turning 65 soon) and you take COBRA instead of signing up for Medicare, you may be letting that window close without even realizing it.
 
 The late enrollment penalty for Part B (the part that covers doctor visits and outpatient care) is a 10% premium increase for every 12-month period you were eligible but didn't enroll. Those penalties stick around forever. If you delayed by three years, your Part B premium goes up 30% for the rest of your life. That's not a hypothetical risk: anyone who leaves a job at 65 or older and relies on COBRA instead of enrolling in Part B can end up paying it.
 
@@ -65,7 +65,7 @@ If you're still actively working at 65, and you're covered by your employer's gr
 
 Once that active employment ends, you get a Special Enrollment Period: eight months to sign up for Part A and Part B, and two months to enroll in Part D or a Medicare Advantage plan with drug coverage. For Part A and Part B, the eight-month window starts the month after your employment or employer coverage ends, whichever comes first. Don't wait for a COBRA notice to show up. The clock has already started.
 
-This is genuinely one of the most confusing areas in all of Medicare. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free one-on-one counseling specifically designed for situations like this. These are trained volunteers who don't sell insurance and have no stake in what you choose. I'd strongly recommend calling your state's SHIP program before you make any enrollment decisions.
+This is one of the most confusing areas in all of Medicare. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free one-on-one counseling specifically designed for situations like this. These are trained volunteers who don't sell insurance and have no stake in what you choose. Calling your state's SHIP program before making any enrollment decisions is strongly recommended.
 
 ## What Happens to Your Dependents
 
@@ -106,7 +106,7 @@ One more thing: your Social Security office and Medicare.gov are your official s
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, this site earns a small commission from qualifying purchases at no extra cost to you. Only products that support the topics covered in this article are recommended.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

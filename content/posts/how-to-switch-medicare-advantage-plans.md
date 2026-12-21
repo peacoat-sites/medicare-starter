@@ -25,7 +25,7 @@ faqs:
     a: "Yes, that's the key check. Most Advantage plans use networks, so confirm directly with your doctor's office that they're in-network for the exact plan name before enrolling."
 ---
 
-Right now, in December 2026, you have a narrow window: the Annual Enrollment Period for changing plans for next year ends on December 7. The Annual Enrollment Period (AEP) runs October 15 to December 7 every year. If you're reading this after December 7, the rules change, and I'll cover that below. If you're reading it before, you can still switch, and the new plan starts January 1.
+Right now, in December 2026, you have a narrow window: the Annual Enrollment Period for changing plans for next year ends on December 7. The Annual Enrollment Period (AEP) runs October 15 to December 7 every year. If you're reading this after December 7, the rules change, and those rules are covered below. If you're reading it before, you can still switch, and the new plan starts January 1.
 
 Switching isn't hard. The mistakes people make are about timing, doctors, and drugs, not paperwork.
 
@@ -111,7 +111,7 @@ For a broader look at how plan options compare where you live, the [AARP Medicar
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

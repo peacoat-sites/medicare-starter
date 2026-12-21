@@ -27,8 +27,6 @@ lastmod: 2026-11-26
 ---
 Most people who qualify for the Medicare Low Income Subsidy never apply. That's not exaggeration. Many eligible people aren't enrolled, which means they're throwing away real money every single month. Many eligible seniors end up paying $50, $80, or sometimes $140 a month for prescriptions they could get for almost nothing through this program, simply because they weren't aware it existed.
 
-Let me fix that.
-
 ## What the Low Income Subsidy Actually Is
 
 | Benefit Type | Premium | Deductible | Generic Copay | Brand-Name Copay |
@@ -50,13 +48,13 @@ In 2026, full Extra Help covers people with income below 150% of the federal pov
 
 Resources matter too. This means money in checking and savings accounts, stocks, bonds. Your home doesn't count. Neither does one car, personal belongings, or life insurance policies under a certain value. For a single person in 2026, the resource limit is $18,090. Married couples get $36,100. Both figures include $1,500 per person for burial expenses. Check [Medicare.gov](https://www.medicare.gov/) for the current figures before you assume you're disqualified.
 
-Here's what I need to be direct about: many people assume that owning their home or having a modest IRA will automatically disqualify them. That assumption has cost people thousands. The rules around countable resources are specific and sometimes surprising. A prepaid burial fund doesn't count. An IRA sometimes does, sometimes doesn't, depending on whether it's accessible. Get actual guidance before you give up.
+Many people assume that owning their home or having a modest IRA will automatically disqualify them. That assumption has cost people thousands. The rules around countable resources are specific and sometimes surprising. A prepaid burial fund doesn't count. An IRA sometimes does, sometimes doesn't, depending on whether it's accessible. Get actual guidance before giving up.
 
 ## How to Apply
 
 Applying is free and takes about 15 to 30 minutes. You've got multiple ways to do it. Social Security handles the application, not Medicare, which throws a lot of people off.
 
-You can apply online at ssa.gov/extrahelp, call Social Security at 1-800-772-1213, or go to your local Social Security office. You can also apply through your State Medicaid office. If paperwork isn't your thing, your State Health Insurance Assistance Program, or [SHIP](https://www.shiphelp.org/), will help you fill it out at no cost. I can't recommend SHIP enough. These are trained counselors who do this every day and won't try to sell you anything.
+You can apply online at ssa.gov/extrahelp, call Social Security at 1-800-772-1213, or go to your local Social Security office. You can also apply through your State Medicaid office. If paperwork isn't your thing, your State Health Insurance Assistance Program, or [SHIP](https://www.shiphelp.org/), will help you fill it out at no cost. SHIP is highly recommended. These are trained counselors who do this every day and won't try to sell you anything.
 
 What to have ready: information about your income (Social Security statements, pension letters, pay stubs if you're working), a list of your assets (bank accounts, investment accounts), and your Medicare card. You don't need to know which Part D plan you're in when you apply.
 
@@ -76,7 +74,7 @@ Plenty of seniors are in Medicare Advantage (Part C) plans, which bundle hospita
 
 One thing to know: if your Medicare Advantage plan's premium for the drug portion exceeds the Extra Help benchmark, the same situation applies as above. Some MA-PD plans have $0 premiums for drugs, making this a non-issue. Check the details.
 
-Medicare's Plan Finder tool at Medicare.gov lets you enter your Extra Help status and see estimated costs. It's genuinely one of the more useful government tools out there.
+Medicare's Plan Finder tool at Medicare.gov lets you enter your Extra Help status and see estimated costs. It's one of the more useful government tools out there.
 
 ## Don't Forget the Medicare Savings Programs
 
@@ -105,7 +103,7 @@ Here's what matters most: the application is free, it doesn't hurt to try, and t
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

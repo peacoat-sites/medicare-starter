@@ -25,9 +25,9 @@ faqs:
    a: "If your employer has 20 or more employees, it's actually illegal for them to offer you incentives to drop the group plan and take Medicare instead. The law prohibits large employers from doing anything that discourages active employees from enrolling in the group plan. If you're feeling that pressure, document it and consider reaching out to your State Health Insurance Assistance Program (SHIP) for free counseling."
 lastmod: 2026-11-26
 ---
-Sixty-five shows up whether you're ready for it or not. And if you're still working, still covered by your employer's health plan, and suddenly getting Medicare signup reminders in the mail, you've probably got that nagging feeling you're supposed to do *something* but have no idea what. That confusion often leads to genuinely expensive mistakes, and they're worth avoiding.
+Sixty-five shows up whether you're ready for it or not. And if you're still working, still covered by your employer's health plan, and suddenly getting Medicare signup reminders in the mail, you've probably got that nagging feeling you're supposed to do *something* but have no idea what. That confusion often leads to expensive mistakes, and they're worth avoiding.
 
-Let me be direct: the rules around Medicare and active employment coverage are genuinely complicated, and most of the generic advice floating around online doesn't account for the details that actually matter to your specific situation. So let's slow down and work through this together.
+The rules around Medicare and active employment coverage are complicated, and most of the generic advice floating around online doesn't account for the details that actually matter to your specific situation. It helps to slow down and work through the details step by step.
 
 ## You Have More Time Than You Think (Probably)
 
@@ -40,7 +40,7 @@ Most people panic about this one thing: the standard Medicare enrollment window 
 
 Work for a company with 20 or more employees and you're enrolled in their group health plan? Your employer plan is primary. Medicare plays secondary. In that scenario, you can delay Part B (doctor visits and outpatient care) without any penalty. You get a Special Enrollment Period (SEP) that lasts 8 months after you stop working or your employer coverage ends, whichever comes first.
 
-Part A is different. Hospital stays, skilled nursing facility care, home health services, that's Part A. If you've worked at least 10 years (40 quarters) paying Medicare taxes, Part A is premium-free. Most people in this situation sign up for Part A at 65 even while still working, because it costs nothing and could cover a hospital stay if your employer plan doesn't. There's a meaningful exception I'll get to in a moment, but generally: sign up for Part A, hold off on Part B if you're still actively covered through a large employer.
+Part A is different. Hospital stays, skilled nursing facility care, home health services, that's Part A. If you've worked at least 10 years (40 quarters) paying Medicare taxes, Part A is premium-free. Most people in this situation sign up for Part A at 65 even while still working, because it costs nothing and could cover a hospital stay if your employer plan doesn't. There's a meaningful exception covered below, but generally: sign up for Part A, hold off on Part B if you're still actively covered through a large employer.
 
 Companies with fewer than 20 employees flip this completely. Medicare becomes primary even if you're still working, which means your small employer plan is basically supplemental. You really do need both Part A and Part B at 65, or you're leaving your primary coverage behind. Some small employers won't tell you this. The warning sign is a denied claim months later, when you learn the small-group plan had been paying as if Medicare was primary. To avoid that, ask your HR department in writing how many employees the company has and whether the plan pays before or after Medicare, before your 65th birthday.
 
@@ -66,7 +66,7 @@ Part D premiums vary significantly by plan and region right now. Use Medicare's 
 
 ## Making the Decision: What Actually Matters
 
-Here's my honest opinion: this isn't a decision to make based on a generic checklist. It depends on four things specific to your situation.
+This isn't a decision to make based on a generic checklist. It depends on four things specific to your situation.
 
 First, your employer's size. Twenty employees is the dividing line. Know which side you're on.
 
@@ -74,11 +74,11 @@ Second, the quality of your employer coverage. If your group plan has a $6,000 d
 
 Third, whether you have an HSA and how much it matters to you. The tax savings on HSA contributions can be substantial, especially if you're in a high tax bracket. That's worth delaying Medicare enrollment over in some cases.
 
-Fourth, your health situation. If you're managing a chronic condition or anticipate significant healthcare use, having Medicare as a secondary payer could genuinely save you money even if you're not technically required to enroll yet.
+Fourth, your health situation. If you're managing a chronic condition or anticipate significant healthcare use, having Medicare as a secondary payer could save you money even if you're not technically required to enroll yet.
 
 AARP's Medicare resource center at [aarp.org](https://www.aarp.org/health/medicare-insurance/) has a good employer coverage coordination tool that walks through some of these scenarios. Free to use.
 
-One thing I'd push back on: the idea that you should always delay Medicare if you can. Often true, but not always. People carrying employer coverage with high deductibles and limited networks may benefit from enrolling in Part B and letting Medicare pick up what the employer plan leaves behind. "You can wait" and "you should wait" are two different things.
+One common idea deserves some pushback: that you should always delay Medicare if you can. It is often true, but not always. People carrying employer coverage with high deductibles and limited networks may benefit from enrolling in Part B and letting Medicare pick up what the employer plan leaves behind. "You can wait" and "you should wait" are two different things.
 
 ## When You Finally Do Stop Working
 
@@ -90,7 +90,7 @@ COBRA is not creditable coverage for avoiding the Medicare late enrollment penal
 
 ---
 
-The real takeaway: "I'm still working" doesn't mean you can ignore Medicare at 65. It means you have options, but those options come with deadlines, conditions, and one genuinely sneaky HSA trap. Get the details right for your specific situation, and don't rely on what your coworker did. Their employer, their health, and their finances aren't yours.
+The real takeaway: "I'm still working" doesn't mean you can ignore Medicare at 65. It means you have options, but those options come with deadlines, conditions, and one sneaky HSA trap. Get the details right for your specific situation, and don't rely on what a coworker did. Their employer, their health, and their finances aren't yours.
 
 ---
 
@@ -107,7 +107,7 @@ The real takeaway: "I'm still working" doesn't mean you can ignore Medicare at 6
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -83,7 +83,7 @@ The fix, if you had a one-time income event, is a Life-Changing Event appeal (SS
 
 ## Original Medicare vs. Medicare Advantage: The Cost Comparison Nobody Does Honestly
 
-[Medicare Advantage](/is-medicare-advantage-right-for-you/) (Part C) plans often advertise $0 premiums. That's technically true. It's also misleading in a way that I'd call the single biggest marketing distortion in Medicare.
+[Medicare Advantage](/is-medicare-advantage-right-for-you/) (Part C) plans often advertise $0 premiums. That's technically true. It's also misleading in a way that amounts to the single biggest marketing distortion in Medicare.
 
 These plans often don't advertise out-of-pocket maximums that can run up to $9,250 in-network in 2026 (the CMS-set limit; many plans set lower limits), narrow networks, and [prior authorization](/original-medicare-now-requires-prior-authorization-in-six-states/) requirements on procedures your doctor already ordered. In a moderate illness year, beneficiaries with $0-premium Advantage plans can rack up $8,000 when every specialist visit triggers a $50 copay and procedures require back-and-forth authorization.
 
@@ -97,7 +97,7 @@ The actual cost picture depends entirely on your health status:
 
 The math shifts at the extremes. Healthy people who stay healthy save money with Advantage. Sick people, people with chronic conditions, people who end up hospitalized, often spend far more. AARP's Medicare resource center has a solid breakdown of this tradeoff at [aarp.org](https://www.aarp.org/health/medicare-insurance/) that's worth reading before you pick a plan.
 
-A common mistake is assuming the $0 premium is always a bad deal. It isn't. For a genuinely healthy 65-year-old in a major metro with good plan options, Advantage can work well for years. The risk is what happens if your health changes and you want to switch back to Original Medicare: you may face medical underwriting for a Medigap plan and get denied or charged significantly more. That exit ramp gets expensive.
+A common mistake is assuming the $0 premium is always a bad deal. It isn't. For a healthy 65-year-old in a major metro with good plan options, Advantage can work well for years. The risk is what happens if your health changes and you want to switch back to Original Medicare: you may face medical underwriting for a Medigap plan and get denied or charged significantly more. That exit ramp gets expensive.
 
 ## Three Real-World Cost Scenarios
 
@@ -133,7 +133,7 @@ This is the catastrophic case that Medigap exists to prevent. At $150/month, Pla
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

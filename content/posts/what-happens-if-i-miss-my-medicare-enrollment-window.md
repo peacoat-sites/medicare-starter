@@ -87,7 +87,7 @@ If you've already missed your window and don't qualify for an SEP, you're not fr
 
 For Part B, the General Enrollment Period runs January 1 through March 31 each year, and coverage begins the first day of the month after you sign up. You'll owe the late penalty going forward, but you will get covered. Part D has no separate General Enrollment Period. Most people can join a drug plan during the Annual Enrollment Period from October 15 through December 7, with coverage starting January 1, or during a Special Enrollment Period if they qualify.
 
-The waiting is genuinely hard if you're uninsured in the gap. I won't sugarcoat that. A few months without coverage for someone managing a chronic condition can mean real out-of-pocket exposure. If you're in that situation right now, check whether your state has a Medicaid program that could bridge the gap (income limits vary widely by state), or look into whether any community health centers or federally qualified health clinics are near you.
+The waiting is hard if you're uninsured in the gap, and there's no way around that. A few months without coverage for someone managing a chronic condition can mean real out-of-pocket exposure. If you're in that situation right now, check whether your state has a Medicaid program that could bridge the gap (income limits vary widely by state), or look into whether any community health centers or federally qualified health clinics are near you.
 
 One more option worth knowing: if you have very limited income and resources, you may qualify for a Medicare Savings Program, which can help pay your Part B premium, deductible, and other costs. AARP's Medicare resource center at [aarp.org/health/medicare-insurance](https://www.aarp.org/health/medicare-insurance/) has a clear breakdown of these programs by state. It's one of the most underused safety nets in this system.
 
@@ -121,7 +121,7 @@ Don't wait on step 5 if you think there's been a mistake. The process takes time
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

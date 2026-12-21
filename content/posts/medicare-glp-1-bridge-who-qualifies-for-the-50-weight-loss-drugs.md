@@ -17,7 +17,7 @@ affiliate_disclosure: true
 
 My phone has been ringing since July 1st. Seniors, caregivers, plan brokers, all asking the same thing: "I heard Medicare is covering Wegovy for $50 a month. Is that real?" It is real. But the details matter enormously right now, and a lot of people are already hitting walls they didn't see coming.
 
-The Medicare GLP-1 Bridge launched July 1, 2026, and it's a genuinely big deal. For years, Medicare was legally prohibited from covering weight-loss drugs. That changed with recent legislation, and CMS (the Centers for Medicare & Medicaid Services, the agency that runs Medicare) moved quickly to stand up this Bridge program as a stopgap while longer-term coverage models get sorted out. The program runs through December 31, 2027, and right now it's the only Medicare pathway for getting Wegovy, Zepbound, or Foundayo covered for weight loss. If you're a Part D enrollee wondering whether this applies to you, here's what you actually need to know.
+The Medicare GLP-1 Bridge launched July 1, 2026, and it's a big deal. For years, Medicare was legally prohibited from covering weight-loss drugs. That changed with recent legislation, and CMS (the Centers for Medicare & Medicaid Services, the agency that runs Medicare) moved quickly to stand up this Bridge program as a stopgap while longer-term coverage models get sorted out. The program runs through December 31, 2027, and right now it's the only Medicare pathway for getting Wegovy, Zepbound, or Foundayo covered for weight loss. For Part D enrollees wondering whether this applies to them, here's what you actually need to know.
 
 ## Which Drugs Are Covered, and What Does $50 Actually Buy You?
 
@@ -85,7 +85,7 @@ Getting a handle on something this new, this complicated, and this important to 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -44,7 +44,7 @@ Where states have enormous power is in the Medicaid side of this equation. Feder
 
 ## The Alphabet Soup That Actually Matters
 
-I'll be honest: the acronyms in this space are genuinely terrible. But a few of them will directly affect your wallet, so bear with me.
+The acronyms in this space are notoriously confusing. But a few of them will directly affect your wallet, so they are worth understanding.
 
 **Medicare Savings Programs (MSPs)** are the ones most people miss entirely. These are Medicaid programs that help pay Medicare premiums, deductibles, and copays. There are four levels, and they're broken down by income:
 
@@ -59,7 +59,7 @@ I'll be honest: the acronyms in this space are genuinely terrible. But a few of 
 
 The QMB level is the one that shocks people when they discover it. If you qualify, providers are literally prohibited by federal law from billing you for [Medicare cost](/medicare-cost-for-low-income-seniors/)-sharing. Not "they probably won't bill you." They cannot. If that happens to you, call 1-800-MEDICARE and report it.
 
-**D-SNPs (Dual Eligible Special Needs Plans)** are a different animal entirely. These are Medicare Advantage plans specifically designed for dually eligible people. Enrollment has grown sharply in recent years. The appeal is real: many D-SNPs bundle dental, vision, hearing, and transportation benefits into a single card. The catch, which I'll get to, is that quality and coverage vary enormously by state and plan.
+**D-SNPs (Dual Eligible Special Needs Plans)** are a different animal entirely. These are Medicare Advantage plans specifically designed for dually eligible people. Enrollment has grown sharply in recent years. The appeal is real: many D-SNPs bundle dental, vision, hearing, and transportation benefits into a single card. The catch, covered below, is that quality and coverage vary enormously by state and plan.
 
 ## Why Your State Changes Everything
 
@@ -71,7 +71,7 @@ California and New York have historically provided the most generous wrap-around
 
 This matters in a very practical way. Scenario one: consider a 72-year-old woman, dually eligible, living in Los Angeles. Her D-SNP, through Medi-Cal, covers $1,800 in dental benefits annually, transportation to her oncologist, and a $0 Part B premium. Her monthly out-of-pocket on a fixed income is close to zero. Scenario two: consider a 71-year-old man, dually eligible, living in Amarillo. His Medicaid covers the Part B premium and limited copay assistance, but dental is minimal, and his D-SNP's extra benefits are thinner because the underlying Medicaid contract is thinner. Same federal eligibility, very different real-world situation.
 
-The reason for this gap is money and political will. Medicaid is jointly funded by states and the federal government, and states with lower Federal Medical Assistance Percentages (FMAP) effectively pay more per dollar of benefit. Wealthier states tend to expand more aggressively. I don't say that to be political; it's just the mechanism that produces these disparities.
+The reason for this gap is money and political will. Medicaid is jointly funded by states and the federal government, and states with lower Federal Medical Assistance Percentages (FMAP) effectively pay more per dollar of benefit. Wealthier states tend to expand more aggressively. This is not meant to be political; it's just the mechanism that produces these disparities.
 
 **What to actually do:** Call your State Medicaid agency directly (find them at [Medicaid.gov](https://www.medicaid.gov/about-us/contact-us/contact-state-medicaid/index.html)) and ask specifically what "wrap-around" benefits your state covers for dually eligible Medicare beneficiaries. Ask about dental, vision, non-emergency medical transportation, and home and community-based services. You want specifics, not a brochure summary.
 
@@ -117,7 +117,7 @@ Scenario: consider a 68-year-old retired postal worker from rural Georgia who th
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

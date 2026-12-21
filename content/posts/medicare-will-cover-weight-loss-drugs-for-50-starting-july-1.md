@@ -58,7 +58,7 @@ Early program launches get bumpy. The Humana authorization system is new, and fi
 
 These medications work best paired with lifestyle changes. They're powerful, but they're not magic. Your doctor is the right person to decide if one fits your situation.
 
-The Bridge Program is genuinely historic for Medicare. For eligible Part D enrollees, July 1 opens an actual door. Use the time before your first fill to get the details straight, talk to your doctor, and check your coverage. The $50 copay is real, but only if you meet the eligibility requirements and get through the authorization process correctly. Call 1-800-MEDICARE (1-800-633-4227) or visit Medicare.gov if you need help with your specific plan before July.
+The Bridge Program is historic for Medicare. For eligible Part D enrollees, July 1 opens an actual door. Use the time before the first fill to get the details straight, talk to a doctor, and check coverage. The $50 copay is real, but only if the eligibility requirements are met and the authorization process is completed correctly. Call 1-800-MEDICARE (1-800-633-4227) or visit Medicare.gov for help with a specific plan before July.
 
 ## Sources
 
@@ -76,7 +76,7 @@ The Bridge Program is genuinely historic for Medicare. For eligible Part D enrol
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

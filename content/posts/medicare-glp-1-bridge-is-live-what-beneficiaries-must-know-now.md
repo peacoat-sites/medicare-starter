@@ -15,7 +15,7 @@ affiliate_disclosure: true
 lastmod: 2026-11-24T12:00:00Z
 ---
 
-Most of the early coverage on the Medicare GLP-1 Bridge zeroed in on one number: $50 a month. That's real, and for many Medicare beneficiaries who've been paying hundreds out of pocket for Wegovy or Zepbound, it's genuinely significant. But the program that launched July 1, 2026 is more complicated than that headline suggests, and the complications matter right now, before beneficiaries and their doctors get tripped up by them.
+Most of the early coverage on the Medicare GLP-1 Bridge zeroed in on one number: $50 a month. That's real, and for many Medicare beneficiaries who've been paying hundreds out of pocket for Wegovy or Zepbound, it's significant. But the program that launched July 1, 2026 is more complicated than that headline suggests, and the complications matter right now, before beneficiaries and their doctors get tripped up by them.
 
 Here's what's actually happening, and what you need to know if you're considering enrolling or already taking one of these medications.
 
@@ -86,7 +86,7 @@ This program is a genuine opportunity for the right patients, and the 18-month w
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -49,7 +49,7 @@ The bill's supporters are candid about its chances this year: passage in 2026 is
 
 That's a legitimate objection, not a talking point. Medicare's long-term solvency is a real concern, and adding a major new benefit without a clear funding mechanism is a serious policy question. Where does the money come from? The bill's sponsors haven't outlined a fully scored offset yet, which gives fiscal hawks plenty of room to pump the brakes.
 
-There's also an indirect cost worth thinking through. If traditional Medicare adds a spending cap, some people currently enrolled in Medicare Advantage might switch back to traditional Medicare, drawn by comparable or better protection at lower cost. That migration could increase federal Medicare spending beyond the direct cost of the cap itself. Modeling these second-order effects is genuinely difficult.
+There's also an indirect cost worth thinking through. If traditional Medicare adds a spending cap, some people currently enrolled in Medicare Advantage might switch back to traditional Medicare, drawn by comparable or better protection at lower cost. That migration could increase federal Medicare spending beyond the direct cost of the cap itself. Modeling these second-order effects is difficult.
 
 None of this means the idea is wrong. It means the idea is expensive, and expense requires a plan.
 
@@ -79,7 +79,7 @@ The Medicare Cost Cap Act is unlikely to become law this year. But it names a re
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

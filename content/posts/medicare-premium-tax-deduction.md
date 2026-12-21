@@ -40,7 +40,7 @@ Let's be honest about who this deduction is worth pursuing. For most retirees wi
 
 If you have significant medical expenses beyond premiums, things like dental work, [hearing aids](/does-medicare-cover-hearing-aids/), long-term care insurance premiums, or prescription costs, the picture changes. Those stack on top of your Medicare premiums and may push you past both the 7.5% floor and the standard deduction. That's the scenario where itemizing pays off.
 
-[Self-employed people](/medicare-for-self-employed-people/) are in a genuinely different position. If you're running a business and paying Medicare premiums, you can deduct them as an adjustment to income on Schedule 1 of Form 1040, Line 17. No itemizing. No 7.5% hurdle. The only catch: you can't deduct more than your net self-employment income, and you can't take this deduction for any month you were eligible to enroll in an employer-sponsored health plan (through your spouse's job, for example).
+[Self-employed people](/medicare-for-self-employed-people/) are in a different position. If you're running a business and paying Medicare premiums, you can deduct them as an adjustment to income on Schedule 1 of Form 1040, Line 17. No itemizing. No 7.5% hurdle. The only catch: you can't deduct more than your net self-employment income, and you can't take this deduction for any month you were eligible to enroll in an employer-sponsored health plan (through your spouse's job, for example).
 
 ## What Premiums Qualify
 
@@ -107,7 +107,7 @@ One scenario worth flagging: if you became eligible for Medicare mid-year while 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

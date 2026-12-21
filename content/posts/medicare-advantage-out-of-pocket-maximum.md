@@ -52,7 +52,7 @@ To understand how Medicare Advantage fits into the bigger picture, [how Medicare
 
 This one catches people off guard. Original Medicare (Part A and Part B) has no out-of-pocket maximum. Period. If you had a catastrophic health year on Original Medicare alone, your costs could theoretically be infinite. That's why most Original Medicare enrollees buy a Medigap policy (Medicare Supplement Insurance) to plug the holes.
 
-Medicare Advantage works differently. Instead of layering on a supplement, the Advantage plan itself bakes in the MOOP as built-in protection. For someone expecting significant medical expenses in a given year, that cap can be genuinely lifesaving financially.
+Medicare Advantage works differently. Instead of layering on a supplement, the Advantage plan itself bakes in the MOOP as built-in protection. For someone expecting significant medical expenses in a given year, that cap can be financially lifesaving.
 
 But both options have tradeoffs. [Comparing Medicare Advantage vs. Original Medicare](/medicare-advantage-vs-original-medicare/) lays out which structure fits your health situation and budget better.
 
@@ -130,7 +130,7 @@ Your MOOP is one of the most important numbers in Medicare Advantage, yet it's i
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

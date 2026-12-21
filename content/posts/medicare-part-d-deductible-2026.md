@@ -29,7 +29,7 @@ $615. That's the most any standard Medicare Part D plan can charge you as a dedu
 
 Part D is Medicare's prescription drug coverage, and the deductible is the amount you pay out of pocket for covered drugs before your plan starts sharing the cost. Many people assume every plan charges the maximum. That's not true. Some plans charge nothing. Others land somewhere in the middle. The difference matters, especially if you fill prescriptions regularly in January.
 
-The good news is that the 2026 rules have one genuinely significant change working in your favor: a $2,100 annual out-of-pocket cap. Once you've spent $2,100 on covered drugs under Part D, your costs drop to zero for the rest of the year. That cap didn't exist a few years ago, and it changes how you should think about the deductible within the broader picture of your drug costs.
+The good news is that the 2026 rules have one significant change working in your favor: a $2,100 annual out-of-pocket cap. Once you've spent $2,100 on covered drugs under Part D, your costs drop to zero for the rest of the year. That cap didn't exist a few years ago, and it changes how you should think about the deductible within the broader picture of your drug costs.
 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The 2026 Part D maximum deductible is $615; individual plans may charge less or nothing.</li><li style="margin:5px 0">The 2026 Part D out-of-pocket cap is $2,100; after that, covered drugs cost you nothing.</li><li style="margin:5px 0">Deductibles typically apply to Tier 3-5 (non-preferred and specialty) drugs; Tier 1-2 generics are often exempt.</li><li style="margin:5px 0">You can compare deductibles at Medicare.gov's Plan Finder tool, using your actual drug list.</li><li style="margin:5px 0">Low-income subsidy (Extra Help) recipients pay little or no deductible regardless of their plan's standard structure.</li></ul></div>
@@ -60,7 +60,7 @@ The relationship between premium and deductible is real but imperfect. A plan wi
 
 ## How the $2,100 out-of-pocket cap reshapes the math
 
-Before 2025, Part D had a [coverage gap](/medicare-coverage-gaps/) (the "donut hole") that many people found genuinely confusing and expensive. That's gone now. The 2026 structure is simpler: deductible phase, initial coverage phase, and then catastrophic coverage once you hit the $2,100 out-of-pocket cap.
+Before 2025, Part D had a [coverage gap](/medicare-coverage-gaps/) (the "donut hole") that many people found confusing and expensive. That's gone now. The 2026 structure is simpler: deductible phase, initial coverage phase, and then catastrophic coverage once you hit the $2,100 out-of-pocket cap.
 
 **Example:** Assume you take one brand-name drug in Tier 3 that costs $200/month at the pharmacy counter, and your plan has a $400 deductible with a 25% coinsurance after that.
 
@@ -109,7 +109,7 @@ Some people try to stock up on brand-name medications in December to push dollar
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -48,7 +48,7 @@ Here is what the comparison shows once you look past the premium, because a few 
 
 Medicare Advantage (MA) plans, sometimes called Medicare Part C, bundle your hospital coverage (Part A), medical coverage (Part B), and usually prescription drugs into a single plan run by a private insurer. Medicare Supplement plans, also called Medigap, work alongside Original Medicare and pay costs that Medicare doesn't cover, things like deductibles, copays, and coinsurance. They're completely different structures, which makes comparing them tricky.
 
-Right now, in 2026, many Medicare Advantage plans carry a $0 monthly premium, and some include dental, vision, and hearing benefits that Medigap doesn't touch. That's genuinely appealing. Meanwhile, a Medigap Plan G for a 65-year-old in a mid-sized city might run anywhere from $100 to $200 a month depending on the insurer and the state. Add the Part B premium (currently $202.90 a month for most people) and you're looking at a larger monthly outlay, though keep in mind that Medicare Advantage enrollees pay the Part B premium too.
+Right now, in 2026, many Medicare Advantage plans carry a $0 monthly premium, and some include dental, vision, and hearing benefits that Medigap doesn't touch. That's appealing. Meanwhile, a Medigap Plan G for a 65-year-old in a mid-sized city might run anywhere from $100 to $200 a month depending on the insurer and the state. Add the Part B premium (currently $202.90 a month for most people) and you're looking at a larger monthly outlay, though keep in mind that Medicare Advantage enrollees pay the Part B premium too.
 
 But here's where the comparison gets complicated. Medicare Advantage plans have cost-sharing built in. That means copays every time you see a specialist, coinsurance when you're admitted to a hospital, and an [out-of-pocket maximum](/how-to-compare-medicare-plans-cost/) that can legally be as high as $9,250 for in-network services in 2026 (and higher still if you go out of network). Medigap Plan G, on the other hand, covers almost everything after the Part B deductible ($283 in 2026), meaning your exposure beyond that deductible is essentially zero once you've paid your monthly premiums.
 
@@ -56,25 +56,25 @@ So the real question isn't "which plan has the lower premium?" It's "what do I e
 
 ## Where Medigap wins, and who it wins for
 
-I'll be honest: for people with serious, ongoing health conditions, heart disease, diabetes requiring regular specialist visits, cancer, anything that means frequent hospitalizations or outpatient procedures, a Medigap plan almost always comes out ahead on total cost. The math isn't even close once you start adding up the per-visit copays and coinsurance on an MA plan.
+For people with serious, ongoing health conditions, such as heart disease, diabetes requiring regular specialist visits, cancer, or anything that means frequent hospitalizations or outpatient procedures, a Medigap plan almost always comes out ahead on total cost. The math is not close once the per-visit copays and coinsurance on an MA plan are added up.
 
 For example, consider a hip replacement scenario. On a Medicare Advantage plan, costs can include per-day hospital copays and coinsurance on surgical facility fees, which can add up to thousands of dollars for a single procedure, though never more than the plan's out-of-pocket maximum. On a Medigap Plan G, after the [Part B deductible](/medicare-deductible-2026/), you would owe essentially nothing beyond the monthly premiums already paid. At $150 a month in Medigap premiums, a year costs $1,800. The protection is clear.
 
 Watch the annual out-of-pocket maximum on MA plans. Plans with low maximums still exist, but the legal ceiling is high ($9,250 in-network in 2026), and many enrollees don't realize their maximum applies only to in-network costs. Check the maximum on any plan you are considering, and ask whether it covers out-of-network care.
 
-Medigap also gives you something that's almost impossible to put a dollar value on: freedom. You can see any doctor in the country who accepts Medicare. No network restrictions, no referral requirements for specialists, no prior authorization for most services. For anyone who travels frequently, winters in a different state, or lives in a rural area with limited specialists, that flexibility is a real financial consideration, not just a lifestyle preference. Getting stuck out-of-network on an MA plan in the middle of a health event can be genuinely expensive.
+Medigap also gives you something that's almost impossible to put a dollar value on: freedom. You can see any doctor in the country who accepts Medicare. No network restrictions, no referral requirements for specialists, no prior authorization for most services. For anyone who travels frequently, winters in a different state, or lives in a rural area with limited specialists, that flexibility is a real financial consideration, not just a lifestyle preference. Getting stuck out-of-network on an MA plan in the middle of a health event can be expensive.
 
 The catch with Medigap is underwriting. If you miss your initial open enrollment window (the six months starting the month you turn 65 and enroll in Part B), insurers in most states can reject you or charge you more based on health history. So the person who "waits to see" and enrolls in a $0 MA plan at 65, then tries to switch to Medigap at 68 with new health conditions, may find themselves stuck. That's one of the most consequential decisions in Medicare, and it doesn't get enough attention.
 
 ## Where Medicare Advantage wins, and who it wins for
 
-Healthy people with limited healthcare needs and genuine financial constraints can do well with Medicare Advantage, and I don't want to dismiss that.
+Healthy people with limited healthcare needs and financial constraints can do well with Medicare Advantage, and that should not be dismissed.
 
 If your total annual healthcare spending in a typical year is two or three primary care visits, one or two specialists, and a modest prescription regimen, an MA plan's copays might cost you $600 to $1,200 a year out-of-pocket. Compare that to $1,500 to $2,400 in annual Medigap premiums (depending on your plan and location) plus a drug plan premium, and the MA plan actually is cheaper for you specifically.
 
 The extra benefits matter too. Some MA plans cover $2,000 a year in dental benefits, gym memberships, and over-the-counter allowances. If you're actually using those benefits, they have real dollar value that belongs in your total cost comparison.
 
-Where I'd push back on the conventional wisdom is this: people overestimate how predictable their health will be. You can be perfectly healthy at 65 and have a stroke at 68. The $0 premium you saved over three years might not offset one serious hospitalization with MA cost-sharing. I'm not saying that to scare anyone. I'm saying that when you're comparing these plans, the "worst case" scenario deserves as much attention as the "typical year" scenario.
+One point where the conventional wisdom falls short is this: people overestimate how predictable their health will be. You can be perfectly healthy at 65 and have a stroke at 68. The $0 premium saved over three years might not offset one serious hospitalization with MA cost-sharing. This is not meant to scare anyone. When comparing these plans, the "worst case" scenario deserves as much attention as the "typical year" scenario.
 
 The network issue also affects costs more than people expect. Prescription drug formularies on MA plans change annually. Your drug might be covered at a low tier in 2026 and shift to a higher tier next year, changing your monthly drug cost meaningfully. With Original Medicare and a standalone Part D drug plan (the setup Medigap users typically have), you have more flexibility to switch drug plans during open enrollment without disrupting your medical coverage.
 
@@ -90,7 +90,7 @@ For Medigap, the math is simpler: annual premiums plus the Part B deductible (cu
 
 Compare your expected typical-year total and your realistic worst-case total for both options. That's the comparison that matters.
 
-[The State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased counseling in every state, and their counselors can sit down with you and run these numbers using your actual medications and doctors. It's genuinely one of the most underused resources in Medicare. Similarly, [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) has solid comparison tools and plan guides that can help you think through these scenarios if you prefer to research independently first.
+[The State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased counseling in every state, and their counselors can sit down with you and run these numbers using your actual medications and doctors. It's one of the most underused resources in Medicare. Similarly, [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) has solid comparison tools and plan guides that can help you think through these scenarios if you prefer to research independently first.
 
 One more thing: get quotes from multiple Medigap insurers for the same plan letter. Plan G from one company is identical in benefits to Plan G from another company (that's federal law), but premiums can vary by 40% or more between insurers for the same person.
 
@@ -109,7 +109,7 @@ One more thing: get quotes from multiple Medigap insurers for the same plan lett
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

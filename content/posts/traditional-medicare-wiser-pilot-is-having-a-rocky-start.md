@@ -17,7 +17,7 @@ affiliate_disclosure: true
 
 If you live in Arizona, New Jersey, Ohio, Oklahoma, Texas, or Washington and you have traditional Medicare, there's a good chance you've already heard something about this. Maybe your doctor's office called to say a procedure needs approval now. Maybe you're waiting on a back injection that used to go through without a second thought. Or maybe you haven't been affected yet but you're worried, because you chose traditional Medicare specifically to avoid the prior authorization headaches that [Medicare Advantage plans](/best-medicare-advantage-plans/) are famous for. That was a reasonable choice. It's just that the rules changed in January 2026, and a lot of people are only now finding out.
 
-If you're confused and frustrated by this, you're not missing something obvious. This is genuinely new, and it caught a lot of providers off guard too. The program is called WISeR, which stands for Wasteful and Inappropriate Service Reduction. It launched January 1, 2026, under the Centers for Medicare and Medicaid Services, commonly called CMS. It's a pilot program, meaning it's being tested before any decision is made to expand it. The pilot runs through December 31, 2031, covering roughly 6.4 million [traditional Medicare](/traditional-medicare-has-no-spending-cap-a-new-bill-would-change-that/) beneficiaries across those six states. And seven months in, it is not going smoothly.
+If you're confused and frustrated by this, you're not missing something obvious. This is new, and it caught a lot of providers off guard too. The program is called WISeR, which stands for Wasteful and Inappropriate Service Reduction. It launched January 1, 2026, under the Centers for Medicare and Medicaid Services, commonly called CMS. It's a pilot program, meaning it's being tested before any decision is made to expand it. The pilot runs through December 31, 2031, covering roughly 6.4 million [traditional Medicare](/traditional-medicare-has-no-spending-cap-a-new-bill-would-change-that/) beneficiaries across those six states. And seven months in, it is not going smoothly.
 
 A June 2026 report from Yahoo Finance and a July 2026 analysis from Rise Health both documented real, on-the-ground problems: AI-generated denials, long waits for doctors to reach a live reviewer, and patients sitting in pain while paperwork crawls through the system. Reports describe patients, including one in Arizona with severe back pain, who received two AI-generated denials before finally getting relief. That's not an edge case. That's a preview of what the system looks like when it doesn't work the way it was designed to.
 
@@ -53,9 +53,9 @@ It's a meaningful concession, but it doesn't help you today if your doctor isn't
 
 ## What You Can Do Right Now
 
-If you're in one of the six pilot states and you have a procedure coming up that might fall under the WISeR list, here's what I'd tell a family member: talk to your doctor's office before the appointment and ask whether prior authorization is required. Don't assume. Ask explicitly.
+If you're in one of the six pilot states and you have a procedure coming up that might fall under the WISeR list, the practical advice is to talk to your doctor's office before the appointment and ask whether prior authorization is required. Don't assume. Ask explicitly.
 
-If a prior authorization request is denied, you have appeal rights. You can request a redetermination, and your doctor can request a peer-to-peer review with a human clinician. These processes take time, which is genuinely frustrating, but they exist and they work more often than people expect. Document everything. Get denial notices in writing.
+If a prior authorization request is denied, you have appeal rights. You can request a redetermination, and your doctor can request a peer-to-peer review with a human clinician. These processes take time, which is frustrating, but they exist and they work more often than people expect. Document everything. Get denial notices in writing.
 
 If you're unsure about your rights or want help understanding a denial letter, call 1-800-MEDICARE or visit Medicare.gov. You can also contact your State Health Insurance Assistance Program, known as SHIP, for free one-on-one counseling. GoodRx's July 2026 guide on Medicare prior authorization is also a helpful plain-English breakdown of the current rules.
 
@@ -84,7 +84,7 @@ The WISeR pilot was designed to reduce unnecessary spending, and that's a goal w
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

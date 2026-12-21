@@ -21,7 +21,7 @@ faqs:
   - q: "Does working part-time affect my Medicare enrollment requirements?"
     a: "Part-time employment generally doesn't protect you from Medicare enrollment rules. What matters is whether you have employer-sponsored insurance that qualifies as primary coverage, not whether you're working full or part-time. A part-time job with no health benefits offers no protection from the late enrollment penalty."
   - q: "If my employer plan is better than Medicare, do I still need to enroll?"
-    a: "If you work for a large employer (20+), your employer plan is primary and Medicare would be secondary anyway, so many people in this situation do delay Part B to avoid the premium. But enrolling in Part A is still usually smart since it's free and adds a secondary safety net for hospitalizations. The decision on Part B is genuinely case-by-case and worth discussing with a SHIP counselor."
+    a: "If you work for a large employer (20+), your employer plan is primary and Medicare would be secondary anyway, so many people in this situation do delay Part B to avoid the premium. But enrolling in Part A is still usually smart since it's free and adds a secondary safety net for hospitalizations. The decision on Part B is case-by-case and worth discussing with a SHIP counselor."
   - q: "Can I drop Medicare if I go back to work after retirement?"
     a: "Yes. If you return to work and gain employer-sponsored coverage through a company with 20 or more employees, you can drop Part B without penalty and re-enroll later using a Special Enrollment Period. Part A can't be voluntarily dropped as easily if you're already receiving Social Security benefits. This is worth a conversation with Medicare directly (1-800-MEDICARE) before you make any changes."
 ---
@@ -70,7 +70,7 @@ That last row trips people up constantly. COBRA coverage after you leave a job d
 
 ## The COBRA Trap and Other Classic Mistakes
 
-Speaking of which, let me walk through a few scenarios with real outcomes so the stakes are obvious.
+The scenarios below show real outcomes so the stakes are obvious.
 
 **Scenario 1: Retired to COBRA, delayed Part B**
 Consider a 65-year-old who leaves a job at a 500-employee company and chooses COBRA. She assumes COBRA extends her Special Enrollment Period. It doesn't. She delays Part B for 18 months. → She owes a permanent 10% penalty on her Part B premium, roughly an extra $20/month for the rest of her life. Over 20 years, that's $4,800 in unnecessary costs.
@@ -117,7 +117,7 @@ Also worth saying clearly: turning 65 is not the same thing as Medicare being au
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

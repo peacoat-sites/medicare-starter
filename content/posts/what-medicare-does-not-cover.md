@@ -27,7 +27,7 @@ lastmod: 2026-11-26
 ---
 You just turned 65, signed up for Medicare, and felt pretty confident about your coverage. Then your dentist mentions you need a crown. Your eye doctor recommends new glasses. Your doctor suggests three months of physical therapy at a skilled nursing facility. You pull out your Medicare card, expecting it to handle most of this. It won't.
 
-This is the moment millions of seniors discover that Medicare, despite being genuinely generous in many ways, has some surprisingly large gaps. Knowing what those gaps are before you need care is the difference between a manageable bill and a financial shock that derails your retirement.
+This is the moment millions of seniors discover that Medicare, despite being generous in many ways, has some surprisingly large gaps. Knowing what those gaps are before you need care is the difference between a manageable bill and a financial shock that derails your retirement.
 
 ## The Big Four: Dental, Vision, Hearing, and Long-Term Care
 
@@ -138,7 +138,7 @@ Medicare is remarkable. Medicare still changes many people's lives for the bette
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -58,7 +58,7 @@ A few things worth knowing that aren't obvious from the table: Level 3 (the ALJ 
 
 ## How to Actually File the Dispute: Step by Step
 
-This is where I want to get specific, because the generic advice out there is often vague to the point of uselessness.
+This is where specifics matter, because the generic advice out there is often vague to the point of uselessness.
 
 **Step 1: Get your MSN or EOB and find the claim in question.** The MSN shows a claim number, the service date, what was billed, and the reason code for the denial. Write down that reason code. It matters.
 
@@ -78,7 +78,7 @@ Or consider a man disputing a skilled nursing facility discharge who takes his c
 
 This is the source of many denials. Medicare uses a specific definition: a service is medically necessary if it's "reasonable and necessary for the diagnosis or treatment of illness or injury." Sounds clear. It isn't.
 
-Medicare contractors, who are private companies paid by the government to process claims, sometimes apply Local Coverage Determinations (LCDs) that are stricter than what your doctor ordered. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes all LCDs publicly. I'd encourage you to look up the LCD for whatever service was denied, because sometimes the denial is based on missing documentation rather than the service itself being uncovered. That's actually good news, because it means adding the right documentation can reverse the denial at Level 1 without a fight.
+Medicare contractors, who are private companies paid by the government to process claims, sometimes apply Local Coverage Determinations (LCDs) that are stricter than what your doctor ordered. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes all LCDs publicly. Looking up the LCD for whatever service was denied is a good idea, because sometimes the denial is based on missing documentation rather than the service itself being uncovered. That's actually good news, because it means adding the right documentation can reverse the denial at Level 1 without a fight.
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style>
 
@@ -111,7 +111,7 @@ One common mistake is calling Medicare first and hoping the problem resolves fas
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

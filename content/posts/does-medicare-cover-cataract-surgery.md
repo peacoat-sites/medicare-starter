@@ -56,7 +56,7 @@ Here's a realistic cost comparison depending on your coverage situation:
 | Medicare Advantage (Part C) | Varies by plan; often a copay of $150-$400 per eye | Varies; some plans have allowances | Check your specific plan's Summary of Benefits |
 | Medicare Advantage + premium lens | Same copay for base surgery | Usually still out of pocket | Confirm with your plan before surgery |
 
-I want to be honest: the specific dollar amounts for the Medicare-approved rate on cataract surgery are not publicly listed in one easy place. The Centers for Medicare & Medicaid Services (CMS) sets physician fee schedule amounts by CPT code and by geographic region, and they change annually. Your surgeon's billing office can tell you the exact expected Medicare-approved rate for your zip code. Ask them to run a cost estimate before your surgery date. They do this regularly and it's a normal request.
+The specific dollar amounts for the Medicare-approved rate on cataract surgery are not publicly listed in one easy place. The Centers for Medicare & Medicaid Services (CMS) sets physician fee schedule amounts by CPT code and by geographic region, and they change annually. Your surgeon's billing office can tell you the exact expected Medicare-approved rate for your zip code. Ask them to run a cost estimate before your surgery date. They do this regularly and it's a normal request.
 
 These figures reflect typical ranges for the base surgery with a standard lens. Your actual numbers will differ based on your region, whether you use a hospital outpatient department (which generally costs more than an ASC under Medicare's fee schedules), and whether you've already met your annual deductible.
 
@@ -72,7 +72,7 @@ These figures reflect typical ranges for the base surgery with a standard lens. 
 
 Do not let anyone rush you into a premium lens. Take at least a few days to think it over before you agree to an upgrade. A standard monofocal IOL produces excellent vision outcomes for the vast majority of people. The evidence that multifocal IOLs reduce overall glasses dependence is real, but so is the evidence that a small percentage of patients experience halos, glare, or reduced contrast sensitivity with multifocal lenses that they don't with monofocals. Multifocal IOLs can improve spectacle independence compared to monofocals, but patient satisfaction is not always higher because of those visual side effects.
 
-If you have significant astigmatism, a toric lens is often genuinely worth discussing. If you're very motivated to be free of reading glasses, a multifocal or extended depth-of-focus lens might suit you. But go in knowing that Medicare won't cover the upgrade cost, the price is often $1,500 to $3,000+ per eye above what Medicare pays, and the visual tradeoffs are real for some patients. It's a personal decision, and a good surgeon will give you time to make it without pressure.
+If you have significant astigmatism, a toric lens is often worth discussing. If you're very motivated to be free of reading glasses, a multifocal or extended depth-of-focus lens might suit you. But go in knowing that Medicare won't cover the upgrade cost, the price is often $1,500 to $3,000+ per eye above what Medicare pays, and the visual tradeoffs are real for some patients. It's a personal decision, and a good surgeon will give you time to make it without pressure.
 
 ## Before Surgery: Four Things to Verify
 
@@ -104,7 +104,7 @@ That fourth step is easy to overlook. The form goes in front of you, everything 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

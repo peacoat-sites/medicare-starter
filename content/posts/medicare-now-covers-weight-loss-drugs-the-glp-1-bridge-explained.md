@@ -62,7 +62,7 @@ The NCOA (National Council on Aging) has published a detailed breakdown of the p
 
 One honest caution: because the Bridge runs outside normal Part D channels, some pharmacies and provider offices may still be learning how to process these claims. Patience and persistence will matter.
 
-This is genuinely new ground for Medicare, and for many people living with obesity-related conditions, it's the first real opening they've had. Whether it leads to a permanent change in federal law is still an open question, but for right now, through the end of 2027, access exists that didn't exist before. That's worth paying attention to.
+This is new ground for Medicare, and for many people living with obesity-related conditions, it's the first real opening they've had. Whether it leads to a permanent change in federal law is still an open question, but for right now, through the end of 2027, access exists that didn't exist before. That's worth paying attention to.
 
 ## Sources
 
@@ -81,7 +81,7 @@ This is genuinely new ground for Medicare, and for many people living with obesi
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

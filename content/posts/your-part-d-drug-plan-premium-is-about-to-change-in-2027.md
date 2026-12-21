@@ -56,7 +56,7 @@ Open Enrollment for Medicare runs October 15 through December 7, 2026. That dead
 
 First, pull up your current plan's 2027 premium. Plans are required to send Annual Notice of Change letters, and those should have arrived or will arrive soon. The new premium will be listed there. Then go to Medicare.gov and use the Plan Finder tool to compare what else is available in your zip code for 2027. Put your actual medications in. The cheapest premium isn't always the best deal once you factor in copays and deductibles for your specific drugs.
 
-Second, if you think you might qualify for Extra Help (income and resource limits apply), call 1-800-MEDICARE or visit socialsecurity.gov. Extra Help can dramatically reduce what you pay for drugs and premiums. Forbes noted in July 2026 that many people who qualify for Extra Help don't know it, which is a genuinely fixable problem.
+Second, anyone who thinks they might qualify for Extra Help (income and resource limits apply) can call 1-800-MEDICARE or visit socialsecurity.gov. Extra Help can dramatically reduce what you pay for drugs and premiums. Forbes noted in July 2026 that many people who qualify for Extra Help don't know it, which is a fixable problem.
 
 Third, if you're in a rural area, ask a State Health Insurance Assistance Program counselor, called a SHIP counselor, what standalone options exist for your county. SHIP counseling is free and unbiased. Find your local counselor at shiphelp.org.
 
@@ -81,7 +81,7 @@ The expiration of this subsidy isn't a catastrophe for every single Part D enrol
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

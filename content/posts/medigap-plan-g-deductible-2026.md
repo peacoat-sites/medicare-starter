@@ -105,7 +105,7 @@ The [best Medicare Supplement companies](/best-medicare-supplement-companies/) p
 Plan G doesn't cover prescriptions. You need a separate Part D plan or a standalone drug plan. Don't skip this. Late enrollment penalties in Part D stick with you for years.
 
 **Step 5: Consider a SHIP counselor.**
-SHIP (State Health Insurance Assistance Program) offers free, unbiased counseling from trained volunteers. They don't sell anything. They just help you understand your options. It's genuinely excellent and totally free.
+SHIP (State Health Insurance Assistance Program) offers free, unbiased counseling from trained volunteers. They don't sell anything. They just help you understand your options. It's excellent and totally free.
 
 ---
 
@@ -138,7 +138,7 @@ Plan G delivers comprehensive coverage and wide availability in a single package
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

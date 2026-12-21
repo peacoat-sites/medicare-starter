@@ -15,7 +15,7 @@ slug: "medicare-ship-counselors-by-state"
 affiliate_disclosure: true
 faqs:
   - q: "Is SHIP counseling really free, or is there a catch?"
-    a: "It's genuinely free. SHIP programs are funded by federal grants, and counselors are prohibited from selling insurance or accepting compensation from insurance companies. There is no catch and no sales pitch."
+    a: "It's free. SHIP programs are funded by federal grants, and counselors are prohibited from selling insurance or accepting compensation from insurance companies. There is no catch and no sales pitch."
   - q: "Can a SHIP counselor help me if I'm already enrolled in Medicare?"
     a: "Yes, and that's actually a common use case. Counselors help people review their current coverage, switch plans during Open Enrollment, appeal denied claims, and apply for cost-reduction programs like Extra Help or Medicare Savings Programs."
   - q: "What's the difference between SHIP and calling 1-800-MEDICARE?"
@@ -114,7 +114,7 @@ AARP's Medicare resource center at [aarp.org/health/medicare-insurance](https://
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, this site earns a small commission from qualifying purchases at no extra cost to you. Only products that support the topics covered in this article are recommended.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

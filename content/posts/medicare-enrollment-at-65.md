@@ -14,7 +14,7 @@ faqs:
  - q: "What happens if I miss my Initial Enrollment Period?"
    a: "You can still sign up during the General Enrollment Period (January 1 through March 31 each year), your coverage starts the first day of the month after you sign up, and you'll owe a late enrollment penalty on your Part B premium. The penalty is 10% for every full 12-month period you were late, and it's permanent."
  - q: "Can I enroll in Medicare online?"
-   a: "Yes. Go to Medicare.gov and apply through your my Social Security account. It takes about 10 minutes and you receive a confirmation immediately. This is genuinely easier than calling or visiting an office."
+   a: "Yes. Go to Medicare.gov and apply through your my Social Security account. It takes about 10 minutes and you receive a confirmation immediately. This is easier than calling or visiting an office."
  - q: "Is Medicare free at 65?"
    a: "Part A is premium-free for most people. Part B has a standard premium of $202.90 a month in 2026, higher if your income exceeds certain thresholds. You'll also pay deductibles, copays, and coinsurance unless you have a supplement plan. 'Free' is a word Medicare's marketing leans on harder than it should."
  - q: "When can I change my Medicare plan after I enroll?"
@@ -25,7 +25,7 @@ author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
 lastmod: 2026-11-26
 ---
-Most people miss their Medicare enrollment window not because they're careless, but because the rules are genuinely confusing and the official guidance buries the deadline math in bureaucratic language. Let me fix that.
+Most people miss their Medicare enrollment window not because they're careless, but because the rules are confusing and the official guidance buries the deadline math in bureaucratic language. This article aims to fix that.
 
 You turn 65. You have exactly seven months to sign up for Medicare without penalty. That window opens three months before your birthday month, includes your birthday month, and closes three months after. Miss it, and you could pay a 10% surcharge on your Part B premium for every 12-month period you were late. That surcharge doesn't go away. You carry it for life.
 
@@ -71,7 +71,7 @@ If your modified adjusted gross income from two years prior (your 2024 tax retur
 
 Two years prior. So if you retire at 63 and your income drops, Medicare looks at your 63-year-old income when you enroll at 65. This stings a lot of recently retired professionals who had a high-earning final year.
 
-The fix: you can appeal IRMAA if you've had a "life-changing event" like retirement. File form SSA-44 with Social Security. It's not guaranteed, but it works for most people whose income genuinely dropped.
+The fix: you can appeal IRMAA if you've had a "life-changing event" like retirement. File form SSA-44 with Social Security. It's not guaranteed, but it works for most people whose income dropped.
 
 ## Medigap, Advantage, or Bare Original Medicare?
 
@@ -81,15 +81,15 @@ When you first enroll in Part B, you have a [six-month Medigap Open Enrollment P
 
 After that window closes, insurers in most states can reject you, or charge you dramatically more, based on your health. There's no annual re-enrollment period for Medigap the way there is for Advantage or Part D. Once you're locked out, you're often locked out.
 
-I lean toward telling people to take this window seriously. If you're 65 and healthy, you might look at Medigap Plan G premiums and think "why am I paying $150 to $200 a month when I feel fine?" But the point of that window is to lock in coverage before you're not fine. People who buy Medigap at 65 and then develop a serious illness in their 70s are extremely glad they did. People who try to switch to Medigap after a cancer diagnosis often can't.
+Taking this window seriously is generally wise. If you're 65 and healthy, you might look at Medigap Plan G premiums and think "why am I paying $150 to $200 a month when I feel fine?" But the point of that window is to lock in coverage before you're not fine. People who buy Medigap at 65 and then develop a serious illness in their 70s are extremely glad they did. People who try to switch to Medigap after a cancer diagnosis often can't.
 
 Medicare Advantage has lower upfront premiums, dental, vision, sometimes a gym membership. The tradeoff: network restrictions and prior authorization requirements tend to bite harder as your healthcare needs increase.
 
-For an independent comparison of Medigap plans, the [*Medicare Supplement Insurance* book from NOLO](https://www.nolo.com/) is genuinely useful. (Note: this site may earn a commission on purchases.) For free, unbiased help with zero financial incentives, your state's [SHIP (State Health Insurance Assistance Program)](https://www.shiphelp.org/) offers one-on-one counseling at no charge. These are trained volunteers who have no stake in what you choose.
+For an independent comparison of Medigap plans, the [*Medicare Supplement Insurance* book from NOLO](https://www.nolo.com/) is useful. (Note: this site may earn a commission on purchases.) For free, unbiased help with zero financial incentives, your state's [SHIP (State Health Insurance Assistance Program)](https://www.shiphelp.org/) offers one-on-one counseling at no charge. These are trained volunteers who have no stake in what you choose.
 
 ## The Actual Steps, In Order
 
-You're turning 65 in April. Here's how I'd walk through it:
+You're turning 65 in April. Here's how to walk through it:
 
 Start in January. Review whether you have any qualifying employer coverage. If you don't, enroll in Part B before April ends to avoid a gap. Go to Medicare.gov, log into (or create) your my Social Security account, and apply.
 
@@ -130,7 +130,7 @@ The enrollment rules aren't designed to be friendly. They reward people who do a
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, this site earns a small commission from qualifying purchases at no extra cost to you. Only products that support the topics covered in this article are recommended.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

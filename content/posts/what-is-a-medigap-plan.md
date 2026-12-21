@@ -14,7 +14,7 @@ faqs:
  - q: "Can I have both a Medigap plan and Medicare Advantage at the same time?"
    a: "No, and the rules here are firm. Medigap only works with Original Medicare (Parts A and B). If you're enrolled in a Medicare Advantage plan, you can't use a Medigap policy. Insurers are actually prohibited from selling you a Medigap plan if they know you're in Medicare Advantage. These are separate coverage approaches, not layers you can stack."
  - q: "What happens if I miss my Medigap open enrollment window?"
-   a: "In most states, you can still apply for a Medigap plan after your open enrollment period ends, but insurers can use medical underwriting. That means they can reject your application, charge higher premiums based on your health history, or impose waiting periods. The research here is genuinely mixed on how often people get rejected versus approved at higher rates. It depends heavily on your state, the insurer, and your specific health history. This is why acting during the open enrollment window matters so much."
+   a: "In most states, you can still apply for a Medigap plan after your open enrollment period ends, but insurers can use medical underwriting. That means they can reject your application, charge higher premiums based on your health history, or impose waiting periods. The research here is mixed on how often people get rejected versus approved at higher rates. It depends heavily on your state, the insurer, and your specific health history. This is why acting during the open enrollment window matters so much."
  - q: "Are Medigap premiums tax deductible?"
    a: "Potentially, yes. Medigap premiums may be deductible as a medical expense on your federal taxes, but only if your total unreimbursed medical expenses exceed 7.5% of your adjusted gross income, and only if you itemize deductions rather than taking the standard deduction. For most seniors, this threshold isn't reached, but it's worth discussing with a tax professional if you have significant medical costs."
  - q: "Does Medigap cover dental, vision, or hearing?"
@@ -31,9 +31,9 @@ The difference usually comes down to one thing: your neighbor had a Medigap plan
 
 ## What Medigap Actually Is (And What People Get Wrong About It)
 
-Most people think Medicare covers "most" of their healthcare costs. I'll be blunt: that belief costs seniors real money every year.
+Most people think Medicare covers "most" of their healthcare costs. That belief costs seniors real money every year.
 
-Original Medicare, which is Part A (hospital insurance) and Part B (medical insurance), leaves significant gaps. Deductibles. Copayments. Coinsurance. And here's the part that genuinely surprises people: no out-of-pocket maximum at all. You could theoretically keep paying forever.
+Original Medicare, which is Part A (hospital insurance) and Part B (medical insurance), leaves significant gaps. Deductibles. Copayments. Coinsurance. And here's the part that surprises people: no out-of-pocket maximum at all. You could theoretically keep paying forever.
 
 Medigap, also called Medicare Supplement Insurance, is private health insurance designed to fill exactly those gaps. You pay a monthly premium to a private insurance company. They pay what Original Medicare won't. The name is literal. It supplements Medicare. Doesn't replace it.
 
@@ -118,7 +118,7 @@ Approaching 65 or currently in your open enrollment window? Here's the practical
 
 ---
 
-Medigap isn't right for everyone, and the right plan letter isn't the same for every person. But understanding what these plans do, how they're priced, and when you can enroll without medical scrutiny is genuinely valuable knowledge before you need it. The best time to decide is before something goes wrong, not after.
+Medigap isn't right for everyone, and the right plan letter isn't the same for every person. But understanding what these plans do, how they're priced, and when you can enroll without medical scrutiny is valuable knowledge before you need it. The best time to decide is before something goes wrong, not after.
 
 If you're approaching 65 or helping family think through this, talk with a licensed independent Medicare broker and cross-reference their guidance with [Medicare.gov](https://www.medicare.gov/). That's the most practical next step.
 
@@ -137,7 +137,7 @@ If you're approaching 65 or helping family think through this, talk with a licen
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -43,13 +43,13 @@ Here's how the timeline looks for the drugs being negotiated now:
 | Drugs selected for 2029 cycle announced | By February 1, 2027 |
 | 2028 Maximum Fair Prices take effect | January 1, 2028 |
 
-What this means practically: you should have about a full year to review which drugs are covered at negotiated prices before those prices actually hit. That's a meaningful window, and I'd encourage anyone on an expensive specialty drug to mark November 2026 on their calendar and check Medicare.gov or call 1-800-MEDICARE when those prices drop.
+What this means practically: there should be about a full year to review which drugs are covered at negotiated prices before those prices actually hit. That's a meaningful window, and anyone on an expensive specialty drug may want to mark November 2026 on their calendar and check Medicare.gov or call 1-800-MEDICARE when those prices drop.
 
 ## The Proposed Rule: New Guardrails and What They're Trying to Prevent
 
 The first-ever proposed rule for the IRA Medicare Drug Price Negotiation Program was published in the Federal Register on June 16, 2026, a few weeks before the July guidance. As [analyzed by Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/06/cms-issues-first-proposed-rule-for-ira-medicare-drug-price-negotiation), the rule addresses something that policy watchers have been worried about since the program launched: manufacturers finding creative ways to restructure their products to dodge negotiation eligibility altogether.
 
-CMS is proposing new program integrity measures specifically aimed at preventing this. I'll be honest, the details here are technical, but the bottom-line concern is real. If a manufacturer can reformulate a drug, rename it, or change its delivery mechanism just enough to reset its eligibility clock, the savings never materialize for patients. The [proposed rule](/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/) also expands CMS's enforcement authorities to address these scenarios.
+CMS is proposing new program integrity measures specifically aimed at preventing this. The details here are technical, but the bottom-line concern is real. If a manufacturer can reformulate a drug, rename it, or change its delivery mechanism just enough to reset its eligibility clock, the savings never materialize for patients. The [proposed rule](/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/) also expands CMS's enforcement authorities to address these scenarios.
 
 There's also a protection being proposed for small biotechnology companies. The IRA included a statutory exemption for small biotech firms that was always time-limited. That exemption expires after the 2028 applicability year, and CMS is now proposing new protections to fill that gap. The research here is mixed on whether these protections are sufficient, and industry groups are likely to weigh in heavily before the August 17 comment deadline. If you or your prescriber has strong feelings about a specific drug, the public comment process is open to anyone at regulations.gov.
 
@@ -63,7 +63,7 @@ If you receive a physician-administered therapy covered under Part B, ask your d
 
 ## What to Watch For in the Coming Months
 
-The next few months are genuinely the most active period this program has seen. The August 17 comment deadline matters: CMS does read public comments and they sometimes change proposed rules based on them. A final rule is expected in fall 2026. And before November 30, 2026, you'll be able to see the actual negotiated prices for up to 15 more drugs.
+The next few months are the most active period this program has seen. The August 17 comment deadline matters: CMS does read public comments and they sometimes change proposed rules based on them. A final rule is expected in fall 2026. And before November 30, 2026, the actual negotiated prices for up to 15 more drugs will be visible.
 
 If you want to stay current, bookmark Medicare.gov's drug price negotiation page and sign up for CMS email updates. If you take a high-cost medication and want to know whether it might be selected for a future negotiation cycle, that February 1, 2027, deadline for announcing 2029 drugs is your next signpost. And as always, talk to a licensed Medicare counselor or your State Health Insurance Assistance Program (SHIP), a free counseling service available in every state, before making any coverage decisions. This program is still evolving, and personalized guidance from someone who knows your situation is worth seeking out.
 
@@ -85,7 +85,7 @@ If you want to stay current, bookmark Medicare.gov's drug price negotiation page
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

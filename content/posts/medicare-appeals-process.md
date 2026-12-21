@@ -60,7 +60,7 @@ Most people resolve things at Level 1 or 2. Level 5 federal court is rare, and i
 
 ## How to Actually File a Level 1 Appeal
 
-This is where people often freeze, so let me walk through it concretely.
+This is where people often freeze, so here is a concrete walkthrough.
 
 You'll file what's called a Redetermination Request. For [Original Medicare](/original-medicare-now-requires-prior-authorization-in-six-states/), you send it to the Medicare contractor who made the initial decision, that contractor's name and address are right on your denial notice (look for the "Medicare Summary Notice," or MSN). For a Medicare Advantage or Part D plan, you file directly with your plan.
 
@@ -74,13 +74,13 @@ The Medicare contractor then has 60 days to issue a decision. If they don't resp
 
 There's a track for situations where waiting 60 days could seriously harm your health. If you're being discharged from a hospital and you disagree with the decision, or if your Medicare Advantage plan is denying an urgent service, you can request an expedited (fast) appeal. In those cases, decisions must come within 72 hours.
 
-I'll be honest: the expedited process is more stressful. You're usually doing it while you're sick or while a family member is in a hospital bed. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) can connect you with a free local counselor who can help you file quickly. Call 1-800-MEDICARE (1-800-633-4227) and ask for your SHIP program, or go directly to shiphelp.org. Every state has one. Use it.
+The expedited process is more stressful. It usually happens while the person is sick or while a family member is in a hospital bed. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) can connect you with a free local counselor who can help you file quickly. Call 1-800-MEDICARE (1-800-633-4227) and ask for your SHIP program, or go directly to shiphelp.org. Every state has one, and using it is strongly advised.
 
 ## A Real Look at What Happens at Level 2
 
 If Level 1 doesn't go your way, you're now dealing with a QIC, a Qualified Independent Contractor, which is a third-party reviewer with no financial stake in the outcome. This is where a letter from your doctor becomes especially important.
 
-The QIC has 60 days to decide. They'll review everything fresh, the original claim, your Level 1 submission, any new documentation you add. Here's what I'd encourage you to do differently at this stage: ask your doctor to write a letter specifically addressing why the service meets Medicare's "medical necessity" standard. Not a general clinical note. A letter that speaks directly to the Medicare criteria. That framing matters.
+The QIC has 60 days to decide. They'll review everything fresh, the original claim, your Level 1 submission, any new documentation you add. At this stage, it helps to do one thing differently: ask your doctor to write a letter specifically addressing why the service meets Medicare's "medical necessity" standard. Not a general clinical note. A letter that speaks directly to the Medicare criteria. That framing matters.
 
 Worked example: Consider a 74-year-old retired teacher who was denied home health services after a hip replacement. Level 1 denial was upheld. At Level 2, his physical therapist writes a half-page letter explaining that he lives alone, has no caregiver, and that without home visits he poses a fall risk under Medicare's own homebound criteria. The decision is reversed, and he gets 6 weeks of covered home PT.
 
@@ -113,7 +113,7 @@ If you came here feeling a little stuck, or a little angry, that's okay. Take th
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

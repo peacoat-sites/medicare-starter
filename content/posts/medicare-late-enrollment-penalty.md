@@ -63,7 +63,7 @@ Not sure whether your past coverage was creditable? Check any documentation your
 
 ## Who Can Avoid the Penalty: Special Enrollment Periods
 
-This is what people most want to know, and I'll be specific because vague answers don't help.
+This is what people most want to know, and specific answers matter here because vague ones don't help.
 
 You can avoid the Part B and Part D penalties if you qualify for a Special Enrollment Period. The most common qualifying situation is active employer coverage. Not retired coverage, not COBRA, not coverage from a small employer (fewer than 20 employees in most cases). Active coverage through your own employer or a spouse's.
 
@@ -81,11 +81,11 @@ Other situations that can qualify for an SEP include losing Medicaid coverage, l
 
 ## Can the Penalty Be Waived or Reduced?
 
-I want to be especially honest here, because there's a lot of wishful thinking online about this.
+There's a lot of wishful thinking online about this, so it helps to be especially clear and accurate here.
 
 The penalty can sometimes get corrected if Medicare made an error calculating it or if you have documentation of creditable coverage that wasn't properly recorded. That's different from a waiver.
 
-But if you simply missed your enrollment window with no qualifying coverage and no documentation to back you up? The penalty almost never gets waived. The research on whether hardship appeals succeed is mixed, and I wouldn't count on it.
+But if you simply missed your enrollment window with no qualifying coverage and no documentation to back you up? The penalty almost never gets waived. The research on whether hardship appeals succeed is mixed, and counting on one is not advisable.
 
 There's one important exception: the Low Income Subsidy program, also called Extra Help. If you qualify for Extra Help (based on income and assets), Medicare waives the Part D penalty entirely and helps cover your drug plan costs. Worth checking into if your income is limited. Medicare.gov has an eligibility screener that takes about 5 minutes.
 
@@ -105,7 +105,7 @@ Part A's the only one with an end date, and it lasts for twice the number of yea
 
 ---
 
-Getting Medicare enrollment timing right is genuinely one of the most consequential financial decisions a person makes in their 60s, and it almost never gets attention until something goes wrong. If you're in the middle of this decision right now, don't rely solely on what a coworker told you or what you vaguely remember reading. Talk to your local SHIP counselor (it's free in every state), verify your specific situation at Medicare.gov, and if things are complicated, consider paying for a session with a licensed Medicare specialist. The penalty is permanent. The help is available. Use it.
+Getting Medicare enrollment timing right is one of the most consequential financial decisions a person makes in their 60s, and it almost never gets attention until something goes wrong. If you're in the middle of this decision right now, don't rely solely on what a coworker told you or what you vaguely remember reading. Talk to your local SHIP counselor (it's free in every state), verify your specific situation at Medicare.gov, and if things are complicated, consider paying for a session with a licensed Medicare specialist. The penalty is permanent. The help is available. Use it.
 
 ---
 
@@ -121,7 +121,7 @@ Getting Medicare enrollment timing right is genuinely one of the most consequent
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

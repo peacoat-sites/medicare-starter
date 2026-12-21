@@ -18,7 +18,7 @@ faqs:
  - q: "Is Medicare Advantage the same as Medigap?"
    a: "No, and this confusion trips up a lot of people. Medicare Advantage replaces Original Medicare as your coverage. Medigap (also called Medicare Supplement insurance) works alongside Original Medicare to pay for costs that Original Medicare doesn't fully cover, like coinsurance, copayments, and deductibles. You cannot have both Medicare Advantage and a Medigap policy at the same time. If you're curious about the Medigap path, the best Medigap plans for 2026 gives you a detailed overview of what's available."
  - q: "Can I switch back to Original Medicare if I don't like my Medicare Advantage plan?"
-   a: "Yes. You can switch back during the Annual Enrollment Period (October 15 to December 7) or during the Medicare Advantage Open Enrollment Period (January 1 to March 31). The practical concern is Medigap access. In most states, if you're past your initial enrollment window, you may face medical underwriting when applying for a Medigap policy, which could result in higher premiums or denial of coverage. A few states have stronger consumer protections. Checking your state's rules through SHIP before making this move is genuinely worth your time."
+   a: "Yes. You can switch back during the Annual Enrollment Period (October 15 to December 7) or during the Medicare Advantage Open Enrollment Period (January 1 to March 31). The practical concern is Medigap access. In most states, if you're past your initial enrollment window, you may face medical underwriting when applying for a Medigap policy, which could result in higher premiums or denial of coverage. A few states have stronger consumer protections. Checking your state's rules through SHIP before making this move is worth your time."
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
@@ -84,7 +84,7 @@ This is where people get lost, so let's be direct.
 
 You pay your monthly Medicare Part B premium no matter which plan you choose. In 2026, the standard Part B premium is $202.90 per month, though higher earners pay more through IRMAA (Income-Related Monthly Adjustment Amount).
 
-Your Medicare Advantage plan itself may charge an additional monthly premium, or it may charge $0. Some plans genuinely have no premium beyond Part B. Medicare pays the insurer for each enrollee, which is how they offer low or no-premium options.
+Your Medicare Advantage plan itself may charge an additional monthly premium, or it may charge $0. Some plans have no premium beyond Part B. Medicare pays the insurer for each enrollee, which is how they offer low or no-premium options.
 
 Beyond premiums, there's cost-sharing:
 
@@ -150,7 +150,7 @@ Medicare Advantage works well for plenty of people, especially those who want pr
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

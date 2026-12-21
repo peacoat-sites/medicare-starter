@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-26
 ---
 
-Many people think they missed something about Medicare for disabled people, as though there were a memo explaining how it all works that somehow didn't reach them. There wasn't. The rules around qualifying for Medicare before age 65 are genuinely confusing, and it's common for smart, capable people to feel blindsided by what they didn't know.
+Many people think they missed something about Medicare for disabled people, as though there were a memo explaining how it all works that somehow didn't reach them. There wasn't. The rules around qualifying for Medicare before age 65 are confusing, and it's common for smart, capable people to feel blindsided by what they didn't know.
 
 So if you're trying to figure out Medicare coverage for yourself or someone you love who's under 65 and living with a disability, you're in exactly the right place. Let's slow down and go through this together.
 
@@ -46,7 +46,7 @@ People diagnosed with Amyotrophic Lateral Sclerosis (ALS, also called Lou Gehrig
 
 Two years is a long time to go without coverage. Your options depend heavily on your situation, but there are real paths.
 
-If you're still connected to an employer (or a spouse's employer), COBRA (Consolidated Omnibus Budget Reconciliation Act) continuation coverage can bridge part of the gap, though it's expensive. Marketplace plans through Healthcare.gov are another option, and if your income is low enough, you may qualify for a premium tax credit that makes them genuinely affordable. Medicaid is the other big one. Many states allow people receiving SSDI to qualify for Medicaid during the Medicare waiting period, and in some states the two programs overlap and coordinate once you get Medicare. Worth calling your state Medicaid office directly to ask.
+If you're still connected to an employer (or a spouse's employer), COBRA (Consolidated Omnibus Budget Reconciliation Act) continuation coverage can bridge part of the gap, though it's expensive. Marketplace plans through Healthcare.gov are another option, and if your income is low enough, you may qualify for a premium tax credit that makes them affordable. Medicaid is the other big one. Many states allow people receiving SSDI to qualify for Medicaid during the Medicare waiting period, and in some states the two programs overlap and coordinate once you get Medicare. Worth calling your state Medicaid office directly to ask.
 
 One worked example that plays out more than people expect: A 51-year-old former electrician with a back injury that prevents him from working gets approved for SSDI in March 2026, with benefits starting in October 2025. His Medicare eligibility begins October 2027, after the 24-month wait counted from his benefit start date. During that two-year window, his income drops significantly and he qualifies for Medicaid. He uses Medicaid for most of his care, then transitions to Medicare in October 2027, with Medicaid remaining as a secondary payer to help cover costs. He never goes without coverage. The key was calling the Medicaid office early, not waiting until the Medicare card showed up.
 
@@ -75,7 +75,7 @@ This is the section worth reading closely, because many people with disabilities
 
 The Extra Help program (also called the Low Income Subsidy, or LIS) helps pay Part D premiums, deductibles, and copays for people with limited income and resources. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) reports that millions of people who qualify for Extra Help never apply. That's not a knock on anyone. People don't know it exists.
 
-Medicare Savings Programs (MSPs) are run by state Medicaid programs and can pay your Part B premium, and in some cases Part A premiums and cost-sharing. There are four tiers, with names like Qualified Medicare Beneficiary (QMB) and Specified Low-Income Medicare Beneficiary (SLMB), each with different income thresholds. If you're on SSDI and your income is limited, I'd strongly encourage you to check eligibility at Medicare.gov or call 1-800-MEDICARE.
+Medicare Savings Programs (MSPs) are run by state Medicaid programs and can pay your Part B premium, and in some cases Part A premiums and cost-sharing. There are four tiers, with names like Qualified Medicare Beneficiary (QMB) and Specified Low-Income Medicare Beneficiary (SLMB), each with different income thresholds. If you're on SSDI and your income is limited, it is strongly recommended to check eligibility at Medicare.gov or call 1-800-MEDICARE.
 
 Consider a 44-year-old woman with MS (multiple sclerosis) who's been on Medicare for three years and didn't know about Extra Help. If she qualified and applied, her Part D costs could drop from roughly $85 a month to under $4 a month. Same drugs, same plan, just finally enrolled in the benefit she'd been entitled to all along.
 
@@ -107,7 +107,7 @@ There is no firm nationwide figure here on how often people use this pathway suc
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

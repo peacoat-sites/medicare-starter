@@ -64,7 +64,7 @@ There's a difference between reading the document and doing something with it.
 
 The most practical approach is to treat the ANOC as a trigger for comparison shopping, not a final verdict. Even if your plan didn't change much, a competing plan in your area might have improved its formulary, added benefits, or dropped its premium. You won't know unless you look.
 
-Medicare's official plan comparison tool at [Medicare.gov](https://www.medicare.gov) lets you enter your drugs and preferred pharmacies to compare costs across all available plans in your zip code. It's genuinely useful. So is our [Cost Estimator](/medicare-cost-estimator/), which can help you model your total yearly spending across premiums, deductibles, and cost-sharing gaps before you commit to any plan.
+Medicare's official plan comparison tool at [Medicare.gov](https://www.medicare.gov) lets you enter your drugs and preferred pharmacies to compare costs across all available plans in your zip code. It's useful. So is our [Cost Estimator](/medicare-cost-estimator/), which can help you model your total yearly spending across premiums, deductibles, and cost-sharing gaps before you commit to any plan.
 
 One thing people often misunderstand: you don't need a "qualifying life event" to switch Medicare Advantage or Part D plans during the AEP. The Annual Enrollment Period exists for everyone, every year, no special reason required.
 
@@ -119,7 +119,7 @@ The other common mistake is waiting until November or early December to look at 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

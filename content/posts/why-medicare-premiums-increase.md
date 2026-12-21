@@ -38,7 +38,7 @@ Medicare premiums go up for several distinct reasons, and they don't all apply t
 
 [Medicare Part](/medicare-part-c-explained/) B covers outpatient care, doctor visits, and most preventive services. Its standard monthly premium is set each fall by the Centers for Medicare & Medicaid Services (CMS) for the following year, based on projected costs across the entire Medicare program.
 
-The formula is anchored in law: Part B is designed so that premiums cover roughly 25% of program costs, with general federal revenue covering the rest. When projected spending goes up, your premium follows. CMS looks at things like new drug approvals, physician fee schedule changes, and [hospital outpatient costs](/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/). If an expensive new treatment becomes widely used, it genuinely affects what everyone pays.
+The formula is anchored in law: Part B is designed so that premiums cover roughly 25% of program costs, with general federal revenue covering the rest. When projected spending goes up, your premium follows. CMS looks at things like new drug approvals, physician fee schedule changes, and [hospital outpatient costs](/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/). If an expensive new treatment becomes widely used, it affects what everyone pays.
 
 What the brochures don't tell you: a single high-cost drug or a CMS actuarial projection that turns out to be too conservative can swing the following year's premium substantially. The Part B premium jumped sharply between 2021 and 2022, in part because CMS had built in contingency costs for Aduhelm, an Alzheimer's drug with a then-staggering list price. When utilization came in much lower than projected, CMS actually rolled back some of that increase the next year. The system is reactive in a way that most people never realize.
 
@@ -87,7 +87,7 @@ That outcome isn't guaranteed. The SSA has to agree that your situation qualifie
 
 Part D (prescription drug coverage) premiums are set by private insurers, so they vary considerably by plan and by where you live. What they share with Part B: they also carry IRMAA surcharges for higher earners (see the table above), and they go up for the same broad reason Part B does, rising drug costs passed through to plan pricing.
 
-One thing I'd flag: switching Part D plans during open enrollment (October 15 through December 7 each year) is one of the few levers you actually control. Plans can change their drug formularies (the list of covered drugs) and their premiums every year. A plan that was a good deal this year might cost you $40 more a month next year for the same coverage. Medicare.gov has a plan comparison tool that lets you enter your specific prescriptions and find your actual out-of-pocket cost across available plans. Use it. Most people don't.
+Switching Part D plans during open enrollment (October 15 through December 7 each year) is one of the few levers you actually control. Plans can change their drug formularies (the list of covered drugs) and their premiums every year. A plan that was a good deal this year might cost you $40 more a month next year for the same coverage. Medicare.gov has a plan comparison tool that lets you enter your specific prescriptions and find your actual out-of-pocket cost across available plans. Use it. Most people don't.
 
 Medicare Advantage (Part C) plans work differently: the base Part B premium still applies, but many Advantage plans have their own monthly premium on top (sometimes zero, sometimes $50 or more), and that can change year to year. The State Health Insurance Assistance Program (SHIP) at [shiphelp.org](https://www.shiphelp.org/) offers free one-on-one counseling to help you compare your options, and they don't sell anything, which matters.
 
@@ -120,7 +120,7 @@ Same Medicare. Different rules. That asymmetry bothers people when they discover
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

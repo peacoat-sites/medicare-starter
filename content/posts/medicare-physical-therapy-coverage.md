@@ -53,13 +53,11 @@ If you have [Original Medicare and a Medigap](/medicare-advantage-vs-medicare-su
 
 Here's the good news: you don't always need pre-approval for outpatient physical therapy under Original Medicare, but your provider might still ask for it to avoid headaches later. The therapist will typically submit a claim after your first visit, and Medicare pays if the care was reasonable and necessary. Some therapists, though, will call ahead to confirm coverage before they see you, especially if you're a new patient.
 
-With Advantage plans, pre-authorization is much more common and sometimes required. Your plan letter or provider list should say so. If it doesn't, call the plan before your first appointment. I cannot overstate how much time this saves you. A fifteen-minute call to your plan beats discovering a month into treatment that you needed authorization first and now you owe a chunk of money.
+With Advantage plans, pre-authorization is much more common and sometimes required. Your plan letter or provider list should say so. If it doesn't, call the plan before your first appointment. The time savings are substantial. A fifteen-minute call to your plan beats discovering a month into treatment that you needed authorization first and now you owe a chunk of money.
 
 As for finding a therapist in-network: if you have Original Medicare and a Medigap, most licensed physical therapy clinics will take you, because Original Medicare is accepted nationwide. If you have an Advantage plan, you'll need to use their provider directory or call the plan to confirm your therapist is in-network. Out-of-network care typically costs you more (or isn't covered at all), so don't assume the nice clinic your neighbor recommended is in your network.
 
 ## What Happens in Practice
-
-Let me walk through how this usually works from start to finish.
 
 Your doctor says you need physical therapy for your knee or your shoulder or your lower back. Your doctor either gives you a written prescription or submits an electronic referral directly to the therapist. You call the therapy clinic to schedule. If you have an Advantage plan, this is when you ask if they need pre-auth; they either say yes or no. If yes, they'll handle it before your first appointment. If you have Original Medicare with Medigap, you can usually just show up.
 
@@ -79,7 +77,7 @@ If your claim is denied, ask your therapist to file an appeal. You can also appe
 
 ## Medicare Advantage vs. Original Medicare for PT
 
-I'm going to be direct: for physical therapy specifically, Original Medicare with a good Medigap plan is less hassle than most Advantage plans. You pick your therapist more freely, you don't usually need pre-auth, and you don't risk hitting plan-specific limits that are stricter than Medicare's standard. That said, Advantage plans can work fine, especially if you do your homework upfront about which providers are in-network and what authorization rules apply.
+For physical therapy specifically, Original Medicare with a good Medigap plan is generally less hassle than most Advantage plans. Beneficiaries can pick a therapist more freely, pre-authorization is not usually needed, and there is no risk of hitting plan-specific limits that are stricter than Medicare's standard. That said, Advantage plans can work fine, especially when the homework is done upfront about which providers are in-network and what authorization rules apply.
 
 The risk with Advantage: you might start therapy with a therapist you like, only to find out later that your plan's coverage is different than you thought, or that you hit a plan-specific visit limit that's lower than Medicare's cap. By then, you're already emotionally invested in your therapist. A quick call to your plan before your first session costs nothing and prevents that.
 
@@ -93,7 +91,7 @@ That's really it. The therapist handles the insurance paperwork.
 
 ## A Note on Physical Therapy Aides vs. Licensed Therapists
 
-Medicare will pay for services provided by a licensed physical therapist (PT) or a physical therapist assistant (PTA) under the supervision of a PT. It will also cover some services from an aide under a PT's supervision, but the rules are stricter. If you're being seen mostly by an aide or an unlicensed person, ask your therapist whether Medicare is covering that visit. Sometimes it isn't, and you might be responsible for the cost. I'm not saying aides aren't valuable; many are excellent. I'm saying know what you're paying for.
+Medicare will pay for services provided by a licensed physical therapist (PT) or a physical therapist assistant (PTA) under the supervision of a PT. It will also cover some services from an aide under a PT's supervision, but the rules are stricter. If you're being seen mostly by an aide or an unlicensed person, ask your therapist whether Medicare is covering that visit. Sometimes it isn't, and you might be responsible for the cost. This is not a knock on aides, since many are excellent. The point is to know what you're paying for.
 
 ## Sources
 
@@ -110,7 +108,7 @@ Medicare will pay for services provided by a licensed physical therapist (PT) or
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

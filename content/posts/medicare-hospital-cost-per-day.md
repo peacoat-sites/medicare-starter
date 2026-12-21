@@ -40,7 +40,7 @@ The practical implication: if you're hospitalized in January, discharged, readmi
 
 ## The Day-by-Day Cost Structure
 
-Here's where the daily costs actually land. Medicare Part A divides a hospital stay into three tiers, and the numbers change each year. Rather than cite figures that may already be shifting, I'd strongly recommend checking Medicare.gov for the current amounts, but the structure itself is stable.
+Here's where the daily costs actually land. Medicare Part A divides a hospital stay into three tiers, and the numbers change each year. Rather than cite figures that may already be shifting, checking Medicare.gov for the current amounts is strongly recommended, but the structure itself is stable.
 
 | Stay Length | What You Pay | Notes |
 |---|---|---|
@@ -105,7 +105,7 @@ This matters most for people with chronic conditions who cycle in and out of car
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

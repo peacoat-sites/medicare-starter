@@ -110,7 +110,7 @@ This might be the most important thing to understand about this whole decision. 
 
 ---
 
-The choice between Original Medicare and Medicare Advantage is genuinely personal. There's no single right answer. Your health history, your doctors, your budget, and your lifestyle all matter. What I'd encourage you to do is slow down, ask specific questions, and get help from a counselor who isn't trying to sell you a particular plan. The decision you make now shapes your healthcare experience for years. You deserve to make it with clear eyes and solid information.
+The choice between Original Medicare and Medicare Advantage is personal. There's no single right answer. Your health history, your doctors, your budget, and your lifestyle all matter. It helps to slow down, ask specific questions, and get help from a counselor who isn't trying to sell a particular plan. The decision made now shapes healthcare experience for years. It is worth making with clear eyes and solid information.
 
 ## Sources & References
 
@@ -127,7 +127,7 @@ The choice between Original Medicare and Medicare Advantage is genuinely persona
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

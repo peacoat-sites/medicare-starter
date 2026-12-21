@@ -46,7 +46,7 @@ One detail most people don't catch until it's too late: the SEP clock starts whe
 
 ## Medigap: The Rules Are More Complicated Than Anyone Tells You
 
-If you have Original Medicare plus a Medigap (Medicare Supplement Insurance) policy, you're in a better position than an MA enrollee when you move. Your Medigap plan generally works with any doctor or hospital that accepts Medicare, nationwide. There's no network to worry about. This is one reason I genuinely believe Medigap is underrated for anyone who travels frequently or expects to relocate in retirement.
+If you have Original Medicare plus a Medigap (Medicare Supplement Insurance) policy, you're in a better position than an MA enrollee when you move. Your Medigap plan generally works with any doctor or hospital that accepts Medicare, nationwide. There's no network to worry about. This is one reason Medigap is often considered a strong fit for anyone who travels frequently or expects to relocate in retirement.
 
 But here's the catch that catches even savvy retirees: if you want to switch to a different Medigap plan after your move, say to find a lower premium in your new state, you may not have guaranteed-issue rights. That means the insurer can look at your health history and charge you more, or in some states, decline to cover you at all.
 
@@ -113,7 +113,7 @@ Finally, keep your old plan active until your new coverage is confirmed in writi
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

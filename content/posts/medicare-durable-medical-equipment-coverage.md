@@ -54,11 +54,11 @@ A Medigap (Medicare supplement) policy, if you have one, typically picks up that
 
 ## The Supplier Problem
 
-This is where I get a little protective on your behalf, because the supplier issue trips up even careful people.
+The supplier issue deserves extra attention, because it trips up even careful people.
 
 Medicare requires that you use a Medicare-enrolled supplier. Not just any medical supply company. One that has a Medicare supplier number and is enrolled with Medicare. You can verify any supplier at Medicare.gov before you ever hand over your prescription. If you skip this step and use a non-enrolled supplier, Medicare won't pay a dime, and you'll owe the full cost.
 
-There's another layer: competitive bidding areas (CBAs). Since Medicare implemented its competitive bidding program, certain equipment types in certain geographic areas can only be covered if you use a contract supplier. If your city is in a CBA (and many major metro areas are), you must use one of Medicare's contracted suppliers for that category of equipment, or again, no coverage. This applies to things like oxygen, CPAP supplies, standard power wheelchairs, and hospital beds, among others. The list of current CBA areas and contract suppliers is on Medicare.gov, and I'd check it before you accept delivery of anything significant.
+There's another layer: competitive bidding areas (CBAs). Since Medicare implemented its competitive bidding program, certain equipment types in certain geographic areas can only be covered if you use a contract supplier. If your city is in a CBA (and many major metro areas are), you must use one of Medicare's contracted suppliers for that category of equipment, or again, no coverage. This applies to things like oxygen, CPAP supplies, standard power wheelchairs, and hospital beds, among others. The list of current CBA areas and contract suppliers is on Medicare.gov, and it is wise to check it before accepting delivery of anything significant.
 
 A common problem arises when a referring clinician sends you to a Medicare-enrolled supplier who isn't contracted for your Competitive Bidding Area (CBA) and equipment type. In that case the claim can deny, and switching to a contracted supplier can take weeks. Verify that your supplier holds the right CBA contract for your equipment type, rather than assuming the referring clinician has done this.
 
@@ -96,7 +96,7 @@ The prior authorization requirement is the one that deserves the most attention.
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

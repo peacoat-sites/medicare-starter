@@ -15,9 +15,9 @@ affiliate_disclosure: true
 lastmod: 2026-11-26
 ---
 
-Starting this week, something genuinely historic happens in Medicare. For the first time ever, the government is covering weight-loss medications, and you might qualify for Wegovy, Zepbound, or Foundayo at just $50 a month. But many eligible seniors may have no idea this is even available. The rollout began quietly on July 1, 2026, partly by design. Medicare wanted to avoid overwhelming doctors' offices and pharmacies all at once, but that means the people who'd benefit most might miss the window entirely.
+Starting this week, something historic happens in Medicare. For the first time ever, the government is covering weight-loss medications, and you might qualify for Wegovy, Zepbound, or Foundayo at just $50 a month. But many eligible seniors may have no idea this is even available. The rollout began quietly on July 1, 2026, partly by design. Medicare wanted to avoid overwhelming doctors' offices and pharmacies all at once, but that means the people who'd benefit most might miss the window entirely.
 
-If you've struggled with weight and also have heart disease, high blood pressure, diabetes, or chronic kidney disease, this could genuinely change things for you. The program runs through December 2027, and it's structured as a temporary 18-month demonstration to see how well it works. The thing is, there are some real eligibility rules and some surprises buried in the details that could affect whether you can actually access these medications. Let me walk you through what's real, what's not quite as simple as it sounds, and what you need to do next.
+If you've struggled with weight and also have heart disease, high blood pressure, diabetes, or chronic kidney disease, this could change things for you. The program runs through December 2027, and it's structured as a temporary 18-month demonstration to see how well it works. The thing is, there are some real eligibility rules and some surprises buried in the details that could affect whether you can actually access these medications. What follows covers what's real, what's not quite as simple as it sounds, and what to do next.
 
 ## Who Actually Qualifies
 
@@ -39,7 +39,7 @@ Here's the practical part: you can't just call your doctor on Monday and expect 
 
 ## The Good News and the Catch
 
-That $50 copay is genuinely remarkable compared to what these drugs normally cost without insurance. Wegovy and Zepbound typically run $900 to $1,300 per month. So Medicare is covering the real costs behind the scenes, and you're paying a flat fee. But I want to be clear about something important: that $50 doesn't count toward your Part D deductible, and it doesn't count toward your out-of-pocket spending cap either. That's actually good for you in this case, because it means you're not chipping away at protections that help you with other medications.
+That $50 copay is remarkable compared to what these drugs normally cost without insurance. Wegovy and Zepbound typically run $900 to $1,300 per month. So Medicare is covering the real costs behind the scenes, and you're paying a flat fee. One important point is worth making clear: that $50 doesn't count toward your Part D deductible, and it doesn't count toward your out-of-pocket spending cap either. That's actually good for you in this case, because it means you're not chipping away at protections that help you with other medications.
 
 The bigger catch is this: if you receive Extra Help (formally called the Low-Income Subsidy), you don't qualify for this program at all. That's a significant gap, because Extra Help serves the very seniors who would benefit most from affordable medication. If your income is low enough to qualify for assistance, you're frozen out of this breakthrough coverage. It's a policy gap that advocacy groups have already started flagging, and it's something Congress or CMS might address, but right now that's the rule.
 
@@ -83,7 +83,7 @@ This is a real opportunity for older adults who've been waiting for more tools t
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

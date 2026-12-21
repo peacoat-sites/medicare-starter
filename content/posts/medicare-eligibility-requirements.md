@@ -43,7 +43,7 @@ Your Initial Enrollment Period (IEP) is a seven-month window. It starts three mo
 
 Age isn't the only door into Medicare. Two other significant pathways exist for people under 65: qualifying through disability or through a specific serious illness.
 
-If you've been receiving Social Security Disability Insurance (SSDI) benefits, you'll automatically become eligible for Medicare after 24 months of receiving those disability payments. The clock starts the month your SSDI benefits begin, not the month you applied or were approved. This 24-month waiting period is genuinely brutal. Many people struggle hard during that time.
+If you've been receiving Social Security Disability Insurance (SSDI) benefits, you'll automatically become eligible for Medicare after 24 months of receiving those disability payments. The clock starts the month your SSDI benefits begin, not the month you applied or were approved. This 24-month waiting period is brutal. Many people struggle hard during that time.
 
 Two conditions bypass the 24-month wait entirely:
 
@@ -88,7 +88,7 @@ Part B, which covers doctor visits, outpatient care, and preventive services, al
 
 ## Late Enrollment Penalties: The Consequence of Missing Your Window
 
-This is the part I wish every pre-retiree understood years before turning 65. Penalties for late enrollment aren't temporary. They follow you for as long as you have Medicare.
+This is the part every pre-retiree should understand years before turning 65. Penalties for late enrollment aren't temporary. They follow you for as long as you have Medicare.
 
 **Part A Late Penalty:** If you have to pay a premium for Part A and you don't enroll when first eligible, your monthly premium increases by 10% for twice the number of years you could have had Part A but didn't sign up. Wait two years to enroll? You'll pay the higher premium for four years.
 
@@ -152,7 +152,7 @@ Medicare eligibility has more layers than most people expect, and the stakes are
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

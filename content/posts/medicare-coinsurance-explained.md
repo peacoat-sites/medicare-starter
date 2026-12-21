@@ -66,11 +66,11 @@ Skilled nursing facility (SNF) stays work similarly. Days 1 through 20 are cover
 
 One important note: some preventive services (the "Welcome to Medicare" visit, annual wellness visits, certain screenings) are covered at 100% with no coinsurance, provided the visit stays focused on prevention and doesn't turn into a diagnostic appointment mid-visit. That last caveat is where surprise bills tend to come from. If you bring up a new symptom or a doctor orders extra tests during a preventive visit, part of the visit may be billed as diagnostic, and Part B coinsurance can apply. Before you go, ask the office which services will be billed as preventive, and ask what happens if a problem comes up during the visit.
 
-**Part D (prescription drug coverage)** has its own coinsurance structure, and it varies by plan. Most Part D plans divide drugs into tiers, and your coinsurance or copay for each tier depends on the specific plan's formulary. Generic drugs might have a $0 or low copay. Specialty drugs, on the other hand, can carry coinsurance of 25% or more, and for very expensive medications, that percentage translates to serious money. The good news: the Inflation Reduction Act capped annual out-of-pocket drug costs for Medicare beneficiaries, starting at $2,000 in 2025 and rising to $2,100 in 2026. That's a real change that genuinely helps people on expensive medications.
+**Part D (prescription drug coverage)** has its own coinsurance structure, and it varies by plan. Most Part D plans divide drugs into tiers, and your coinsurance or copay for each tier depends on the specific plan's formulary. Generic drugs might have a $0 or low copay. Specialty drugs, on the other hand, can carry coinsurance of 25% or more, and for very expensive medications, that percentage translates to serious money. The good news: the Inflation Reduction Act capped annual out-of-pocket drug costs for Medicare beneficiaries, starting at $2,000 in 2025 and rising to $2,100 in 2026. That's a real change that helps people on expensive medications.
 
 ## The No-Out-of-Pocket-Maximum Problem (And What to Do About It)
 
-I want to spend a little extra time here because this is where original Medicare shows its biggest gap.
+This area deserves a little extra attention because it is where original Medicare shows its biggest gap.
 
 Private health insurance sold through employers or the ACA marketplace is legally required to have an out-of-pocket maximum. Medicare Part A and Part B, by themselves, do not. So if you're hospitalized for a long time, or you need extensive outpatient treatment, the 20% coinsurance under Part B can compound indefinitely. There is theoretically no ceiling.
 
@@ -78,7 +78,7 @@ This is why Medigap plans exist. A [Medicare Supplement plan](/medicare-advantag
 
 The research on whether Medigap is "worth it" is actually mixed, because it depends heavily on your health status and utilization. If you're generally healthy and rarely use medical services, you might pay more in premiums than you'd ever spend in coinsurance. But for people managing chronic conditions or those who simply can't absorb a surprise $3,000 bill, a Medigap plan can be the difference between financial stability and real hardship. AARP's Medicare resource center at [aarp.org](https://www.aarp.org/health/medicare-insurance/) has solid plan comparison guidance if you want to think through the numbers for your own situation.
 
-Medicare Advantage (Part C) plans are the other route. These private plans replace original Medicare and always include an out-of-pocket maximum, which can be no higher than $9,250 in network for 2026. Many plans set lower limits. That cap is genuinely valuable. The tradeoff is that you're usually working within a network and may need referrals, which matters a lot depending on where you live and which doctors you use.
+Medicare Advantage (Part C) plans are the other route. These private plans replace original Medicare and always include an out-of-pocket maximum, which can be no higher than $9,250 in network for 2026. Many plans set lower limits. That cap is valuable. The tradeoff is that you're usually working within a network and may need referrals, which matters a lot depending on where you live and which doctors you use.
 
 **Scenario → Action taken → Result:** Someone choosing between a $0-premium Medicare Advantage plan and a Medigap Plan G (running about $140/month in a given area) while managing Type 2 diabetes and seeing specialists every few months faces a trade-off. Mapping out projected annual utilization shows the coinsurance exposure under original Medicare alone. The Medigap plan costs about $1,680/year in premiums but effectively eliminates that unpredictable exposure. For someone with frequent specialist visits, Plan G can make sense. The right choice depends on individual health needs and risk tolerance.
 
@@ -108,7 +108,7 @@ These programs are underused. Many seniors who qualify for QMB have never been t
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

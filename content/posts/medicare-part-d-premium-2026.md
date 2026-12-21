@@ -33,7 +33,7 @@ Medicare Part D is the standalone prescription drug coverage program added to Me
 
 The national base beneficiary premium for 2026 is $38.99, up from $36.78 in 2025. That base figure isn't what most people actually pay. It's a benchmark the government uses to calculate [late enrollment penalties](/medicare-part-d-late-enrollment-penalty/) and income-related surcharges. Your real premium depends on which specific plan you choose and where you live.
 
-A few things are piling up at once. The Inflation Reduction Act of 2022 restructured Part D's benefit design significantly, including capping out-of-pocket drug costs annually starting in 2025 ($2,000 in 2025, $2,100 in 2026). That protection is genuinely valuable, but insurance plans are now pricing in the added liability. Specialty drug costs, especially for GLP-1 medications like semaglutide, are straining plan formularies hard. Plans absorb more risk now, and premiums reflect that reality.
+A few things are piling up at once. The Inflation Reduction Act of 2022 restructured Part D's benefit design significantly, including capping out-of-pocket drug costs annually starting in 2025 ($2,000 in 2025, $2,100 in 2026). That protection is valuable, but insurance plans are now pricing in the added liability. Specialty drug costs, especially for GLP-1 medications like semaglutide, are straining plan formularies hard. Plans absorb more risk now, and premiums reflect that reality.
 
 The Centers for Medicare & Medicaid Services has published the full 2026 Part D landscape data, which shows a wide range of plan premiums available across regions. That range is the important part: across most states, you'll find plans ranging from under $10 per month to well over $100. Most beneficiaries have a wide choice of standalone Part D plans. The difference between the cheapest adequate plan and the one you're defaulting to could easily be $600 or more per year.
 
@@ -82,7 +82,7 @@ If you'd rather have guided help, your State Health Insurance Assistance Program
 
 ## The $2,100 Cap and What It Changes for 2026
 
-The [$2,100 annual out-of-pocket cap](/medicare-2000-out-of-pocket-cap-drugs/) on Part D drug costs, introduced in 2025 as part of the Inflation Reduction Act, continues in 2026. This is genuinely the most significant improvement to Part D in years. Before this cap existed, people with expensive specialty medications could face very high annual costs.
+The [$2,100 annual out-of-pocket cap](/medicare-2000-out-of-pocket-cap-drugs/) on Part D drug costs, introduced in 2025 as part of the Inflation Reduction Act, continues in 2026. This is the most significant improvement to Part D in years. Before this cap existed, people with expensive specialty medications could face very high annual costs.
 
 What changes with the cap:
 
@@ -136,7 +136,7 @@ The 2026 Part D landscape has more moving parts than any year since the program 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

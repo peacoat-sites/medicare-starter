@@ -38,13 +38,13 @@ Here's a simplified look at the categories and what the authorization requiremen
 | Standard lab work | Blood panels, urinalysis | No |
 | Most Part A services | Hospital inpatient stays | No |
 
-I'll be honest: the lack of a plain-English, complete list of the exact 17 procedures from CMS is a real gap. Your best move right now is to ask your doctor's office to check before any non-routine procedure whether it requires prior authorization under WISeR. They should be checking anyway, but the system is new enough that not every practice has solid processes in place yet.
+The lack of a plain-English, complete list of the exact 17 procedures from CMS is a real gap. The best move right now is to ask your doctor's office to check before any non-routine procedure whether it requires prior authorization under WISeR. They should be checking anyway, but the system is new enough that not every practice has solid processes in place yet.
 
 ## How the Review Process Actually Works
 
-Here's where it gets genuinely interesting. CMS isn't using human reviewers alone to flag claims. According to analysis from Katten's QuickReads in November 2025, prior authorization contractors are using a combination of clinicians and AI-driven technology to review requests before care is delivered. The AI flags claims that look potentially wasteful or fraudulent, and then human clinicians make the final call.
+Here's where it gets more interesting. CMS isn't using human reviewers alone to flag claims. According to analysis from Katten's QuickReads in November 2025, prior authorization contractors are using a combination of clinicians and AI-driven technology to review requests before care is delivered. The AI flags claims that look potentially wasteful or fraudulent, and then human clinicians make the final call.
 
-That's a pretty significant shift in how Medicare oversight works. For proponents, it's a smarter, faster way to catch fraud before money goes out the door rather than chasing it afterward. For critics, the concern is real: an AI flagging a legitimate medical need as suspicious, a review that takes days, and a patient who needed that procedure last week. TIME's reporting in May 2026 captures both sides of this debate without sugarcoating it, and I think that tension is worth sitting with.
+That's a pretty significant shift in how Medicare oversight works. For proponents, it's a smarter, faster way to catch fraud before money goes out the door rather than chasing it afterward. For critics, the concern is real: an AI flagging a legitimate medical need as suspicious, a review that takes days, and a patient who needed that procedure last week. TIME's reporting in May 2026 captures both sides of this debate without sugarcoating it, and that tension is worth considering.
 
 CMS is also exploring a compliance-based exemption process in 2026. The idea is that high-performing providers who consistently show proper documentation could eventually be exempt from the pre-approval requirement. That would be a meaningful relief valve for experienced physicians with clean track records. But as of this writing, that process has been described as "being explored," so it may not yet be operational for most practices.
 
@@ -64,7 +64,7 @@ If you get a prior authorization denial, you have the right to appeal. Medicare'
 
 And if you're not sure whether WISeR applies to a specific service your doctor is recommending, call 1-800-MEDICARE (that's 1-800-633-4227) or visit Medicare.gov. The WISeR model is new enough that even some providers are still catching up.
 
-The research on whether prior authorization programs actually improve care quality or simply create delays is genuinely mixed. Research documents both cost savings in some cases and instances where patients delayed or abandoned care due to authorization requirements. This pilot will generate six years of data, and the decisions CMS makes in 2031 will affect every Medicare beneficiary in the country. That gives everyone, not just people in the six states, a reason to pay attention to how this unfolds. Talking to a licensed Medicare counselor or your State Health Insurance Assistance Program (SHIP) counselor, who provides free unbiased help, is a smart step if you're uncertain how WISeR affects your specific situation.
+The research on whether prior authorization programs actually improve care quality or simply create delays is mixed. Research documents both cost savings in some cases and instances where patients delayed or abandoned care due to authorization requirements. This pilot will generate six years of data, and the decisions CMS makes in 2031 will affect every Medicare beneficiary in the country. That gives everyone, not just people in the six states, a reason to pay attention to how this unfolds. Talking to a licensed Medicare counselor or your State Health Insurance Assistance Program (SHIP) counselor, who provides free unbiased help, is a smart step if you're uncertain how WISeR affects your specific situation.
 
 ## Sources
 
@@ -84,7 +84,7 @@ The research on whether prior authorization programs actually improve care quali
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

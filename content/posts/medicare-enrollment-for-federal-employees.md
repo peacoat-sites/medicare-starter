@@ -30,7 +30,7 @@ Many federal employees assume they don't really [need Medicare](/do-i-need-medic
 
 Federal employees aren't automatically exempt [from Medicare](/switching-from-medicare-advantage-to-original-medicare/) rules just because they have FEHB. The two systems can work together beautifully, but only if you understand how they interact and when you need to act.
 
-The enrollment rules for federal employees are genuinely different from the general population, and the standard Medicare advice you'll find everywhere doesn't fully apply to you. This guide walks through how FEHB and Medicare interact, based on OPM guidance, and points out the common mistakes that cause people trouble.
+The enrollment rules for federal employees are different from the general population, and the standard Medicare advice you'll find everywhere doesn't fully apply to you. This guide walks through how FEHB and Medicare interact, based on OPM guidance, and points out the common mistakes that cause people trouble.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Federal employees with FEHB can delay Medicare Part B without penalty while actively employed.</li><li style="margin:5px 0">Most federal retirees benefit from enrolling in Medicare Part B at 65, especially for cost-sharing reduction.</li><li style="margin:5px 0">Missing your Special Enrollment Period as a retiree triggers a 10% permanent premium penalty for each full 12-month period you delay.</li><li style="margin:5px 0">Medicare Part A is almost always free for federal employees with 10+ years of federal service (40 quarters).</li><li style="margin:5px 0">Coordinating FEHB with Medicare can dramatically reduce or eliminate most out-of-pocket costs.</li></ul></div>
 
@@ -64,7 +64,7 @@ If you miss that eight-month SEP window entirely, you're stuck waiting for the G
 
 ## Should You Actually Enroll in Part B?
 
-This is where the advice is most genuinely mixed. Some financial planners tell federal retirees to skip Part B because FEHB alone is enough. That's sometimes true, but not as often as people think.
+This is where the advice is most mixed. Some financial planners tell federal retirees to skip Part B because FEHB alone is enough. That's sometimes true, but not as often as people think.
 
 Here's the practical calculus. Many FEHB plans have a sweetener specifically for retirees who are enrolled in Medicare: when Medicare is primary and FEHB is secondary, the FEHB plan often waives its deductibles and copays entirely. The two together function almost like a true zero-cost-sharing arrangement for covered services. Check your own plan's brochure for its Medicare coordination section, and ask the plan directly what it waives when you have Part B. Plans such as the Blue Cross Blue Shield Service Benefit Plan publish these details each year.
 
@@ -73,7 +73,7 @@ Example: Consider a hypothetical federal retiree who has a $3,500 knee replaceme
 Action taken: Enrolled in Part B at 65 during Initial Enrollment Period.
 Result: Annual out-of-pocket maximum essentially eliminated for major medical events.
 
-The break-even math depends on your specific FEHB plan, your health status, and how much healthcare you actually use. If you're generally healthy and your FEHB plan has strong coverage, the roughly $2,220 annual Part B premium might exceed what you'd save in cost-sharing for a few years. The research here is genuinely mixed for low-utilizers. But once you factor in that a single hospitalization or outpatient surgery can easily trigger four-figure cost-sharing, most retirees come out ahead with Part B.
+The break-even math depends on your specific FEHB plan, your health status, and how much healthcare you actually use. If you're generally healthy and your FEHB plan has strong coverage, the roughly $2,220 annual Part B premium might exceed what you'd save in cost-sharing for a few years. The research here is mixed for low-utilizers. But once you factor in that a single hospitalization or outpatient surgery can easily trigger four-figure cost-sharing, most retirees come out ahead with Part B.
 
 For personalized help running these numbers, your state's SHIP counselors (you can find them at [shiphelp.org](https://www.shiphelp.org/)) offer free, unbiased guidance. They're not selling anything, so they're a good first stop before you decide.
 
@@ -87,9 +87,9 @@ One thing to flag: some federal retirees drop FEHB thinking Medicare Advantage (
 
 ## Medicare Advantage Is Probably Not for You
 
-This section might be controversial, but I'll stand behind it. For most federal retirees, a Medicare Advantage plan is a worse choice than keeping FEHB plus Original Medicare. Here's why: FEHB plans, particularly the better ones, already cover you comprehensively, including dental and vision in some cases, and when stacked with Medicare they leave almost nothing uncovered. Medicare Advantage plans have network restrictions, prior authorization requirements, and the costs can spike significantly if you travel, move, or need out-of-network specialist care.
+This section may be controversial, but the reasoning is laid out below. For most federal retirees, a Medicare Advantage plan is a worse choice than keeping FEHB plus Original Medicare. Here's why: FEHB plans, particularly the better ones, already cover enrollees comprehensively, including dental and vision in some cases, and when stacked with Medicare they leave almost nothing uncovered. Medicare Advantage plans have network restrictions, prior authorization requirements, and the costs can spike significantly if you travel, move, or need out-of-network specialist care.
 
-And again: if you drop FEHB to enroll in Medicare Advantage and later want FEHB back, you can't have it back. Ever. [Medicare.gov](https://www.medicare.gov/) has a solid plan comparison tool to review your options, and I'd encourage everyone to look, but look carefully before making that switch permanent.
+And again: if you drop FEHB to enroll in Medicare Advantage and later want FEHB back, you can't have it back. Ever. [Medicare.gov](https://www.medicare.gov/) has a solid plan comparison tool to review your options, and everyone is encouraged to look, but look carefully before making that switch permanent.
 
 ## Sources
 
@@ -111,7 +111,7 @@ And again: if you drop FEHB to enroll in Medicare Advantage and later want FEHB 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

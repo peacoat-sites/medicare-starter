@@ -27,7 +27,7 @@ There are more moving parts than usual this cycle, even for a policy area known 
 
 Here's the number that matters most. The proposed conversion factor, which is the dollar multiplier that drives essentially every Medicare physician payment, drops to $32.84 for doctors who don't participate in qualifying alternative payment models. That's the rate CMS proposed for 2027, down from 2026. Doctors in qualifying APMs (Alternative Payment Models, which are structured arrangements rewarding value over volume) fare slightly better at $33.1693, a 1.19% reduction.
 
-I'll be honest: these percentages sound small. But applied across thousands of patient visits, they represent real erosion of physician income in a year when practice costs continue to climb. The [CMS fact sheet released July 14](https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-proposed-rule) confirms both figures, and analysts at [Holland & Knight noted](https://www.hklaw.com/en/insights/publications/2026/07/cms-issues-cy-2027-medicare-physician-fee-schedule-proposed-rule) that this continues a pattern of downward pressure on physician reimbursement.
+These percentages sound small. But applied across thousands of patient visits, they represent real erosion of physician income in a year when practice costs continue to climb. The [CMS fact sheet released July 14](https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-proposed-rule) confirms both figures, and analysts at [Holland & Knight noted](https://www.hklaw.com/en/insights/publications/2026/07/cms-issues-cy-2027-medicare-physician-fee-schedule-proposed-rule) that this continues a pattern of downward pressure on physician reimbursement.
 
 Why does that affect you? Because when Medicare pays doctors less, some of them decide it's no longer worth accepting Medicare patients. Others limit how many Medicare patients they take. Neither outcome is good for seniors who depend on Medicare as their primary coverage.
 
@@ -48,7 +48,7 @@ For patients, the theory is good: you get better-coordinated, quality-focused ca
 
 ## Telehealth Mental Health Access Gets Another Year
 
-This one is genuinely good news for a lot of people. CMS is proposing to extend the waiver of in-person visit requirements for mental health telehealth services through December 31, 2027. That means Medicare beneficiaries can continue seeing their therapists, psychiatrists, and counselors via video without first needing an in-person appointment to establish care.
+This one is good news for a lot of people. CMS is proposing to extend the waiver of in-person visit requirements for mental health telehealth services through December 31, 2027. That means Medicare beneficiaries can continue seeing their therapists, psychiatrists, and counselors via video without first needing an in-person appointment to establish care.
 
 This waiver has been a lifeline, particularly for rural seniors and people with mobility limitations. The research here is mixed on long-term outcomes for telehealth versus in-person mental health care, but access is its own outcome, and for people who simply couldn't or wouldn't attend in-person sessions, telehealth has meant the [difference between](/medicare-vs-medicaid-difference/) getting help and not.
 
@@ -62,11 +62,11 @@ These aren't proposed changes yet. They're CMS asking the public and the medical
 
 ## What You Can Actually Do Before September 14
 
-The public comment window closing September 14, 2026 isn't just procedural. CMS genuinely reads public comments, and beneficiary voices, not just hospital lobbyists and medical associations, carry weight. If you have thoughts about mental health telehealth access, about doctor participation in Medicare, or about any of the issues in this rule, you can submit comments through the Federal Register at federalregister.gov. Look for the CY 2027 Physician Fee Schedule proposed rule docket.
+The public comment window closing September 14, 2026 isn't just procedural. CMS reads public comments, and beneficiary voices, not just hospital lobbyists and medical associations, carry weight. Anyone with thoughts about mental health telehealth access, about doctor participation in Medicare, or about any of the issues in this rule can submit comments through the Federal Register at federalregister.gov. Look for the CY 2027 Physician Fee Schedule proposed rule docket.
 
 A few other practical steps: check whether your current doctors participate in Medicare and whether they've signaled any changes to their practice. If you see specialists, ask your primary care doctor whether they know how the ASM might affect referral patterns. And if your mental health care is telehealth-based, confirm with your provider that they're planning to continue under the extended waiver.
 
-As always, I'd encourage you to consult with a licensed Medicare counselor or your State Health Insurance Assistance Program (SHIP) advisor before making any decisions based on policy changes. SHIP counseling is free, and advisors know the specifics of your state's landscape. You can find your local SHIP contact at Medicare.gov.
+As always, consulting a licensed Medicare counselor or a State Health Insurance Assistance Program (SHIP) advisor is encouraged before making any decisions based on policy changes. SHIP counseling is free, and advisors know the specifics of each state's landscape. Local SHIP contact information is available at Medicare.gov.
 
 These rules feel abstract until they change what happens in the exam room. This one will.
 
@@ -88,7 +88,7 @@ These rules feel abstract until they change what happens in the exam room. This 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

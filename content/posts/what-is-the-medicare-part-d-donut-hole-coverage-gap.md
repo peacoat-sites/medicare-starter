@@ -26,7 +26,7 @@ faqs:
     a: "Call your plan's member services and ask about tier exceptions or lower-cost alternatives. Apply for Extra Help through the Social Security Administration (1-800-772-1213). Contact your state's SHIP program for free counseling. Some drug manufacturers also have patient assistance programs for people who don't qualify for Extra Help but still can't afford their medications."
 ---
 
-Most people on Medicare Part D ([prescription drug](/medicare-prescription-drug-costs/) coverage) hit the coverage gap at some point, and the first time it happens, it's genuinely confusing. The short version: once you and your plan together spend a certain amount on covered drugs in a year, you enter a phase called the coverage gap, sometimes called the "donut hole," where your cost-sharing temporarily changes. The good news is that the donut hole has been eliminated: since 2025, Part D has an annual out-of-pocket cap ($2,100 in 2026) instead of a coverage gap.
+Most people on Medicare Part D ([prescription drug](/medicare-prescription-drug-costs/) coverage) hit the coverage gap at some point, and the first time it happens, it's confusing. The short version: once you and your plan together spend a certain amount on covered drugs in a year, you enter a phase called the coverage gap, sometimes called the "donut hole," where your cost-sharing temporarily changes. The good news is that the donut hole has been eliminated: since 2025, Part D has an annual out-of-pocket cap ($2,100 in 2026) instead of a coverage gap.
 
 Understanding exactly how this works, and what you can do about it, matters more than most people realize.
 
@@ -109,7 +109,7 @@ A common mistake is choosing a plan based on a low monthly premium without check
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

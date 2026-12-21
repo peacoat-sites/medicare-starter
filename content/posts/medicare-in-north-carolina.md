@@ -23,7 +23,7 @@ faqs:
   - q: "Are there low-cost Medigap options for people on a tight budget in NC?"
     a: "Yes. High-Deductible Plan G is available in NC with premiums as low as $45 to $75 per month for a 65-year-old, with a separate annual deductible you must pay before benefits kick in. For someone who rarely uses care but wants catastrophic protection, this can work well. NC SHIP can walk you through whether it makes sense for your specific situation."
   - q: "What is the NC Seniors' Health Insurance Information Program (SHIIP)?"
-    a: "SHIIP is North Carolina's version of SHIP, the state's free Medicare counseling service. Counselors are certified by the NC Department of Insurance and provide unbiased, one-on-one help comparing plans, understanding your rights, and enrolling in programs like Extra Help. You can reach them at 1-855-408-1212. Use them. There's genuinely no catch."
+    a: "SHIIP is North Carolina's version of SHIP, the state's free Medicare counseling service. Counselors are certified by the NC Department of Insurance and provide unbiased, one-on-one help comparing plans, understanding your rights, and enrolling in programs like Extra Help. You can reach them at 1-855-408-1212. There's no catch."
 ---
 
 **Medicare in North Carolina means choosing between Original Medicare with a Medigap supplement and a Medicare Advantage plan, and the right choice depends on your county, doctors and prescriptions.** The state has over 70 Advantage plans, but Charlotte and Raleigh often have 30 or more per county while rural eastern and mountain counties have fewer. Even $0 premium plans can reach a $9,250 in-network out-of-pocket maximum in 2026.
@@ -64,7 +64,7 @@ Medigap (also called Medicare Supplement Insurance) works alongside Original Med
 
 Plan N costs less per month but charges copays at the doctor's office (up to $20) and in the ER (up to $50 if not admitted). For someone who rarely sees specialists, Plan N can save $400 to $600 per year in premiums with minimal extra out-of-pocket. Defaulting to Plan G without doing that math is an easy mistake, especially for a very healthy person. Add up what you would pay in copays in a typical year, then compare that total to the premium gap between the two plans. If the premium savings are larger, Plan N wins. The right answer depends on how often you use care.
 
-One thing I can't stress enough: in North Carolina, you have guaranteed issue rights for Medigap only during your 6-month Medigap Open Enrollment Period, which starts the month you turn 65 and are enrolled in Part B. After that window closes, insurers can medically underwrite you, meaning they can deny you coverage or charge you more based on health conditions. People who wait past the open enrollment window may be declined for a supplement or face higher premiums based on health conditions like diabetes. If you're healthy when you turn 65, that enrollment window is valuable. Use it.
+One point worth stressing: in North Carolina, guaranteed issue rights for Medigap apply only during the 6-month Medigap Open Enrollment Period, which starts the month a person turns 65 and is enrolled in Part B. After that window closes, insurers can medically underwrite applicants, meaning they can deny coverage or charge more based on health conditions. People who wait past the open enrollment window may be declined for a supplement or face higher premiums based on health conditions like diabetes. For someone who is healthy at 65, that enrollment window is valuable and worth using.
 
 ## Part D Prescription Drug Plans in NC
 
@@ -104,7 +104,7 @@ Telehealth access matters more in rural NC than almost anywhere else in the stat
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

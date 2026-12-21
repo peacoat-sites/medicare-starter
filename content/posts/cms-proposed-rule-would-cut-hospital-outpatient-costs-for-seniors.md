@@ -21,7 +21,7 @@ It is easy to assume that a Medicare payment rule is hospital business, not your
 
 The formal name is the Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) proposed rule. OPPS is the payment system Medicare uses to reimburse hospitals for services you receive without being admitted overnight. Think imaging, infusions, minor procedures, and specialty clinic visits.
 
-On the surface, the rule offers a modest 2.4% net payment rate increase for hospitals. CMS gets there by taking a 3.2% market basket update (essentially an inflation adjustment) and subtracting a 0.8% productivity cut. That sounds like good news. But I'll be honest: provider groups, including the American Hospital Association, are not treating it that way. As the AHA noted almost immediately after the release, other cuts in the same rule effectively erase that increase for many facilities. The headline number and the real-world impact are two different things.
+On the surface, the rule offers a modest 2.4% net payment rate increase for hospitals. CMS gets there by taking a 3.2% market basket update (essentially an inflation adjustment) and subtracting a 0.8% productivity cut. That sounds like good news. But provider groups, including the American Hospital Association, are not treating it that way. As the AHA noted almost immediately after the release, other cuts in the same rule effectively erase that increase for many facilities. The headline number and the real-world impact are two different things.
 
 ## The 340B Drug Cut Is the One to Watch
 
@@ -37,7 +37,7 @@ The term "site-neutral payment" sounds technical but the practical meaning is si
 
 The proposal would align reimbursement for off-campus imaging-without-contrast services, which includes most standard MRIs, with what Medicare pays in a physician office setting. CMS estimates this saves $260 million in 2027. According to analysis from Holland & Knight covering the proposed rule, this is part of a broader CMS push to reduce what the agency views as unjustified payment differentials based on where care is delivered rather than what care is delivered.
 
-Here's why this matters to you directly: if a hospital-owned imaging center near you is suddenly reimbursed at a lower rate, that facility may refer patients elsewhere, reduce hours, or reassign equipment. Some of that may ultimately lower your out-of-pocket costs. Some of it may reduce your access. The research here is genuinely mixed on which effect dominates in rural versus urban markets.
+Here's why this matters directly: if a hospital-owned imaging center near a beneficiary is suddenly reimbursed at a lower rate, that facility may refer patients elsewhere, reduce hours, or reassign equipment. Some of that may ultimately lower out-of-pocket costs. Some of it may reduce access. The research here is mixed on which effect dominates in rural versus urban markets.
 
 ## Surgical Procedures Moving Out of Hospitals
 
@@ -58,7 +58,7 @@ ASCs typically cost Medicare less. They often cost patients less too, since your
 
 Here's what most coverage of this rule skips entirely: you have standing to comment. CMS is legally required to read and consider public comments before finalizing any proposed rule. Comments are due by August 31, 2026, and you can submit them through the Federal Register, which published the full proposed rule on July 7, 2026.
 
-You don't need to be a health policy expert. A comment describing how you access outpatient services, where you get imaging done, or how drug costs affect your ability to follow a treatment plan is exactly the kind of real-world evidence CMS considers. Patient and beneficiary voices are genuinely underrepresented in these comment files compared to hospital systems and industry associations.
+You don't need to be a health policy expert. A comment describing how you access outpatient services, where you get imaging done, or how drug costs affect your ability to follow a treatment plan is exactly the kind of real-world evidence CMS considers. Patient and beneficiary voices are underrepresented in these comment files compared to hospital systems and industry associations.
 
 If you want to understand the full scope before commenting, the CMS fact sheet released on July 2 is the most readable summary available, and it's free at Medicare.gov and the CMS newsroom. You can also talk to a State Health Insurance Assistance Program (SHIP) counselor, which is a free local resource, by calling 1-800-MEDICARE.
 
@@ -80,7 +80,7 @@ The 2027 rule won't be finalized until late fall 2026, which means the changes d
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

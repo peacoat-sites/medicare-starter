@@ -84,7 +84,7 @@ Plans must refund overcharges retroactively if you catch them within the coverag
 
 The Part D out-of-pocket cap started in 2025 at $2,000 and rose to $2,100 in 2026. It is a hard annual limit for all covered drugs, including insulin. Once you've spent $2,100 out of pocket on Part D drugs in a calendar year, you pay nothing for the rest of it.
 
-For people taking only insulin and a handful of generics, this cap probably won't change much. The $35 monthly insulin cap will likely keep your annual insulin spending well below $2,100 anyway. But if you take other expensive medications alongside insulin, the $2,100 cap becomes genuinely protective.
+For people taking only insulin and a handful of generics, this cap probably won't change much. The $35 monthly insulin cap will likely keep your annual insulin spending well below $2,100 anyway. But if you take other expensive medications alongside insulin, the $2,100 cap becomes protective.
 
 There's also a new Medicare Prescription Payment Plan, sometimes called the "smoothing" option. It lets you spread your out-of-pocket drug costs evenly across the year in monthly payments instead of paying large amounts upfront. This helps with cash flow, though it doesn't reduce what you owe total. Contact your Part D plan during Open Enrollment (October 15 through December 7) if you're interested.
 
@@ -125,7 +125,7 @@ The rules around Medicare insulin coverage have never been better, and most peop
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, this site earns a small commission from qualifying purchases at no extra cost to you. Only products that support the topics covered in this article are featured.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

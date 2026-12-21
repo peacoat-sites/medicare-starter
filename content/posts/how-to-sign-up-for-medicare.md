@@ -48,9 +48,9 @@ There are three ways to enroll in Medicare, and the right one depends mostly on 
 
 The online method is the easiest, honestly. Go to [ssa.gov](https://www.ssa.gov/) and complete the application there. It takes maybe 10 to 15 minutes if you have basic information on hand: your Social Security number, your birth certificate information, and details about any current health coverage. You don't need a separate account at Medicare.gov to apply. The Social Security website handles enrollment for both Part A (hospital insurance) and Part B (medical insurance).
 
-Calling Social Security at 1-800-772-1213 works just as well. I actually recommend this for anyone who has employer coverage questions, because a phone agent can walk through the specifics with you in real time. The wait times can be long, so call early in the morning, early in the week.
+Calling Social Security at 1-800-772-1213 works just as well. This is a good option for anyone who has employer coverage questions, because a phone agent can walk through the specifics in real time. The wait times can be long, so calling early in the morning, early in the week, is best.
 
-You can also apply in person at your local Social Security office. I'd only suggest this if you have a complicated situation or if you're the kind of person who genuinely feels better with face-to-face confirmation. Make an appointment ahead of time at ssa.gov.
+You can also apply in person at your local Social Security office. This is typically only worth considering for a complicated situation or for people who feel better with face-to-face confirmation. Make an appointment ahead of time at ssa.gov.
 
 One thing people don't realize: Social Security administers enrollment, but Medicare is the program. They're different agencies. When in doubt, [Medicare.gov](https://www.medicare.gov/) is where you go for plan information, coverage details, and to compare options once you're enrolled.
 
@@ -78,7 +78,7 @@ Part D, which is prescription drug coverage, has a similar penalty: 1% of the na
 
 *Free if you or your spouse worked and paid Medicare taxes for at least 10 years (40 quarters). With 30 to 39 quarters the premium is $311 a month in 2026; with fewer than 30 quarters it is $565 a month.
 
-Let me quickly put the pieces in place, because the lettering genuinely confuses people who are new to this.
+The lettering confuses many people who are new to this, so here is a quick look at how the pieces fit together.
 
 Part A covers inpatient hospital stays, skilled nursing facility care after a hospitalization, some home health, and hospice. Most people don't pay a premium for Part A if they or their spouse worked and paid Medicare taxes for at least 10 years (40 quarters). If you don't meet that threshold, you can still buy Part A, but the premium can run several hundred dollars a month.
 
@@ -116,7 +116,7 @@ The process is more manageable than it looks from the outside. The real work is 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

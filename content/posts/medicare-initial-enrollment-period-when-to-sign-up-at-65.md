@@ -55,7 +55,7 @@ Part A covers hospital stays, skilled nursing facility care, hospice, and some h
 
 Part B covers outpatient care: doctor visits, preventive services, lab work, durable medical equipment. Part B has a standard monthly premium set each year by the federal government. For 2026, that's $202.90 per month, though higher earners pay more through something called IRMAA (Income-Related Monthly Adjustment Amount).
 
-Unlike Part A, Part B isn't automatic and it's not free. Some people hesitate because of the cost. And there are legitimate situations where you might delay Part B without penalty, I'll get to that in a minute. But for most people turning 65, the answer is to enroll in both parts during your IEP and not overthink it.
+Unlike Part A, Part B isn't automatic and it's not free. Some people hesitate because of the cost. And there are legitimate situations where you might delay Part B without penalty, which are covered below. But for most people turning 65, the answer is to enroll in both parts during the IEP and not overthink it.
 
 Once you have Original Medicare (Part A and Part B), you can also add a Medicare Supplement plan, often called Medigap, to cover out-of-pocket costs, and a Part D plan to cover prescription drugs. These are separate enrollments, but your IEP is the right time to think about all of them together.
 
@@ -74,8 +74,6 @@ Part D (prescription drugs) has a similar rule: if you have creditable drug cove
 If you're in this situation, don't just assume you qualify. Verify in writing that your employer coverage qualifies. And start planning your Medicare enrollment at least a few months before that coverage ends.
 
 ## The Late Enrollment Penalty: Why This Matters More Than People Expect
-
-Let me be direct about the stakes here.
 
 If you miss your IEP and don't qualify for a Special Enrollment Period, you'll face [late enrollment penalties](/medicare-late-enrollment-penalty/). For Part B, the penalty is 10% added to your premium for every 12-month period you were eligible but didn't enroll. That penalty isn't a one-time fee. It's added to your Part B premium permanently, for as long as you have Medicare.
 
@@ -141,7 +139,7 @@ The seven months of your Initial Enrollment Period go fast, especially when you'
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

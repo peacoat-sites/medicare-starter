@@ -37,7 +37,7 @@ Extra Help is a federal program run by the Social Security Administration (SSA) 
 
 Here's what that actually means. In 2026, people who qualify for full Extra Help pay no more than $5.10 for generic drugs and $12.65 for brand-name drugs per prescription. No premium. No deductible. For someone taking four or five medications a month, that's hundreds of dollars in savings. For someone managing diabetes or heart disease, it can be far more.
 
-You might wonder if this is different from Medicaid. It is. Extra Help covers specifically Medicare Part D costs. Medicaid is separate. Some people qualify for both, and that overlap is actually one of the automatic pathways into Extra Help, which I'll explain in a moment.
+You might wonder if this is different from Medicaid. It is. Extra Help covers specifically Medicare Part D costs. Medicaid is separate. Some people qualify for both, and that overlap is actually one of the automatic pathways into Extra Help, which is explained below.
 
 ## The State Factor: Why Where You Live Actually Matters
 
@@ -47,7 +47,7 @@ But here's what changes by state: whether your state has expanded the program, w
 
 **Medicaid automatic enrollment.** If you're enrolled in your state's Medicaid program, you're automatically deemed eligible for Extra Help. That's it. You don't apply separately. But Medicaid eligibility varies enormously by state because of the Affordable Care Act's Medicaid expansion. A majority of states plus Washington D.C. have expanded Medicaid, meaning more low-income adults qualify. If you're in a non-expansion state (Texas, Florida, Georgia, and several others), your Medicaid eligibility threshold is narrower, which means fewer people in those states get auto-enrolled into Extra Help through this pathway.
 
-**State Pharmaceutical Assistance Programs (SPAPs).** This is where things genuinely differ by location. Some states run their own drug assistance programs on top of Extra Help. Pennsylvania's PACE program, New York's EPIC program, New Jersey's PAAD, and California's various assistance options all provide additional help that can stack with federal Extra Help. If you live in a state with a strong SPAP, you may get your out-of-pocket costs down even further than the federal program alone. The [AARP Medicare resource center](https://www.aarp.org/health/medicare-insurance/) keeps an updated list of SPAPs by state, and I'd check there if you're in a state with a large senior population.
+**State Pharmaceutical Assistance Programs (SPAPs).** This is where things differ by location. Some states run their own drug assistance programs on top of Extra Help. Pennsylvania's PACE program, New York's EPIC program, New Jersey's PAAD, and California's various assistance options all provide additional help that can stack with federal Extra Help. If you live in a state with a strong SPAP, you may get your out-of-pocket costs down even further than the federal program alone. The [AARP Medicare resource center](https://www.aarp.org/health/medicare-insurance/) keeps an updated list of SPAPs by state, which is worth checking for anyone in a state with a large senior population.
 
 **Local SHIP counselors.** The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) provides free one-on-one counseling in every state, but the quality and availability vary. States with larger Medicare populations tend to have more counselors, more office locations, and sometimes bilingual staff. SHIP counselors are probably the single most underused resource in this whole system. They know the state-specific programs, they can sit with you through the application, and they don't work for any insurance company. They're not trying to sell you anything.
 
@@ -72,7 +72,7 @@ There is one tier: full Extra Help. Since 2024 there is no partial tier, so anyo
 
 ## How to Actually Apply (Without the Runaround)
 
-You can apply three ways: online at ssa.gov/extrahelp, by calling Social Security at 1-800-772-1213, or in person at your local Social Security office. The online application takes most people about 15 minutes. It's genuinely not complicated.
+You can apply three ways: online at ssa.gov/extrahelp, by calling Social Security at 1-800-772-1213, or in person at your local Social Security office. The online application takes most people about 15 minutes. It's not complicated.
 
 Gather your information first. You'll need your Medicare number, a rough sense of your monthly income, and a list of your assets (bank accounts, investments, anything with a cash value). You don't need perfect numbers. SSA will verify things independently.
 
@@ -106,7 +106,7 @@ Many eligible people leave help on the table, not because they don't need it, bu
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

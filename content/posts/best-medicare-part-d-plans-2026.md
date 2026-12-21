@@ -50,7 +50,7 @@ Every fall, Medicare releases updated plan data and the landscape shifts. Premiu
 
 The national benchmark premium that determines whether you owe a [Late Enrollment Penalty](/medicare-part-d-late-enrollment-penalty/) is recalculated each year. For 2026, the national base beneficiary premium is $38.99, up from $36.78 in 2025. What doesn't change is the penalty itself: if you delayed enrolling in Part D when you were first eligible and didn't have other creditable drug coverage, you pay a permanent penalty added to your premium for as long as you have Part D.
 
-Plans are also adjusting to the new cost-sharing structure created by the Inflation Reduction Act. The "coverage gap" (the old "donut hole") has been eliminated in its traditional form, replaced with a simpler three-phase structure: deductible phase, initial coverage phase, and catastrophic phase. With [the $2,100 cap](/medicare-2000-out-of-pocket-cap-drugs/) in place, most people with high drug costs will reach catastrophic coverage and pay nothing for the rest of the year. This is genuinely good news, but it also means plan premiums have risen in some markets to offset the insurers' increased costs.
+Plans are also adjusting to the new cost-sharing structure created by the Inflation Reduction Act. The "coverage gap" (the old "donut hole") has been eliminated in its traditional form, replaced with a simpler three-phase structure: deductible phase, initial coverage phase, and catastrophic phase. With [the $2,100 cap](/medicare-2000-out-of-pocket-cap-drugs/) in place, most people with high drug costs will reach catastrophic coverage and pay nothing for the rest of the year. This is good news, but it also means plan premiums have risen in some markets to offset the insurers' increased costs.
 
 One more thing to watch: Medicare is offering a new option called the Medicare Prescription Payment Plan (sometimes called the "smoothing" option), which lets you spread your drug costs across the year in monthly installments rather than paying large lump sums. This doesn't reduce what you owe, but it can prevent situations where you hit a large bill in January and struggle to cover it. You have to opt in each year through your plan.
 
@@ -58,11 +58,11 @@ One more thing to watch: Medicare is offering a new option called the Medicare P
 
 There's no single "best" Part D plan. That's not a cop-out. It's the truth. The best plan for you depends entirely on your specific medications, the pharmacies you use, and where you live. Plans are regional, so a plan that's excellent in Florida may not even be available in Oregon.
 
-Here's the step-by-step process I recommend:
+Here's the step-by-step process to follow:
 
 **Step 1: Make your medication list.** Write down every prescription drug you take, including the exact name (brand or generic), the dosage, and how many times per day you take it. Don't guess. Pull your pharmacy receipts or call your pharmacy.
 
-**Step 2: Go to Medicare's Plan Finder.** The tool is at [Medicare.gov](https://www.medicare.gov/) and it's genuinely useful once you know how to use it. Enter your zip code, your medications, and your preferred pharmacy. The tool will show you every plan available in your area and calculate your estimated annual drug cost under each one, including premiums, deductibles, and copays.
+**Step 2: Go to Medicare's Plan Finder.** The tool is at [Medicare.gov](https://www.medicare.gov/) and it's useful once you know how to use it. Enter your zip code, your medications, and your preferred pharmacy. The tool will show you every plan available in your area and calculate your estimated annual drug cost under each one, including premiums, deductibles, and copays.
 
 **Step 3: Sort by estimated annual cost, not just premium.** This is where people make the most expensive mistakes. Always look at the total estimated yearly cost column. A plan with a $45 premium might estimate $600 in total drug costs for the year. A plan with a $12 premium might estimate $1,400. The math isn't complicated once you see the numbers side by side.
 
@@ -74,7 +74,7 @@ Here's the step-by-step process I recommend:
 
 ## What Makes a Part D Plan "Good" Beyond the Basics
 
-A few things separate the genuinely solid plans from the ones that look good on paper.
+A few things separate the solid plans from the ones that look good on paper.
 
 **Formulary stability.** Some plans keep their formularies relatively stable year to year. Others restructure aggressively. While there's no perfect way to predict this, you can look at whether your specific drugs were covered by a plan in the prior year and how their tier placements compare.
 
@@ -118,7 +118,7 @@ The honest truth is that reviewing your Part D coverage every year is one of the
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

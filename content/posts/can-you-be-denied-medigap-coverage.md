@@ -30,7 +30,7 @@ Yes, you can be denied Medigap coverage. And for a lot of people, that comes as 
 
 Many people first learn about Medigap denials only after a denial letter arrives, or after a friend warns them it can happen. They assume that because Medicare is a federal program, Medigap, which is the private supplemental insurance that fills in Medicare's cost-sharing gaps, must have the same open-access rules. It doesn't. Not always, anyway. And the timing of when you apply matters more than almost anything else in this process. Before you apply, check whether you are still inside your Medigap Open Enrollment Period or have a guaranteed issue right.
 
-Let me walk you through how this actually works, because the rules here are misunderstood constantly, and the consequences of getting them wrong can follow you for years.
+Here is how this actually works, because the rules here are misunderstood constantly, and the consequences of getting them wrong can follow a person for years.
 
 ## The Open Enrollment Window Is the Thing Most People Miss
 
@@ -46,11 +46,11 @@ Once the OEP closes, insurers can use medical underwriting, which means they rev
 - Charge you a higher premium based on health status
 - Impose a waiting period of up to six months before covering pre-existing conditions
 
-Some states have additional protections that limit or eliminate this, which I'll get to in a moment. But federally, these are the rules.
+Some states have additional protections that limit or eliminate this, which are covered below. But federally, these are the rules.
 
 ## What Conditions Actually Trigger Denials
 
-This is where I want to be specific, because the generic answer ("it depends on the insurer") isn't helpful.
+This is where specifics matter, because the generic answer ("it depends on the insurer") isn't helpful.
 
 Conditions that commonly trigger either denials or significantly higher premiums during underwriting include: end-stage renal disease (ESRD), HIV/AIDS, recent cancer treatment (typically within the last two years), congestive heart failure, chronic obstructive pulmonary disease (COPD) requiring oxygen, and certain neurological conditions like Parkinson's or MS.
 
@@ -75,7 +75,7 @@ As of July 2026, a meaningful number of states have enacted their own Medigap pr
 | Illinois | Birthday rule; limited guaranteed issue for certain plan switches |
 | Missouri | Birthday rule (30-day window; Plan A and Plan B only) |
 
-If you live in one of these states, your options after your OEP are meaningfully better than in, say, Texas or Florida. I don't have complete data on every state-level variation, so I'd strongly encourage you to check with your State Health Insurance Assistance Program (SHIP) at [shiphelp.org](https://www.shiphelp.org), where free, unbiased counselors can tell you exactly what applies where you live.
+If you live in one of these states, your options after your OEP are meaningfully better than in, say, Texas or Florida. Complete data on every state-level variation is not covered here, so checking with your State Health Insurance Assistance Program (SHIP) at [shiphelp.org](https://www.shiphelp.org) is strongly encouraged. Free, unbiased counselors there can explain exactly what applies where you live.
 
 ## Guaranteed Issue Rights Outside the OEP
 
@@ -95,7 +95,7 @@ If you apply outside a protected window and get denied, you have a few real opti
 
 First, try another insurer. Underwriting criteria vary between companies. One insurer's automatic denial for a particular condition is another's "approved with exclusion." It's tedious, but worth it, especially for borderline cases. Getting a broker who works with multiple Medigap carriers (not just one) helps enormously here.
 
-Second, look at Medicare Advantage as an alternative. MA plans are required to accept anyone with Medicare Parts A and B during enrollment periods, with no medical underwriting. The trade-offs are different, you're typically in a network, referrals may be required, and out-of-pocket maximums vary by plan, but if Medigap is genuinely unavailable to you, it may be the better path. You can compare plans at [Medicare.gov](https://www.medicare.gov).
+Second, look at Medicare Advantage as an alternative. MA plans are required to accept anyone with Medicare Parts A and B during enrollment periods, with no medical underwriting. The trade-offs are different, you're typically in a network, referrals may be required, and out-of-pocket maximums vary by plan, but if Medigap is unavailable to you, it may be the better path. You can compare plans at [Medicare.gov](https://www.medicare.gov).
 
 Third, if you're in a state with stronger protections, revisit that landscape every year. Birthday rule states give you an annual shot.
 
@@ -119,7 +119,7 @@ Not ideal. But better than being uninsured for major cost-sharing.
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

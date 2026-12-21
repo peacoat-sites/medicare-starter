@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-26
 ---
 
-You're turning 65, still working, and your inbox is suddenly full of Medicare mailers that all seem to assume you're about to retire. You might be wondering whether any of this actually applies to you right now, or whether you can just set it aside until you're ready to stop working. That's exactly the question I want to answer here, because getting this wrong can cost you real money and create coverage headaches that follow you for years.
+You're turning 65, still working, and your inbox is suddenly full of Medicare mailers that all seem to assume you're about to retire. You might be wondering whether any of this actually applies to you right now, or whether you can just set it aside until you're ready to stop working. That's exactly the question this article answers, because getting this wrong can cost you real money and create coverage headaches that follow you for years.
 
 Start with this: the rules depend almost entirely on the size of your employer.
 
@@ -53,11 +53,11 @@ Part B is a different story. Part B covers outpatient care and doctor visits, an
 
 Part D, which covers prescription drugs, is where people get confused. The penalty rule for Part D is separate from Part B. If you have creditable drug coverage through your employer (your HR department can tell you if this applies), you can delay Part D enrollment without penalty too. If you're not sure whether your coverage is "creditable," ask your employer plan administrator directly. They're required to notify you each year whether it qualifies.
 
-What I'd push back on here: a lot of people assume they can figure this out later. They can't, not without risk. You have a [Special Enrollment Period](/medicare-special-enrollment-period/) (SEP) that lasts for 8 months after your employment ends or your employer coverage ends, whichever comes first. Miss that window, and you'll pay a Part B late enrollment penalty of 10% for every 12-month period you were eligible but didn't enroll. That penalty is permanent. It follows you for the rest of your life.
+A common assumption is that people can figure this out later. They can't, not without risk. You have a [Special Enrollment Period](/medicare-special-enrollment-period/) (SEP) that lasts for 8 months after your employment ends or your employer coverage ends, whichever comes first. Miss that window, and you'll pay a Part B late enrollment penalty of 10% for every 12-month period you were eligible but didn't enroll. That penalty is permanent. It follows you for the rest of your life.
 
 ## If You Have an HSA, Pay Attention to This
 
-Here's something I wish more people knew before they turned 65. If you're currently contributing to an HSA (Health Savings Account) through a High Deductible Health Plan, enrolling in any part of Medicare, including Part A, makes you ineligible to keep contributing.
+Here's something more people should know before they turn 65. If you're currently contributing to an HSA (Health Savings Account) through a High Deductible Health Plan, enrolling in any part of Medicare, including Part A, makes you ineligible to keep contributing.
 
 The moment your Medicare coverage begins, your HSA contributions stop. This matters because if you enroll in Part A at 65, Medicare can retroactively cover the six months before your enrollment date (or back to your 65th birthday, whichever is shorter). That retroactive coverage can create excess HSA contributions if you were contributing during that period, and the IRS will not be amused.
 
@@ -69,9 +69,9 @@ Your [Initial Enrollment Period](/medicare-initial-enrollment-period-when-to-sig
 
 If you're not retiring, the IEP still opens, but you may have good reason not to act on it. You'll use your Special Enrollment Period instead, which is triggered by your loss of employer coverage when you eventually do retire or leave your job. That 8-month SEP is what protects you from penalties.
 
-One thing people don't always realize: the SEP starts the day your employment or your coverage ends, not the day you apply for Social Security or turn in your resignation letter. The clock starts immediately. I'd recommend not waiting until the last minute. Aim to enroll in Part B within the first couple months of that SEP, because there can be processing delays that affect when your coverage actually starts.
+One thing people don't always realize: the SEP starts the day your employment or your coverage ends, not the day you apply for Social Security or turn in your resignation letter. The clock starts immediately. It is best not to wait until the last minute. Aim to enroll in Part B within the first couple months of that SEP, because there can be processing delays that affect when your coverage actually starts.
 
-AARP's Medicare resource center has a useful breakdown of these timelines if you want to double-check the sequence, and your local [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased counseling, which I'd honestly recommend for anyone in this situation. SHIP counselors have no products to sell you. That matters.
+AARP's Medicare resource center has a useful breakdown of these timelines for double-checking the sequence, and your local [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased counseling, which is a worthwhile option for anyone in this situation. SHIP counselors have no products to sell you. That matters.
 
 ## What About Spouses and Dependents on Your Employer Plan?
 
@@ -83,7 +83,7 @@ Plan this piece at least a few months ahead. Don't treat it as an afterthought.
 
 ---
 
-Getting this right is genuinely worth the time it takes. The rules aren't simple, but they're learnable, and the stakes are real enough that you don't want to guess. If you're uncertain about your specific situation, a SHIP counselor is one of the best resources available to you, completely free of charge. You don't have to sort this out alone.
+Getting this right is worth the time it takes. The rules aren't simple, but they're learnable, and the stakes are real enough that you don't want to guess. If you're uncertain about your specific situation, a SHIP counselor is one of the best resources available to you, completely free of charge. You don't have to sort this out alone.
 
 ---
 
@@ -99,7 +99,7 @@ Getting this right is genuinely worth the time it takes. The rules aren't simple
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

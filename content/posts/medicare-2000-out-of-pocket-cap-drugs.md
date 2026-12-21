@@ -35,7 +35,7 @@ If you're taking a specialty drug for rheumatoid arthritis, multiple sclerosis, 
 | Initial Coverage | After deductible | Copays/coinsurance | Counts toward $2,100 | Plan's formulary drugs only |
 | Catastrophic Coverage | N/A | You pay $0 | N/A | Kicks in after $2,100 TrOOP reached |
 
-Let me be direct. Once your total out-of-pocket spending on covered Part D drugs hits $2,100 in a calendar year, you pay nothing for the rest of that year. Zero. No copays, no coinsurance, nothing. Your coverage keeps going.
+Once your total out-of-pocket spending on covered Part D drugs hits $2,100 in a calendar year, you pay nothing for the rest of that year. Zero. No copays, no coinsurance, nothing. Your coverage keeps going.
 
 That $2,100 threshold gets counted through something called True Out-of-Pocket costs, or TrOOP. It includes your deductible, your copays and coinsurance, and in some cases, contributions from certain third-party assistance programs. Once TrOOP hits $2,100, your plan picks up 100% of covered drug costs for the rest of the year.
 
@@ -85,7 +85,7 @@ If you're not sure where you fall, [Medicare.gov](https://www.medicare.gov/) has
 
 ## What to Watch Out For in 2026
 
-The cap is genuinely good news, but real pitfalls exist.
+The cap is good news, but real pitfalls exist.
 
 **Premium increases.** Plans adjusted their premiums and cost-sharing structures to account for the new cap. In some cases monthly premiums went up, and in others, formularies changed, meaning some drugs moved to higher tiers or were dropped. A plan that worked last year might not be the best this year. Always check your Annual Notice of Change letter and compare plans during the Annual Enrollment Period (October 15 to December 7).
 
@@ -127,7 +127,7 @@ You've probably spent years hearing about Medicare changes that turned out to be
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

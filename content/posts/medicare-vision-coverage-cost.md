@@ -40,7 +40,7 @@ Many families budget carefully for retirement and completely miss this gap. It's
 
 ## What Original Medicare Actually Covers (And What It Doesn't)
 
-Let me be direct here: the list of vision services Original Medicare covers is short.
+To be direct, the list of vision services Original Medicare covers is short.
 
 [Medicare Part](/how-to-choose-medicare-part-d-plan/) B will pay 80% of the approved cost (after your Part B deductible, which is $283 in 2026) for these specific situations:
 
@@ -57,7 +57,7 @@ Routine eye exams, glasses and contacts are all excluded under Original Medicare
 
 ## The Real Costs You're Looking At
 
-Here's where I want to give you actual numbers, because "it depends" doesn't help you plan.
+Actual numbers follow, because "it depends" doesn't help with planning.
 
 {{< ib "ranges" >}}
 | Service | Typical Out-of-Pocket Cost (No Coverage) | What Medicare Pays | Your Cost With Part B |
@@ -72,9 +72,9 @@ Here's where I want to give you actual numbers, because "it depends" doesn't hel
 | Macular degeneration injection | $1,500–$2,500/injection | 80% after deductible | ~$300–$500/injection |
 {{< /ib >}}
 
-A couple of things I want to flag about that table. The cataract surgery numbers assume you're choosing standard lenses. If you opt for premium intraocular lenses (the kind that correct astigmatism or reduce your need for reading glasses), Medicare pays the standard amount and you pay the upgrade difference, which can be $1,500–$3,000 extra per eye. Plenty of surgeons are happy to upsell you in the pre-op appointment. Know that going in.
+A couple of points are worth flagging about that table. The cataract surgery numbers assume you're choosing standard lenses. If you opt for premium intraocular lenses (the kind that correct astigmatism or reduce your need for reading glasses), Medicare pays the standard amount and you pay the upgrade difference, which can be $1,500 to $3,000 extra per eye. Plenty of surgeons are happy to upsell you in the pre-op appointment. Know that going in.
 
-Also: macular degeneration injections are not a one-time thing. Patients receiving anti-VEGF therapy (like Eylea or Vabysmo) often get injections every 4–12 weeks. At 20% of $1,800 per shot, costs can add up in a way that genuinely changes a fixed-income budget. I don't say that to scare you. I say it because nobody else in that doctor's office is going to bring it up.
+Also: macular degeneration injections are not a one-time thing. Patients receiving anti-VEGF therapy (like Eylea or Vabysmo) often get injections every 4 to 12 weeks. At 20% of $1,800 per shot, costs can add up in a way that changes a fixed-income budget. This is not meant to scare anyone. It is worth stating plainly because nobody else in that doctor's office is likely to bring it up.
 
 ## Medicare Advantage: The Real Vision Option for Most Seniors
 
@@ -98,7 +98,7 @@ You can compare Advantage plans side-by-side on [Medicare.gov](https://www.medic
 
 Some people on Original Medicare (especially those with a Medigap supplement who can't easily add vision through Advantage) buy a standalone vision plan directly from an insurer. Think VSP Individual, Humana Vision, or EyeMed's standalone offerings.
 
-These typically run $15–$50 per month in premiums. Coverage includes one exam per year, usually $120–$200 toward frames, and discounts on lenses. The math: if you spend $240–$600 a year in premiums and your exam plus glasses costs you $350–$600 out of pocket, you're roughly at breakeven or slightly ahead. If you need contacts annually, the calculus shifts in favor of a plan. If you rarely update your glasses and your eyes are stable, you might genuinely be better off self-paying.
+These typically run $15 to $50 per month in premiums. Coverage includes one exam per year, usually $120 to $200 toward frames, and discounts on lenses. The math: if you spend $240 to $600 a year in premiums and your exam plus glasses costs you $350 to $600 out of pocket, you're roughly at breakeven or slightly ahead. If you need contacts annually, the calculus shifts in favor of a plan. If you rarely update your glasses and your eyes are stable, you might be better off self-paying.
 
 For people who need new glasses every other year and have stable prescriptions, self-paying often wins. For people with progressing prescriptions, bifocals, or specialty lenses, a plan earns its keep.
 
@@ -106,7 +106,7 @@ One thing most people don't realize: many of these standalone plans have a waiti
 
 ## Getting Help Before You Decide
 
-This is genuinely one of those areas where talking to a real human saves money. [The State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) provides free, unbiased Medicare counseling in every state. These aren't salespeople. They don't earn commissions. They'll sit with you, look at your specific doctors, medications, and budget, and help you figure out whether Advantage or a Medigap-plus-standalone-vision combo actually makes sense for you. SHIP counseling is free, so there is little to lose by asking for a review of your options.
+This is one of those areas where talking to a real human saves money. [The State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) provides free, unbiased Medicare counseling in every state. These aren't salespeople. They don't earn commissions. They'll sit with you, look at your specific doctors, medications, and budget, and help you figure out whether Advantage or a Medigap-plus-standalone-vision combo actually makes sense for you. SHIP counseling is free, so there is little to lose by asking for a review of your options.
 
 **Scenario → Action → Result:** Consider a hypothetical 73-year-old in suburban Chicago who spends about $520 a year on glasses and eye exams with no coverage. A SHIP counselor helps her find a $0-premium Advantage plan in her county with a $250 vision allowance and VSP network access. Her eye doctor is in-network. Her annual out-of-pocket vision cost drops to roughly $80.
 
@@ -132,7 +132,7 @@ This is genuinely one of those areas where talking to a real human saves money. 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

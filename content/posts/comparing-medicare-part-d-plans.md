@@ -42,7 +42,7 @@ Medicare Part D is the prescription drug coverage piece of Medicare. It's offere
 
 Because private companies run these plans, there's no single "standard" Part D experience. Two people living on the same street, enrolled in plans from the same insurance company, might have wildly different out-of-pocket costs depending on which plan they picked, which drugs they take, and which pharmacies they use.
 
-Part D coverage comes in two forms. You can get it as a standalone Prescription Drug Plan (called a PDP), which layers on top of Original Medicare (Parts A and B). Or you can get it bundled inside a [Medicare Advantage plan](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) (often called an MA-PD), which replaces Original Medicare altogether. Both cover prescription drugs, but the rest of your coverage looks very different depending on which path you choose. For this article, I'm focused on the comparison process itself, which applies to both.
+Part D coverage comes in two forms. You can get it as a standalone Prescription Drug Plan (called a PDP), which layers on top of Original Medicare (Parts A and B). Or you can get it bundled inside a [Medicare Advantage plan](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) (often called an MA-PD), which replaces Original Medicare altogether. Both cover prescription drugs, but the rest of your coverage looks very different depending on which path you choose. This article focuses on the comparison process itself, which applies to both.
 
 Many people compare only the monthly premium. That's one of the least useful numbers to focus on in isolation, because it says nothing about your deductible, your drug tiers, or your pharmacy costs.
 
@@ -62,7 +62,7 @@ There are five cost components that interact with each other, and you've got to 
 
 ## How to Use Medicare's Plan Finder Tool (Step by Step)
 
-The most powerful free tool available to you is the Medicare Plan Finder at [Medicare.gov](https://www.medicare.gov/). I want to walk you through how to use it properly, because most people only scratch the surface.
+The most powerful free tool available to you is the Medicare Plan Finder at [Medicare.gov](https://www.medicare.gov/). Using it properly matters, because most people only scratch the surface.
 
 **Step 1: Gather your drug list before you start.** Write down the exact name, dosage, and how many pills or doses you take per month for every prescription you take. Include maintenance medications you might take for granted, like blood pressure or cholesterol drugs.
 
@@ -102,7 +102,7 @@ These are the patterns that come up over and over, and they cost people real mon
 
 **Not considering the Part D late enrollment penalty.** If you go without creditable prescription drug coverage for 63 or more consecutive days after you're first eligible for Medicare, you'll pay a permanent late enrollment penalty added to your premium for as long as you have Part D. The penalty is 1% of the national base beneficiary premium ($38.99 in 2026) for each full uncovered month, a simple multiplication that does not compound. Getting in early matters, even if you currently take no medications.
 
-**Assuming your plan from last year is still the best option.** I can't stress this enough. Auto-renewal is not the same as re-enrollment with your eyes open. Plans notify you of changes every fall through an Annual Notice of Change (ANOC) document. Most people never read it.
+**Assuming your plan from last year is still the best option.** This point cannot be stressed enough. Auto-renewal is not the same as re-enrollment with your eyes open. Plans notify you of changes every fall through an Annual Notice of Change (ANOC) document. Most people never read it.
 
 ---
 
@@ -151,7 +151,7 @@ You'll be locked out of Part D until the next enrollment period, unless you qual
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

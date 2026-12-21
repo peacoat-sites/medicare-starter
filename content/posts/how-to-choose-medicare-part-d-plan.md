@@ -10,7 +10,7 @@ slug: "how-to-choose-medicare-part-d-plan"
 affiliate_disclosure: true
 faqs:
  - q: "Can I change my Part D plan after I enroll?"
-   a: "Yes. Every fall, during the Annual Enrollment Period, which runs October 15 through December 7, you can switch to a different Part D plan. Changes take effect January 1 of the following year. This window exists precisely because your medications and plan formularies both change year to year. I strongly encourage people to run their drug list through the Plan Finder every single fall, even if they're happy with their current plan. Plans can change their formularies, premiums, and tier structures annually."
+   a: "Yes. Every fall, during the Annual Enrollment Period, which runs October 15 through December 7, you can switch to a different Part D plan. Changes take effect January 1 of the following year. This window exists precisely because your medications and plan formularies both change year to year. Running your drug list through the Plan Finder every single fall is strongly encouraged, even if you're happy with your current plan. Plans can change their formularies, premiums, and tier structures annually."
  - q: "What if my drug isn't on my plan's formulary?"
    a: "You have two main options. You can ask your doctor to file an exception request with the plan, explaining why that specific drug is medically necessary. Plans are required to have an exceptions process. Alternatively, you can ask your doctor whether a therapeutically equivalent drug that is on the formulary might work for you. If neither option works, this is a strong signal that you may want to switch plans at the next enrollment opportunity."
  - q: "Does Part D cover insulin?"
@@ -65,7 +65,7 @@ The most powerful free tool available to you is the Medicare Plan Finder at [Med
 
 **Step 6:** For the top two or three plans, click through and review the formulary directly. Confirm each of your drugs is covered at the tier the tool shows. Plans can change their formularies, so always verify.
 
-**Step 7:** Check the plan's star rating. Medicare rates plans on a 5-star scale based on customer service, accuracy of drug pricing, and member complaints. A 4-star or 5-star plan has demonstrated reliable performance. A 2-star plan is one I'd want a very good financial reason to choose.
+**Step 7:** Check the plan's star rating. Medicare rates plans on a 5-star scale based on customer service, accuracy of drug pricing, and member complaints. A 4-star or 5-star plan has demonstrated reliable performance. A 2-star plan warrants a very good financial reason before choosing it.
 
 ## Understanding the Part D Deductible and Cost-Sharing Tiers
 
@@ -101,7 +101,7 @@ The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/
 
 You can also work with a licensed insurance broker who specializes in Medicare. A good broker can be enormously helpful, but make sure you understand they're typically compensated by the insurance companies whose plans they sell. That doesn't mean their advice is bad, but it's worth knowing. Ask them upfront whether they represent all carriers in your area or just a few.
 
-Choosing a Part D plan isn't something you do once and forget. Every fall, your medications might change, your plans might change, your health might change. The good news? The tools and free help available to you today are genuinely excellent. Use the Plan Finder at Medicare.gov with your actual drug list, consider a free session with your local SHIP counselor if you want another set of eyes, and don't let the volume of mail you're receiving convince you that this has to be complicated. With the right information in front of you, it's a manageable decision.
+Choosing a Part D plan isn't something you do once and forget. Every fall, your medications might change, your plans might change, your health might change. The good news? The tools and free help available today are excellent. Use the Plan Finder at Medicare.gov with your actual drug list, consider a free session with your local SHIP counselor if you want another set of eyes, and don't let the volume of mail you're receiving convince you that this has to be complicated. With the right information in front of you, it's a manageable decision.
 
 ## Sources & References
 
@@ -118,7 +118,7 @@ Choosing a Part D plan isn't something you do once and forget. Every fall, your 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -56,7 +56,7 @@ The safe approach is to prorate your contributions based on actual eligible mont
 | Apply for Social Security after age 65 | Medicare Part A retroactive by up to 6 months | Retroactive enrollment disqualifies prior contributions |
 | Still working at 65 with employer coverage | Contributions may continue | Requires active employment status; verify with HR |
 
-This one is genuinely sneaky. When you apply for Social Security benefits at or after age 65, Medicare Part A enrollment is automatic and, critically, retroactive by up to six months. That means if you've been contributing to your HSA after your 65th birthday while waiting to claim Social Security, you may already have excess contributions without realizing it.
+This one is sneaky. When you apply for Social Security benefits at or after age 65, Medicare Part A enrollment is automatic and, critically, retroactive by up to six months. That means if you've been contributing to your HSA after your 65th birthday while waiting to claim Social Security, you may already have excess contributions without realizing it.
 
 Example: you turn 65 in March 2026, keep contributing to your HSA, and then apply for Social Security in September 2026. Medicare Part A activates retroactively to March (or earlier). Those contributions from March forward are now excess contributions.
 
@@ -107,7 +107,7 @@ The interaction between Medicare and HSAs is one of those areas where the IRS ru
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

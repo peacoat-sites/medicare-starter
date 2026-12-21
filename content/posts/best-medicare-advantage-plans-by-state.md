@@ -63,7 +63,7 @@ Here's a fact that changes things: if a 5-star plan is available where you live,
 
 ## Top-Performing Insurers by Region: What the Data Shows
 
-No article can tell you which plan to pick. That needs your ZIP code, your doctor list, and your medications. But I can point you toward carriers that consistently earn strong ratings across multiple states.
+No article can tell you which plan to pick. That needs your ZIP code, your doctor list, and your medications. But it can point you toward carriers that consistently earn strong ratings across multiple states.
 
 **AARP/UnitedHealthcare** dominates the market. It's the largest Medicare Advantage carrier in America, with a presence almost everywhere, and it regularly hits 4-star or higher ratings in Florida, Ohio, and the Midwest. If you travel a lot or split time between states, their broad networks help.
 
@@ -79,7 +79,7 @@ No article can tell you which plan to pick. That needs your ZIP code, your docto
 
 ## How to Compare Plans Step by Step
 
-This is where most people get stuck. Let me walk you through it.
+This is where most people get stuck. The steps below walk through it.
 
 **Step 1: Make your list of current doctors and specialists.**
 
@@ -91,7 +91,7 @@ Every medication, dosage, how often you take it. Medicare Advantage plans with d
 
 **Step 3: Go to Medicare.gov's Plan Finder.**
 
-Visit [Medicare.gov](https://www.medicare.gov/), enter your ZIP code and drug list. The tool shows you every available plan, estimates your annual costs, premiums, deductibles, copays, and tells you whether your doctors are in-network. It's genuinely one of the best free tools out there.
+Visit [Medicare.gov](https://www.medicare.gov/), enter your ZIP code and drug list. The tool shows you every available plan, estimates your annual costs, premiums, deductibles, copays, and tells you whether your doctors are in-network. It's one of the best free tools out there.
 
 **Step 4: Filter by star rating.**
 
@@ -146,7 +146,7 @@ Choosing a Medicare Advantage plan is one of the most personal financial decisio
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

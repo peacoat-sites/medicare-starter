@@ -67,7 +67,7 @@ Brands like Jabra Enhance, Sony CRE, and Lexie (by Bose) sell OTC devices for ro
 
 The research on OTC outcomes is mixed. A 2022 JAMA study from Johns Hopkins found that OTC hearing aids performed comparably to prescription devices for people with mild to moderate loss on several key measures. But "mild to moderate" is doing a lot of work in that sentence. Severe or profound hearing loss, unusual ear anatomy, or hearing loss that's asymmetric typically requires professional fitting and a prescription device. Self-diagnosing the severity of your own hearing loss is harder than it sounds.
 
-My honest take: if you're on a tight budget, genuinely have mild loss, and are tech-comfortable enough to use an app to adjust settings, OTC aids are worth trying seriously. If you're not sure of your severity, get a diagnostic hearing exam first. Medicare Part B will cover that exam if your doctor orders it for a medical reason, and it gives you a baseline audiogram to work from.
+OTC aids are worth trying seriously for people on a tight budget who have mild loss and are tech-comfortable enough to use an app to adjust settings. Anyone unsure of their severity should get a diagnostic hearing exam first. Medicare Part B will cover that exam if a doctor orders it for a medical reason, and it provides a baseline audiogram to work from.
 
 Worked example: Consider a 71-year-old retiree in Phoenix who notices difficulty hearing conversations in noisy restaurants. Her primary care doctor refers her for a diagnostic hearing exam (covered by Part B after her $283 deductible). Audiologist confirms mild-to-moderate high-frequency loss. She purchases Jabra Enhance Pro OTC aids for $1,195. Her Medicare Advantage plan provides a $750 hearing aid benefit, reducing her net out-of-pocket to $445. Compare that to a traditional prescription pair at $5,200 with the same $750 benefit: her out-of-pocket would have been $4,450.
 
@@ -99,7 +99,7 @@ Costco's hearing center offers prescription hearing aids (fitted by licensed aud
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, this site earns a small commission from qualifying purchases at no extra cost to you. Only products that support the topics covered in this article are recommended.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

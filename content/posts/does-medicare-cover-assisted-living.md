@@ -60,7 +60,7 @@ The table tells you something bleak: the care setting most families end up choos
 
 ## So What Actually Pays for Assisted Living?
 
-This is where I want to push back against the fatalism I sometimes see. There are real funding pathways. They're not easy, and they're not automatic, but they exist.
+This is where the fatalism that sometimes surfaces deserves pushback. There are real funding pathways. They're not easy, and they're not automatic, but they exist.
 
 **Medicaid**, not Medicare, is the primary public payer for long-term care in the United States. Medicaid is a joint federal-state program for people with limited income and assets. Many states offer what are called Home and Community Based Services (HCBS) waivers that can cover some or all of assisted living costs. Arizona, Oregon, and Washington state have particularly well-developed waiver programs. But here's the catch most families don't know: these waivers almost always have waiting lists. In Florida, some waiver programs have waiting lists measured in years, not months.
 
@@ -94,7 +94,7 @@ If you want to research your plan options yourself, [Medicare.gov](https://www.m
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

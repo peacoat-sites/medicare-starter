@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-26
 ---
 
-Most people assume the Medicare deductible is one single number you hit at the start of the year and then you're done. In fact, it's messier and more expensive in some spots than expected, and genuinely confusing in ways that catch even careful planners off guard.
+Most people assume the Medicare deductible is one single number you hit at the start of the year and then you're done. In fact, it's messier and more expensive in some spots than expected, and confusing in ways that catch even careful planners off guard.
 
 Here are the real numbers for 2026, what each one means for your wallet, and the common pitfalls to watch for.
 
@@ -42,7 +42,7 @@ Here are the real numbers for 2026, what each one means for your wallet, and the
 
 Current for 2026, here's where things stand:
 
-**Medicare Part A** (hospital insurance) has a deductible of **$1,736 per benefit period**. Not per year. Per benefit period. That distinction matters enormously, and I'll come back to it.
+**Medicare Part A** (hospital insurance) has a deductible of **$1,736 per benefit period**. Not per year. Per benefit period. That distinction matters enormously, and it is covered in more detail below.
 
 **Medicare Part B** (outpatient/medical insurance) has a deductible of **$283 for the year**. Once you've paid $283 in covered services, Medicare starts picking up its 80% share.
 
@@ -73,7 +73,7 @@ Result: Medicare pays the rest of his covered hospital costs for that stay. If h
 
 ## Part B: The Simpler One (Sort Of)
 
-The $283 Part B deductible for 2026 is genuinely more straightforward. It's a calendar-year deductible. It resets January 1. You pay $283 in covered Part B services before Medicare starts sharing costs, and then Medicare typically covers 80% of the approved amount for the rest of the year.
+The $283 Part B deductible for 2026 is more straightforward. It's a calendar-year deductible. It resets January 1. You pay $283 in covered Part B services before Medicare starts sharing costs, and then Medicare typically covers 80% of the approved amount for the rest of the year.
 
 The catch with Part B isn't the deductible itself. It's the 20% coinsurance that never has an out-of-pocket cap under Original Medicare. There's no maximum out-of-pocket limit built into traditional Medicare Parts A and B. If you have a serious illness that racks up $200,000 in outpatient costs, Medicare pays $160,000 and you owe $40,000, minus the deductible. That exposure is exactly why Medigap ([Medicare Supplement Insurance](/medicare-advantage-vs-medicare-supplement-total-cost/)) policies exist.
 
@@ -104,7 +104,7 @@ Here's the direct answer on what Medigap does and doesn't cover, because this is
 
 Medigap plans can cover some or all of these deductibles, but the rules changed. If you became eligible for Medicare after January 1, 2020, you cannot buy a Medigap plan that covers the Part B deductible. That means Plans C and F are off the table for newer enrollees. Plan G is the most comprehensive plan available to you, and it covers everything except the Part B deductible. Plan N covers everything except Part B coinsurance for some visits and the Part B deductible.
 
-The Part A deductible is covered by most Medigap plans, including G and N. That's actually where Medigap provides some of its most concrete value, given what I described above about multiple benefit periods.
+The Part A deductible is covered by most Medigap plans, including G and N. That's actually where Medigap provides some of its most concrete value, given the multiple benefit periods described above.
 
 Medigap policies do not cover Part D costs at all. That's a separate policy.
 
@@ -141,7 +141,7 @@ The big difference is that MA plans do have a maximum out-of-pocket limit, which
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

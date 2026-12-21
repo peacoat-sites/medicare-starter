@@ -36,7 +36,7 @@ The basics work the same everywhere. Part A covers hospital stays, skilled nursi
 
 This is the first real decision you'll face, and it's worth slowing down on.
 
-Original Medicare (Parts A and B) works like a traditional fee-for-service program. You can see virtually any doctor or specialist in the country who accepts Medicare, and there are no network restrictions. That flexibility is genuinely valuable, especially if you have complex health conditions or specialists at a major medical center like Emory, Grady, or Piedmont. The tradeoffs: Original Medicare has no out-of-pocket maximum, so a serious illness can cost you an enormous amount. Most people pair it with a [Medicare Supplement plan](/medicare-supplement-plan-n-explained/) (also called Medigap) to cap those costs, plus a standalone Part D drug plan.
+Original Medicare (Parts A and B) works like a traditional fee-for-service program. You can see virtually any doctor or specialist in the country who accepts Medicare, and there are no network restrictions. That flexibility is valuable, especially if you have complex health conditions or specialists at a major medical center like Emory, Grady, or Piedmont. The tradeoffs: Original Medicare has no out-of-pocket maximum, so a serious illness can cost you an enormous amount. Most people pair it with a [Medicare Supplement plan](/medicare-supplement-plan-n-explained/) (also called Medigap) to cap those costs, plus a standalone Part D drug plan.
 
 [Medicare Advantage plans](/best-medicare-advantage-plans/) operate differently. A private insurer receives a fixed monthly payment from Medicare to cover your care, and you typically use a network of doctors and hospitals. Many Georgia plans charge $0 monthly premium (beyond your Part B premium), which sounds appealing. Some include dental, vision, and hearing benefits that Original Medicare doesn't cover. But the network restrictions matter. If you live in rural Georgia, your in-network specialist options may be limited. If you travel frequently or split time between Georgia and another state, a plan with a narrow network can leave you paying out-of-pocket for care received elsewhere.
 
@@ -73,7 +73,7 @@ Higher earners pay more through IRMAA (Income-Related Monthly Adjustment Amount)
 
 **Example:** Assume a retired Georgia teacher filing single with 2024 income of $125,000 (above the $109,000 threshold but below $137,000). She falls into the first IRMAA tier, paying a total Part B premium of $284.10/month in 2026. That's $81.20 more per month than the standard rate, or roughly $974 more per year. She should factor that into her retirement income planning.
 
-For prescription drugs, the Part D out-of-pocket cap in 2026 is $2,100. Once you hit that limit in covered drug costs, you pay nothing for covered drugs for the rest of the year. This is a relatively new protection and genuinely changes the calculus for people on expensive medications, particularly cancer drugs or specialty biologics.
+For prescription drugs, the Part D out-of-pocket cap in 2026 is $2,100. Once you hit that limit in covered drug costs, you pay nothing for covered drugs for the rest of the year. This is a relatively new protection and changes the calculus for people on expensive medications, particularly cancer drugs or specialty biologics.
 
 Medigap premiums in Georgia vary by plan type, your age, and the insurer. Plan G is the most popular option for people new to Medicare since Plan F is no longer available to those who became eligible after January 1, 2020. Plan G premiums vary widely by age and insurer, so use Medicare.gov's Medigap plan finder for actual Georgia quotes.
 
@@ -128,7 +128,7 @@ Step 6 is where things can go wrong. Online directories aren't always current. A
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

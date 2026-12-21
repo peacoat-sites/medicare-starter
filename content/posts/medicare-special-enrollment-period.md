@@ -118,7 +118,7 @@ Waiting until the last month of your SEP to enroll is risky. Processing delays h
 
 Confusing group coverage with individual coverage costs people more than they realize. You left your job and bought a plan on the Health Insurance Marketplace (those ACA exchange plans)? That's individual coverage, not employer group coverage. It doesn't qualify you for this SEP.
 
-If you're genuinely uncertain whether your situation qualifies, call SHIP, the State Health Insurance Assistance Program. It's free, staffed by trained volunteers in every state who answer these questions all day. Find your state's program at shiphelp.org. AARP's Medicare resource center at aarp.org/health/medicare-insurance also offers solid plain-language guidance and comparison tools if you want to research first.
+If you're uncertain whether your situation qualifies, call SHIP, the State Health Insurance Assistance Program. It's free, staffed by trained volunteers in every state who answer these questions all day. Find your state's program at shiphelp.org. AARP's Medicare resource center at aarp.org/health/medicare-insurance also offers solid plain-language guidance and comparison tools for those who want to research first.
 
 ---
 
@@ -139,7 +139,7 @@ The stakes are real: a missed SEP can lock you into a penalty that follows you f
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

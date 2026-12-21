@@ -28,8 +28,6 @@ lastmod: 2026-11-26
 
 Most people get their Medicare timing wrong before they even know the rules exist. They assume it works like regular insurance, that you sign up when you need it, or when it feels right, or when someone at the doctor's office mentions it. That assumption costs some of them hundreds of dollars a month in permanent premium penalties. For the rest of their lives.
 
-Let me fix that right now.
-
 ## The Basic Windows, Explained Without the Jargon
 
 | Enrollment Period | Duration | Coverage Start | Part A | Part B | Part D |
@@ -54,7 +52,7 @@ The key word is "qualifying coverage." Coverage from an employer with 20 or more
 
 When that employer coverage ends, you get a **[Special Enrollment Period (SEP)](/medicare-special-enrollment-period/)**: 8 months to sign up for Part B penalty-free. Eight months sounds generous. It is, until you're dealing with a health crisis simultaneously, which is when people tend to let deadlines slip. Set a calendar reminder the day your employer coverage ends and treat the 8-month clock as real.
 
-One thing I'd push back on: a lot of seniors assume bigger employers always mean better coverage, and therefore they should always stay on employer insurance as long as possible. That's not automatically true. Medicare plus a supplement can be substantially cheaper and more comprehensive than an employer plan with high deductibles and a narrow network. Run the actual numbers before you assume staying on the group plan is the obvious choice.
+A common assumption among seniors is that bigger employers always mean better coverage, and therefore they should always stay on employer insurance as long as possible. That's not automatically true. Medicare plus a supplement can be substantially cheaper and more comprehensive than an employer plan with high deductibles and a narrow network. Running the actual numbers is worthwhile before assuming staying on the group plan is the obvious choice.
 
 ## The Penalty That Never Goes Away
 
@@ -80,7 +78,7 @@ This choice is consequential and personal, and the best time to make it is durin
 
 That Medigap window is one of the most underappreciated rights in Medicare. Missing it isn't the end of your options, but it narrows them considerably.
 
-If you want a deeper look at how Medigap plans compare to each other, the book *Medicare & You* published annually by CMS walks through every lettered plan clearly. Medicare.gov also has a plan comparison tool for both Advantage and Part D plans, and it's actually usable, which isn't something I say lightly about government websites.
+If you want a deeper look at how Medigap plans compare to each other, the book *Medicare & You* published annually by CMS walks through every lettered plan clearly. Medicare.gov also has a plan comparison tool for both Advantage and Part D plans, and it's actually usable, which isn't something that can be said lightly about government websites.
 
 ---
 
@@ -101,7 +99,7 @@ The timing rules are specific, the penalties are permanent, and the windows move
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

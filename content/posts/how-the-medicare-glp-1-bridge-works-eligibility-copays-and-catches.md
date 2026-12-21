@@ -37,7 +37,7 @@ One thing worth knowing: this is not a fitness program with loose guidelines. CM
 
 ## The Prior Authorization Process Nobody Warned Doctors About
 
-Here's where the July 1 launch got genuinely messy. The prior authorization (PA) for the Bridge is retrospective. That means doctors document the clinical picture, BMI, diagnosis, comorbidities, as it existed when they started the patient on therapy, not necessarily when they submit the PA paperwork. For physicians accustomed to prospective PA processes, where you get approval before the first prescription goes out, this was a real adjustment.
+Here's where the July 1 launch got messy. The prior authorization (PA) for the Bridge is retrospective. That means doctors document the clinical picture, BMI, diagnosis, comorbidities, as it existed when they started the patient on therapy, not necessarily when they submit the PA paperwork. For physicians accustomed to prospective PA processes, where you get approval before the first prescription goes out, this was a real adjustment.
 
 The American Medical Association's National Advocacy Update from June 26, 2026 highlighted CMS guidance specifically aimed at helping physicians understand this retrospective documentation requirement before launch. Many practices got that guidance late. Pharmacies in the first week of July reported confusion when claims were initially rejected and neither the pharmacy nor the prescriber was sure which system was actually processing them.
 
@@ -45,7 +45,7 @@ That processing system is worth understanding. CMS uses a single central process
 
 ## The $50 Copay: What It Covers and What It Doesn't
 
-The three drugs covered are Wegovy (semaglutide), Zepbound in KwikPen form only (tirzepatide), and Foundayo. The 28-day or 30-day supply all run $50 regardless of dose. For context, retail cash prices for Wegovy and Zepbound have been running well above $1,000 [per month](/how-much-does-medicare-cost-per-month/) without coverage, so $50 is genuinely significant.
+The three drugs covered are Wegovy (semaglutide), Zepbound in KwikPen form only (tirzepatide), and Foundayo. The 28-day or 30-day supply all run $50 regardless of dose. For context, retail cash prices for Wegovy and Zepbound have been running well above $1,000 [per month](/how-much-does-medicare-cost-per-month/) without coverage, so $50 is significant.
 
 The fine print on Extra Help deserves a close look. Extra Help is the federal Low Income Subsidy program that reduces or eliminates copays for Part D drugs for qualifying low-income beneficiaries. It does not apply to the Bridge copay. The $50 is fixed for everyone, regardless of income. If you have very limited income and rely on Extra Help to make drug costs manageable, weigh that before starting a Bridge drug. Ask yourself whether $50 every month fits your budget, and talk with a State Health Insurance Assistance Program (SHIP) counselor if you are unsure.
 
@@ -57,7 +57,7 @@ There's one eligibility rule that's easy to miss and will determine whether you 
 
 This matters because some beneficiaries with Type 2 diabetes have had semaglutide or tirzepatide covered under Part D for glucose management. Those patients are not Bridge-eligible, even if they also have obesity. Healthy Connections noted this rule in their July 2026 coverage of the launch. If you're in that situation, it's worth a conversation with your prescriber about whether your current Part D coverage adequately addresses your treatment goals, rather than trying to switch tracks.
 
-For the right person, the Bridge can reduce what had been completely unaffordable drug costs. But talk to your prescriber before assuming you qualify, and consider reaching out to a State Health Insurance Assistance Program (SHIP) counselor, a free service in every state, or checking Medicare.gov for the most current official program details. The rules here are specific enough that getting personalized guidance is genuinely worth the time.
+For the right person, the Bridge can reduce what had been completely unaffordable drug costs. But talk to your prescriber before assuming you qualify, and consider reaching out to a State Health Insurance Assistance Program (SHIP) counselor, a free service in every state, or checking Medicare.gov for the most current official program details. The rules here are specific enough that getting personalized guidance is worth the time.
 
 ## Sources
 
@@ -77,7 +77,7 @@ For the right person, the Bridge can reduce what had been completely unaffordabl
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

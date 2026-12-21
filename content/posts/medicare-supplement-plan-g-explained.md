@@ -33,7 +33,7 @@ This article explains what Plan G covers, how it compares with Plan F, what driv
 
 Before diving into Plan G, understand the problem it's solving.
 
-Original Medicare (Part A for hospital insurance and Part B for medical insurance) is genuinely good coverage. But it wasn't designed to pay 100 percent of your bills. There are deductibles, copayments, and coinsurance amounts that land squarely in your lap. Part A has a per-benefit-period deductible that resets every time you're admitted to the hospital for a new illness. Part B generally requires you to pay 20 percent of covered services, with no annual out-of-pocket cap.
+Original Medicare (Part A for hospital insurance and Part B for medical insurance) is good coverage. But it wasn't designed to pay 100 percent of your bills. There are deductibles, copayments, and coinsurance amounts that land squarely in your lap. Part A has a per-benefit-period deductible that resets every time you're admitted to the hospital for a new illness. Part B generally requires you to pay 20 percent of covered services, with no annual out-of-pocket cap.
 
 That 20 percent adds up fast. A single MRI, a specialist visit, an outpatient surgery, suddenly you're looking at hundreds or even thousands of dollars in coinsurance with no ceiling in sight.
 
@@ -139,7 +139,7 @@ Plan G isn't magic, and no insurance policy is. But for the right person, especi
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

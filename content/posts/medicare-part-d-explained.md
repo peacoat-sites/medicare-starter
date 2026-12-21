@@ -10,7 +10,7 @@ slug: "medicare-part-d-explained"
 affiliate_disclosure: true
 faqs:
  - q: "Do I have to enroll in Part D if I take no medications right now?"
-   a: "Not technically, but I'd strongly recommend enrolling in a low-premium plan anyway. If you go without Part D and later develop a condition that requires expensive medications, you'll face both the Late Enrollment Penalty and a gap until the next Open Enrollment period. A basic plan with a modest premium now protects you from a permanent penalty and gives you immediate coverage if your health changes."
+   a: "Not technically, but enrolling in a low-premium plan anyway is strongly recommended. If you go without Part D and later develop a condition that requires expensive medications, you'll face both the Late Enrollment Penalty and a gap until the next Open Enrollment period. A basic plan with a modest premium now protects you from a permanent penalty and gives you immediate coverage if your health changes."
  - q: "Can I use GoodRx or other discount cards instead of Part D?"
    a: "You can use discount cards like GoodRx, but you can't use them at the same time as your Part D coverage. You'd use one or the other for a given prescription. For some very cheap generics, a GoodRx price might actually beat your Part D copay. But using discount cards doesn't count as creditable prescription drug coverage, so if you rely on them instead of enrolling in Part D, you'll face that Late Enrollment Penalty later."
  - q: "What if my doctor prescribes a medication not on my plan's formulary?"
@@ -49,7 +49,7 @@ Part D isn't a simple flat copay system. It moves through distinct phases, and k
 
 **The Initial Coverage Phase.** Once you've met your deductible, you and your plan split costs. You'll pay copays or coinsurance per prescription depending on which "tier" your drug sits on. Generic drugs typically land on lower tiers. Brand names, specialty drugs, and non-preferred options sit higher, where you pay more.
 
-**Catastrophic Coverage.** This is the genuinely good news, and it got way better in 2025. Congress passed the Inflation Reduction Act, which eliminated the old "donut hole" and capped what you pay out of pocket annually. The annual out-of-pocket cap started at $2,000 in 2025 and is $2,100 in 2026, and once you reach it you pay nothing more for covered drugs for the rest of the year. That's massive protection if you're on expensive medications.
+**Catastrophic Coverage.** This is the good news, and it got way better in 2025. Congress passed the Inflation Reduction Act, which eliminated the old "donut hole" and capped what you pay out of pocket annually. The annual out-of-pocket cap started at $2,000 in 2025 and is $2,100 in 2026, and once you reach it you pay nothing more for covered drugs for the rest of the year. That's massive protection if you're on expensive medications.
 
 ## Enrollment Rules and That Late Penalty Nobody Wants
 
@@ -130,7 +130,7 @@ Part D is financially important, especially for people managing multiple chronic
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

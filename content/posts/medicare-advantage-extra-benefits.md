@@ -26,7 +26,7 @@ faqs:
     a: "No. Medigap and Medicare Advantage are mutually exclusive. If you're enrolled in a Medigap plan, you're on original Medicare, which doesn't include these extra benefits. The tradeoff is predictable cost-sharing and broad provider access with Medigap versus potentially richer extra benefits and lower premiums with Medicare Advantage. Neither is universally better; it depends entirely on your health situation and what you value."
 ---
 
-Most people shopping for [Medicare Advantage plans](/medicare-advantage-dental-coverage/) get distracted by premiums and star ratings. They skim right past the part that might actually matter most to their day-to-day life: the extra benefits. And honestly, that's understandable, because the way insurers describe these perks ranges from genuinely useful to marketing fluff dressed up in bold type.
+Most people shopping for [Medicare Advantage plans](/medicare-advantage-dental-coverage/) get distracted by premiums and star ratings. They skim right past the part that might actually matter most to their day-to-day life: the extra benefits. And honestly, that's understandable, because the way insurers describe these perks ranges from useful to marketing fluff dressed up in bold type.
 
 Here's the real story. [Medicare Advantage](/medicare-advantage-hmo-vs-ppo/) (MA) plans, which are private plans approved by Medicare to deliver your Part A and Part B coverage, are allowed to offer benefits that original Medicare won't touch. Dental checkups. Vision care. Gym memberships. Over-the-counter (OTC) allowances. Rides to doctor appointments. Meal delivery after a hospital stay. The list has grown substantially over the past several years as the Centers for Medicare & Medicaid Services (CMS) has expanded what plans are permitted to offer. The variation in extra benefits between plans is staggering.
 
@@ -36,13 +36,13 @@ The catch, and there's always one, is that "offered" doesn't mean "unlimited." E
 
 ## What's Actually on the Menu
 
-Let me walk through the main categories, because they're not all equal in value.
+The main categories are not all equal in value, so each is covered below.
 
 **Dental** is the one seniors ask about most, and also the one that disappoints the most. Preventive dental (cleanings, X-rays, exams) is widely available on MA plans, often at no extra cost beyond your plan premium. Comprehensive dental (crowns, root canals, dentures) is trickier. Plans cap annual benefits somewhere between $1,000 and $2,500 for comprehensive coverage, and some require a waiting period of 6 to 12 months before you can use it. A common trap is choosing a plan for a headline number like a $2,000 dental benefit, then finding the network includes only a couple of dentists within 40 miles of your home. Before you enroll, search the plan's dentist directory using your own zip code, then call the offices to confirm they take that plan.
 
 **Vision** benefits typically cover one routine exam per year and an annual allowance toward glasses or contacts, somewhere in the $150 to $300 range. That covers basic frames. It won't cover progressive lenses at a private optometry practice without significant out-of-pocket costs on top.
 
-**Hearing** is where I'd actually pay close attention. Hearing aids can cost $3,000 to $7,000 per pair out of pocket, and original Medicare covers exactly $0 of that. Some MA plans now offer a meaningful hearing aid benefit, either through vendors like TruHearing or NationsHearing, or as a flat allowance. The allowance-based ones give you more flexibility; the vendor-based ones lock you into their catalog but sometimes offer better pricing on mid-range devices.
+**Hearing** is where close attention pays off. Hearing aids can cost $3,000 to $7,000 per pair out of pocket, and original Medicare covers exactly $0 of that. Some MA plans now offer a meaningful hearing aid benefit, either through vendors like TruHearing or NationsHearing, or as a flat allowance. The allowance-based ones give you more flexibility; the vendor-based ones lock you into their catalog but sometimes offer better pricing on mid-range devices.
 
 **Over-the-counter (OTC) allowances** are one of the more practical benefits if you actually use them. Plans load a quarterly or monthly dollar amount onto a card or account you use for approved items: vitamins, pain relievers, bandages, cold medicine, blood pressure monitors. The approved item lists vary by plan, so one plan may cover compression socks while another explicitly excludes them. Always check the plan's current approved item list before you assume something is covered.
 
@@ -50,13 +50,13 @@ Let me walk through the main categories, because they're not all equal in value.
 
 **Transportation** benefits typically provide a set number of one-way rides per year to medical appointments. Commonly 24 to 48 rides annually. Sounds generous until you realize "medical appointments" often means scheduled appointments only, not urgent care or emergency trips, and the ride vendor may require 48-hour advance booking.
 
-**Meal delivery** after a hospital or skilled nursing facility discharge is offered by some plans and is genuinely valuable. Typically 14 to 28 meals following a qualifying stay. This is a transitional benefit, not an ongoing meal program.
+**Meal delivery** after a hospital or skilled nursing facility discharge is offered by some plans and is valuable. Typically 14 to 28 meals following a qualifying stay. This is a transitional benefit, not an ongoing meal program.
 
 ## The Benefits Nobody Talks About
 
 Fitness benefits get a lot of attention because SilverSneakers is a recognized name. But the less-publicized extras are sometimes more valuable for specific situations.
 
-**Caregiver support services.** A handful of plans, mostly in larger metropolitan areas, now offer respite care hours or caregiver training sessions. I don't have good numbers on how widely this has expanded nationally as of 2026, so I won't overstate it, but if you're a caregiver yourself or relying on one, it's worth asking specifically when you call to compare plans.
+**Caregiver support services.** A handful of plans, mostly in larger metropolitan areas, now offer respite care hours or caregiver training sessions. Reliable numbers on how widely this has expanded nationally as of 2026 are not available, so the extent should not be overstated, but caregivers, or people relying on one, may want to ask about these services specifically when calling to compare plans.
 
 **Telehealth.** Since 2020, expanded telehealth has become standard on most MA plans, including mental health visits. The quality varies. Some plans integrate it cleanly into their app; others give you a phone number that puts you on hold for 45 minutes. Yelp doesn't rate health plan telehealth experiences, unfortunately.
 
@@ -120,7 +120,7 @@ Step four: Check the prior authorization requirements for hearing aids and denta
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

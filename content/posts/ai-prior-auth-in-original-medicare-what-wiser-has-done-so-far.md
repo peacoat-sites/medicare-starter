@@ -25,7 +25,7 @@ CMS (the Centers for Medicare and Medicaid Services) launched a pilot program ca
 
 Here's the basic mechanics: six private technology companies are using AI and algorithmic software to conduct coverage reviews for 13 specific procedures. The AI flags potential issues, but a human clinician still makes the final call on approval or denial. CMS has been clear that a person is in the decision loop, not a machine acting alone. That's an important distinction, though critics argue it doesn't go far enough in protecting patients.
 
-The procedures targeted are ones CMS believes carry higher risk for waste, fraud, and abuse. As reported by AARP in February 2026, the list includes things like electrical nerve stimulator implants, knee arthroscopy for osteoarthritis, and skin and tissue substitutes. These aren't rare edge cases. Knee arthroscopy for osteoarthritis, for example, has been a genuinely common procedure for older adults dealing with joint pain.
+The procedures targeted are ones CMS believes carry higher risk for waste, fraud, and abuse. As reported by AARP in February 2026, the list includes things like electrical nerve stimulator implants, knee arthroscopy for osteoarthritis, and skin and tissue substitutes. These aren't rare edge cases. Knee arthroscopy for osteoarthritis, for example, has been a common procedure for older adults dealing with joint pain.
 
 ## Which Procedures Are Being Reviewed
 
@@ -42,11 +42,11 @@ The logic behind targeting these services is that CMS data showed patterns of ov
 
 ## What Critics Are Saying, and Why It Matters
 
-The opposition to WISeR has come from a genuinely unusual mix of voices, and that breadth is worth paying attention to.
+The opposition to WISeR has come from an unusual mix of voices, and that breadth is worth paying attention to.
 
 Seventeen Democratic lawmakers sent a formal letter to CMS Administrator Dr. Mehmet Oz raising concerns that AI-driven decisions could delay or deny care that is medically necessary. AARP, which represents many of the beneficiaries directly affected, has been vocal about the potential for algorithmic reviews to introduce new barriers for people who already face enough complexity in the system. And the American Action Forum, which is a right-leaning policy organization not typically aligned with Democratic critics, has also raised concerns.
 
-When critics from both ends of the political spectrum are worried about the same thing, that's usually a signal worth taking seriously. The core fear shared by all of them is the same: that an AI system optimized to reduce spending might, in practice, create obstacles for people who genuinely need care, and that the appeals process may be too slow or confusing for older adults to navigate effectively.
+When critics from both ends of the political spectrum are worried about the same thing, that's usually a signal worth taking seriously. The core fear shared by all of them is the same: that an AI system optimized to reduce spending might, in practice, create obstacles for people who need care, and that the appeals process may be too slow or confusing for older adults to navigate effectively.
 
 CMS has offered one notable carrot to providers: those with strong compliance track records may eventually be exempted from claim reviews. That's a meaningful incentive for physician groups and hospitals, but it doesn't directly address what happens to you as a patient when a procedure gets flagged for review.
 
@@ -87,7 +87,7 @@ Whatever happens with WISeR over the next five and a half years, the experiment 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

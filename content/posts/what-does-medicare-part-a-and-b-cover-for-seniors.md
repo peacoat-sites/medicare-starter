@@ -111,7 +111,7 @@ If you're willing to work within a network and want extra benefits bundled in, M
 
 For prescription drug coverage, comparing Part D plans by your actual medication list matters more than premiums. A plan with a $15/month premium might cost you far more at the pharmacy than a $45/month plan that covers your specific drugs at a better tier.
 
-None of this is simple, and the system wasn't designed with your convenience in mind. But once you understand what Parts A and B actually do and don't cover, you're in a much better position to decide what else you need. Your coverage decisions in the first few months of Medicare eligibility can affect your health and finances for years. Take the time. Ask the questions. If you're ever genuinely confused, call 1-800-MEDICARE. The people there can walk you through your specific situation at no charge.
+None of this is simple, and the system wasn't designed with your convenience in mind. But once you understand what Parts A and B actually do and don't cover, you're in a much better position to decide what else you need. Your coverage decisions in the first few months of Medicare eligibility can affect your health and finances for years. Take the time. Ask the questions. If you're ever confused, call 1-800-MEDICARE. The people there can walk you through your specific situation at no charge.
 
 ## Sources & References
 
@@ -129,7 +129,7 @@ None of this is simple, and the system wasn't designed with your convenience in 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

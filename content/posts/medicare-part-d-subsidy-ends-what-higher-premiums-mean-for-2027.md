@@ -73,7 +73,7 @@ Extra Help recipients, again, are specifically protected. If you're on Medicaid 
 
 This change also doesn't affect standalone Medigap (Medicare Supplement) policies, which cover gaps in Original Medicare but don't include drug coverage. Those policyholders still need a separate Part D plan, which means this premium increase applies to them too.
 
-Waiting to see what happens in 2027 before making a change isn't really an option here. Once December 7 passes, your current plan locks in for the full year. Given that this particular subsidy expiration is a one-time structural shift rather than a minor annual adjustment, taking a few hours now to review your options is genuinely worth your time. Medicare.gov has the tools to make that comparison straightforward, and SHIP counselors can walk you through it at no cost if you'd prefer help from a real person.
+Waiting to see what happens in 2027 before making a change isn't really an option here. Once December 7 passes, your current plan locks in for the full year. Given that this particular subsidy expiration is a one-time structural shift rather than a minor annual adjustment, taking a few hours now to review your options is worth your time. Medicare.gov has the tools to make that comparison straightforward, and SHIP counselors can walk you through it at no cost if you'd prefer help from a real person.
 
 ## Sources
 - [Trump administration to end Medicare Part D subsidy program in 2027](https://thebusinessjournal.com/medicare-part-d-subsidy-ending-2027-premiums/) (July 2026)
@@ -92,7 +92,7 @@ Waiting to see what happens in 2027 before making a change isn't really an optio
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

@@ -50,7 +50,7 @@ For example, with Original Medicare and a Medigap plan, a diabetic retinopathy s
 
 ## Medicare Advantage: Where Vision Coverage Actually Lives
 
-This is where things get genuinely interesting, and I think it's where most seniors should focus their attention.
+This is where things get interesting, and it is where most seniors should focus their attention.
 
 Medicare Advantage plans (Part C) are private health insurance plans that contract with Medicare to deliver your Part A and Part B benefits. By law, they must cover everything Original Medicare covers. But they're also allowed to offer *extra* benefits, and vision is one of the most common add-ons.
 
@@ -93,7 +93,7 @@ If you want routine vision coverage, you need either a Medicare Advantage plan t
 
 ## How to Actually Figure Out What *Your* Plan Covers
 
-This is where I encourage people to stop reading articles and go do a little homework. Here's a practical walkthrough:
+This is the point where readers are encouraged to stop reading articles and do a little homework. Here's a practical walkthrough:
 
 If you're on **Original Medicare**, go to Medicare.gov and log into your MyMedicare account. Check your current coverage. There's no vision benefit to find for routine care, but you'll confirm what diagnostic services apply to your health conditions.
 
@@ -122,7 +122,7 @@ That said, Medicare Advantage isn't the right move for everyone. You give up the
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

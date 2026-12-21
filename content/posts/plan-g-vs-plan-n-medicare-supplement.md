@@ -116,13 +116,13 @@ Think about how many times you visited a doctor or specialist last year, not cou
 Call your primary care doctor and any specialists you see. Ask if they accept Medicare assignment. If they all do and you have no plans to seek care elsewhere, the excess charge gap in Plan N may not matter. If you want flexibility to see any Medicare-accepting doctor, Plan G gives you that.
 
 **Step 3: Get quotes from multiple companies.**
-Because benefits are standardized, premium is what differs. Get quotes for both Plan G and Plan N from at least three or four insurers. Your state's [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased help. They're trained counselors with zero sales incentive, and I can't recommend them highly enough.
+Because benefits are standardized, premium is what differs. Get quotes for both Plan G and Plan N from at least three or four insurers. Your state's [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased help. They're trained counselors with zero sales incentive, which makes them a highly useful resource.
 
 **Step 4: Do the math honestly.**
 Calculate the annual premium difference between Plan G and Plan N. Then estimate your realistic annual copay exposure with Plan N based on Steps 1 and 2. If premium savings exceed expected copay costs, Plan N wins. If they're close or Plan G comes out ahead, pay the extra premium for peace of mind.
 
 **Step 5: Think about your tolerance for uncertainty.**
-Some people genuinely sleep better knowing their coverage is airtight. If unexpected bills cause serious stress, that's worth real money, even if Plan G costs more. Health insurance isn't just financial. It's also peace of mind.
+Some people sleep better knowing their coverage is airtight. If unexpected bills cause serious stress, that's worth real money, even if Plan G costs more. Health insurance isn't just financial. It's also peace of mind.
 
 ## Enrollment Timing and Why It Changes Everything
 
@@ -150,7 +150,7 @@ Choosing between Plan G and Plan N doesn't have to feel overwhelming. You're wei
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

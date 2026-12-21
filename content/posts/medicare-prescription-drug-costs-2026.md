@@ -57,7 +57,7 @@ The coverage gap is replaced by a manufacturer discount program that runs in the
 
 ## Premium Costs and What to Expect From Your Plan in 2026
 
-Part D premiums vary wildly depending on where you live, which plan you pick, and what drugs you take. There's no one number I can give you because there's no one answer.
+Part D premiums vary wildly depending on where you live, which plan you pick, and what drugs you take. There's no single number that applies to everyone because there's no single answer.
 
 Watch for income-related surcharges, though. If your 2024 income (used to calculate 2026 premiums) exceeds $109,000 as an individual or $218,000 as a married couple filing jointly, you'll pay extra on top of your base premium. For 2026 the first Part D surcharge is $14.50 a month on top of your plan premium, rising to $91.00 a month at the top tier. CMS updates these brackets annually, and the 2027 brackets, based on 2025 income, start above $112,000 for single filers and $224,000 for joint filers.
 
@@ -95,7 +95,7 @@ Review your Evidence of Coverage document or use Plan Finder to compare your cur
 
 ---
 
-This is worth repeating: the $2,100 cap genuinely changed the math in your favor. But you still have to shop every fall, because the best plan last year might not be best this year. Mark your calendar for October 15. Gather your drug list. Spend an hour on Plan Finder. That hour could be worth several hundred dollars.
+This is worth repeating: the $2,100 cap changed the math in your favor. But you still have to shop every fall, because the best plan last year might not be best this year. Mark your calendar for October 15. Gather your drug list. Spend an hour on Plan Finder. That hour could be worth several hundred dollars.
 
 ---
 
@@ -112,7 +112,7 @@ This is worth repeating: the $2,100 cap genuinely changed the math in your favor
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

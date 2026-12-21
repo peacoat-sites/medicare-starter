@@ -22,7 +22,7 @@ faqs:
  - q: "Do Medicare Advantage plans really cover dental and vision?"
    a: "Many do offer some dental and vision benefits, but the coverage varies enormously. Some plans offer meaningful benefits; others offer limited preventive care only with significant restrictions on major procedures. Always read the actual plan documents, not just the marketing summary, before counting on those benefits in your cost comparison."
  - q: "Should I use an insurance broker to compare plans, or do it myself?"
-   a: "An independent broker who works with multiple carriers can be genuinely helpful, and their services are typically free to you (they're paid by commissions from the plans). The key word is 'independent.' A captive agent who sells only one company's plans can't give you a full comparison. For a truly unbiased perspective, pair a broker with a SHIP counselor consultation."
+   a: "An independent broker who works with multiple carriers can be helpful, and their services are typically free to you (they're paid by commissions from the plans). The key word is 'independent.' A captive agent who sells only one company's plans can't give you a full comparison. For a truly unbiased perspective, pair a broker with a SHIP counselor consultation."
 lastmod: 2026-12-14T16:00:00Z
 ---
 
@@ -65,13 +65,13 @@ Check our [Medicare plan comparison guide](/medicare-advantage-vs-medicare-suppl
 | Worst-Case Annual Cost | ~$3,103 | ~$7,900 |
 | Typical Year Out-of-Pocket (Robert's example) | ~$2,820 (premiums only) | ~$340 (copays + drugs) |
 
-This is the step most comparison articles gloss over, so I'm going to be specific.
+This is the step most comparison articles gloss over, so the details here are specific.
 
-Start at [Medicare.gov](https://www.medicare.gov/). The Plan Finder tool there is genuinely good, and it's official, so the information is required to be accurate. You'll enter your ZIP code, your drugs (name, dosage, frequency), and your pharmacy. The tool will show you estimated annual costs across available plans, not just premiums. That total estimated cost figure is the one you should be ranking plans by.
+Start at [Medicare.gov](https://www.medicare.gov/). The Plan Finder tool there is official, so the information is required to be accurate. You'll enter your ZIP code, your drugs (name, dosage, frequency), and your pharmacy. The tool will show you estimated annual costs across available plans, not just premiums. That total estimated cost figure is the one you should be ranking plans by.
 
-I also want you to do something the Plan Finder won't fully do for you: model a bad year.
+One more step the Plan Finder won't fully handle: modeling a bad year.
 
-Here's what I mean. Look at the plan's out-of-pocket maximum and ask yourself: if I hit that number this year, what does my total annual cost look like? Add the out-of-pocket max to your annual premiums. That's your worst-case cost under that plan. Compare that number across your finalist plans. Sometimes a plan with a higher monthly premium is dramatically cheaper in a bad year because its out-of-pocket cap is $2,000 lower.
+Look at the plan's out-of-pocket maximum and ask yourself: if I hit that number this year, what does my total annual cost look like? Add the out-of-pocket max to your annual premiums. That's your worst-case cost under that plan. Compare that number across your finalist plans. Sometimes a plan with a higher monthly premium is dramatically cheaper in a bad year because its out-of-pocket cap is $2,000 lower.
 
 **Worked example 1:**
 
@@ -83,7 +83,7 @@ Result: In a typical healthy year, the Advantage plan saved her roughly $2,820 i
 
 Situation: Robert, 72, relatively healthy, takes only a blood pressure medication, sees one primary care doctor twice a year.
 Action: He compared the same plan types as Carol.
-Result: In his actual usage pattern, the $0-premium Advantage plan cost him about $340 in copays and drug costs all year. Original Medicare plus Plan G cost him $2,820 in premiums with minimal additional out-of-pocket. The Advantage plan was genuinely the right financial call for him, as long as he's comfortable with the network restrictions.
+Result: In his actual usage pattern, the $0-premium Advantage plan cost him about $340 in copays and drug costs all year. Original Medicare plus Plan G cost him $2,820 in premiums with minimal additional out-of-pocket. The Advantage plan was the right financial call for him, as long as he's comfortable with the network restrictions.
 
 See the difference? Same plan types, completely different right answers. This is why blanket advice is useless here.
 
@@ -99,7 +99,7 @@ Dental, vision, and hearing are another category that makes cost comparisons com
 
 Price out your specific situation, not the average situation. Age 65 and age 75 look completely different from a health cost standpoint, and a plan that's perfect at 65 can become a financial burden by 70.
 
-That's a point I can't make strongly enough. Your health needs will change, and Part C plans, while often cheaper when you're healthy, can become harder to leave if you develop a complex condition that requires out-of-network specialists.
+That's a point that can't be stressed enough. Your health needs will change, and Part C plans, while often cheaper when you're healthy, can become harder to leave if you develop a complex condition that requires out-of-network specialists.
 
 Also: if you're considering a Medigap (Medicare Supplement Insurance) policy, know that your ability to enroll in one with guaranteed issue (meaning no medical underwriting) is strongest during your initial enrollment period. If you wait and then try to switch from Advantage to Original Medicare plus Medigap later, you may face medical underwriting in most states, which can mean higher premiums or denial based on health history.
 
@@ -140,7 +140,7 @@ The real cost of a Medicare plan isn't a number you'll see advertised anywhere. 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.

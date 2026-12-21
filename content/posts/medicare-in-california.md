@@ -33,9 +33,9 @@ The rest of this article covers Original Medicare, Medigap, Medicare Advantage (
 
 Original Medicare is the federal program, so Parts A and B work the same way in California as they do in Ohio or Mississippi. Part A covers inpatient hospital care, skilled nursing facility stays, hospice, and some home health services. Part B covers outpatient care, doctor visits, preventive services, and durable medical equipment. You're enrolled automatically at 65 if you've been receiving Social Security benefits, and the standard Part B premium changes each year (check Medicare.gov for the current figure, since it adjusts annually).
 
-Here's what I'll be honest about: Original Medicare alone leaves real gaps. There's no cap on out-of-pocket costs for hospital stays. There's no prescription drug coverage built in. And in a state where the cost of living is already high, an uncapped financial exposure to medical bills is something worth taking seriously.
+Original Medicare alone leaves real gaps. There's no cap on out-of-pocket costs for hospital stays. There's no prescription drug coverage built in. And in a state where the cost of living is already high, an uncapped financial exposure to medical bills is something worth taking seriously.
 
-California residents on Original Medicare can add a Medicare Supplement plan (also called Medigap) to help fill those gaps. These are sold by private insurers but are standardized by the federal government, meaning a Plan G policy in Fresno covers the same benefits as a Plan G policy in San Francisco. What differs is the monthly premium, and California's large insurance market means you'll find competitive pricing if you shop carefully. California also has a unique consumer protection: state law gives Medigap policyholders here the right to switch plans under certain circumstances that federal rules don't guarantee. That's genuinely helpful and something many people don't know until they need it.
+California residents on Original Medicare can add a Medicare Supplement plan (also called Medigap) to help fill those gaps. These are sold by private insurers but are standardized by the federal government, meaning a Plan G policy in Fresno covers the same benefits as a Plan G policy in San Francisco. What differs is the monthly premium, and California's large insurance market means you'll find competitive pricing if you shop carefully. California also has a unique consumer protection: state law gives Medigap policyholders here the right to switch plans under certain circumstances that federal rules don't guarantee. That's helpful and something many people don't know until they need it.
 
 ## Medicare Advantage in California: Big Opportunity, Big Variation
 
@@ -51,9 +51,9 @@ One practical resource worth knowing: the [Centers for Medicare & Medicaid Servi
 
 If you're on Original Medicare and want drug coverage, you'll enroll in a standalone Part D plan. If you're on Medicare Advantage, your plan may already include drug coverage (these are called MAPD plans, or Medicare Advantage Prescription Drug plans).
 
-California has dozens of Part D plans available, and the differences between them can be genuinely significant. The same medication can cost you wildly different amounts depending on which formulary (the list of covered drugs) your plan uses, which tier your drug falls on, and which pharmacy you use. A drug that costs you $15 a month under one plan might cost $80 under another. This isn't hypothetical, it's something beneficiaries discover the hard way when they don't compare plans carefully.
+California has dozens of Part D plans available, and the differences between them can be significant. The same medication can cost you wildly different amounts depending on which formulary (the list of covered drugs) your plan uses, which tier your drug falls on, and which pharmacy you use. A drug that costs you $15 a month under one plan might cost $80 under another. This isn't hypothetical, it's something beneficiaries discover the hard way when they don't compare plans carefully.
 
-The Medicare Plan Finder tool at Medicare.gov lets you enter your specific medications and compare actual estimated annual costs across every available plan. I strongly encourage every California beneficiary to use this tool before each Open Enrollment period, which runs October 15 through December 7 each year. Your drug costs and formulary can change year to year even if you don't change plans, so staying enrolled in the same plan without reviewing it annually is a real risk.
+The Medicare Plan Finder tool at Medicare.gov lets you enter your specific medications and compare actual estimated annual costs across every available plan. Every California beneficiary is strongly encouraged to use this tool before each Open Enrollment period, which runs October 15 through December 7 each year. Your drug costs and formulary can change year to year even if you don't change plans, so staying enrolled in the same plan without reviewing it annually is a real risk.
 
 ## California-Specific Programs That Can Reduce Your Costs
 
@@ -92,7 +92,7 @@ The enrollment process itself trips people up, especially around timing. Missing
 
 **Step 6: Review your coverage every year.** Open Enrollment runs October 15 to December 7. Plans change. Your health changes. Set a calendar reminder and spend an hour comparing.
 
-California Medicare is genuinely complex, but it's not impossible to figure out with the right help. The combination of a large, competitive insurance market, meaningful state-level consumer protections, and programs like HICAP and the Medicare Savings Programs means Californians actually have more tools available than residents of most states. The key is knowing those tools exist. Take the time to compare plans annually, reach out to a HICAP counselor if you're uncertain, and don't assume that the plan that worked for your neighbor is the right fit for you. Your health, your budget, and your ZIP code all matter here.
+California Medicare is complex, but it's not impossible to figure out with the right help. The combination of a large, competitive insurance market, meaningful state-level consumer protections, and programs like HICAP and the Medicare Savings Programs means Californians actually have more tools available than residents of most states. The key is knowing those tools exist. Take the time to compare plans annually, reach out to a HICAP counselor if you're uncertain, and don't assume that the plan that worked for your neighbor is the right fit for you. Your health, your budget, and your ZIP code all matter here.
 
 ## Sources & References
 
@@ -108,7 +108,7 @@ California Medicare is genuinely complex, but it's not impossible to figure out 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.
