@@ -2,7 +2,7 @@
 title: "Your Complete Guide to Picking the Right Part D Plan"
 date: 2026-05-22T15:26:27.345658+00:00
 draft: false
-description: "Compare Medicare Part D plans by checking your drug formulary, monthly premiums, deductibles, and pharmacy network to find the best coverage at the lowest cost."
+description: "Choose a Medicare Part D plan by matching it to your drugs and pharmacy, then compare estimated annual costs, not just premiums, in the Plan Finder."
 image: "/img/heroes/8657374.jpg"
 categories: ["Part D Drug Coverage"]
 tags: ["part d", "deductible", "plan networks"]
@@ -19,13 +19,29 @@ faqs:
    a: "A standalone Part D plan (PDP) pairs with Original Medicare, Parts A and B, and covers only prescription drugs. A Medicare Advantage Prescription Drug plan (MA-PD) bundles hospital, medical, and drug coverage all in one. If you're on Original Medicare, you need a standalone PDP. If you're on Medicare Advantage, your drug coverage is built into that plan, and you generally cannot also enroll in a separate standalone PDP. Choosing between the two approaches is a bigger decision than just drug coverage, and it's worth getting personalized help."
  - q: "What is the Medicare Extra Help program and who qualifies?"
    a: "Extra Help, also called the Low Income Subsidy or LIS, is a federal program that helps people with limited income and resources pay for Part D premiums, deductibles, and copays. In 2026, individuals with annual incomes below 150% of the federal poverty level (about $23,475 for a single person) who also meet the resource limit may qualify, though the limits adjust annually. If you qualify, your Part D costs can drop dramatically. You apply through the Social Security Administration or online at SSA.gov. It's free to apply and absolutely worth checking, even if you're not sure you'll qualify."
+ - q: "Should I pick the Part D plan with the lowest premium?"
+   a: "Not necessarily. A low premium plan with a high deductible can cost more over a year than a higher premium plan with low copays. Compare estimated annual drug costs based on your own medications and pharmacy."
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2026-12-21T16:00:00Z
 ---
 You've just turned 65, or maybe you're staring at a stack of Medicare mailers wondering why twelve different insurance companies suddenly know your name. Every envelope promises "low premiums" and "comprehensive coverage," and somewhere in the pile is a decision you have to make about prescription drug coverage, formally called Medicare Part D. If you skip it or delay, you could face a permanent [late enrollment penalty](/medicare-part-d-late-enrollment-penalty/) for the rest of your life. If you rush and pick the wrong plan, you could end up paying hundreds more than necessary for the medications you take every day. The right plan isn't the one with the lowest premium. It's the one built around *your* specific medications.
+
+## How do you choose a Medicare Part D plan?
+
+Choose a Part D plan by matching it to your own medications, not by picking the lowest premium. Compare plans on estimated annual drug costs, which combine premium, deductible, and copays for your specific drug list.
+
+1. **List every prescription.** Include the exact name, dosage, and how often you fill it.
+2. **Note your pharmacy.** Check that it is in the plan's network and whether it is a preferred pharmacy, which usually means lower cost-sharing.
+3. **Enter your ZIP code, drugs, and pharmacy** into the Plan Finder at Medicare.gov, since plans vary by location.
+4. **Sort by estimated annual drug costs**, not by premium.
+5. **Check the formulary** of your top two or three plans to confirm each drug is covered at the tier shown.
+6. **Look at the star rating.** A 4-star or 5-star plan has shown reliable performance, while a 2-star plan needs a strong financial reason.
+7. **Check for Extra Help.** If your income and resources are low enough, this program can sharply reduce your costs.
+
+A $10 premium with a high deductible can cost more over a year than a $40 premium with low copays. If your situation is complex, a free SHIP counselor can review your drug list with you.
 
 ## What Medicare Part D Actually Is (And What It Isn't)
 

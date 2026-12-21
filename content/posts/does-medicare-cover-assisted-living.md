@@ -1,9 +1,9 @@
 ---
 title: "Does Medicare Cover Assisted Living? What Pays Instead"
 date: 2026-07-14T15:39:26.756459+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Medicare does not cover assisted living, only limited skilled nursing care after a hospital stay. See what Medicaid, VA benefits and insurance may pay."
+description: "Medicare does not pay for assisted living, only up to 100 days of skilled nursing after a hospital stay. See what Medicaid, VA and insurance may cover."
 image: "/img/heroes/16364306.jpg"
 categories: ["Does Medicare Cover"]
 tags: ["home health care", "out-of-pocket costs", "medigap"]
@@ -24,6 +24,8 @@ faqs:
     a: "Most policies issued in the last 20 years do, provided you meet the benefit trigger, typically needing help with two or more activities of daily living. Read your specific policy carefully; older policies from the 1980s and 1990s sometimes required nursing home placement to activate benefits."
   - q: "At what point does Medicare cover nursing home care?"
     a: "Medicare Part A covers care in a certified skilled nursing facility only after a qualifying inpatient hospital stay of at least 3 consecutive days, and only when you need skilled nursing or therapy services. It covers 100% of costs for the first 20 days, then requires a daily coinsurance payment ($217 per day in 2026) for days 21 through 100, after which coverage ends."
+  - q: "Does Medicare Advantage cover assisted living?"
+    a: "No. Medicare Advantage plans do not cover residential assisted living costs. Some plans offer limited extras such as home safety modifications or personal care hours, which can help at the margins but will not pay the facility bill."
 ---
 
 **No, Medicare does not cover assisted living.** It treats assisted living as housing and custodial care (help with bathing, dressing, and eating) rather than medical care. Medicare Part A pays for a skilled nursing facility only after a qualifying hospital stay of at least 3 days, and only for up to 100 days. Medigap and Medicare Advantage plans do not cover residential assisted living either.
@@ -41,6 +43,24 @@ Many people confuse assisted living with skilled nursing care. They sound simila
 Assisted living facilities almost never meet those criteria. And even when a resident of an assisted living facility needs occasional skilled services, Medicare might pay for a home health aide to visit, or for outpatient therapy, but it won't pay for the room or the round-the-clock supervision.
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Average annual assisted living cost by state (Genworth 2025 survey, unverified)</div><div class="sc-row"><span class="sc-label">California</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$72,000</span></div><div class="sc-row"><span class="sc-label">Florida</span><span class="sc-track"><span class="sc-bar" style="width:62%"></span></span><span class="sc-val">$45,000</span></div><div class="sc-row"><span class="sc-label">Texas</span><span class="sc-track"><span class="sc-bar" style="width:60%"></span></span><span class="sc-val">$43,200</span></div><div class="sc-row"><span class="sc-label">New York</span><span class="sc-track"><span class="sc-bar" style="width:82%"></span></span><span class="sc-val">$58,800</span></div><div class="sc-row"><span class="sc-label">Ohio</span><span class="sc-track"><span class="sc-bar" style="width:58%"></span></span><span class="sc-val">$42,000</span></div><div class="sc-row"><span class="sc-label">Arizona</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">$48,000</span></div><div class="sc-src">Source: Genworth Cost of Care Survey 2025</div></div>
+
+## Does Medicare pay for assisted living?
+
+No. Medicare does not pay for assisted living, because it treats the room, board and daily help with bathing, dressing and eating as custodial care rather than medical care.
+
+What Medicare may pay for is limited and separate from the facility's monthly bill:
+
+- **Skilled nursing facility care:** Part A covers this only after a hospital stay of at least 3 days, and only when a doctor orders skilled services such as wound care, IV medication or physical therapy. Days 1 to 20 are fully covered, days 21 to 100 carry a daily coinsurance ($217 per day in 2026), and coverage ends after day 100.
+- **Home health visits and outpatient therapy:** These skilled services may be covered even if the person lives in assisted living.
+
+Medicare does not pay for the room or the round-the-clock supervision. Medigap and Medicare Advantage plans do not change that.
+
+With a national median cost of about $5,350 a month, most families rely on other sources:
+
+- Medicaid HCBS waivers, which vary by state and often have waiting lists
+- Long-term care insurance
+- The VA's Aid & Attendance benefit for eligible veterans and surviving spouses, which can provide over $2,400 a month
+- Private savings
 
 ## The Real Numbers, Because You Need to Know Them
 

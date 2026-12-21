@@ -1,9 +1,9 @@
 ---
 title: "How Much Does Medicare Cost Per Month in 2027?"
 date: 2026-07-26T15:15:03.081257+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Medicare costs per month in 2027: Part B is $209.40, Part A is free for most people, plus Part D and Medigap. See 2026 vs. 2027 amounts, IRMAA and ways to pay less."
+description: "Medicare Part B costs $202.90 a month in 2026 and $209.40 in 2027, with a $283 deductible in 2026. Higher earners pay more. See the tiers and ways to pay less."
 image: "/img/heroes/8123820.jpg"
 categories: ["Costs and Penalties"]
 tags: ["premiums", "part b", "irmaa"]
@@ -24,6 +24,8 @@ faqs:
     a: "Yes. For 2027, if your 2025 income was above $112,000 (individual) or $224,000 (joint), you pay IRMAA on top of the standard Part B and Part D premiums. Part B then runs from $293.10 to $711.80 a month, and Part D adds $15.40 to $96.40 a month."
   - q: "Is a $0 premium Medicare Advantage plan actually free?"
     a: "Not exactly. You still pay your Part B premium ($202.90/month at the standard rate), and $0-premium Advantage plans typically have copays, deductibles, and out-of-pocket costs when you use care. The plan premium being $0 doesn't mean your total cost is $0."
+  - q: "How much is the Medicare Part B premium if I have a higher income?"
+    a: "In 2026, premiums for higher earners range from $284.10 to $689.90 a month, depending on income from two years earlier. If income has dropped because of retirement, reduced work hours, divorce or a spouse's death, an appeal on Form SSA-44 may lower the surcharge."
 ---
 
 Most people come to Medicare expecting one number. One bill. One monthly charge that's simple and predictable. What they find instead is a system with four parts, multiple premium tiers, income adjustments, and a dizzying array of supplemental options that can make your total monthly cost anywhere from almost nothing to well over $500. That gap is real, and it's why so many people feel blindsided.
@@ -49,6 +51,18 @@ CMS announced the 2027 amounts on November 17, 2026. They take effect in January
 | IRMAA starts above (single / joint income) | $109,000 / $218,000 (2024 income) | $112,000 / $224,000 (2025 income) |
 
 Year-by-year history is on our [Medicare costs by year](/medicare-costs-by-year/) page, and the full surcharge tables are in our [IRMAA brackets guide](/irmaa-medicare-surcharge/).
+
+## How much does Medicare Part B cost per month?
+
+The standard Medicare Part B premium is $202.90 per month in 2026 and rises to $209.40 per month in 2027. Higher earners pay more because of the IRMAA income surcharge.
+
+- **Standard premium:** $202.90 in 2026, $209.40 in 2027.
+- **Yearly deductible:** $283 in 2026, $292 in 2027. After that, you generally pay coinsurance on most services.
+- **How you pay:** The premium is deducted automatically from Social Security if you receive benefits. If you are not yet taking Social Security, Medicare bills quarterly, which means a bill of $608.70 at the 2026 rate.
+- **Higher income:** In 2026, the Part B premium goes up to $284.10, $405.80, $527.50, $649.20 or $689.90, depending on income. These tiers are based on income from two years earlier, and the 2026 tiers start above $109,000 for a single filer or $218,000 for a joint filer.
+- **Lower income:** A Medicare Savings Program can pay the Part B premium for people who qualify.
+
+The Part B premium is separate from Part A, Part D and any Medigap or Medicare Advantage costs. A Medicare Advantage plan with a $0 premium does not remove the Part B premium; it is still owed on top of the plan.
 
 ## The Parts and What They Actually Cost
 

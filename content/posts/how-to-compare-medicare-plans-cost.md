@@ -2,7 +2,7 @@
 title: "How to Do a Medicare Plan Comparison That Shows Real Costs"
 date: 2026-06-28T15:25:06.511990+00:00
 draft: false
-description: "Compare Medicare plans by total yearly cost, not premium alone. See which numbers matter, how to run them, hidden costs, and where to get free help."
+description: "Compare Medicare plans by total yearly cost, not premium alone. Use the Plan Finder, check drugs and networks, and model a bad year. Free SHIP help is available."
 image: "/img/heroes/7731335.jpg"
 categories: ["Medicare Costs"]
 tags: ["out-of-pocket costs", "premiums", "part d"]
@@ -23,7 +23,9 @@ faqs:
    a: "Many do offer some dental and vision benefits, but the coverage varies enormously. Some plans offer meaningful benefits; others offer limited preventive care only with significant restrictions on major procedures. Always read the actual plan documents, not just the marketing summary, before counting on those benefits in your cost comparison."
  - q: "Should I use an insurance broker to compare plans, or do it myself?"
    a: "An independent broker who works with multiple carriers can be helpful, and their services are typically free to you (they're paid by commissions from the plans). The key word is 'independent.' A captive agent who sells only one company's plans can't give you a full comparison. For a truly unbiased perspective, pair a broker with a SHIP counselor consultation."
-lastmod: 2026-12-14T16:00:00Z
+ - q: "What do I need on hand to compare Medicare plans?"
+   a: "Have your ZIP code, a list of your medications with dosage and frequency, your preferred pharmacy, and the names of your doctors. These let the Medicare.gov Plan Finder estimate total yearly costs and let you check networks and formularies."
+lastmod: 2026-12-21T16:00:00Z
 ---
 
 **A Medicare plan comparison should rank plans by total estimated annual cost, not monthly premium, and the right choice depends on your health, medications, and doctors.** Original Medicare has no out-of-pocket maximum, while Medicare Advantage plans cap yearly spending (as high as $9,250 in-network in 2026). A $0-premium plan can cost more than a higher-premium plan in a bad year, though for a healthy person the reverse can be true.
@@ -53,6 +55,21 @@ Experienced Medicare counselors often describe the same pattern: most people arr
 That reframe alone changes everything.
 
 Check our [Medicare plan comparison guide](/medicare-advantage-vs-medicare-supplement-total-cost/) to see how different plan types stack up across all these cost dimensions.
+
+## How do you compare Medicare plans?
+
+Compare Medicare plans by total estimated yearly cost, not monthly premium alone, and then check each plan's worst-case cost. The right pick depends on your health, your medications, and your doctors.
+
+A simple way to compare, using only the steps above:
+
+1. **Pick the plan types to compare.** Original Medicare (often with a Medigap supplement and a Part D plan) versus Medicare Advantage.
+2. **Enter your details in the Plan Finder at Medicare.gov.** Add your ZIP code, each drug (name, dosage, frequency), and your pharmacy. Rank plans by the total estimated annual cost it shows.
+3. **Check the formulary.** Two plans with the same premium can price the same drug very differently.
+4. **Model a bad year.** Add each plan's out-of-pocket maximum to its annual premiums. Original Medicare alone has no cap, while Medicare Advantage plans cap in-network spending (as high as $9,250 in 2026).
+5. **Check the network.** Confirm your doctors and specialists are in-network before choosing a Medicare Advantage plan.
+6. **Review dental, vision, and hearing limits.** Read the fine print on what is actually covered.
+
+For free, unbiased help, a SHIP counselor can walk through the same comparison using your medication list and plan documents. Counselors are not paid commissions.
 
 ## How to Actually Run the Numbers
 

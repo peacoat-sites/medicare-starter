@@ -1,9 +1,9 @@
 ---
 title: "Medicare in Arizona: Plans, Coverage, and Enrollment Help"
 date: 2026-08-13T15:08:42.174532+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Medicare in Arizona follows federal rules, but plan choices vary by county and zip code. Compare Original Medicare and Advantage, Part D, and free SHIP help."
+description: "Arizona Medicare plans include Original Medicare with Medigap, Advantage, and Part D. Options vary by county, from 43 plans in Maricopa to 5 in Graham."
 image: "/img/heroes/8376222.jpg"
 categories: ["State Medicare Resources"]
 tags: ["state plans", "medicare advantage", "original medicare"]
@@ -24,6 +24,8 @@ faqs:
     a: "Usually not, with very limited exceptions. Some border-area plans have specific provisions, but most standard Advantage plans do not cover routine care in Mexico. If you live near the border in Nogales or Yuma and regularly seek care across it, you'll want to read the Evidence of Coverage (EOC) document carefully and ask the plan directly."
   - q: "What happens to my Medicare if I split time between Arizona and another state?"
     a: "Your Medicare eligibility doesn't change. But if you're in a Medicare Advantage plan, your plan's network may not cover you well in both locations. Some national PPO (Preferred Provider Organization) plans offer broader geographic coverage. If Arizona is your primary residence, your plan enrollment should reflect your Arizona county. If you're unsure, Arizona SHIP can help you think through the best approach for your specific situation."
+  - q: "How many Medicare Advantage plans are there in Arizona?"
+    a: "It depends on the county. In 2026, Maricopa County has 43 plans, Pima has 28, Yavapai has 19, Coconino has 12, and Graham has 5. Check Medicare.gov's Plan Finder for the plans offered in a specific zip code."
 ---
 
 **Medicare in Arizona follows the same federal rules as the rest of the country, but the plans available depend on the county and even the zip code.** Metro areas such as Maricopa County have 40+ Medicare Advantage plans, and $0-premium options are widely available, while rural counties like Graham have about five. In those rural areas, Original Medicare with a Medigap policy may fit better. Seasonal residents face an added issue, since a plan tied to a home state may not cover routine care in Arizona.
@@ -39,6 +41,28 @@ Maricopa County (metro Phoenix) is a Medicare Advantage goldmine, and that word 
 Pima County (Tucson) and Yavapai County (Prescott area) also have robust plan availability. Rural counties like Greenlee, La Paz, and Graham are a different story. There, [Original Medicare](/original-medicare-now-requires-prior-authorization-in-six-states/) (Parts A and B) plus a Medigap supplement may actually be the stronger choice, not because Advantage plans are bad in principle, but because limited provider networks in rural areas can create real headaches when you need a specialist two hours away.
 
 Here's a warning worth heeding: Arizona's large independent hospital systems don't all contract with the same Advantage plans. Banner Health, Dignity Health, and Valleywise Health have different network agreements with different insurers, and those agreements can change year to year. Consider a Chandler resident who enrolled in a plan that her cardiologist accepted, only to discover during the [Annual Enrollment Period](/medicare-annual-enrollment-period-dates/) (AEP) in October that he'd dropped out of that network for the coming year. If she catches it in time, she can switch. Not everyone does. Each fall, confirm with your doctors' offices and hospital that they will be in your plan's network for the coming year.
+
+## What Medicare plans are available in Arizona?
+
+Arizona residents can choose Original Medicare (Parts A and B) with a Medigap policy and a separate Part D plan, or a Medicare Advantage (Part C) plan that usually bundles drug coverage. Which plans are available depends on the county and zip code, so the options differ a lot between Phoenix and rural areas.
+
+**Plan types in Arizona**
+
+- **Original Medicare plus Medigap:** Any Medicare-accepting provider, no network limits. Plan G is the most popular choice for new enrollees, and Arizona premiums typically run between $90 and $200 a month depending on age, gender, tobacco use, and insurer.
+- **Medicare Advantage:** Usually limited to the plan's network, with a required out-of-pocket cap of up to $9,250 in-network in 2026. Many $0-premium plans are available, and some include dental, vision, hearing, and OTC allowances.
+- **Part D:** Needed separately with Original Medicare. Costs vary by county and by the drugs a person takes.
+
+**Medicare Advantage plan counts by county (2026)**
+
+| County | Plans |
+|---|---|
+| Maricopa | 43 |
+| Pima | 28 |
+| Yavapai | 19 |
+| Coconino | 12 |
+| Graham | 5 |
+
+Maricopa County carriers include UnitedHealthcare, Humana, Aetna, Blue Cross Blue Shield of Arizona, Cigna, and Devoted Health. To see the exact plans for a specific zip code, use Medicare.gov's Plan Finder or call Arizona SHIP at 1-800-432-4040 for free, unbiased help.
 
 ## Original Medicare vs. Medicare Advantage in Arizona
 
