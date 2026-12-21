@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Start hospice care",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Ask your doctor about eligibility",
+   "Contact hospices for evaluation",
+   "Review and sign election statement",
+   "Confirm covered medications and services",
+   "Save the 24-hour number"
+  ],
+  "watch": {
+   "4": "If you land in an ER on a Saturday night, call the hospice's 24-hour number first.",
+   "3": "That last piece is where people hesitate."
+  }
+ }
+}
