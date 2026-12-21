@@ -1600,7 +1600,7 @@ def load_keywords(repo: str) -> list:
     # but topics are randomized within each tier so a batch doesn't pull a run of
     # consecutive same-category keywords (which clustered same-topic articles by date).
     random.shuffle(rows)
-    order = {"high": 0, "medium": 1, "low": 2}
+    order = {"demand": -1, "high": 0, "medium": 1, "low": 2}
     rows.sort(key=lambda x: order.get(x.get("priority", "low").lower(), 2))
     return rows
 
