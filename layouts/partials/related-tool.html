@@ -2,8 +2,10 @@
 {{ if $tools }}
   {{ $hay := lower (printf "%s %s %s" .Title (delimit (.Params.categories | default slice) " ") (delimit (.Params.tags | default slice) " ")) }}
   {{ $best := false }}{{ $bestScore := 0 }}
+  {{ $self := .RelPermalink }}
   {{ range $tools }}
     {{ $score := 0 }}
+    {{ if eq (strings.TrimSuffix "/" .url) (strings.TrimSuffix "/" $self) }}{{ $score = -100 }}{{ end }}
     {{ range (.match | default slice) }}
       {{ if in $hay . }}{{ $score = add $score 1 }}{{ end }}
     {{ end }}
