@@ -2,7 +2,7 @@
 title: "When to Drop Medicare Advantage for Original Medicare"
 date: 2026-05-26T03:02:03.043906+00:00
 draft: false
-description: "Switching from Medicare Advantage to Original Medicare: learn eligibility rules, enrollment periods, coverage differences, and key factors to consider before ma"
+description: "Yes, you can switch from Medicare Advantage to Original Medicare during the Oct 15-Dec 7 or Jan 1-Mar 31 windows, or with a special enrollment period."
 image: "/img/heroes/8439682.jpg"
 categories: ["Medicare Advantage"]
 tags: ["switching plans", "medicare advantage", "original medicare"]
@@ -19,15 +19,35 @@ faqs:
    a: "No. Your Social Security payments are separate from your Medicare coverage choice. The Part B premium is still deducted from your Social Security check regardless of whether you have Original Medicare or Medicare Advantage. The amount you pay for Part B doesn't change based on your coverage type."
  - q: "What if I have both Medicare and employer insurance?"
    a: "This situation adds an extra layer of complexity. If you or your spouse is still working and covered by an employer plan, the coordination between Medicare and that employer coverage affects which plan pays first. Leaving Medicare Advantage doesn't change the fundamental rules about primary and secondary payer status. Our article on Medicare and employer insurance covers this in detail and is worth reading before you make any changes."
+ - q: "How do I disenroll from a Medicare Advantage plan?"
+   a: "You can contact your Advantage plan and request disenrollment, call 1-800-MEDICARE, or visit Medicare.gov. Enrolling in a standalone Part D plan also automatically triggers disenrollment from the Advantage plan."
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-11-26
+lastmod: 2026-12-22T16:00:00Z
 ---
 Your favorite cardiologist just left the network. Or maybe you split the year between Arizona winters and Maine summers, and your HMO doesn't cover you outside the home service area. This happens more often than you'd think, and it leads a lot of seniors to the same question: "Can I switch back to Original Medicare?"
 
 Yes, you can. But the timing, rules, and especially the Medigap piece can blindside you if you're not prepared.
+
+## Can you switch from Medicare Advantage to Original Medicare?
+
+Yes. You can leave a Medicare Advantage plan and return to Original Medicare, but only during certain enrollment windows or if a special circumstance qualifies you. Outside those windows, you are generally locked in until the next one.
+
+**When you can switch**
+
+- **October 15 to December 7 (Annual Enrollment Period):** Drop your Advantage plan and return to Original Medicare. Coverage starts January 1.
+- **January 1 to March 31 (Medicare Advantage Open Enrollment Period):** Drop your plan and return to Original Medicare. Coverage begins the first day of the month after your change.
+- **Special Enrollment Period:** Events such as moving out of the plan's service area, the plan leaving your area, or qualifying for Extra Help can open a window at other times of year.
+
+**What to check before you switch**
+
+- **Medigap:** In most states, insurers can use medical underwriting when you come back from Advantage, so you may pay more or be denied. Check your options before you disenroll.
+- **Drug coverage:** Original Medicare does not include prescription drugs, so you will need a standalone Part D plan to avoid a late enrollment penalty.
+- **Extra benefits:** Dental, vision, hearing and fitness benefits from your Advantage plan end.
+
+For questions about your situation, call 1-800-MEDICARE or contact your state's SHIP for free counseling.
 
 ## Why People Make the Switch
 

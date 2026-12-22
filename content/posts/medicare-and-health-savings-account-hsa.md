@@ -2,7 +2,7 @@
 title: "How HSAs Can Reduce Your Medicare Costs"
 date: 2026-06-18T17:25:23.336758+00:00
 draft: false
-description: "Learn how Medicare and HSA rules interact, what you can contribute, and how to avoid penalties when transitioning between plans."
+description: "You cannot contribute to an HSA once Medicare starts, but your balance can still pay premiums and medical costs. See the timing rules and penalties."
 image: "/img/heroes/47327.jpg"
 categories: ["Special Situations"]
 tags: ["enrollment", "out-of-pocket costs", "late enrollment penalty"]
@@ -23,13 +23,36 @@ faqs:
    a: "Yes. Part A enrollment alone disqualifies you from making new HSA contributions, even if you haven't enrolled in Part B. There's no 'partial' Medicare enrollment that preserves HSA eligibility."
  - q: "If I decline Medicare Part A to keep my HSA, am I giving up something valuable?"
    a: "Part A is premium-free for most people who've worked 40 or more quarters, so declining it has a real cost. You'd give up hospital coverage to preserve HSA contribution ability. For most people, that trade doesn't pencil out unless they have another specific reason to delay and are still building significant HSA assets. Run the numbers before deciding."
-lastmod: 2026-11-26
+ - q: "Can I contribute to an HSA while on Medicare?"
+   a: "No. Once enrolled in any part of Medicare, including Part A alone, new HSA contributions are not allowed. Your existing balance remains yours and can still pay qualified medical expenses."
+lastmod: 2026-12-22T16:00:00Z
 ---
 Most people get the Medicare-HSA relationship completely backwards. They assume an HSA is just a savings account, so it shouldn't matter what insurance you have. Wrong. The IRS ties HSA eligibility directly to your health coverage type, not your age or income, and the moment Medicare enters the picture, everything changes.
 
 Here's what actually happens: you can't contribute to an HSA once you're enrolled in any part of Medicare. Part A, Part B, doesn't matter. Even Part A alone kills your eligibility. The account doesn't disappear, and the money already in it remains yours to use, but new contributions stop. Permanently, unless you disenroll from Medicare (which is complicated and rarely worth doing).
 
 Plenty of retirees keep contributing for a year or two after signing up for Medicare because nobody told them to stop. The IRS catches it eventually, and the penalty is a 6% excise tax on excess contributions for each year the excess sits there. Not catastrophic, but annoying and completely avoidable. To check yourself, find your Medicare Part A start date on your enrollment letter or your Medicare account, then compare it with the date of your last HSA deposit, including any employer contributions.
+
+## How do HSAs and Medicare work together?
+
+An HSA and Medicare work together in one direction only: once enrolled in any part of Medicare, you can no longer contribute to an HSA, but the money already in the account stays yours and can still pay for qualified medical costs.
+
+**What stops**
+
+- New contributions, including employer contributions, once Part A or Part B starts. Part A alone is enough to end eligibility.
+- Contributing after Medicare begins can trigger a 6% excise tax on the excess for each year it remains.
+
+**What continues**
+
+- Existing HSA funds can pay for Part B premiums, Part D premiums, Medicare Advantage premiums, deductibles, copays, and dental, vision and hearing costs Medicare does not cover.
+- Medigap premiums are not a qualified HSA expense.
+- After age 65, withdrawals for non-medical expenses carry no penalty, though ordinary income tax applies.
+
+**Timing points to watch**
+
+- Part A can be retroactive by up to six months if Social Security is claimed after 65, so stop contributing at least six months earlier.
+- Prorate the annual limit by the months of eligibility rather than relying on the last month rule.
+- Staying actively employed with qualifying employer coverage may allow delaying Medicare and continuing HSA contributions. Verify with HR.
 
 ## Why Medicare and HSAs Can't Coexist (for Contributions)
 

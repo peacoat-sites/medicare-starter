@@ -1,9 +1,9 @@
 ---
 title: "Does Medicare Cover Eye Exams? What It Pays and Skips"
 date: 2026-07-08T16:07:53.574272+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-22T16:00:00Z
 draft: false
-description: "Find out exactly what Medicare covers for eye exams, which plans include vision benefits, and how to avoid unexpected out-of-pocket costs."
+description: "Original Medicare does not cover routine eye exams, only medically necessary ones like diabetic or glaucoma exams. See what Part B pays and where vision help exists."
 image: "/img/heroes/5996597.jpg"
 categories: ["Does Medicare Cover"]
 tags: ["vision care", "medicare advantage", "out-of-pocket costs"]
@@ -24,6 +24,8 @@ faqs:
     a: "You can't add vision to Original Medicare directly, but you can purchase a standalone private vision insurance plan (from providers like VSP or EyeMed). Whether that makes financial sense depends on how often you update your prescription and what your typical vision expenses look like."
   - q: "What's the difference between a vision benefit in Medicare Advantage and a standalone vision plan?"
     a: "A Medicare Advantage vision benefit is bundled into your health plan and subject to its network and rules. A standalone vision plan is separate private insurance you buy independently, available to anyone regardless of what Medicare coverage you have. Both have annual limits on what they'll pay toward frames and lenses."
+  - q: "Does Medicare cover an eye exam for diabetics?"
+    a: "Yes. Part B covers a dilated eye exam once a year for people with diabetes to check for diabetic retinopathy. Coverage is 80% after the Part B deductible, and Medigap can cover the remaining 20%. A routine refraction at the same visit would not be covered."
 ---
 
 Most people assume Medicare covers the basics. Eyes, ears, teeth. It seems so obvious that it trips up a lot of new enrollees. The answer is more tangled than it should be, and it pays to check before you book an appointment.
@@ -34,11 +36,27 @@ Here's the good news: the coverage that *does* exist is more useful than most pe
 
 ---
 
+## Does Medicare cover eye exams?
+
+Original Medicare (Part A and Part B) does not cover routine eye exams for glasses or contacts. It only covers eye exams that are medically necessary, and many Medicare Advantage plans add routine vision coverage.
+
+**What Part B covers:**
+- A yearly dilated eye exam for people with diabetes, to check for diabetic retinopathy
+- A yearly glaucoma screening for people at high risk (people with diabetes, a family history of glaucoma, African Americans 50 or older, and Hispanic Americans 65 or older)
+- Diagnostic exams and treatment tied to a condition such as macular degeneration or cataracts
+- One pair of standard eyeglasses or contact lenses after each cataract surgery
+
+**What Part B does not cover:** a routine refraction to update a glasses prescription, standard frames, contact lenses outside the post-cataract situation, and LASIK.
+
+**Where routine exams can be covered:** Medicare Advantage (Part C) plans often include a routine eye exam and a frame or lens allowance, but benefits vary by plan and county. A standalone vision plan is another option for people on Original Medicare. Medigap does not add vision coverage.
+
+Before booking, ask the eye doctor's office whether the visit is routine or tied to a medical condition, because that decides whether Part B pays.
+
 ## What Original Medicare Actually Covers (And Why It's Not Nothing)
 
 Part B of Medicare covers medically necessary eye care. That's a specific phrase that matters a lot.
 
-If you have diabetes and need a dilated eye exam to check for diabetic retinopathy, Medicare covers that once a year. If you have glaucoma and fall into a high-risk category (African Americans over 50, anyone with a family history of glaucoma, diabetics, or people with elevated eye pressure), you're eligible for an annual glaucoma screening covered under Part B. If your doctor diagnoses you with macular degeneration, cataracts, or another disease process, the diagnostic exams and treatment tied to that condition are covered.
+If you have diabetes and need a dilated eye exam to check for diabetic retinopathy, Medicare covers that once a year. If you're at high risk for glaucoma, Part B covers a screening once every 12 months. Medicare counts you as high risk if you have diabetes or a family history of glaucoma, if you're African American and 50 or older, or if you're Hispanic and 65 or older. If your doctor diagnoses you with macular degeneration, cataracts, or another disease process, the diagnostic exams and treatment tied to that condition are covered.
 
 Cataract surgery is one of the stronger wins for vision coverage. Part B covers the surgery itself, and it also covers one pair of standard eyeglasses *or* contact lenses after each cataract operation. This is the only time Original Medicare pays for corrective lenses, and many people miss this benefit.
 
