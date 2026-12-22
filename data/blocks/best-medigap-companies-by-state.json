@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Shop for a Medigap plan",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Get five carrier quotes",
+   "Ask pricing method and history",
+   "Check complaints and ratings",
+   "Apply during open enrollment",
+   ""
+  ],
+  "watch": {
+   "5": "Miss it, and in most states you may face medical underwriting, meaning the company can ask health questions and decline you or raise your price."
+  }
+ }
+}
