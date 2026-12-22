@@ -44,7 +44,7 @@ def used_images():
 
 
 def pick(query, title, used):
-    lib = [e for e in _load() if e["file"] not in used and (ROOT / "static/img/heroes" / e["file"]).exists()]
+    lib = [e for e in _load() if e.get("alt") and e["file"] not in used and (ROOT / "static/img/heroes" / e["file"]).exists()]
     if not lib:
         return None
     docs = [(e, _words(e.get("alt", "") + " " + " ".join(e.get("tags", []))), _words(" ".join(e.get("topics", [])))) for e in lib]
