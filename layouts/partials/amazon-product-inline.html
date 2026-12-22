@@ -13,6 +13,7 @@
   {{- if intersect $pageKw $prodTags -}}{{- $pick = . -}}{{- break -}}{{- end -}}
 {{- end -}}
 {{- with $pick -}}
+<style>.amazon-inline-card{margin:26px 0;border:1px solid var(--border,#e2e8f0);border-radius:12px;background:var(--surface,#fff)}.post-body .amazon-inline-link,.amazon-inline-link{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 18px;text-decoration:none!important;color:inherit}.amazon-inline-body{flex:1 1 240px;min-width:0}.amazon-inline-label{display:block;font-size:.75rem;color:var(--muted,#64748b);margin-bottom:2px}.amazon-inline-title{display:block;color:var(--text,#0f172a);line-height:1.4}.amazon-inline-desc{margin:4px 0 0!important;font-size:.9rem;line-height:1.5;color:var(--muted,#64748b)}.amazon-inline-btn{padding:10px 16px;border-radius:8px;border:1px solid currentColor;font-weight:700;font-size:.9rem;color:var(--text,#0f172a);white-space:nowrap}</style>
 <div class="amazon-inline-card">
   <a href="https://www.amazon.com/dp/{{ .asin }}/?tag=contentportfo-20" target="_blank" rel="nofollow sponsored noopener" class="amazon-inline-link">
     <div class="amazon-inline-body">
