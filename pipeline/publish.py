@@ -28,6 +28,7 @@ import io
 import hashlib
 import anthropic
 import enrich
+import own_image
 from datetime import datetime, timezone
 
 # ── CONFIG ──────────────────────────────────────────────────────────────────
@@ -35,8 +36,6 @@ from datetime import datetime, timezone
 ANTHROPIC_API_KEY       = os.environ["ANTHROPIC_API_KEY"]
 GITHUB_TOKEN            = os.environ.get("PIPELINE_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
 GITHUB_ORG              = os.environ.get("PORTFOLIO_ORG") or os.environ.get("GITHUB_ORG", "peacoat-sites")
-PEXELS_KEY              = os.environ.get("PEXELS_API_KEY", "")
-FLUX_KEY                = os.environ.get("FLUX_API_KEY", "")
 ANTHROPIC_MONTHLY_BUDGET = float(os.environ.get("ANTHROPIC_MONTHLY_BUDGET", "150"))
 AMAZON_TRACKING_ID      = os.environ.get("AMAZON_TRACKING_ID", "")
 
@@ -636,64 +635,6 @@ def get_references_for_niche(niche: str) -> list:
 
 # ── IMAGE FETCHING ────────────────────────────────────────────────────────────
 
-def fetch_image_pexels(query: str, used_ids: set) -> dict | None:
-    if not PEXELS_KEY:
-        return None
-    try:
-        r = requests.get(
-            "https://api.pexels.com/v1/search",
-            headers={
-                "Authorization": PEXELS_KEY,
-                # Browser UA required — Cloudflare bot-challenges (error 1010 / 403) the
-                # default python-requests UA under concurrent load, silently dropping images.
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                              "(KHTML, like Gecko) Chrome/120.0 Safari/537.36",
-            },
-            params={"query": query, "per_page": 80, "orientation": "landscape"},
-            timeout=10
-        )
-        if r.status_code != 200:
-            print(f"  Pexels non-200 ({r.status_code}) for '{query}'")
-            return None
-        if int(r.headers.get("X-Ratelimit-Remaining", 200)) < 5:
-            return None
-        photos = [p for p in r.json().get("photos", []) if str(p["id"]) not in used_ids]
-        if not photos:
-            return None
-        # Wide random window (top 30 of 80) so consecutive articles don't land on
-        # adjacent frames from the same shoot.
-        photo = random.choice(photos[:30])
-        used_ids.add(str(photo["id"]))
-        def _clean(s: str) -> str:
-            return re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', str(s))
-        return {
-            "url":          _clean(photo["src"]["large"]),
-            "credit":       _clean(photo["photographer"]),
-            "credit_link":  _clean(photo["photographer_url"]),
-            "source":       "pexels",
-        }
-    except Exception as e:
-        print(f"  Pexels error: {e}")
-        return None
-
-
-def fetch_image_flux(query: str) -> dict | None:
-    if not FLUX_KEY:
-        return None
-    try:
-        r = requests.post(
-            "https://fal.run/fal-ai/flux/schnell",
-            headers={"Authorization": f"Key {FLUX_KEY}", "Content-Type": "application/json"},
-            json={"input": {"prompt": f"Editorial photo: {query}. Natural lighting, no text, no watermarks.", "image_size": "landscape_16_9", "num_inference_steps": 4, "num_images": 1}},
-            timeout=30
-        )
-        if r.status_code == 200:
-            return {"url": r.json()["images"][0]["url"], "credit": None, "credit_link": None, "source": "flux"}
-    except Exception as e:
-        print(f"  Flux error: {e}")
-    return None
-
-
 _IMG_STOP = {
     "how","to","the","a","an","for","and","of","in","on","with","your","you","my",
     "best","top","good","great","guide","tips","tip","treatment","treatments","symptom","symptoms",
@@ -718,44 +659,7 @@ def _derive_image_query(keyword: str) -> str:
     return " ".join(words[:3]) if words else keyword
 
 
-def fetch_image(query: str, used_ids: set) -> dict | None:
-    img = fetch_image_pexels(query, used_ids)
-    if img:
-        return img
-    print("  Pexels miss -- trying Flux...")
-    return fetch_image_flux(query)
-
 # ── PUBLISHED KEYWORD TRACKING ────────────────────────────────────────────────
-
-def get_used_image_ids(repo: str) -> set:
-    """Photo IDs of images already used by published articles - pre-seeds
-    used_img_ids so a new article never reuses an image already on the site."""
-    ids = set()
-    try:
-        from concurrent.futures import ThreadPoolExecutor
-        r = requests.get(
-            f"https://api.github.com/repos/{GITHUB_ORG}/{repo}/contents/content/posts",
-            headers=GH_HEADERS, timeout=15)
-        if r.status_code != 200:
-            return ids
-        files = [f for f in r.json() if isinstance(f, dict) and f["name"].endswith(".md")]
-        def _scan(f):
-            try:
-                raw = requests.get(f["download_url"], timeout=10).text
-                m = re.search(r'(?m)^image:\s*"?([^"\n]*)"?\s*$', raw)
-                if m:
-                    pid = re.search(r"/photos/(\d+)/", m.group(1))
-                    return pid.group(1) if pid else None
-            except Exception:
-                return None
-        with ThreadPoolExecutor(max_workers=10) as ex:
-            for pid in ex.map(_scan, files):
-                if pid:
-                    ids.add(pid)
-    except Exception as e:
-        print(f"  used-image scan failed: {e}")
-    return ids
-
 
 def get_published_slugs(repo: str) -> set:
     """Fetch list of already-published article filenames from GitHub."""
@@ -1412,12 +1316,9 @@ def build_markdown(
     _title = _title.replace('"', "'")
     date = datetime.now(timezone.utc).isoformat()
     image_url = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', image["url"]) if image else ""
+    image_alt = (image or {}).get("alt", "").replace('"', "'")
 
     content = article["content"]
-
-    # Append photo credit
-    if image and image.get("credit") and image.get("credit_link"):
-        content += f"\n\n*Photo: [{image['credit']}]({image['credit_link']}) via Pexels*"
 
     # Append YMYL disclaimer
     if ymyl and disclaimer:
@@ -1429,6 +1330,7 @@ date: {date}
 draft: false
 description: "{article['description']}"
 image: "{image_url}"
+image_alt: "{image_alt}"
 categories: {json.dumps(categories)}
 tags: {json.dumps(tags)}
 author: "{persona['name']}"
@@ -1489,30 +1391,12 @@ def commit_to_github(repo: str, filename: str, content: str, message: str) -> bo
     return r.status_code in [200, 201]
 
 
-def selfhost_image(repo: str, url: str) -> str | None:
-    """Download a hero image and commit it into the repo's static/img/heroes/, returning
-    the local /img/heroes/<name>.jpg path. Keeps images self-hosted instead of hotlinking."""
-    if not url or not url.startswith("http"):
-        return None
-    try:
-        ua = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0 Safari/537.36"}
-        resp = requests.get(url, headers=ua, timeout=30)
-        if resp.status_code != 200 or "image" not in resp.headers.get("content-type", ""):
-            return None
-        m = re.search(r"/photos/(\d+)/", url)
-        name = (m.group(1) if m else hashlib.md5(url.encode()).hexdigest()[:12]) + ".jpg"
-        path = f"static/img/heroes/{name}"
-        gh_url = f"https://api.github.com/repos/{GITHUB_ORG}/{repo}/contents/{path}"
-        if requests.get(gh_url, headers=GH_HEADERS, timeout=15).status_code == 200:
-            return f"/img/heroes/{name}"
-        payload = {"message": f"Self-host hero image {name}",
-                   "content": base64.b64encode(resp.content).decode()}
-        pr = requests.put(gh_url, headers=GH_HEADERS, json=payload, timeout=30)
-        if pr.status_code in (200, 201):
-            return f"/img/heroes/{name}"
-    except Exception as e:
-        print(f"    Self-host image failed: {e}")
-    return None
+def save_image(repo: str, url: str, data: bytes) -> bool:
+    """Commit a newly drawn article graphic into the site's static folder."""
+    api = f"https://api.github.com/repos/{GITHUB_ORG}/{repo}/contents/static{url}"
+    r = requests.put(api, headers=GH_HEADERS, timeout=30, json={
+        "message": f"Add article image {url.rsplit('/', 1)[-1]}", "content": base64.b64encode(data).decode()})
+    return r.status_code in (200, 201)
 
 
 # ── SITEMAP SUBMISSION ────────────────────────────────────────────────────────
@@ -2057,9 +1941,7 @@ def publish_site(site_name: str, count: int):
     if not to_publish:
         print("  No non-duplicate keywords left in this batch")
         return
-    used_img_ids = get_used_image_ids(repo)
-    if used_img_ids:
-        print(f"  Pre-seeded {len(used_img_ids)} existing image IDs for dedup")
+    used_images = own_image.used_images()
     new_urls     = []   # URLs of articles created this run, for Indexing API submission
 
     # Load site-specific authors for round-robin persona selection
@@ -2143,12 +2025,11 @@ def publish_site(site_name: str, count: int):
                 print(f"    Blocks skipped ({_be})")
 
             # Fetch image
-            image = fetch_image(img_query, used_img_ids)
-            if image and image.get("url", "").startswith("http"):
-                local = selfhost_image(repo, image["url"])
-                if local:
-                    image["url"] = local
-            print(f"    Image: {'ok' if image else 'none'}")
+            _img_title = keyword if topical else (article.get("title") or keyword)
+            image = own_image.choose(img_query, _img_title, used_images, slug=keyword_to_slug(keyword))
+            if image["bytes"] and not save_image(repo, image["url"], image["bytes"]):
+                image = None
+            print(f"    Image: {image['url'] if image else 'none'}")
 
             # Build markdown
             tags = _pick_tags(article.get("title") or keyword, article.get("description", ""))

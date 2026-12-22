@@ -3,7 +3,7 @@ title: "Medicare Broker vs Going Direct: Which Saves You More"
 date: 2026-12-18T18:51:06.339891+00:00
 draft: false
 description: "Compare Medicare brokers and direct enrollment. Learn the costs, benefits, and which approach works best for your situation."
-image: ""
+image: "/img/heroes/8441812.jpg"
 categories: ["Medicare Costs"]
 tags: ["enrollment", "medicare advantage", "premiums"]
 author: "Nancy Davis"

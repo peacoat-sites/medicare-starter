@@ -3,7 +3,7 @@ title: "Medicare and VA Benefits: Coordinate Coverage for Veterans"
 date: 2026-12-16T22:14:59.680095+00:00
 draft: false
 description: "Learn how Medicare works alongside VA benefits for veterans, including enrollment rules, coordination of benefits, and coverage gaps to avoid."
-image: ""
+image: "/img/heroes/7467842.jpg"
 categories: ["Special Situations"]
 tags: ["enrollment", "employer coverage", "eligibility"]
 author: "Susan Park"

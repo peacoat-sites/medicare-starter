@@ -8,7 +8,7 @@ categories: ["Medicare Enrollment"]
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 slug: "medicare-plan-quiz"
-image: "https://images.pexels.com/photos/8569643/pexels-photo-8569643.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/8441857.jpg"
 ---
 
 The most consequential Medicare choice most people face is not which Medigap plan to buy or which Medicare Advantage carrier to pick, it is the fundamental decision between **Original Medicare** and **Medicare Advantage (Part C)**. This choice shapes your provider access, cost structure, and flexibility for years to come.

@@ -3,7 +3,7 @@ title: "Medicare Hospice Coverage: What's Included and How to Qualify"
 date: 2026-12-21T22:04:47.757275+00:00
 draft: false
 description: "Learn what Medicare hospice coverage includes, eligibility requirements, and how to access end-of-life care services through your Medicare benefits."
-image: ""
+image: "/img/heroes/6975158.jpg"
 categories: ["Medicare Basics"]
 tags: ["home health care", "eligibility", "original medicare"]
 author: "Susan Park"

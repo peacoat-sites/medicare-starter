@@ -3,7 +3,7 @@ title: "Medicare Telehealth Coverage 2026: What's Changing"
 date: 2026-12-20T18:19:56.441484+00:00
 draft: false
 description: "Learn what telehealth services Medicare covers in 2026, eligibility requirements, and how to access virtual care benefits."
-image: ""
+image: "/img/heroes/5905961.jpg"
 categories: ["Medicare Costs"]
 tags: ["policy changes", "eligibility", "original medicare"]
 author: "Frank Thompson"

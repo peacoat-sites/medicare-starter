@@ -3,7 +3,7 @@ title: "Medicare Advantage Special Needs Plans: Who Qualifies and Why"
 date: 2026-12-15T11:26:01.272509+00:00
 draft: false
 description: "Learn which Medicare Advantage special needs plans fit your situation, eligibility requirements, and how they differ from standard MA plans."
-image: ""
+image: "/img/heroes/7446755.jpg"
 categories: ["Medicare Advantage"]
 tags: ["medicare advantage", "medicaid", "eligibility"]
 author: "Dorothy Chen"

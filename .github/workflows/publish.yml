@@ -38,7 +38,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install anthropic requests PyNaCl
+        run: pip install anthropic requests PyNaCl pillow
 
       - name: Publish articles
         run: |
@@ -51,8 +51,6 @@ jobs:
           GITHUB_TOKEN:             ${{ secrets.PIPELINE_TOKEN }}
           PORTFOLIO_ORG:            ${{ vars.PORTFOLIO_ORG }}
           GITHUB_ORG:               peacoat-sites
-          PEXELS_API_KEY:           ${{ secrets.PEXELS_API_KEY }}
-          FLUX_API_KEY:             ${{ secrets.FLUX_API_KEY }}
           NAMECHEAP_USERNAME:       ${{ secrets.NAMECHEAP_USERNAME }}
           NAMECHEAP_API_KEY:        ${{ secrets.NAMECHEAP_API_KEY }}
           ANTHROPIC_MONTHLY_BUDGET: ${{ secrets.ANTHROPIC_MONTHLY_BUDGET }}

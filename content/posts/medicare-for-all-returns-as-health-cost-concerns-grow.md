@@ -3,7 +3,7 @@ title: "Medicare for All Returns as Health Cost Concerns Grow"
 date: 2026-12-19T18:20:59.729920+00:00
 draft: false
 description: "Medicare for All gains momentum as healthcare costs surge. Explore renewed policy debates, potential benefits, and challenges facing universal healthcare reform"
-image: ""
+image: "/img/heroes/7089622.jpg"
 categories: ["trending"]
 tags: ["policy changes", "employer coverage"]
 author: "Dorothy Chen"
