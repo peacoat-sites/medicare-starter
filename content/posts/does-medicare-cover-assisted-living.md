@@ -48,6 +48,8 @@ Assisted living facilities almost never meet those criteria. And even when a res
 
 No. Medicare does not pay for assisted living, because it treats the room, board and daily help with bathing, dressing and eating as custodial care rather than medical care.
 
+![A comfortable assisted living house with a ramp, a garden bench and a walker beside the door](/img/heroes/z2-does-medicare-cover-assisted-living.jpg)
+
 What Medicare may pay for is limited and separate from the facility's monthly bill:
 
 - **Skilled nursing facility care:** Part A covers this only after a hospital stay of at least 3 days, and only when a doctor orders skilled services such as wound care, IV medication or physical therapy. Days 1 to 20 are fully covered, days 21 to 100 carry a daily coinsurance ($217 per day in 2026), and coverage ends after day 100.

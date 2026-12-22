@@ -46,6 +46,8 @@ Here's a warning worth heeding: Arizona's large independent hospital systems don
 
 Arizona residents can choose Original Medicare (Parts A and B) with a Medigap policy and a separate Part D plan, or a Medicare Advantage (Part C) plan that usually bundles drug coverage. Which plans are available depends on the county and zip code, so the options differ a lot between Phoenix and rural areas.
 
+![A desert landscape with tall cactus, red mesas and a small house with a mailbox](/img/heroes/z2-medicare-in-arizona.jpg)
+
 **Plan types in Arizona**
 
 - **Original Medicare plus Medigap:** Any Medicare-accepting provider, no network limits. Plan G is the most popular choice for new enrollees, and Arizona premiums typically run between $90 and $200 a month depending on age, gender, tobacco use, and insurer.

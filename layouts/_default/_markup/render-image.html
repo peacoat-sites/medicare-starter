@@ -1,0 +1,2 @@
+{{- $own := hasPrefix .Destination "/img/heroes/z" -}}
+<img src="{{ .Destination | safeURL }}" alt="{{ .Text }}"{{ if $own }} width="1200" height="675"{{ end }} loading="lazy" decoding="async" style="display:block;width:100%;max-width:100%;height:auto;border-radius:8px">

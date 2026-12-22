@@ -56,6 +56,8 @@ Year-by-year history is on our [Medicare costs by year](/medicare-costs-by-year/
 
 The standard Medicare Part B premium is $202.90 per month in 2026 and rises to $209.40 per month in 2027. Higher earners pay more because of the IRMAA income surcharge.
 
+![A calendar with plain empty squares beside three stacks of coins that grow taller and a small umbrella](/img/heroes/z2-how-much-does-medicare-cost-per-month.jpg)
+
 - **Standard premium:** $202.90 in 2026, $209.40 in 2027.
 - **Yearly deductible:** $283 in 2026, $292 in 2027. After that, you generally pay coinsurance on most services.
 - **How you pay:** The premium is deducted automatically from Social Security if you receive benefits. If you are not yet taking Social Security, Medicare bills quarterly, which means a bill of $608.70 at the 2026 rate.

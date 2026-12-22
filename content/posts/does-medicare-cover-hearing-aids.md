@@ -43,6 +43,8 @@ This article explains what Original Medicare does and does not say, how Medicare
 
 Original Medicare, meaning Part A (hospital insurance) and Part B (medical insurance), explicitly excludes hearing aids and routine hearing exams from coverage. That's not an oversight or an administrative quirk. It's written directly into the statute. Medicare Part B will cover a diagnostic hearing exam if your doctor orders it to investigate a specific medical problem, but that's a narrow carve-out, and it does not include the cost of fitting or purchasing a hearing aid afterward.
 
+![A large ear shape with a small hearing aid resting beside it and soft sound waves](/img/heroes/z2-does-medicare-cover-hearing-aids.jpg)
+
 The age of that exclusion is worth knowing. The original 1965 Medicare legislation left out hearing aids, along with dental care and vision care, on the assumption that these were "routine" needs rather than acute medical ones. That framing has aged poorly, given what we now know about untreated hearing loss and its links to cognitive decline, depression, and social isolation. A 2020 study in The Lancet Commission on Dementia found that hearing loss in midlife is one of the largest modifiable risk factors for dementia. But the statute hasn't caught up.
 
 So: Part A, no. Part B, no, except for that narrow diagnostic exam.

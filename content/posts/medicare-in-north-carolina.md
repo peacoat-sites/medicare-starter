@@ -48,6 +48,8 @@ Charlotte and Raleigh have the richest plan selection in the state, often 30 or 
 
 The $0 premium plans deserve a blunt word. They're not free. The premium is waived, but you still pay your Part B premium, and then you're subject to copays, coinsurance, and an annual out-of-pocket maximum that CMS caps at $9,250 in-network in 2026. Some plans have a higher cap for out-of-network care. A person with one major hospitalization could easily hit that maximum. Compare that to a Medigap supplement, where your costs are more predictable, and suddenly that $0 plan looks different.
 
+![Rolling blue mountains with a lighthouse on a coast and a winding road](/img/heroes/z2-medicare-in-north-carolina.jpg)
+
 MA plans also use networks. If your doctor isn't in the plan's network, you either pay more or you start over with a new doctor. This matters enormously in NC, where hospital consolidation has been aggressive. UNC Health, Atrium Health, and Novant Health control large portions of the state's hospital capacity, and not every MA plan contracts with all of them. Check your specific hospital before you enroll, every single time.
 
 ## Medigap: The Supplement Option

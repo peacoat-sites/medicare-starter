@@ -41,6 +41,8 @@ That gap catches a lot of people, because dental work is one of the larger healt
 
 Medicare Advantage plans (Part C) are sold by private insurers contracting with Medicare. One of the biggest selling points is that they can include extra benefits original Medicare doesn't offer. Dental coverage is the most commonly advertised.
 
+![A large clean tooth with a small mirror and a toothbrush beside it](/img/heroes/z2-medicare-advantage-dental-coverage.jpg)
+
 But not all dental coverage works the same way. There's a massive gap between "preventive-only" and "comprehensive" coverage, and it can mean the difference between a $500 bill and a $5,000 one.
 
 **Preventive-only coverage** gives you:

@@ -49,6 +49,8 @@ Many plans also add extras such as dental, vision, hearing, and drug coverage (M
 
 Medicare Advantage (MA), also called Medicare Part C, is basically an alternative way to get your Medicare benefits. Instead of the federal government paying your doctors and hospitals directly, you sign up with a private insurance plan that Medicare has approved. That plan covers everything Original Medicare covers, and usually adds more on top.
 
+![A large umbrella sheltering a hospital, a pill bottle and a pair of glasses](/img/heroes/z2-how-does-medicare-advantage-work.jpg)
+
 Original Medicare splits into two parts: [Medicare Part A](/medicare-part-a-explained/), which covers hospital stays, skilled nursing care, and some home health services, and [Medicare Part B](/medicare-part-b-explained/), which covers doctor visits, outpatient care, and preventive services. When you enroll in Medicare Advantage, you're technically still in Part A and Part B. You still pay your Part B premium. But your actual care gets managed and paid for through the private insurer's plan, not the traditional Medicare system.
 
 The biggest difference? Original Medicare doesn't cap what you pay out of pocket. If you have a serious illness on straight Medicare without a Medigap policy, costs can spiral. Medicare Advantage plans must include an annual out-of-pocket maximum by law. Once you hit that ceiling, the plan covers 100% of covered costs for the rest of the year. Original Medicare offers no such protection on its own.

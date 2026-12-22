@@ -50,6 +50,8 @@ Every plan in 2026 is covered by the $2,100 out-of-pocket cap, so the difference
 
 Part D is Medicare's prescription drug coverage. It's sold by private insurance companies that are approved by Medicare, and it comes in two forms: a standalone Prescription Drug Plan (PDP) that pairs with Original Medicare (Parts A and B), or as part of a Medicare Advantage plan (sometimes called Part C or MA-PD) that bundles drug coverage with your medical benefits.
 
+![A pill box with open lids beside a pill bottle and a magnifying glass](/img/heroes/z2-best-medicare-part-d-plans-2026.jpg)
+
 Here's what most people don't realize: the monthly premium is almost never the most important number. A plan with a $0 premium can cost you thousands more per year than a plan with a $35 premium, depending on which drugs you take and how that plan's formulary is structured. A formulary is the list of drugs a plan covers, and each drug gets assigned to a tier that determines your cost. Lower tiers mean lower copays. Your medication might be on Tier 2 in one plan and Tier 4 in another, and that difference adds up fast.
 
 The 2026 plan year also comes with an important milestone. Thanks to the Inflation Reduction Act, the out-of-pocket cap on Part D drug costs is now $2,100 per year. Before this law passed, there was no true cap, and some people with serious illnesses were spending $5,000, $7,000, or more annually just on prescriptions. That $2,100 ceiling is a meaningful protection in 2026, and it applies to every Part D plan. Medicare.gov has a full breakdown of how this cap works and what counts toward it.
