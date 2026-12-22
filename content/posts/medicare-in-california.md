@@ -1,20 +1,22 @@
 ---
-title: "Medicare California Plans and Coverage by ZIP Code Explained"
+title: "Medicare in California: 2027 Plans, Costs and State Rules"
 date: 2026-06-02T12:56:47.779993+00:00
 draft: false
-description: "Medicare in California follows federal rules, but Advantage and Part D plans vary by ZIP code. Compare Medigap, state savings programs, and enrollment steps."
+description: "Medicare in California for 2027: how many plans there are, average premiums, the 60-day Medigap birthday rule, income limits for help, and free HICAP advice."
 image: "/img/heroes/8083429.jpg"
 categories: ["State Medicare Resources"]
 tags: ["state plans", "medicare advantage", "part d"]
 slug: "medicare-in-california"
 affiliate_disclosure: true
 faqs:
+ - q: "How many Medicare plans are there in California for 2027?"
+   a: "There are 394 Medicare Advantage plans and 10 stand-alone Part D drug plans statewide. The number you can join depends on your county. Nearly everyone in the state can get an Advantage plan with a $0 premium, though you still pay the Part B premium."
  - q: "Can I use my Medicare in California if I travel to other states?"
    a: "Original Medicare works nationwide, so you can see any doctor or visit any hospital that accepts Medicare anywhere in the country. Medicare Advantage is different. Most Advantage plans have defined service areas, and coverage outside that area is typically limited to emergencies. If you split time between California and another state, this is a critical factor when choosing a plan. Some plans do offer out-of-area coverage, but you need to verify it explicitly before enrolling."
  - q: "Is Medi-Cal the same as Medicare in California?"
    a: "No, and this confusion is extremely common. Medicare is a federal health insurance program for people 65 and older (and some younger people with disabilities). Medi-Cal is California's Medicaid program, which serves low-income individuals and families of all ages. Some people qualify for both, and they're called dual eligibles. Being dual eligible opens up additional plan options and can dramatically reduce your out-of-pocket costs."
  - q: "When is the best time to buy a Medigap policy in California?"
-   a: "The best time is during your Medigap Open Enrollment Period, which is the 6-month window that starts the first month you're both 65 and enrolled in Part B. During this window, insurers cannot deny you coverage or charge you more based on your health history. California also has some additional state-level protections for switching Medigap plans after this initial window, but the details depend on your specific situation, so consulting a HICAP counselor is advisable."
+   a: "The best time is during your Medigap Open Enrollment Period, which is the 6-month window that starts the first month you're both 65 and enrolled in Part B. During this window, insurers cannot deny you coverage or charge you more based on your health history. After that, California's birthday rule lets people who already have Medigap switch to a plan with the same or fewer benefits during a window of at least 60 days that starts on their birthday, with no health questions."
  - q: "What happens to my Medicare if I move within California?"
    a: "Moving within California might change which Medicare Advantage or Part D plans are available to you, since these plans operate in defined counties. If you move to a new county, you get a Special Enrollment Period to switch plans. Original Medicare and Medigap coverage, on the other hand, don't change based on your address within the state."
  - q: "Does Medicare cover long-term care in California?"
@@ -23,43 +25,64 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-22T15:00:00Z
 ---
-**Medicare in California follows federal rules for Original Medicare, but the Advantage and Part D plans available to you depend on your county and ZIP code.** Medigap policies are standardized, so a Plan G covers the same benefits in Fresno as in San Francisco, though premiums vary. Lower-income residents may also qualify for Medicare Savings Programs or Extra Help to reduce costs.
+**Medicare in California follows the same federal rules as everywhere else, but your plan choices depend on your county.** For 2027 there are 394 Medicare Advantage plans across the state, and almost everyone can get one with a $0 premium. California also gives you a yearly chance to switch Medigap plans without health questions, plus help with costs if your income is limited.
 
-The rest of this article covers Original Medicare, Medigap, Medicare Advantage (including Kaiser Permanente), Part D drug coverage, California cost-saving programs, free HICAP counseling, and a step-by-step enrollment guide with the October 15 to December 7 Open Enrollment dates.
+## Medicare in California at a glance
+
+| 2027 fact | Figure |
+|---|---|
+| Californians with Medicare | 7,243,867 |
+| Medicare Advantage plans | 394, down from 402 in 2026 |
+| Average Medicare Advantage premium | $14.12 a month, up from $13.77 |
+| People who can get a $0-premium Advantage plan | 99.64% |
+| Stand-alone Part D drug plans | 10 |
+| Standard Part B premium | $209.40 a month |
+| Free local advice (HICAP) | 1-800-434-0222 |
+
+The plan figures come from the [Medicare agency's 2027 state fact sheets](https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf). They are statewide totals, and no single county offers all 394 plans. Enter your ZIP code at [Medicare.gov](https://www.medicare.gov/plan-compare/) to see yours.
 
 ## What Original Medicare Looks Like in California
 
-Original Medicare is the federal program, so Parts A and B work the same way in California as they do in Ohio or Mississippi. Part A covers inpatient hospital care, skilled nursing facility stays, hospice, and some home health services. Part B covers outpatient care, doctor visits, preventive services, and durable medical equipment. You're enrolled automatically at 65 if you've been receiving Social Security benefits, and the standard Part B premium changes each year (check Medicare.gov for the current figure, since it adjusts annually).
+Original Medicare is the federal program, so Parts A and B work the same way in California as they do in Ohio or Mississippi. Part A covers inpatient hospital care, skilled nursing facility stays, hospice, and some home health services. Part B covers outpatient care, doctor visits, preventive services, and durable medical equipment. You're enrolled automatically at 65 if you've been receiving Social Security benefits, and the standard [Part B premium](/medicare-part-b-premium/) is $209.40 a month in 2027.
 
 Original Medicare alone leaves real gaps. There's no cap on out-of-pocket costs for hospital stays. There's no prescription drug coverage built in. And in a state where the cost of living is already high, an uncapped financial exposure to medical bills is something worth taking seriously.
 
-California residents on Original Medicare can add a Medicare Supplement plan (also called Medigap) to help fill those gaps. These are sold by private insurers but are standardized by the federal government, meaning a Plan G policy in Fresno covers the same benefits as a Plan G policy in San Francisco. What differs is the monthly premium, and California's large insurance market means you'll find competitive pricing if you shop carefully. California also has a unique consumer protection: state law gives Medigap policyholders here the right to switch plans under certain circumstances that federal rules don't guarantee. That's helpful and something many people don't know until they need it.
+California residents on Original Medicare can add a Medicare Supplement plan (also called Medigap) to help fill those gaps. These are sold by private insurers but are standardized by the federal government, meaning a Plan G policy in Fresno covers the same benefits as a Plan G policy in San Francisco. What differs is the monthly premium.
+
+## The California birthday rule for Medigap
+
+If you already have a Medigap plan, California lets you change it every year without answering health questions. The window [starts on your birthday and lasts at least 60 days](https://cahealthadvocates.org/medigaps-birthday-rule-is-extended-to-60-days). You can move to any company, as long as the new plan has the same or fewer benefits. Someone with Plan G could switch to a cheaper Plan G, for example.
+
+Two limits to know:
+
+- The rule is for people who already have Medigap. It doesn't help you move from Medicare Advantage to Medigap.
+- Keep your old plan until the new one is confirmed in writing.
+
+Sixteen states now have a rule like this. Our table of [Medigap rules by state](/medigap-rules-by-state/) shows how they compare.
 
 ## Medicare Advantage in California: Big Opportunity, Big Variation
 
-Medicare Advantage (Part C) is where California really stands out. The state has one of the most competitive Advantage markets in the country. Major insurers like Kaiser Permanente, Blue Shield of California, Humana, and UnitedHealthcare all operate here, and in urban areas you'll often find dozens of plans competing for your enrollment.
+Medicare Advantage (Part C) is the private alternative to Original Medicare. Insurers such as Kaiser Permanente, Blue Shield of California, Humana and UnitedHealthcare all sell plans here.
 
-Plan quality and availability shift dramatically by county, so check your own ZIP code rather than assuming statewide averages apply. In Los Angeles, Orange, and San Diego counties, beneficiaries typically have access to 30 or more Advantage plans during Open Enrollment. Rural counties in Northern California, the Central Valley, or the Sierra Nevada foothills may have only a handful. Some of those rural plans have narrower networks and fewer extra benefits like dental, vision, and hearing coverage, which are often cited as reasons people choose Advantage over Original Medicare in the first place.
+Plan quality and availability shift dramatically by county, so check your own ZIP code rather than assuming statewide averages apply. Large Southern California counties have far more plans than rural counties in the north or the Sierra Nevada foothills, where networks can also be thin. For a closer look at the insurers, see our guide to the [best Medicare plans in California](/best-medicare-plans-in-california/).
 
 Kaiser Permanente deserves a specific mention here because it operates differently than most insurers in California. Kaiser is both the insurer and the provider. If you join a Kaiser Medicare Advantage plan, you're getting care almost exclusively within the Kaiser system. For people who already love Kaiser and live near Kaiser facilities, this can be excellent. For people who want flexibility to see specialists outside that system, it's a major constraint worth understanding before you sign.
 
-One practical resource worth knowing: the [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes star ratings for every Advantage plan in the country. California has several plans that consistently earn 4 and 5 stars. Higher-rated plans often have better care coordination and member services, so the star rating is a real signal, not just a marketing number.
+One practical resource worth knowing: the [Centers for Medicare & Medicaid Services](https://www.cms.gov/) rates Advantage plans from one to five stars each year. Compare the ratings of the plans in your county, along with their networks and yearly cost limits.
 
 ## Prescription Drug Coverage: Part D and the California Landscape
 
 If you're on Original Medicare and want drug coverage, you'll enroll in a standalone Part D plan. If you're on Medicare Advantage, your plan may already include drug coverage (these are called MAPD plans, or Medicare Advantage Prescription Drug plans).
 
-California has dozens of Part D plans available, and the differences between them can be significant. The same medication can cost you wildly different amounts depending on which formulary (the list of covered drugs) your plan uses, which tier your drug falls on, and which pharmacy you use. A drug that costs you $15 a month under one plan might cost $80 under another. This isn't hypothetical, it's something beneficiaries discover the hard way when they don't compare plans carefully.
+California has 10 stand-alone Part D plans for 2027, and the differences between them can be significant. The same medication can cost you wildly different amounts depending on which formulary (the list of covered drugs) your plan uses, which tier your drug falls on, and which pharmacy you use. The same drug can sit on a low-cost tier in one plan and a high-cost tier in another.
 
 The Medicare Plan Finder tool at Medicare.gov lets you enter your specific medications and compare actual estimated annual costs across every available plan. Every California beneficiary is strongly encouraged to use this tool before each Open Enrollment period, which runs October 15 through December 7 each year. Your drug costs and formulary can change year to year even if you don't change plans, so staying enrolled in the same plan without reviewing it annually is a real risk.
 
 ## California-Specific Programs That Can Reduce Your Costs
 
-This is the section most people skip, and it contains some of the most important information in this entire article.
-
-California has several programs designed to help lower-income Medicare beneficiaries afford their coverage. The federal government runs programs called Medicare Savings Programs (MSPs), and California administers them through Medi-Cal, the state's Medicaid program.
+If your income is limited, California can pay your Part B premium, and sometimes your deductibles and copays too. The federal programs are called Medicare Savings Programs (MSPs), and you apply for them through Medi-Cal, the state's Medicaid program.
 
 Here's how the main options break down:
 
@@ -70,11 +93,17 @@ Here's how the main options break down:
 | Qualifying Individual (QI) | Higher income than SLMB | Part B premium only |
 | Low Income Subsidy (LIS) / Extra Help | Limited income and resources | Reduces Part D drug costs significantly; this is a federal program separate from the Medicare Savings Programs above |
 
-Income and asset thresholds change annually. The best way to check eligibility is to contact your local county social services office or call California's Medi-Cal line directly.
+[California Health Advocates](https://cahealthadvocates.org/low-income-help/medicare-savings-programs/) lists these limits for 2026:
 
-The Medicare Savings Programs described above are worth checking even if you think you earn too much to qualify. The state has expanded eligibility in recent years, and the asset limits are more generous than many people expect.
+| Program | Monthly income, single | Monthly income, couple |
+|---|---|---|
+| QMB | $1,330 | $1,804 |
+| SLMB | $1,596 | $2,165 |
+| QI | $1,796 | $2,436 |
 
-Beyond these programs, California beneficiaries can access free, unbiased counseling through HICAP, which stands for Health Insurance Counseling and Advocacy Program. HICAP is California's version of the national [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/), and their counselors are not paid commission, meaning they have no financial interest in steering you toward any particular plan. If you're confused about your options, calling HICAP is one of the best moves you can make.
+California had dropped its asset test, but it returned on January 1, 2026. The limit is $130,000 for one person and $195,000 for a couple, which is still far above the [federal limit](/medicare-savings-programs/) of $9,950 and $14,910. Your home usually doesn't count. These limits change, so confirm them with your county social services office before you apply, and apply even if you are slightly over.
+
+Beyond these programs, California beneficiaries can access free, unbiased counseling through HICAP, which stands for Health Insurance Counseling and Advocacy Program. HICAP is California's version of the national [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/), and their counselors are not paid commission, meaning they have no financial interest in steering you toward any particular plan. Call [HICAP at 1-800-434-0222](https://www.aging.ca.gov/Programs_and_Services/Medicare_Counseling/) to book a free session near you.
 
 ## How to Enroll: A Step-by-Step Guide for California Residents
 
@@ -92,12 +121,14 @@ The enrollment process itself trips people up, especially around timing. Missing
 
 **Step 6: Review your coverage every year.** Open Enrollment runs October 15 to December 7. Plans change. Your health changes. Set a calendar reminder and spend an hour comparing.
 
-California Medicare is complex, but it's not impossible to figure out with the right help. The combination of a large, competitive insurance market, meaningful state-level consumer protections, and programs like HICAP and the Medicare Savings Programs means Californians actually have more tools available than residents of most states. The key is knowing those tools exist. Take the time to compare plans annually, reach out to a HICAP counselor if you're uncertain, and don't assume that the plan that worked for your neighbor is the right fit for you. Your health, your budget, and your ZIP code all matter here.
+Start with your ZIP code, your doctors and your drug list, then compare plans on those three points. If you get stuck, a HICAP counselor will go through it with you for free.
 
 ## Sources & References
 
 - [Medicare.gov, What Medicare Covers](https://www.medicare.gov/what-medicare-covers), Explains Part A and Part B coverage details
 - [Medicare.gov, Costs](https://www.medicare.gov/basics/costs/medicare-costs), Current premiums, deductibles, and cost-sharing information
+- [Medicare agency, 2027 plan facts by state](https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf), California plan counts and premiums
+- [California Health Advocates, birthday rule](https://cahealthadvocates.org/medigaps-birthday-rule-is-extended-to-60-days) and [savings program limits](https://cahealthadvocates.org/low-income-help/medicare-savings-programs/)
 - [California SHIP, Health Insurance Counseling](https://www.aging.ca.gov/Programs_and_Services/Medicare_Counseling/), Free California-specific Medicare counseling and resources
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

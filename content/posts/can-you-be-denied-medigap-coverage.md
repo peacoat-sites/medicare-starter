@@ -62,7 +62,7 @@ One thing that catches people off guard: even if you're approved, a pre-existing
 
 Here's where conventional wisdom gets people into trouble. Most guides say "medical underwriting is allowed outside your OEP" and leave it there. But that's only the federal baseline.
 
-As of July 2026, a meaningful number of states have enacted their own Medigap protections that go further than federal law. New York and Connecticut, for example, require guaranteed issue Medigap policies year-round, regardless of when you enroll or what health conditions you have. Massachusetts operates under its own Medigap framework entirely and has continuous open enrollment. California has a birthday rule: during the 60 days following your birthday each year, you can switch to a Medigap plan of equal or lesser benefit without underwriting.
+As of July 2026, a meaningful number of states have enacted their own Medigap protections that go further than federal law. New York and Connecticut, for example, require guaranteed issue Medigap policies year-round, regardless of when you enroll or what health conditions you have. Massachusetts operates under its own Medigap framework entirely and has continuous open enrollment. California has a birthday rule: for at least 60 days starting on your birthday each year, you can switch to a Medigap plan of equal or lesser benefit without underwriting. Fifteen other states have a [similar rule](/medigap-rules-by-state/).
 
 | State | Additional Protections Beyond Federal Law |
 |---|---|
@@ -70,10 +70,10 @@ As of July 2026, a meaningful number of states have enacted their own Medigap pr
 | Connecticut | Year-round guaranteed issue, all standardized plans |
 | Massachusetts | Own Medigap framework; continuous enrollment protections |
 | California | Annual birthday rule (60-day window each year) |
-| Oregon | Birthday rule (60 days after birthday) |
+| Oregon | Annual birthday rule; confirm the dates with the state |
 | Idaho | Birthday rule (63 days after birthday) |
 | Illinois | Birthday rule; limited guaranteed issue for certain plan switches |
-| Missouri | Birthday rule (30-day window; Plan A and Plan B only) |
+| Missouri | Anniversary rule: a yearly window tied to your policy anniversary, not your birthday |
 
 If you live in one of these states, your options after your OEP are meaningfully better than in, say, Texas or Florida. Complete data on every state-level variation is not covered here, so checking with your State Health Insurance Assistance Program (SHIP) at [shiphelp.org](https://www.shiphelp.org) is strongly encouraged. Free, unbiased counselors there can explain exactly what applies where you live.
 

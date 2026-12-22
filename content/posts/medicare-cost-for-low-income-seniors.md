@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2026-12-22T15:00:00Z
 ---
 Most people assume Medicare is either free or close to it once you hit 65. This assumption often costs seniors real money, sometimes thousands of dollars a year that they never had to spend.
 
@@ -34,8 +34,8 @@ Here's what almost nobody tells you upfront: if your income is low enough, you m
 <div class="value-module">
  <div class="vm-head">Medicare Savings Programs Eligibility at a Glance</div>
  <div class="vm-body">
- <p class="vm-intro">These four [Medicare Savings Programs (MSPs)](/medicare-savings-programs/) cover different cost levels based on your income and assets-here's how they compare for 2024.</p>
- <table><caption>Medicare Savings Programs: Income Limits and Benefits (2024)</caption><thead><tr><th>Program</th><th>Monthly Income Limit (Individual)</th><th>Asset Limit (Individual)</th><th>What It Pays</th></tr></thead><tbody><tr><td>Qualified Medicare Beneficiary (QMB)</td><td>≤ $1,275</td><td>≤ $9,430</td><td>Part A premium, [Part B premium](/medicare-part-b-premium/), deductibles, coinsurance, copays</td></tr><tr><td>Specified Low-Income Medicare Beneficiary (SLMB)</td><td>$1,275, $1,528</td><td>≤ $9,430</td><td>Part B premium only</td></tr><tr><td>Qualifying Individual (QI)</td><td>$1,528, $1,715</td><td>≤ $9,430</td><td>Part B premium only</td></tr><tr><td>Qualified Disabled and Working Individuals (QDWI)</td><td>≤ $4,945</td><td>≤ $4,000</td><td>Part A premium only (for those who lost premium-free Part A)</td></tr></tbody><tfoot><tr><td colspan="4">Note: Limits shown are federal minimums; most states set higher thresholds. Couples' limits are roughly 35% higher. Assets exclude home, one car, burial funds, and personal belongings. Apply through your state Medicaid office or at ssa.gov.</td></tr></tfoot></table>
+ <p class="vm-intro">These four <a href="/medicare-savings-programs/">Medicare Savings Programs (MSPs)</a> cover different cost levels based on your income and assets-here's how they compare for 2026.</p>
+ <table><caption>Medicare Savings Programs: Income Limits and Benefits (2026)</caption><thead><tr><th>Program</th><th>Monthly Income Limit (Individual)</th><th>Asset Limit (Individual)</th><th>What It Pays</th></tr></thead><tbody><tr><td>Qualified Medicare Beneficiary (QMB)</td><td>≤ $1,350</td><td>≤ $9,950</td><td>Part A premium, <a href="/medicare-part-b-premium/">Part B premium</a>, deductibles, coinsurance, copays</td></tr><tr><td>Specified Low-Income Medicare Beneficiary (SLMB)</td><td>$1,350 to $1,616</td><td>≤ $9,950</td><td>Part B premium only</td></tr><tr><td>Qualifying Individual (QI)</td><td>$1,616 to $1,816</td><td>≤ $9,950</td><td>Part B premium only</td></tr><tr><td>Qualified Disabled and Working Individuals (QDWI)</td><td>≤ $5,405</td><td>≤ $4,000</td><td>Part A premium only (for those who lost premium-free Part A)</td></tr></tbody><tfoot><tr><td colspan="4">Federal limits from <a href="https://www.medicare.gov/basics/costs/help/medicare-savings-programs">Medicare.gov</a>; some states set higher ones. For married couples the 2026 income limits are $1,824 (QMB), $2,184 (SLMB) and $2,455 (QI), with an asset limit of $14,910. Assets exclude home, one car, burial funds, and personal belongings. Apply through your state Medicaid office or at ssa.gov.</td></tr></tfoot></table>
  <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
  </div>
 </div>
@@ -62,11 +62,11 @@ This section deserves a closer look. It alone could put thousands of dollars bac
 
 Medicare Savings Programs (MSPs) are run by individual states with federal funding. They pay some or all of your Medicare costs depending on which program you fall into. There are four of them, stacked by income level.
 
-**Qualified Medicare Beneficiary (QMB):** The top tier. If you qualify, this program covers your Part A and Part B premiums, your deductibles, your coinsurance, and every copay. Providers accepting Medicare can't legally bill you for cost-sharing if you have QMB status. In 2024 the income limit sits around $1,275 monthly for an individual ($1,724 for a couple), though most states go higher.
+**Qualified Medicare Beneficiary (QMB):** The top tier. If you qualify, this program covers your Part A and Part B premiums, your deductibles, your coinsurance, and every copay. Providers accepting Medicare can't legally bill you for cost-sharing if you have QMB status. In 2026 the federal income limit is $1,350 a month for one person ($1,824 for a couple), and some states go higher.
 
-**Specified Low-Income Medicare Beneficiary (SLMB):** This one covers your Part B premium only. Higher income ceiling, roughly $1,528 a month for an individual in 2024.
+**Specified Low-Income Medicare Beneficiary (SLMB):** This one covers your Part B premium only. Higher income ceiling, $1,616 a month for one person in 2026.
 
-**Qualifying Individual (QI):** Also pays your Part B premium. Even higher income limit at around $1,715 a month for an individual. The catch? QI gets limited funding and operates on a first-come, first-served basis annually. Apply early.
+**Qualifying Individual (QI):** Also pays your Part B premium. The income limit is higher again, at $1,816 a month for one person in 2026. The catch? QI gets limited funding and operates on a first-come, first-served basis annually. Apply early.
 
 **Qualified Disabled and Working Individuals (QDWI):** For people under 65 with disabilities who lost their premium-free Part A when they went back to work. Narrower program. Less commonly used but worth remembering if it applies to you.
 

@@ -16,14 +16,14 @@ faqs:
  - q: "What's the difference between Medicare Advantage and Medigap?"
    a: "Medicare Advantage replaces Original Medicare entirely, usually through a private insurer's network. Medigap supplements Original Medicare by paying most or all of its cost sharing, so you keep Original Medicare's broad provider access. They work completely differently and you can't have both at the same time."
  - q: "Does California have any special Medicare enrollment rules?"
-   a: "Yes. California's birthday rule allows Medigap policyholders to switch to a plan with equal or lesser benefits during the 30 days after their birthday each year, without medical underwriting. That's a significant consumer protection not available in most states. California also has guaranteed issue protections for some people losing employer coverage."
+   a: "Yes. California's birthday rule allows Medigap policyholders to switch to a plan with equal or lesser benefits during a window of at least 60 days that starts on their birthday each year, without medical underwriting. That's a significant consumer protection not available in most states. California also has guaranteed issue protections for some people losing employer coverage."
  - q: "How do I find out if my prescriptions are covered under a specific plan?"
    a: "The Medicare Plan Finder at Medicare.gov lets you enter your exact medications with dosages and compare estimated annual drug costs across every available plan in your zip code. This is the most accurate way to compare, because formularies and tier placements vary widely between plans and change every year."
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2026-12-22T15:00:00Z
 ---
 Most people picking a Medicare plan in California treat it like choosing a cable package: flip through the options, pick something that sounds okay, and move on. That instinct costs them hundreds, sometimes thousands, of dollars a year.
 
@@ -86,7 +86,7 @@ But here's what the $0-premium Advantage plan brochure doesn't show you: cost sh
 
 The AARP Medicare resource center has a useful comparison tool for thinking through this tradeoff with some structure: [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/).
 
-California is also one of a small number of states that allows guaranteed issue enrollment during an annual birthday rule window. Every year, during the 30 days following your birthday, you can switch to a Medigap plan with equal or lesser benefits without underwriting (meaning insurers can't deny you or charge more based on health conditions). That's a meaningful consumer protection that most states don't have. If you're in California and haven't thought about Medigap because you assumed you'd be denied, that rule changes the math.
+California is also one of a small number of states that lets Medigap members change plans during an annual birthday rule window. Every year, [for at least 60 days starting on your birthday](https://cahealthadvocates.org/medigaps-birthday-rule-is-extended-to-60-days), you can switch to a Medigap plan with equal or lesser benefits without underwriting (meaning insurers can't deny you or charge more based on health conditions). That's a meaningful consumer protection that most states don't have. The rule is for people who already have a Medigap plan; it doesn't guarantee a first one.
 
 ---
 

@@ -55,7 +55,7 @@ Then there's PFFS (Private Fee-for-Service), which gives you even more freedom t
 
 Two people comparing the same insurance carrier in different locations may find they're looking at completely different plans with different networks. That's by design. Medicare Advantage plans get approved and priced at the county level. A Blue Cross plan in Cook County, Illinois operates under different rules and serves different hospitals than one in Jefferson County, Alabama.
 
-In big, competitive urban markets, California, Florida, Texas, New York, you'll find the most plan options and the tightest pricing. According to [Medicare.gov](https://www.medicare.gov/), the average beneficiary had access to 43 Medicare Advantage plans in 2024. But swap that for a rural county? You might see fewer than 10. Some areas of South Florida hit over 80.
+In big, competitive urban markets, [California](/medicare-in-california/), Florida, Texas, New York, you'll find the most plan options and the tightest pricing. According to [Medicare.gov](https://www.medicare.gov/), the average beneficiary had access to 43 Medicare Advantage plans in 2024. But swap that for a rural county? You might see fewer than 10. Some areas of South Florida hit over 80.
 
 That competition drives real benefits. When insurers actually have to fight for your business, premiums drop, benefits expand, and star ratings climb. The Centers for Medicare and Medicaid Services (CMS) rates every plan on a 1-to-5-star scale each year, looking at customer service, disease management, and member satisfaction. Five stars is excellent. Anything below 3 should worry you.
 

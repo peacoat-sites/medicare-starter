@@ -82,7 +82,7 @@ Also, a guaranteed right doesn't guarantee a *bargain*. Some insurers price by a
 
 ## State rules that go further
 
-A few states, including New York and Connecticut, require year-round guaranteed issue for at least some plans. Massachusetts and Maine have their own structures and annual or special windows. California offers a birthday rule: a 30-day window after your birthday to switch to a plan with equal or lesser benefits. Oregon has a similar annual rule, and several other states have comparable ideas. Check your state insurance department's page or call SHIP. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) also summarizes state differences.
+A few states, including New York and Connecticut, require year-round guaranteed issue for at least some plans. Massachusetts and Maine have their own structures and annual or special windows. California offers a [birthday rule](/medicare-in-california/): a window of at least 60 days, starting on your birthday, to switch to a plan with equal or lesser benefits. Fifteen other states have a [similar rule](/medigap-rules-by-state/). Check your state insurance department's page or call SHIP. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) also summarizes state differences.
 
 If you're not sure whether Medigap or Advantage suits you at all, the site's [Plan Quiz](/medicare-plan-quiz/) is a decent starting point.
 

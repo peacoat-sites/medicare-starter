@@ -23,7 +23,7 @@ faqs:
    a: "More than most people realize. Some states cover additional benefits, have higher income limits, or have eliminated the asset test entirely. The federal rules are a floor, not a ceiling. A SHIP counselor in your state will know exactly what your state offers beyond the federal minimum."
  - q: "If I qualify for QMB, can providers still send me to collections for Medicare cost-sharing?"
    a: "They shouldn't, and you have recourse if they do. QMB prohibits providers from billing you for Medicare cost-sharing. If you receive a bill or a collections notice for charges QMB should have covered, contact your State Medicaid office and file a complaint. You can also call 1-800-MEDICARE. Don't just pay it because the bill showed up."
-lastmod: 2026-11-26
+lastmod: 2026-12-22T15:00:00Z
 ---
 
 Consider a woman who has paid her Medicare [Part B premium](/medicare-part-b-premium/) every month for two years, dutifully, right out of her Social Security check. What she didn't know was that she qualified for a program that would have covered that premium entirely. That's about $3,000 she paid out-of-pocket that she didn't have to. The program existed. She just didn't know to ask.
@@ -46,18 +46,18 @@ The fourth, **Qualified Disabled and Working Individuals (QDWI)**, is narrow. It
 
 | Program | Primary Benefit | Income Level | Best For |
 | --- | --- | --- | --- |
-| Qualified Medicare Beneficiary (QMB) | Covers Part A premium, Part B premium, deductibles, copays, coinsurance | ~$1,275/month individual, ~$1,720/month couple | Comprehensive cost-sharing coverage |
-| Specified Low-Income Medicare Beneficiary (SLMB) | Covers Part B premium (~$202.90/month) | Slightly higher than QMB | Premium assistance only |
-| Qualifying Individual (QI) | Covers Part B premium | Slightly higher than SLMB | Premium assistance; funding subject to appropriations |
-| Qualified Disabled and Working Individuals (QDWI) | Covers Part A premium | Varies; under 65, disabled | Disabled individuals who lost Medicare due to work |
+| Qualified Medicare Beneficiary (QMB) | Covers Part A premium, Part B premium, deductibles, copays, coinsurance | Up to $1,350/month single, $1,824 married | Comprehensive cost-sharing coverage |
+| Specified Low-Income Medicare Beneficiary (SLMB) | Covers Part B premium (~$202.90/month) | Up to $1,616/month single, $2,184 married | Premium assistance only |
+| Qualifying Individual (QI) | Covers Part B premium | Up to $1,816/month single, $2,455 married | Premium assistance; funding subject to appropriations |
+| Qualified Disabled and Working Individuals (QDWI) | Covers Part A premium | Up to $5,405/month single, $7,299 married | Disabled individuals who lost Medicare due to work |
 
 What most people don't realize is that the income and asset limits for MSPs are more generous than they used to be, and several states have made them even more generous than the federal minimums. The federal government sets a floor; states can go higher, and many do.
 
-At the federal level, roughly speaking, QMB income limits in 2026 sit around $1,275 a month for an individual and around $1,720 for a couple. SLMB limits run a bit higher, and QI a bit higher still. But check your state's limits directly before you assume you don't qualify, because California, New York, and several other states have expanded eligibility significantly above those federal thresholds.
+The table shows the [2026 federal limits from Medicare.gov](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). They are slightly higher in Alaska and Hawaii, and they go up each year. Check your own state's limits before you assume you don't qualify, because some states allow more income, more savings, or both.
 
-Assets are where people often count themselves out too quickly. The federal asset limits currently sit around $9,430 for an individual and $14,130 for a couple. But here's what gets left out of most explanations: many things don't count as assets for MSP purposes. Your home (regardless of value) doesn't count. One car doesn't count. Personal belongings, household goods, life insurance policies with a face value under $1,500, burial funds up to certain amounts, and the value of your term life insurance don't count. People look at their total "wealth" and think they're over the limit when they're not, because they're counting things that are specifically excluded.
+Assets are where people often count themselves out too quickly. In 2026 the federal asset limit is $9,950 for one person and $14,910 for a married couple ($4,000 and $6,000 for QDWI). But here's what gets left out of most explanations: many things don't count as assets for MSP purposes. Your home (regardless of value) doesn't count. One car doesn't count. Personal belongings, household goods, life insurance policies with a face value under $1,500, burial funds up to certain amounts, and the value of your term life insurance don't count. People look at their total "wealth" and think they're over the limit when they're not, because they're counting things that are specifically excluded.
 
-Some states have eliminated asset tests for MSPs entirely. Connecticut, for example, did away with the asset test for certain MSPs. Check what your state does, not just what the federal rules say.
+Some states have eliminated asset tests for MSPs entirely. Connecticut, for example, did away with the asset test for certain MSPs. California went the other way and [brought its asset limit back in 2026](/medicare-in-california/), though it is much higher than the federal one. Check what your state does, not just the federal rules.
 
 ## How Enrollment Actually Works
 
@@ -103,6 +103,7 @@ The woman in that example, who spent two years paying a premium she didn't owe, 
 
 ## Sources
 
+- [Medicare.gov: Medicare Savings Programs, 2026 limits](https://www.medicare.gov/basics/costs/help/medicare-savings-programs)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 

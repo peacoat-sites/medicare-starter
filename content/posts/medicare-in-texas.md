@@ -15,15 +15,15 @@ faqs:
    a: "Yes. Texans who qualify for both Medicare and Medicaid are called 'dual eligibles.' Texas Medicaid can help cover costs that Medicare doesn't pay, including long-term care in some circumstances. However, Texas has not expanded Medicaid under the ACA, so the income thresholds for Medicaid in Texas are among the strictest in the country for adults under 65."
  - q: "What's the best Medicare plan in Texas for someone on several medications?"
    a: "There's no single best plan, and anyone who tells you otherwise is selling something. The right plan depends entirely on your specific drug list, your doctors, and your county of residence. Run your drugs through the comparison tool at medicare.gov/plan-compare every October, or call a SHIP counselor who can do it with you for free."
- - q: "How does the Texas Birthday Rule work exactly?"
-   a: "During the 60-day window that starts on your birthday each year, you can switch from your current Medigap plan to any Medigap plan with equal or lesser benefits from a different insurance company, without medical underwriting. This means you could potentially move from an expensive Plan G to a cheaper Plan G from another carrier even if you have health conditions. The law went into effect for Texans in 2023."
+ - q: "Does Texas have a Medigap birthday rule?"
+   a: "No. Sixteen states have one, and Texas isn't among them. In Texas, switching Medigap plans after your six-month open enrollment period usually means answering health questions, unless you qualify for a guaranteed issue right, such as losing certain other coverage."
  - q: "I'm still working at 67. Do I need to sign up for Medicare?"
    a: "It depends on your employer's size. If your employer has 20 or more employees, your group coverage is primary, and you can delay Medicare Part B without penalty as long as you're actively employed and covered. If your employer has fewer than 20 employees, Medicare becomes primary and you should enroll to avoid gaps and potential penalties. Call the Social Security Administration at 1-800-772-1213 to confirm your specific situation before making that decision."
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen is a benefits counselor who has helped hundreds of seniors navigate Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-11-26
+lastmod: 2026-12-22T15:00:00Z
 ---
 Most people assume Medicare is just... Medicare. Federal program, same rules everywhere, one-size-fits-all. That is true for Original Medicare, but the program plays out differently state by state once you look at the plans, prices, and assistance around it. Texas is one of the most interesting cases in the country, and not always in a good way.
 
@@ -57,7 +57,7 @@ Texas follows federal Medigap rules, meaning the same standardized plan letters 
 
 Prices vary wildly. Plan G premiums for a 65-year-old in Austin can differ by tens of dollars a month depending on the insurer. The coverage is identical regardless of who sells it; only the premium and customer service differ. Shop hard. Use a broker who represents multiple carriers, or compare through [medicare.gov](https://www.medicare.gov/). The benefits are standardized, so the cheapest reputable company is usually the right answer.
 
-Texas has what's called a "Birthday Rule" that deserves mention. As of 2024, Texas passed legislation (effective June 2023) establishing a Birthday Rule similar to California's: during a 60-day window starting on your birthday each year, you can switch from one Medigap plan to a plan with equal or lesser benefits without medical underwriting. That means you can potentially switch to a cheaper Plan G from another company without answering health questions. This is a useful protection that doesn't exist in most states.
+Texas doesn't have a Medigap "birthday rule". Sixteen states let Medigap members switch plans around their birthday without health questions, and [Texas isn't one of them](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/). After your first six months with Part B, an insurer here can usually review your health and turn you down or charge more. That makes your first choice of Medigap plan important. See the [Medigap rules in every state](/medigap-rules-by-state/).
 
 ## Part D Prescription Drug Coverage in Texas
 

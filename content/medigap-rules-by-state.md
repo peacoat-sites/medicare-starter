@@ -2,7 +2,7 @@
 title: "Medicare Birthday Rule States: Medigap Rules and Plan G"
 slug: "medigap-rules-by-state"
 date: 2026-07-18
-lastmod: 2026-11-26
+lastmod: 2026-12-22
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
@@ -11,7 +11,7 @@ categories: ["Medigap"]
 featured_depth: true
 faqs:
   - q: "What is the Medigap birthday rule?"
-    a: "In nine states (California, Idaho, Illinois, Kentucky, Louisiana, Maryland, Nevada, Oklahoma, and Oregon), you get an annual window around your birthday to switch to a Medigap plan of equal or lesser benefits with no health questions. Outside those states, switching after your initial open enrollment usually requires passing medical underwriting."
+    a: "In sixteen states (California, Delaware, Idaho, Illinois, Indiana, Kentucky, Louisiana, Maryland, Nevada, New Mexico, Oklahoma, Oregon, Utah, Virginia, West Virginia and Wyoming), people who already have Medigap get a window each year around their birthday to switch to a plan with equal or lesser benefits, with no health questions. New Mexico's rule starts January 1, 2027. Outside those states, switching after your initial open enrollment usually requires passing medical underwriting."
   - q: "Which states have guaranteed-issue Medigap year-round?"
     a: "New York and Connecticut. Insurers there must accept you at any time regardless of health history. The tradeoff is price: both states are community-rated and among the most expensive in the country for Plan G."
   - q: "Why does the same Plan G cost $100 in one state and $300 in another?"
@@ -19,7 +19,7 @@ faqs:
   - q: "What are attained-age, issue-age, and community rating?"
     a: "Attained-age policies price by your current age and rise as you get older. Issue-age policies price by the age you were when you bought and rise only with inflation. Community-rated policies charge every adult the same base rate. Two policies with the same premium today can be hundreds of dollars apart by age 80."
   - q: "Can I switch Medigap plans if I live in a standard-rules state?"
-    a: "Yes, but after your one-time open enrollment you generally must answer health questions, and the insurer can decline you or charge more. That is why locking in the right plan at 65 matters most in the roughly 35 states with no special switching rule."
+    a: "Yes, but after your one-time open enrollment you generally must answer health questions, and the insurer can decline you or charge more. That is why locking in the right plan at 65 matters most in states with no special switching rule."
   - q: "Do Massachusetts, Minnesota, and Wisconsin have Plan G?"
     a: "No. These three waiver states standardize Medigap their own way: Massachusetts sells Core and Supplement 1A plans, Minnesota sells Basic and Extended Basic, and Wisconsin sells a Basic Plan with optional riders."
 ---
@@ -32,9 +32,9 @@ This page puts every state's rules in one place: who has a birthday rule, who ha
 
 ## The birthday rule: the most valuable perk most people never use
 
-Nine states (California, Idaho, Illinois, Kentucky, Louisiana, Maryland, Nevada, Oklahoma, and Oregon) give you an annual window around your birthday to move to a plan of equal or lesser benefits with no health questions asked. Oregon invented this in 2013; the others copied it because it works.
+Sixteen states give you a window each year around your birthday to move to a plan with equal or lesser benefits, with no health questions asked: California, Delaware, Idaho, Illinois, Indiana, Kentucky, Louisiana, Maryland, Nevada, New Mexico, Oklahoma, Oregon, Utah, Virginia, West Virginia and Wyoming. New Mexico is the newest, [starting January 1, 2027](https://money.com/medicare-birthday-rule-states/). The window lasts [between 30 and 63 days, depending on the state](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/), and some states only let you switch within the same insurer. The rule helps people who already have Medigap. It doesn't let you buy a first policy.
 
-Here is why it matters in practice. Consider someone who bought Plan G in California at 65 for $145 a month. Five years later your insurer has raised you to $210, but a competitor offers the identical, federally standardized Plan G for $165. In a standard-rules state you would need to pass underwriting to switch, and a heart condition or diabetes diagnosis could keep you trapped. In a birthday-rule state you just switch. Same coverage, $540 a year back in your pocket ($210 minus $165 is $45 a month). If you live in one of these nine states, put your birthday window on the calendar every single year and spend twenty minutes comparing rates.
+Here is why it matters in practice. Consider someone who bought Plan G in California at 65 for $145 a month. Five years later your insurer has raised you to $210, but a competitor offers the identical, federally standardized Plan G for $165. In a standard-rules state you would need to pass underwriting to switch, and a heart condition or diabetes diagnosis could keep you trapped. In a birthday-rule state you just switch. Same coverage, $540 a year back in your pocket ($210 minus $165 is $45 a month). If you live in one of these states, put your birthday window on the calendar every single year and spend twenty minutes comparing rates.
 
 ## New York and Connecticut: guaranteed issue, at a price
 
@@ -60,10 +60,11 @@ If you already have Medigap: find your state in the table. Birthday rule or anyt
 
 If you are choosing between Medigap and Medicare Advantage: the state rules above are half the story. The [total cost comparison](/medicare-advantage-vs-medicare-supplement-total-cost/) walks through the other half.
 
-As of July 2026, all figures reflect the current plan year. Premium ranges move annually each fall; rules change when state legislatures act, and I update this page when either happens.
+State rules were last checked in December 2026. Premium ranges are typical 2026 figures and move each year.
 
 ## Sources
 
 - [Medicare.gov: Compare Medigap Plan Benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): Official Medicare page comparing Medigap plan benefits.
-- [KFF: Medigap enrollment and premiums](https://www.kff.org/medicare/) (2025-2026 data)
+- [KFF: Medigap guaranteed issue rules, federal and state](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/), October 2026.
+- [Money: birthday rule states for 2027](https://money.com/medicare-birthday-rule-states/), December 2026.
 - [NAIC: Medicare Supplement Insurance model regulations](https://content.naic.org/) (current)

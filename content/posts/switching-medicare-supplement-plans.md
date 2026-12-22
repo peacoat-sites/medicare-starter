@@ -47,7 +47,7 @@ Expect a questionnaire covering diagnoses, medications, and recent hospital stay
 
 A few states work differently. New York and Connecticut offer year-round guaranteed issue (no health questions). Massachusetts allows switching to certain plans without underwriting, and Maine offers an annual guaranteed issue window. Rules shift, so confirm with your state's insurance department or your [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/), which gives free, unbiased counseling.
 
-Some states also have "birthday rules" or anniversary rules, letting you switch to a plan with equal or lesser benefits without underwriting around your birthday. California, Oregon, Idaho, Illinois, and a few others have versions of this. The details (window length, which plans qualify) differ, so check before assuming.
+Some states also have ["birthday rules"](/medigap-rules-by-state/) or anniversary rules, letting you switch to a plan with equal or lesser benefits without underwriting around your birthday. California, Oregon, Idaho, Illinois, and a few others have versions of this. The details (window length, which plans qualify) differ, so check before assuming.
 
 ## Situations where you can't be turned down
 
