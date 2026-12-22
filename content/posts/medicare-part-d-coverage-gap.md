@@ -2,7 +2,7 @@
 title: "How to Navigate the Medicare Part D Coverage Gap"
 date: 2026-05-29T13:50:32.184846+00:00
 draft: false
-description: "The Medicare coverage gap is a Part D spending phase where your drug costs change. See the four phases, the 2025 change, and ways to lower costs."
+description: "The Medicare Part D coverage gap ended in 2025. See the three phases that replaced it, the $2,100 cap for 2026, and ways to lower your drug costs."
 image: "/img/heroes/12512675.jpg"
 categories: ["Part D Drug Coverage"]
 tags: ["part d", "prescription drugs", "out-of-pocket costs"]
@@ -10,105 +10,87 @@ slug: "medicare-part-d-coverage-gap"
 affiliate_disclosure: true
 faqs:
  - q: "Does Medicare Supplement (Medigap) insurance cover the Part D coverage gap?"
-   a: "No. Medigap, which is the supplemental insurance that helps pay costs associated with Medicare Part A and Part B, does not cover Part D drug costs. The coverage gap is strictly a Part D issue. They are completely separate programs. If you want help with drug costs, you need to look at Part D plan options, Extra Help, or manufacturer assistance programs."
- - q: "My costs jumped at the pharmacy but my pharmacist said I'm not in the gap. What else could cause this?"
-   a: "A few things can cause sudden cost increases that aren't the coverage gap. Your plan may have changed its formulary (the list of covered drugs) mid-year for limited reasons. Your drug may have moved to a higher cost tier. You may have hit your deductible differently than expected. Call your Part D plan's member services line and ask them to walk through exactly why your cost changed. You have the right to that explanation."
- - q: "Can I switch Part D plans mid-year because of the coverage gap?"
+   a: "No. Medigap, which is the supplemental insurance that helps pay costs associated with Medicare Part A and Part B, does not cover Part D drug costs, and the Part D coverage gap ended in 2025. If you want help with drug costs, you need to look at Part D plan options, Extra Help, or manufacturer assistance programs."
+ - q: "My costs jumped at the pharmacy. If there is no gap, what caused it?"
+   a: "The coverage gap ended in 2025, so something else is going on. Your plan may have changed its formulary (the list of covered drugs) mid-year for limited reasons. Your drug may have moved to a higher cost tier. You may have hit your deductible differently than expected. Call your Part D plan's member services line and ask them to walk through exactly why your cost changed. You have the right to that explanation."
+ - q: "Can I switch Part D plans mid-year because my drug costs went up?"
    a: "Generally, no. You can't switch Part D plans outside of specific enrollment periods unless you qualify for a Special Enrollment Period due to certain life events, like moving or losing other drug coverage. Your main opportunity to switch is during the Annual Enrollment Period from October 15 to December 7. Mark that window on your calendar now."
- - q: "How does the coverage gap work if I have Medicare Advantage with drug coverage?"
-   a: "If you have a Medicare Advantage plan that includes Part D drug coverage (called an MA-PD plan), the same Part D cost structure applies, including the coverage gap thresholds. However, some Medicare Advantage plans offer enhanced drug benefits that may reduce your costs in the gap. Check your plan's Summary of Benefits carefully, and compare plans every year during open enrollment."
+ - q: "Did the coverage gap also end for Medicare Advantage plans with drug coverage?"
+   a: "If you have a Medicare Advantage plan that includes Part D drug coverage (called an MA-PD plan), the same rules apply: no coverage gap, and a $2,100 cap in 2026 on what you pay for covered drugs. Some plans offer extra drug benefits on top. Check your plan's Summary of Benefits carefully, and compare plans every year during open enrollment."
  - q: "Will the 2026 $2,100 cap automatically apply to me, or do I need to do something?"
-   a: "The $2,100 out-of-pocket cap is a change in federal law, so it will apply to all Part D plans, including standalone Part D and Medicare Advantage plans with drug coverage. You don't need to do anything special to receive this protection. That said, it's still smart to review your plan during open enrollment, because other factors like premiums, deductibles, and your specific drug tiers will vary by plan and can affect your total costs even with the cap in place."
+   a: "The $2,100 out-of-pocket cap is a change in federal law, so it applies to all Part D plans, including standalone Part D and Medicare Advantage plans with drug coverage. You don't need to do anything special to receive this protection. That said, it's still smart to review your plan during open enrollment, because other factors like premiums, deductibles, and your specific drug tiers will vary by plan and can affect your total costs even with the cap in place."
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2026-12-22
 ---
-You fill your prescription at the pharmacy, hand over your Medicare Part D card, and then the cashier tells you your cost just jumped significantly. Nothing about your health changed. Nothing about your plan changed. You've simply crossed an invisible spending threshold, and now you're in what Medicare calls the coverage gap. For millions of people, this moment is shocking, so it helps to understand exactly what happened, why it happened, and what can be done about it.
+The Medicare Part D coverage gap, often called the donut hole, is gone. It ended on January 1, 2025. In 2026 you pay for covered drugs until your own spending reaches $2,100, and then you pay nothing for them for the rest of the year.
 
-## What the Coverage Gap Actually Is (And Where It Came From)
+If your cost still jumped at the pharmacy, there is a different reason, and this page helps you find it.
 
-Medicare Part D is the prescription drug benefit, it either comes standalone or as part of a Medicare Advantage plan, and it was designed with a specific cost structure in mind. That structure has four distinct phases in any given calendar year: the deductible phase, the initial coverage phase, the coverage gap, and then catastrophic coverage.
+## What the Coverage Gap Was
 
-The coverage gap no longer exists. Since 2025, the Inflation Reduction Act eliminated the gap and replaced it with an annual out-of-pocket cap, which is $2,100 in 2026. Once you reach that cap, you pay nothing more for covered drugs for the rest of the year. Before 2025, people in the gap paid a much larger percentage of their drug costs themselves. Here's the good news: thanks to the [Inflation Reduction Act](/medicare-2000-out-of-pocket-cap-drugs/), your yearly out-of-pocket drug spending is now capped at $2,100, and the old coverage gap threshold of $5,030 no longer applies. That's a meaningful improvement over where things stood just a few years ago.
+Part D is Medicare's prescription drug coverage. You get it as a separate plan or as part of a Medicare Advantage plan. Before 2025 it had four phases each year: a deductible, initial coverage, the coverage gap, and catastrophic coverage. People in the gap often paid more for the same prescription than they had a month earlier.
 
-The term "donut hole" came about because the original 2003 law that created Medicare Part D literally left a hole in coverage between the initial coverage phase and catastrophic coverage. You'd have decent coverage, then a gap with much higher costs, then protection again once your spending got high enough. The Inflation Reduction Act has been steadily closing that hole. 2025 brought the most dramatic change yet: a hard cap on out-of-pocket drug costs, set at $2,000 in its first year and $2,100 in 2026.
+The Inflation Reduction Act removed that phase and put a [yearly cap on out-of-pocket drug costs](/medicare-2000-out-of-pocket-cap-drugs/) in its place.
 
-Drug costs can spike for reasons unrelated to personal error. This is how the benefit is designed, and understanding the mechanics puts you back in control.
+The term "donut hole" came about because the original 2003 law that created Medicare Part D literally left a hole in coverage between the initial coverage phase and catastrophic coverage. You'd have decent coverage, then a gap with much higher costs, then protection again once your spending got high enough. The cap was set at $2,000 for 2025 and is $2,100 for 2026.
 
-## The Four Phases of Part D: A Clear Breakdown
+## The Three Phases of Part D in 2026
 
-Knowing where you are in the Part D cycle at any given moment changes everything about how you plan. Here's how the phases work in the 2026 plan year:
+Here is how the year works now:
 
 | Phase | What Triggers It | What You Pay |
 |---|---|---|
 | Deductible Phase | Start of plan year | Up to $615 (the 2026 maximum deductible) for covered drugs |
 | Initial Coverage | After deductible is met | Your plan's standard copays or coinsurance |
-| Coverage Gap | No longer exists (eliminated in 2025) | Not applicable; you move straight from initial coverage to the out-of-pocket cap |
 | Catastrophic Coverage | After $2,100 in true out-of-pocket costs | $0 out of pocket |
 
 One thing matters here. The $2,100 cap counts only your true out-of-pocket costs, not what your plan pays. Because only your own spending moves you toward the cap, it can feel farther away than total drug costs suggest.
 
 Not every Part D plan charges the maximum deductible, either. Some plans waive it entirely for certain drug tiers. This is one reason why [comparing plans during open enrollment](/comparing-medicare-part-d-plans/) (October 15 to December 7 each year) matters so much.
 
-## The Big 2025 Change You Need to Know About
+## Spreading the Cost Over the Year
 
-Since January 1, 2025, the Inflation Reduction Act has put a hard cap on what you pay out of pocket for Part D drugs in a calendar year: $2,000 in 2025 and $2,100 in 2026. Once you've hit $2,100, your covered drugs cost you nothing for the rest of the year.
+The Medicare Prescription Payment Plan, which began in 2025, lets you spread your out-of-pocket costs across the calendar year in monthly installments rather than paying large lump sums early in the year. This helps with cash flow even if your total annual cost stays the same.
 
-This is the most significant change to Medicare Part D since the benefit launched in 2006. For people who take expensive specialty medications, people managing cancer, rheumatoid arthritis, multiple sclerosis, or other chronic conditions, this change is potentially life-changing.
+## How to See How Close You Are to the Cap
 
-The coverage gap as a distinct phase disappeared in 2025. You move from initial coverage directly to the catastrophic phase once you hit the $2,100 cap in 2026. The financial cliff that people used to fall off of is now much more gradual.
+Your plan sends an Explanation of Benefits (EOB) after months when you fill a prescription. Many plans also show it online.
 
-There's also the Medicare Prescription Payment Plan, which launched in 2025 and lets you spread your out-of-pocket costs across the calendar year in monthly installments rather than paying large lump sums early in the year. This helps with cash flow even if your total annual cost stays the same.
+1. **Find your latest EOB.** Look for your total out-of-pocket spending so far this year.
+2. **Subtract it from $2,100.** What's left is the most you can still pay for covered drugs in 2026.
+3. **Call your plan if the number looks wrong.** Ask, "How much counts toward my out-of-pocket cap so far, and which prescriptions didn't count?"
+4. **Ask about the Medicare Prescription Payment Plan** if the next few months will be hard to pay for.
+5. **Compare plans at open enrollment.** Use the [Medicare plan finder](https://www.medicare.gov/plan-compare/) with your exact drug list, October 15 to December 7.
 
-## How to Tell If You're Approaching the Gap
+## Why Your Cost May Still Jump
 
-Your Explanation of Benefits, or EOB, is where you'll find this information. Every time you fill a prescription, your Part D plan is required to send you an EOB that shows your cumulative spending and which phase you're currently in. Many plans also let you check this online through their member portal or by calling member services.
+- **It's January.** The deductible and the cap both start over each calendar year.
+- **The drug changed tier,** or your plan changed its list of covered drugs.
+- **You used a pharmacy that isn't preferred** by your plan.
+- **The drug isn't covered.** Money you spend on drugs your plan doesn't cover doesn't count toward the $2,100.
 
-Here's how to stay on top of your spending:
-
-1. **Find your current EOB.** Check your mail or your plan's website for a document titled "Explanation of Benefits" or "Summary of Drug Benefits."
-
-2. **Locate the coverage phase tracker.** Most EOBs have a clear section showing your total drug costs to date and how close you are to the next threshold.
-
-3. **Note the date.** If you're approaching the gap threshold in September, you may have several months left where your costs will be higher.
-
-4. **Call your plan.** Ask specifically: "How much more do I need to spend before I reach the coverage gap, and how much before I reach catastrophic coverage?" Get the numbers in writing if you can.
-
-5. **Ask about the Medicare Prescription Payment Plan.** You can enroll in the installment option, which spreads your out-of-pocket costs out monthly.
-
-6. **Review your plan at open enrollment.** If you're spending into the gap regularly, a different plan with better coverage on your specific drugs might save you real money. Use the plan finder tool at [Medicare.gov](https://www.medicare.gov/plan-compare/) to compare options based on the exact drugs you take.
-
-## Strategies That Can Actually Lower Your Costs in the Gap
-
-Knowing you're in the gap is one thing. Knowing what to do about it is another.
+## Ways to Lower What You Pay Before the Cap
 
 **Ask about generic substitutions.** Generic drugs are bioequivalent to brand-name drugs and often cost a fraction of the price. Your doctor may not automatically suggest switching, so ask directly at your next appointment or call their office.
 
-**Check manufacturer assistance programs.** Many pharmaceutical companies offer patient assistance programs for people who meet income or other criteria. The coverage gap doesn't disqualify you from these, and sometimes these programs provide drugs at no cost or deeply reduced cost.
+**Check manufacturer assistance programs.** Many pharmaceutical companies offer patient assistance programs for people who meet income or other criteria. Some of these programs provide drugs at no cost or deeply reduced cost.
 
-**Look into Extra Help, also called the Low Income Subsidy (LIS).** If your income and assets are below certain thresholds, Extra Help is a federal program that can dramatically reduce your Part D premiums, deductibles, and copays, and it essentially eliminates the coverage gap for people who qualify. You can apply through Social Security at ssa.gov or through your State Medicaid office. Extra Help is among the most underused benefits in Medicare, so it's worth checking whether you qualify.
+**Look into Extra Help, also called the Low Income Subsidy (LIS).** If your income and assets are below certain thresholds, Extra Help is a federal program that can dramatically reduce your Part D premiums, deductibles, and copays. You can apply through Social Security at ssa.gov or through your State Medicaid office. Extra Help is among the most underused benefits in Medicare, so it's worth checking whether you qualify.
 
 **Contact your State Health Insurance Assistance Program.** [SHIP](https://www.shiphelp.org/) offers free, unbiased counseling from trained volunteers who can review your specific situation, go through your drug list, and help you figure out whether a different Part D plan would save you money. This is a free service, and it is a useful resource for anyone who is confused or frustrated about their drug costs.
 
 **Review your drug list with your pharmacist.** Pharmacists are an underutilized resource. They can often identify therapeutic alternatives, split-dose options, or mail-order savings that your prescriber might not be aware of. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) also has solid guidance on working with pharmacists to reduce costs.
 
-## Common Misconceptions About the Coverage Gap
+## The Short Version
 
-The gap does not mean your Part D plan stops working. You still have coverage in the gap. You're just paying a higher percentage of the drug's cost. For brand-name drugs in particular, the manufacturer is required to provide a discount that counts toward your out-of-pocket spending even though you don't actually pay it at the pharmacy counter.
-
-The gap resets every January 1. It's tied to the calendar year, not to when you enrolled in Part D. So if you hit the gap in October, you'll be back in the deductible phase come January.
-
-Not all drugs count toward the gap threshold equally. Only covered Part D drugs count. Drugs your plan excludes from coverage, drugs you buy without using insurance, and drugs you get from other sources may not count toward your spending totals.
-
----
-
-The coverage gap frustrated Medicare beneficiaries for nearly two decades. If you were ever caught off guard by it, you're in very good company. The 2025 changes brought real, meaningful relief. But right now, the best thing you can do is know where you stand in your coverage year, understand your options, and reach out to a SHIP counselor or call Medicare at 1-800-MEDICARE if you have questions you can't get answered. You deserve to understand a benefit you've earned, and getting clear on this can make a genuine difference in both your budget and your peace of mind.
+The gap ended in 2025. Plan for a deductible of up to $615, then your plan's copays, then $0 once you've spent $2,100. For free help with your own drug list, call your SHIP office or 1-800-MEDICARE.
 
 ## Sources & References
 
-- [Medicare.gov, Costs in the coverage gap](https://www.medicare.gov/drug-coverage-part-d/costs-for-medicare-drug-coverage/costs-in-the-coverage-gap), Official Medicare explanation of coverage gap costs and phases
+- [Medicare.gov, Costs for Medicare drug coverage](https://www.medicare.gov/basics/costs/medicare-costs), Official Medicare cost figures
 - [CMS.gov, Medicare Part D benefits overview](https://www.cms.gov/medicare/coverage/prescription-drug-coverage), CMS overview of Part D structure and benefit phases
 
 *Photo: [Etatics Inc.](https://www.pexels.com/@etatics-inc-252430999) via Pexels*

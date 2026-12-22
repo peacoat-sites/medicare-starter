@@ -7,7 +7,7 @@ description: "Privacy Policy for Medicare Starter"
 
 ## Privacy Policy
 
-*Last updated: May 27, 2026*
+*Last updated: December 22, 2026*
 
 This Privacy Policy describes how Medicare Starter ("we," "us," or "our") collects, uses, and shares information when you visit medicarestarter.com (the "Site").
 
@@ -37,7 +37,7 @@ You can disable cookies in your browser. Disabling advertising cookies means les
 
 **Google Analytics:** Collects anonymized usage data. [Privacy Policy](https://policies.google.com/privacy) | [Opt-out](https://tools.google.com/dlpage/gaoptout)
 
-**Google AdSense:** Serves ads using cookies based on prior browsing. Opt out at [Google Ad Settings](https://www.google.com/settings/ads) or [NAI](https://optout.networkadvertising.org/).
+**Google AdSense and other ad vendors:** Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this Site or other websites. Google's advertising cookies let Google and its partners show you ads based on those visits. You can turn off personalized ads in [Google Ads Settings](https://www.google.com/settings/ads), or opt out of many other vendors' personalized ads at [www.aboutads.info/choices](https://www.aboutads.info/choices/).
 
 **Amazon Associates:** We earn commissions on qualifying purchases through our links. [Amazon Privacy Policy](https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ)
 
