@@ -26,7 +26,7 @@ If you're 55 or older, or helping a parent or spouse plan, this is worth underst
 
 The idea is to build toward universal coverage in stages instead of passing one giant bill. Per Roll Call, the first stage would do two things: lower the Medicare eligibility age from 65 to 55, and add dental, hearing, and [vision coverage](/medicare-vision-coverage-cost/) to the federal program.
 
-That second piece matters to many people. Original Medicare (Parts A and B) generally doesn't cover routine dental care, hearing aids, or routine eye exams and glasses. Some [Medicare Advantage plans](/best-medicare-advantage-plans-2026/) (private plans that contract with Medicare, also called Part C) offer those extras, which is one reason people choose them. Putting those benefits into the federal program itself would be a significant change, if it ever happens.
+That second piece matters to many people. Original Medicare (Parts A and B) generally doesn't cover routine dental care, hearing aids, or routine eye exams and glasses. Some [Medicare Advantage plans](/best-medicare-advantage-plans/) (private plans that contract with Medicare, also called Part C) offer those extras, which is one reason people choose them. Putting those benefits into the federal program itself would be a significant change, if it ever happens.
 
 ## A competing idea from Sen. Baldwin
 

@@ -1,0 +1,26 @@
+{{- /* onward links under tools and data pages */ -}}
+{{- $self := strings.TrimSuffix "/" .RelPermalink -}}
+{{- $terms := slice -}}
+{{- range site.Data.tools -}}{{- if eq (strings.TrimSuffix "/" .url) $self -}}{{- $terms = .match | default slice -}}{{- end -}}{{- end -}}
+{{- $skip := slice "calculator" "calculate" "guide" "state" "2025" "2026" "2027" "your" "with" "what" "does" "much" "many" "this" "that" "from" "checklist" "estimator" "comparison" "compare" "cost" "costs" "quiz" "free" "best" "have" "which" "should" "medicare" "home" -}}
+{{- if not $terms -}}
+  {{- range split (lower (replaceRE `[^A-Za-z0-9 ]+` " " .Title)) " " -}}{{- if and (ge (len .) 4) (not (in $skip .)) -}}{{- $terms = $terms | append . -}}{{- end -}}{{- end -}}
+{{- end -}}
+{{- $pop := partial "pop-scores.html" . -}}{{- $scored := slice -}}
+{{- range where site.RegularPages "Section" "posts" -}}
+  {{- $t := lower .Title -}}{{- $o := lower (delimit (.Params.tags | default slice) " ") -}}{{- $n := 0 -}}
+  {{- range $terms -}}{{- if in $t . -}}{{- $n = add $n 3 -}}{{- else if in $o . -}}{{- $n = add $n 1 -}}{{- end -}}{{- end -}}
+  {{- if not (or (in (.Params.categories | default slice) "Trending") (findRE `(?i)anorexia|eating disorder|suicid` .Title 1)) -}}{{- $scored = $scored | append (dict "p" . "n" (add (mul $n 100000) (math.Min 99999 (index $pop .RelPermalink | default 0)))) -}}{{- end -}}
+{{- end -}}
+{{- with first 3 (sort $scored "n" "desc") -}}
+<nav class="nxs" aria-labelledby="nxs-h">
+  <h2 id="nxs-h">Read next</h2>
+  <div class="nxs-list">{{ range . }}<a class="nxs-btn" href="{{ .p.RelPermalink }}">{{ .p.Title }}<span aria-hidden="true">&rarr;</span></a>{{ end }}</div>
+</nav>
+<style>
+.nxs{margin:32px 0 24px}.nxs h2{font-size:1.25rem;margin:0 0 12px}.nxs-list{display:grid;gap:10px}
+.nxs a.nxs-btn{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px;padding:12px 16px;border:1px solid color-mix(in srgb,currentColor 28%,transparent);border-radius:8px;color:inherit;font-weight:600;line-height:1.35;text-decoration:none}
+.nxs a.nxs-btn:hover,.nxs a.nxs-btn:focus-visible{background:color-mix(in srgb,currentColor 7%,transparent)}
+@media(min-width:760px){.nxs-list{grid-template-columns:repeat(3,1fr)}}
+</style>
+{{- end -}}

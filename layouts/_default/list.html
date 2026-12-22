@@ -84,7 +84,7 @@
             {{ range $name, $taxonomy := .Site.Taxonomies.categories }}
             {{- $lbl := partial "topic-label.html" $name -}}
             {{- $lbl = replace $lbl "Hr" "HR" -}}{{- $lbl = replace $lbl "Pm" "PM" -}}{{- $lbl = replace $lbl "Diy" "DIY" -}}{{- $lbl = replace $lbl "Hoa" "HOA" -}}{{- $lbl = replace $lbl "Hvac" "HVAC" -}}{{- $lbl = replace $lbl "Rv" "RV" -}}
-            <li><a href="{{ with site.GetPage (printf "/categories/%s" $name) }}{{ .RelPermalink }}{{ end }}">{{ $lbl }}</a></li>
+            <li><a href="{{ with site.GetPage (printf "/categories/%s" $name) }}{{ .RelPermalink }}{{ end }}">{{ $lbl | htmlUnescape }}</a></li>
             {{ end }}
           </ul>
         </div>

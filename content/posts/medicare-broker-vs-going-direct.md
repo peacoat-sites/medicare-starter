@@ -53,7 +53,7 @@ And some people simply want a human who'll stay on the phone. That's a legitimat
 
 Few brokers represent every insurer. Many work with a handful of carriers, and some are captive agents tied to one company. Medicare rules require agents to disclose the number of organizations and plans they represent before discussing plan options, and you should hear that before they start. If you don't, ask.
 
-Another gap: some brokers focus mostly on [Advantage plans](/best-medicare-advantage-plans-2026/) because the commissions and volume are attractive. If you'd be better served by Original Medicare plus a Medigap policy, a broker who sells few Medigap carriers may not say so loudly.
+Another gap: some brokers focus mostly on [Advantage plans](/best-medicare-advantage-plans/) because the commissions and volume are attractive. If you'd be better served by Original Medicare plus a Medigap policy, a broker who sells few Medigap carriers may not say so loudly.
 
 Be wary of anyone who cold calls you about Medicare plans. Medicare restricts unsolicited sales calls, and a plan or agent generally can't call you out of the blue about Medicare Advantage or Part D. If someone does, hang up and report it to 1-800-MEDICARE.
 

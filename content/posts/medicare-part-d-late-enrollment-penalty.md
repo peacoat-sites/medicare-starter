@@ -108,7 +108,7 @@ The late enrollment penalty has one meaningful carve-out: the [Extra Help progra
 
 If you qualify for Extra Help, Medicare's program that assists with Part D premiums, deductibles, and copays, you are not subject to the late enrollment penalty. Not reduced. Eliminated entirely.
 
-Extra Help is available to people with limited income and resources. In 2026, the income limit is about $23,475 for a single person and $31,725 for a married couple, with resource limits of $18,090 single and $36,100 married, though the exact thresholds adjust annually. You can apply through the Social Security Administration or your state Medicaid office.
+Extra Help is available to people with limited income and resources. In 2026, the income limit is about $23,940 for a single person and $32,460 for a married couple, with resource limits of $18,090 single and $36,100 married, though the exact thresholds adjust annually. You can apply through the Social Security Administration or your state Medicaid office.
 
 If you're close to those income thresholds and you've been avoiding enrolling in Part D because of cost, this program changes everything. The penalty won't apply to you, the premiums will be reduced significantly or eliminated, and copays at the pharmacy can drop to just a few dollars.
 

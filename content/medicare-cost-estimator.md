@@ -1,17 +1,28 @@
 ---
-title: "Medicare Cost Estimator 2026,  Compare Your Coverage Options"
+title: "Medicare Cost Estimator 2027: Compare Your Coverage Options"
 hide_title: true
-description: "Estimate your Medicare costs for 2026. Compare Medicare Advantage vs Original Medicare + Supplement plans based on your health and budget."
+description: "Estimate a year of Medicare costs with 2027 figures. Compare Original Medicare, Original Medicare with Plan G, and Medicare Advantage using your own quotes."
 date: 2026-05-21
+lastmod: 2026-12-22
 layout: "page"
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 ---
-## Medicare Plan Cost Estimator
+# Medicare cost estimator for 2027
 
-Answer a few questions to see which Medicare coverage path fits your budget and health needs.
+See what a year could cost with Original Medicare alone, with a Medigap Plan G policy, or with a Medicare Advantage plan. Add your income and expected care, then type in the premiums you were quoted.
 
 {{< medicare-calculator >}}
 
-*This tool provides general estimates only. Actual costs vary by plan, location, and health status. Always compare plans at Medicare.gov or speak with a licensed Medicare counselor.*
+## Where to get the prices
+
+- **Medigap and Part D premiums:** enter your ZIP code in the [Medicare Plan Finder](https://www.medicare.gov/plan-compare/). Every Plan G covers the same benefits, so the price is the main difference.
+- **Medicare Advantage copays and yearly limit:** look in the plan's Summary of Benefits.
+- **Your income:** Medicare uses the tax return from two years earlier. The [IRMAA calculator](/irmaa-medicare-calculator/) shows each income step.
+
+## What the estimate uses
+
+The 2027 premium and deductibles come from the [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets), announced in November 2026. The [2027 cost table](/medicare-costs-by-year/) lists them all.
+
+*This tool gives general estimates. Actual costs depend on your plan, location and health. Your State Health Insurance Assistance Program ([SHIP](https://www.shiphelp.org)) offers free, unbiased help.*

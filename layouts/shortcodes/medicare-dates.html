@@ -106,18 +106,21 @@
     }
     document.getElementById('mcd-timeline').innerHTML='<div class="mcd-tl-title">Your 7-Month Initial Enrollment Period (IEP)</div><div class="mcd-tl-row">'+segs.join('')+'</div>';
 
+    var now=new Date(), nowIdx=now.getFullYear()*12+now.getMonth(), past=nowIdx>iepEnd.y*12+iepEnd.m;
     // Callout
     var callout=document.getElementById('mcd-callout');
-    if(employer==='yes'){
-      callout.innerHTML='<b>Employer Coverage Active:</b> You qualify for a <b>Special Enrollment Period (SEP)</b>. You have <b>8 months</b> from when your employer coverage ends to enroll without penalty. Do not delay beyond this — contact Medicare at <a href="https://medicare.gov" target="_blank" rel="noopener">medicare.gov</a> or 1-800-MEDICARE when coverage ends.';
+    if(past&&employer==='no'){
+      callout.innerHTML='<b>Your Initial Enrollment Period has ended.</b> If you never signed up for Part B, use the <b>General Enrollment Period, January 1 to March 31</b> each year. Coverage starts the month after you enroll, and a late penalty may apply. Some events, such as losing Medicaid, open a special period: ask Social Security at 1-800-772-1213. If you already have Medicare, you can change plans from October 15 to December 7.';
+    } else if(employer==='yes'){
+      callout.innerHTML='<b>Employer Coverage Active:</b> You qualify for a <b>Special Enrollment Period (SEP)</b>. You have <b>8 months</b> from when your employer coverage ends to enroll without penalty. Do not wait longer than that. Contact Medicare at <a href="https://medicare.gov" target="_blank" rel="noopener">medicare.gov</a> or 1-800-MEDICARE when coverage ends.';
     } else {
-      callout.innerHTML='<b>No employer coverage:</b> Your <b>7-month Initial Enrollment Period</b> is your primary window. Enrolling in the 3 months before your birthday month means coverage starts the 1st of your birthday month — the earliest possible start date.';
+      callout.innerHTML='<b>No employer coverage:</b> Your <b>7-month Initial Enrollment Period</b> is your primary window. Enrolling in the 3 months before your birthday month means coverage starts the 1st of your birthday month, the earliest possible start date.';
     }
 
     // Penalty
     var pen=document.getElementById('mcd-penalty');
     if(employer==='no'){
-      pen.innerHTML='<strong>Part B Late Enrollment Penalty:</strong> For every 12-month period you delay Part B enrollment without qualifying employer coverage, your premium increases <strong>10% — permanently</strong>. A 2-year delay = 20% higher premium for life.';
+      pen.innerHTML='<strong>Part B Late Enrollment Penalty:</strong> For every 12-month period you delay Part B enrollment without qualifying employer coverage, your premium goes up <strong>10%, for as long as you have Part B</strong>. A 2-year delay = 20% higher premium for life.';
     } else {
       pen.innerHTML='<strong>Avoid the penalty:</strong> As long as you enroll within 8 months of losing employer coverage, no late-enrollment penalty applies to Part B.';
     }

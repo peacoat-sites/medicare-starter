@@ -92,6 +92,8 @@ Here is something many people miss: a formulary exception is technically a type 
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Medicare appeal levels and decision deadlines</div><div class="sc-row"><span class="sc-label">Level 1 Redetermination</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">60 days</span></div><div class="sc-row"><span class="sc-label">Level 2 QIC</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">60 days</span></div><div class="sc-row"><span class="sc-label">Level 3 ALJ Hearing</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">90 days</span></div><div class="sc-src">Decision deadlines for standard (non-expedited) appeals, from the table above</div></div>
 
+If you came here feeling a little stuck, or a little angry, that's okay. Take this with you: that denial letter is not the last word. Appealing costs you little, and skipping it guarantees the denial stands. If the denial matters to your health or your budget, file the appeal.
+
 ## Sources
 
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official Medicare appeals guidance, forms, and contractor contacts
@@ -100,8 +102,6 @@ Here is something many people miss: a formulary exception is technically a type 
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): Free local counseling for Medicare beneficiaries navigating appeals
 
 ---
-
-If you came here feeling a little stuck, or a little angry, that's okay. Take this with you: that denial letter is not the last word. Appealing costs you little, and skipping it guarantees the denial stands. If the denial matters to your health or your budget, file the appeal.
 
 *Photo: [MART  PRODUCTION](https://www.pexels.com/@mart-production) via Pexels*
 

@@ -4,11 +4,11 @@
   <div class="posts-hero">
     <div class="posts-hero-inner">
       <p class="section-label">Search</p>
-      <h1 class="posts-hero-title">Search Articles</h1>
+      <h1 class="posts-hero-title">Search articles and tools</h1>
       <form class="search-form-large" id="search-form-page" role="search">
         <div class="search-form-inner">
           <svg class="search-form-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input type="search" id="search-input-page" class="search-input-large" placeholder="Search articles…" autocomplete="off" autofocus>
+          <input type="search" id="search-input-page" aria-label="Search articles and tools" class="search-input-large" placeholder="Search articles and tools…" autocomplete="off" autofocus>
         </div>
       </form>
     </div>
@@ -75,6 +75,7 @@
     /* build category map */
     var cats = {};
     allData.forEach(function(item) {
+      if (item.kind === 'page') return;
       var cat = (item.categories && item.categories.length) ? item.categories[0] : 'General';
       if (!cats[cat]) cats[cat] = [];
       cats[cat].push(item);
@@ -132,6 +133,15 @@
     }).join('') + '</div>';
   }
 
+  function find(q){
+    var w=q.toLowerCase().split(/\s+/).filter(Boolean),seen={};
+    var hits=allData.filter(function(d){var h=(' '+d.title+' '+(d.categories||[]).join(' ')+' '+d.summary).toLowerCase();return w.every(function(x){return h.indexOf(' '+x)>-1})})
+      .map(function(d){var t=' '+d.title.toLowerCase();return{item:d,n:w.filter(function(x){return t.indexOf(' '+x)>-1}).length+(d.kind==='page'?.5:0)}})
+      .sort(function(a,b){return b.n-a.n});
+    hits.forEach(function(h){seen[h.item.url]=1});
+    return hits.concat(fuse.search(q).filter(function(r){return !seen[r.item.url]}));
+  }
+
   function doSearch(query) {
     var statusEl  = document.getElementById('search-status');
     var resultsEl = document.getElementById('search-results');
@@ -146,13 +156,13 @@
 
     if (!fuse) { statusEl.textContent = 'Loading…'; return; }
 
-    var results = fuse.search(query).slice(0, 12);
+    var results = find(query).slice(0, 12);
     statusEl.textContent = results.length
       ? results.length + ' result' + (results.length !== 1 ? 's' : '') + ' for "' + query + '"'
       : '';
 
     if (!results.length) {
-      resultsEl.innerHTML = '<p class="search-no-results">No articles found for "<strong>' + query + '</strong>". Try a different term.</p>';
+      resultsEl.innerHTML = '<p class="search-no-results">Nothing found for "<strong>' + esc(query) + '</strong>". Try a different term.</p>';
       return;
     }
 

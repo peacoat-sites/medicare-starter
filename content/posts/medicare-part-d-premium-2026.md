@@ -56,15 +56,6 @@ These surcharges are billed separately by Social Security, not by your plan. You
 
 ## How to Compare Plans the Right Way
 
-| 2024 Individual Income | 2024 Joint Income | 2026 IRMAA Surcharge (monthly) |
-|---|---|---|
-| Up to $109,000 | Up to $218,000 | $0 |
-| $109,001 to $137,000 | $218,001 to $274,000 | $14.50 |
-| $137,001 to $171,000 | $274,001 to $342,000 | $37.50 |
-| $171,001 to $205,000 | $342,001 to $410,000 | $60.40 |
-| $205,001 to $499,999 | $410,001 to $749,999 | $83.30 |
-| $500,000+ | $750,000+ | $91.00 |
-
 The single biggest mistake people make during Medicare's Open Enrollment Period (October 15 through December 7 each year) is focusing on the monthly premium alone. A $12-per-month plan sounds appealing until you realize it covers none of your four regular prescriptions at the preferred tier.
 
 Compare plans by total annual drug cost. Premium plus deductible plus your expected copays for your specific medications. That's what matters. [Medicare.gov's Plan Finder tool](/comparing-medicare-part-d-plans/) does exactly this calculation for you. You enter your drugs and doses, and it ranks every available plan in your area by estimated total annual cost. It's free and takes about 15 minutes. In most cases, the cheapest plan by total cost is not the one with the lowest premium.

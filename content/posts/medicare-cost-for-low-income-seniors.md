@@ -82,7 +82,7 @@ Extra Help (also the Low-Income Subsidy) is separate from the Medicare Savings P
 
 Extra Help pays most or all of your Part D premium, wipes out your deductible, and slashes copays. At full benefit level in 2026, you cap out at $5.10 for generics and $12.65 for brand drugs per prescription. Not per month, and not for the entire year.
 
-The income limits are higher than you'd think, roughly $23,475 yearly for an individual or $31,725 for a married couple in 2026 (150% of federal poverty line). Social Security handles the application. Apply online at ssa.gov, call, or walk into your local Social Security office.
+The income limits are higher than you'd think, roughly $23,940 yearly for an individual or $32,460 for a married couple in 2026 (150% of federal poverty line). Social Security handles the application. Apply online at ssa.gov, call, or walk into your local Social Security office.
 
 Here's the part people routinely miss: if you already qualify for any Medicare Savings Program, you automatically get Extra Help too. No separate application needed. That's massive and most people never claim it.
 

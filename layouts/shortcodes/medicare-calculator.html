@@ -1,0 +1,74 @@
+<style>
+.mce{margin:30px 0;border:1px solid var(--border);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
+.mce-head{padding:15px 20px;background:var(--surface2);font-weight:800;font-size:1.1rem}
+.mce-body{padding:20px}
+.mce h3{margin:22px 0 10px;font-size:1rem}
+.mce h3:first-child{margin-top:0}
+.mce-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px}
+.mce label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:14px;font-weight:600;color:var(--text)}
+.mce input,.mce select{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit}
+.mce input:focus,.mce select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)}
+.mce-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px;margin-top:22px}
+.mce-card{background:var(--surface2);border-radius:12px;padding:16px}
+.mce-card b{display:block;font-size:15px}
+.mce-card strong{display:block;font-size:1.7rem;line-height:1.2;margin:6px 0;color:var(--accent)}
+.mce-card span{display:block;font-size:14px;color:var(--muted)}
+.mce-sum{margin:16px 0 0;font-size:15px;line-height:1.55}
+.mce-note{margin:14px 0 0;font-size:13px;line-height:1.55;color:var(--muted)}
+</style>
+<div class="mce">
+  <div class="mce-head">2027 Medicare cost estimator</div>
+  <div class="mce-body">
+    <h3>About you</h3>
+    <div class="mce-grid">
+      <label>Tax filing status for 2025<select id="mce-status"><option value="1">Single</option><option value="2">Married filing jointly</option></select></label>
+      <label>2025 income (MAGI, $)<input id="mce-income" type="number" min="0" step="1000" value="60000"></label>
+      <label>Doctor and outpatient bills in a year ($, Medicare-approved amounts)<input id="mce-bills" type="number" min="0" step="500" value="6000"></label>
+      <label>Hospital stays in a year<select id="mce-stays"><option value="0">None</option><option value="1">1</option><option value="2">2</option></select></label>
+    </div>
+    <h3>Prices from your own quotes</h3>
+    <div class="mce-grid">
+      <label>Medigap Plan G premium ($ a month)<input id="mce-gap" type="number" min="0" step="5" placeholder="Your quote"></label>
+      <label>Part D premium ($ a month)<input id="mce-d" type="number" min="0" step="1" placeholder="Your quote"></label>
+      <label>Medicare Advantage premium ($ a month)<input id="mce-ma" type="number" min="0" step="1" placeholder="0 on many plans"></label>
+      <label>Advantage copays you expect in a year ($)<input id="mce-copay" type="number" min="0" step="100" placeholder="From the plan summary"></label>
+    </div>
+    <div class="mce-out" aria-live="polite">
+      <div class="mce-card"><b>Original Medicare alone</b><strong id="mce-a"></strong><span id="mce-a-s"></span></div>
+      <div class="mce-card"><b>Original Medicare with Plan G</b><strong id="mce-b"></strong><span id="mce-b-s"></span></div>
+      <div class="mce-card"><b>Medicare Advantage</b><strong id="mce-c"></strong><span id="mce-c-s"></span></div>
+    </div>
+    <p class="mce-sum" id="mce-sum"></p>
+    <p class="mce-note">Totals are for one person for one year. They use the 2027 Part B premium of $209.40 a month (more with higher income), the $292 Part B deductible, 20% of approved amounts after it, and the $1,776 Part A deductible for each hospital stay, assuming stays of 60 days or less in separate benefit periods. Drug copays, dental, vision and long-term care are not included.</p>
+  </div>
+</div>
+<script>
+(function(){
+  var B=[[112000,224000,209.40,0],[141000,282000,293.10,15.40],[177000,354000,418.80,39.70],[212000,424000,544.40,64.00],[499999.99,749999.99,670.00,88.30],[Infinity,Infinity,711.80,96.40]];
+  var $=function(i){return document.getElementById(i);};
+  function n(i){return Math.max(0,parseFloat($(i).value)||0);}
+  function has(i){return $(i).value.trim()!=='';}
+  function f(x){return '$'+Math.round(x).toLocaleString('en-US');}
+  function calc(){
+    var col=$('mce-status').value==='2'?1:0, inc=n('mce-income'), t=B.filter(function(b){return inc<=b[col];})[0];
+    var partB=t[2]*12, dCost=(has('mce-d')?n('mce-d')+t[3]:0)*12, bills=n('mce-bills');
+    var ded=Math.min(292,bills), coins=(bills-ded)*0.2, hosp=1776*parseInt($('mce-stays').value,10);
+    var a=partB+dCost+ded+coins+hosp;
+    $('mce-a').textContent=f(a);
+    $('mce-a-s').textContent=f(partB+dCost)+' in premiums and '+f(ded+coins+hosp)+' in care costs. There is no yearly limit on the care costs.';
+    var g=has('mce-gap'), b=partB+dCost+n('mce-gap')*12+ded;
+    $('mce-b').textContent=g?f(b):'Add a quote';
+    $('mce-b-s').textContent=g?f(b-ded)+' in premiums and '+f(ded)+' for the Part B deductible. Plan G covers the rest of these approved costs.':'Enter a Plan G premium above. Prices vary a lot for identical coverage.';
+    var m=has('mce-ma')||has('mce-copay'), c=partB+(n('mce-ma')+t[3])*12+n('mce-copay');
+    $('mce-c').textContent=m?f(c):'Add a quote';
+    $('mce-c-s').textContent=m?f(c-n('mce-copay'))+' in premiums and '+f(n('mce-copay'))+' in copays. Assumes the plan includes drug coverage. Your plan sets a yearly limit for in-network care.':'Enter a plan premium and the copays you expect. You still pay the Part B premium.';
+    var s='';
+    if(t[3]>0) s='At this income you pay the higher-income surcharge: Part B is $'+t[2].toFixed(2)+' a month and drug coverage costs $'+t[3].toFixed(2)+' more. ';
+    if(g&&m) s+=Math.abs(b-c)<100?'The Plan G and Advantage totals are about the same for a year like this.':(b<c?'Plan G':'Medicare Advantage')+' costs about '+f(Math.abs(b-c))+' less in a year like this. Try a bad year too: raise the bills, add a hospital stay and use the plan\'s out-of-pocket limit as the copay.';
+    if(!has('mce-d')) s+=' No Part D premium is entered, so the first two totals leave drug coverage out.';
+    $('mce-sum').textContent=s;
+  }
+  ['mce-status','mce-income','mce-bills','mce-stays','mce-gap','mce-d','mce-ma','mce-copay'].forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc);});
+  calc();
+})();
+</script>

@@ -28,7 +28,7 @@ faqs:
 
 Original Medicare works the same in a town of 400 as it does in Chicago. Any doctor or hospital anywhere in the country that accepts Medicare will take your card. What changes in rural areas is everything around that: how many Medicare Advantage plans you can choose from, how far you'll drive to a specialist, and whether a Medigap policy or an Advantage plan makes more sense for you.
 
-My stance, for most rural readers: Original Medicare plus a Medigap policy (and a standalone Part D drug plan) is the safer default. [Advantage plans](/best-medicare-advantage-plans-2026/) can still be a good fit, but the networks deserve far more scrutiny than they usually get.
+My stance, for most rural readers: Original Medicare plus a Medigap policy (and a standalone Part D drug plan) is the safer default. [Advantage plans](/best-medicare-advantage-plans/) can still be a good fit, but the networks deserve far more scrutiny than they usually get.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Original Medicare has no network, so it works at any participating provider nationwide, including out-of-state hospitals.</li><li style="margin:5px 0">Medicare Advantage networks can be thin in rural counties. Check that your actual doctors and hospital are in-network.</li><li style="margin:5px 0">Medicare covers telehealth, but some flexibilities have been extended only temporarily. Confirm current rules at Medicare.gov.</li><li style="margin:5px 0">The 2026 Part B premium is $202.90 a month, and the Part B deductible is $283.</li><li style="margin:5px 0">Medigap is guaranteed-issue only in limited situations, so time your purchase for your first six months of Part B.</li></ul></div>
 
@@ -92,7 +92,7 @@ Transportation is worth a mention too. Original Medicare doesn't cover routine r
 
 ## Prescriptions and pharmacies
 
-[Part D plans](/best-medicare-part-d-plans-2026/) have preferred pharmacy networks, and in rural areas the preferred pharmacy may be 30 miles away while the independent pharmacy in town counts as standard. Standard pricing usually costs more. Compare each plan's total annual cost using your actual drugs in the Plan Finder, with your real pharmacy selected.
+[Part D plans](/medicare-part-d-donut-hole-2026/) have preferred pharmacy networks, and in rural areas the preferred pharmacy may be 30 miles away while the independent pharmacy in town counts as standard. Standard pricing usually costs more. Compare each plan's total annual cost using your actual drugs in the Plan Finder, with your real pharmacy selected.
 
 For 2026, Part D has an out-of-pocket cap of $2,100, and the maximum deductible is $615. Mail-order is an option for maintenance drugs, but only if your mail is reliable.
 

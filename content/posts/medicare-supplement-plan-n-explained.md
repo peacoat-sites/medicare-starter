@@ -47,16 +47,6 @@ What Plan N doesn't cover is just as important. It does not pay the Part B deduc
 
 ## How Plan N Compares to Plans G and F
 
-| Feature | Plan G | Plan N |
-|---|---|---|
-| Part A deductible | Covered | Covered |
-| Part B deductible | NOT covered | NOT covered |
-| Part B coinsurance | Covered 100% | Copay up to $20 (office) / $50 (ER) |
-| Part B excess charges | Covered | NOT covered |
-| Skilled nursing facility | Covered | Covered |
-| Foreign travel emergency | 80% (after deductible) | 80% (after deductible) |
-| Typical monthly premium | Higher | Lower |
-
 Comparing Plans F, G, and N is the question shoppers ask most, and for good reason. These are the three most popular Medigap options, and understanding the differences makes choosing much easier.
 
 **Plan F** is the most comprehensive coverage available, but it can't be bought by people who became eligible for Medicare on or after January 1, 2020. People eligible before then can still buy it. If you're newly eligible, you can skip Plan F entirely.

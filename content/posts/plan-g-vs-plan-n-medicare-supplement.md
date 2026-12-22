@@ -75,19 +75,6 @@ But do those savings beat the copays and excess charges? Healthy people who rare
 
 ## Side-by-Side Comparison
 
-| Benefit | Plan G | Plan N |
-|---|---|---|
-| Part A deductible | Covered | Covered |
-| Part A coinsurance | Covered | Covered |
-| Skilled nursing facility coinsurance | Covered | Covered |
-| Part B deductible | **NOT covered** | **NOT covered** |
-| Part B coinsurance | Covered | Covered (with copays) |
-| Part B excess charges | **Covered** | **NOT covered** |
-| Office visit copays | None | Up to $20 |
-| ER visit copays | None | Up to $50 (waived if admitted) |
-| Foreign travel emergency | 80% | 80% |
-| Hospice coinsurance | Covered | Covered |
-
 Here's a straightforward look at how the two plans stack up:
 
 | Benefit | Plan G | Plan N |

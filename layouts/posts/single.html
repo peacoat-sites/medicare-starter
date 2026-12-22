@@ -104,7 +104,7 @@
     {{ partial "site-short.html" . }}
     <!-- Content with inline Amazon product after 2nd H2 -->
     <div class="post-content{{ with findRE `^\s*<p>[A-Za-z]` .Content 1 }} has-dropcap{{ end }}">
-    {{- $content := .Content -}}
+    {{- $content := partial "clean-content.html" . -}}
     {{- $parts := split $content "</h2>" -}}
     {{- if ge (len $parts) 3 -}}
       {{- $last := sub (len $parts) 1 -}}
@@ -134,7 +134,7 @@
       {{- range $i, $f := .Params.faqs }}
         <details class="faq-item" name="faq"{{ if eq $i 0 }} open{{ end }}>
           <summary class="faq-question">{{ $f.q }}</summary>
-          <p class="faq-answer">{{ $f.a }}</p>
+          <p class="faq-answer">{{ partial "clean-text.html" $f.a }}</p>
         </details>
       {{- end }}
     </div>

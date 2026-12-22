@@ -87,7 +87,7 @@ If you're in a plan flagged as low performing, you may have an SEP to leave. Che
 
 Be skeptical of ads that lead with stars. A marketer can legally promote a high rating while leaving out that it applies to a different contract than the one they're selling. Ask which contract number the rating belongs to.
 
-For free, unbiased help, your [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) has trained counselors who can compare plans with you at no charge. Consulting a licensed agent or SHIP counselor before switching is always sensible, and if you use a comparison site that earns commissions, such as this one, treat it as one input among several.
+For free, unbiased help, your [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) has trained counselors who can compare plans with you at no charge. Consulting a licensed agent or SHIP counselor before switching is always sensible, and if you use a comparison site that earns commissions from insurers, treat it as one input among several.
 
 ## Sources
 

@@ -57,7 +57,7 @@ Then work through this order:
 3. **Check networks directly.** The Plan Finder's provider info can lag. Call your doctor's billing office and ask, "Are you in-network for [exact plan name] next year?" Plan names look nearly identical across carriers, so get the exact one.
 4. **Compare the maximum out-of-pocket (MOOP).** Premium is the least interesting number. The MOOP tells you your worst year.
 5. **Enroll.** Do it through Medicare.gov, by calling 1-800-MEDICARE, or directly with the new plan. Keep your confirmation number.
-6. **Don't cancel the old plan.** Enrolling in a new [Advantage plan](/best-medicare-advantage-plans-2026/) ends the old one automatically. Cancelling first can drop you into Original Medicare with no drug coverage.
+6. **Don't cancel the old plan.** Enrolling in a new [Advantage plan](/best-medicare-advantage-plans/) ends the old one automatically. Cancelling first can drop you into Original Medicare with no drug coverage.
 {{< /ib >}}
 
 If you'd rather talk it through, your State Health Insurance Assistance Program (SHIP) offers free, unbiased counseling. Find yours at shiphelp.org.

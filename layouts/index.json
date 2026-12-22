@@ -2,12 +2,25 @@
 {{- range (where .Site.RegularPages "Section" "posts") -}}
   {{- $index = $index | append (dict
     "title" .Title
-    "summary" (.Summary | plainify | truncate 220)
+    "summary" (.Summary | plainify | htmlUnescape | truncate 220)
     "url" .Permalink
     "categories" (.Params.categories | default slice)
     "date" (.PublishDate.Format "Jan 2, 2006")
     "image" (.Params.image | default "")
     "readingtime" .ReadingTime
   ) -}}
+{{- end -}}
+{{- range (where .Site.RegularPages "Section" "") -}}
+  {{- if not (or (partial "is-legal.html" .) (in (slice "author-page" "about-page" "search") .Layout) .Params.noindex .Params.googlebot_noindex (eq .File.ContentBaseName "search")) -}}
+  {{- $index = $index | append (dict
+    "title" .Title
+    "summary" (.Description | default (.Summary | plainify) | htmlUnescape | truncate 220)
+    "url" .Permalink
+    "categories" (slice "Tools and data")
+    "date" ""
+    "image" ""
+    "kind" "page"
+  ) -}}
+  {{- end -}}
 {{- end -}}
 {{- $index | jsonify -}}

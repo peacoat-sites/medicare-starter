@@ -84,7 +84,7 @@ The most powerful free tool available to you is the Medicare Plan Finder at [Med
 
 Extra Help is easy to overlook, and many people who are eligible never enroll. If your income and resources fall below certain thresholds, you may qualify for Extra Help, also called the Low Income Subsidy (LIS). This federal program, administered through the Social Security Administration, can dramatically reduce or eliminate your Part D premiums, deductible, and copays.
 
-Many people who qualify for Extra Help never apply because they don't know it exists or assume they won't qualify. The income limits are higher than most people expect. In 2026, a single person can have income up to about $23,475 and still qualify for Extra Help, and since 2024 there is no partial tier: people under 150% of the federal poverty level who meet the resource limit ($18,090 for a single person) get full Extra Help.
+Many people who qualify for Extra Help never apply because they don't know it exists or assume they won't qualify. The income limits are higher than most people expect. In 2026, a single person can have income up to about $23,940 and still qualify for Extra Help, and since 2024 there is no partial tier: people under 150% of the federal poverty level who meet the resource limit ($18,090 for a single person) get full Extra Help.
 
 If you receive Medicaid, Supplemental Security Income (SSI), or help from a Medicare Savings Program, you're likely automatically enrolled. Everyone else should check eligibility at SSA.gov or by calling Social Security at 1-800-772-1213.
 

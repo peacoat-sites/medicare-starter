@@ -66,7 +66,7 @@ If you think you might qualify, the most useful thing you can do right now is ga
 
 Check your current plan type as well. If you're on Original Medicare without a Part D plan, you won't be eligible. The Bridge requires active Part D enrollment.
 
-For the most accurate and current eligibility information, go directly to the [CMS GLP-1 Bridge beneficiary information page](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-medicare-beneficiaries). Medicare.gov is also a good resource for confirming your plan type. And please, talk to your doctor before making any medication decisions. A counselor at your State Health Insurance Assistance Program (SHIP) can also help you think through your plan options at no cost.
+For the most accurate and current eligibility information, go directly to the [CMS GLP-1 Bridge beneficiary information page](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge). Medicare.gov is also a good resource for confirming your plan type. And please, talk to your doctor before making any medication decisions. A counselor at your State Health Insurance Assistance Program (SHIP) can also help you think through your plan options at no cost.
 
 This is a historic moment for Medicare coverage. After decades of exclusion, a real pathway exists. Whether it's the right fit for your situation is a personal medical and financial question, but at least now the question is worth asking.
 

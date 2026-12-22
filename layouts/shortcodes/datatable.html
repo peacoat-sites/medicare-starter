@@ -33,6 +33,16 @@
 .dtbl-table thead th[aria-sort="ascending"] .dtbl-arrow,.dtbl-table thead th[aria-sort="descending"] .dtbl-arrow{opacity:1;color:var(--accent,#c2410c)}
 .dtbl-table tbody tr:nth-child(even){background:rgba(0,0,0,.018)}
 .dtbl-note{margin:10px 16px 14px;font-size:12px;color:var(--stone,#a09c94)}
+@media(max-width:560px){
+.dtbl-table thead{display:none}.dtbl-table,.dtbl-table tbody,.dtbl-table tr,.dtbl-table td{display:block}
+.dtbl-table tr{padding:12px 16px;border-bottom:1px solid var(--border,rgba(0,0,0,.12))}
+.dtbl-table td,.dtbl-table td.dtbl-wide{display:grid;grid-template-columns:38% 1fr;gap:10px;padding:3px 0;border:0;white-space:normal;min-width:0;overflow-wrap:anywhere}
+.dtbl-table td::before{content:attr(data-l);color:var(--muted,#6b6860);font-size:12.5px;font-weight:400}
+.dtbl-table td.dtbl-primary{display:block;font-size:16px;padding-bottom:6px}.dtbl-table td.dtbl-primary::before,.dtbl-table td:empty{display:none}
+.dtbl.dtbl-short tbody tr:nth-child(n+11){display:none}
+}
+.dtbl-more{display:none;margin:12px 16px 16px;padding:12px 18px;min-height:44px;border:1.5px solid currentColor;border-radius:10px;background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+@media(max-width:560px){.dtbl.dtbl-short .dtbl-more{display:block}}
 </style>
 <script>
 (function(){
@@ -43,6 +53,7 @@
   var cols=cfg.columns||[], rows=cfg.rows||[], filters=cfg.filters||[];
   var thead=root.querySelector('thead'), tbody=root.querySelector('tbody');
   var search=root.querySelector('.dtbl-search'), fwrap=root.querySelector('.dtbl-filters'), count=root.querySelector('.dtbl-count');
+  var open=false,more=document.createElement('button');more.type='button';more.className='dtbl-more';more.textContent='Show all '+rows.length;more.addEventListener('click',function(){open=true;render();});root.querySelector('.dtbl-scroll').after(more);
   var sortKey=null, sortDir=1, fstate={};
   // header
   var htr='<tr>';
@@ -51,7 +62,7 @@
   // filters
   filters.forEach(function(f){
     var vals=[];rows.forEach(function(r){var v=r[f.key];if(v&&vals.indexOf(v)<0)vals.push(v);});vals.sort();
-    var sel=document.createElement('select');sel.innerHTML='<option value="">'+(f.label||f.key)+': All</option>'+vals.map(function(v){return '<option>'+v+'</option>';}).join('');
+    var sel=document.createElement('select');sel.setAttribute('aria-label',f.label||f.key);sel.innerHTML='<option value="">'+(f.label||f.key)+': All</option>'+vals.map(function(v){return '<option>'+v+'</option>';}).join('');
     sel.addEventListener('change',function(){fstate[f.key]=sel.value;render();});
     fwrap.appendChild(sel);
   });
@@ -64,10 +75,11 @@
       return cols.some(function(c){return String(r[c.key]==null?'':r[c.key]).toLowerCase().indexOf(q)>=0;});
     });
     if(sortKey){out.sort(function(a,b){var av=a[sortKey],bv=b[sortKey],an=num(av),bn=num(bv);var c;if(an!==null&&bn!==null)c=an-bn;else c=String(av==null?'':av).localeCompare(String(bv==null?'':bv));return c*sortDir;});}
-    tbody.innerHTML=out.map(function(r){return '<tr>'+cols.map(function(c){var cl=(c.primary?'dtbl-primary':'')+(c.wide?' dtbl-wide':'');return '<td class="'+cl+'">'+(r[c.key]==null?'':r[c.key])+'</td>';}).join('')+'</tr>';}).join('');
+    tbody.innerHTML=out.map(function(r){return '<tr>'+cols.map(function(c){var cl=(c.primary?'dtbl-primary':'')+(c.wide?' dtbl-wide':'');return '<td data-l="'+String(c.label).replace(/"/g,'&quot;')+'" class="'+cl+'">'+(r[c.key]==null?'':r[c.key])+'</td>';}).join('')+'</tr>';}).join('');
     if(count)count.textContent=out.length+' of '+rows.length;
+    root.classList.toggle('dtbl-short',!open&&out.length>12);
   }
-  thead.querySelectorAll('th').forEach(function(th){th.addEventListener('click',function(){
+  thead.querySelectorAll('th').forEach(function(th){th.tabIndex=0;th.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();th.click();}});th.addEventListener('click',function(){
     var k=th.getAttribute('data-k'); sortDir=(sortKey===k)?-sortDir:1; sortKey=k;
     thead.querySelectorAll('th').forEach(function(x){x.removeAttribute('aria-sort');});
     th.setAttribute('aria-sort',sortDir>0?'ascending':'descending'); render();

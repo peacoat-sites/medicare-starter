@@ -1,0 +1,20 @@
+{{- /* Amazon links render as plain text while hide_amazon is on, so drop the commission wording that went with them */ -}}
+{{- $c := string . -}}
+{{- if and site.Params.hide_amazon (findRE `(?i)commission|affiliate|Amazon Associate|qualifying purchases` $c 1) -}}
+  {{- $earn := `(?:may |might |can |could )?(?:earns?|receives?|gets?)\b[^.<()]{0,60}(?:commission|qualifying)` -}}
+  {{- $who := `\b(?:the|this|our) (?:site|page|article)|\bwe` -}}
+  {{- $loose := `(?:(?:the|this|our) )?(?:site|page|article)|\bwe` -}}
+  {{- range slice
+    (slice (printf `(?i)\s*\((?:[^()]{0,160}(?:%s) %s|[^()]{0,120}(?:affiliate link|commission possible|may earn (?:a )?commission|Amazon Associate))[^()]{0,160}\)` $loose $earn) "")
+    (slice (printf `(?i)(^|[.!?>”"] ?)(?:\*)?(?:(?:affiliate |full |quick )?(?:note|disclosure|disclaimer|heads up)[:,] ?)?(?:If you (?:buy|purchase|order)[^.<]{0,120}, ?)?(?:%s) %s[^.<]{0,140}\.?` $who $earn) "$1")
+    (slice `(?i)(^|[.!?>] ?)(?:(?:note|disclosure)[:,] ?)?As an Amazon Associate[^.<]{0,160}\.?` "$1")
+    (slice (printf `(?i)(?:,|;|:| \()? ?(?:and |but |though )?(?:yes, |note: |note that |disclosure: |affiliate link[,:;] ?|just so you know, )*(?:%s) %s[^.;<()]{0,140}` $who $earn) "")
+    (slice `(?i),? ?(?:\bnote: )?\b(?:an )?affiliate link\b,?` "")
+    (slice `<(em|strong)>\s*</(?:em|strong)>` "")
+    (slice `<p>[\s.,;:]*</p>` "")
+    (slice ` +([.,;])` "$1")
+  -}}
+    {{- $c = replaceRE (index . 0) (index . 1) $c -}}
+  {{- end -}}
+{{- end -}}
+{{- return $c -}}

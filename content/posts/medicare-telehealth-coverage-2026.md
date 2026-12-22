@@ -63,7 +63,7 @@ For Original Medicare, the math is the same as any Part B service.
 
 **Example:** Suppose a video visit has a Medicare-approved amount of $120, and you've already met your $283 Part B deductible for 2026. You pay 20%, which is $24, and Medicare pays $96. If you haven't met any of the deductible yet, you'd pay the full $120 (it counts toward the deductible), and Medicare pays nothing on that visit. These are assumed numbers for illustration; real approved amounts vary by service and provider.
 
-A Medigap (Medicare Supplement) policy, if you have one, usually picks up the 20% coinsurance on a covered telehealth visit just as it would for an office visit. Most [Medigap plans](/best-medigap-plans-2026/) cover Part B coinsurance. Plans K and L cover only part of it.
+A Medigap (Medicare Supplement) policy, if you have one, usually picks up the 20% coinsurance on a covered telehealth visit just as it would for an office visit. Most [Medigap plans](/best-medigap-plans/) cover Part B coinsurance. Plans K and L cover only part of it.
 
 | Coverage type | Typical cost for a covered video visit | Who sets the rules |
 | --- | --- | --- |

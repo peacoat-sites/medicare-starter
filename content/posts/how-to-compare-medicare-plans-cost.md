@@ -140,16 +140,14 @@ Result: The plan she'd been about to pick based on a TV commercial would have co
 
 Build your short list of plans to compare before your SHIP appointment using the [Medicare.gov](https://www.medicare.gov/) Plan Finder, then bring your questions to the counselor.
 
+The real cost of a Medicare plan isn't a number you'll see advertised anywhere. It's the sum of what you'll actually pay across an entire year, in a typical year and a bad one, for the specific health situation you're living with right now. That number is worth a few hours of careful research. A SHIP counselor and the Medicare.gov Plan Finder together can get you most of the way there, and the savings can be substantial enough to matter.
+
 ## Sources
 
 - [Medicare.gov Plan Finder](https://www.medicare.gov/): Official federal tool for comparing Medicare Advantage and Part D plan costs by ZIP code, drug list, and pharmacy.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): Directory of free, unbiased Medicare counseling services in every state.
 - [KFF: Medicare Research and Data](https://www.kff.org/topic/medicare/): Ongoing KFF research and analysis on Medicare, including Medicare Advantage and benefit design.
 - [CMS, Medicare & You Handbook](https://www.medicare.gov/publications/10050-medicare-and-you.pdf): Official CMS handbook (Pub. 10050) covering Medicare Parts A, B, C, and D costs, rules, and enrollment.
-
----
-
-The real cost of a Medicare plan isn't a number you'll see advertised anywhere. It's the sum of what you'll actually pay across an entire year, in a typical year and a bad one, for the specific health situation you're living with right now. That number is worth a few hours of careful research. A SHIP counselor and the Medicare.gov Plan Finder together can get you most of the way there, and the savings can be substantial enough to matter.
 
 ---
 

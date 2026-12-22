@@ -55,12 +55,12 @@ But here's what changes by state: whether your state has expanded the program, w
 
 | Category | Single Person | Married Couple |
 | --- | --- | --- |
-| 2026 Income Limit (approx.) | $23,475 | $31,725 |
+| 2026 Income Limit (approx.) | $23,940 | $32,460 |
 | 2026 Resource Limit | $18,090 | $36,100 |
 | Generic Drug Copay (Full Extra Help) | $5.10 | $5.10 |
 | Brand-Name Drug Copay (Full Extra Help) | $12.65 | $12.65 |
 
-The 2026 income limit for Extra Help is about $23,475 for a single person and $31,725 for a married couple. Resource limits are $18,090 for an individual and $36,100 for a couple, which include $1,500 per person for burial expenses. These numbers adjust each year, so always verify at ssa.gov or Medicare.gov before you apply.
+The 2026 income limit for Extra Help is about $23,940 for a single person and $32,460 for a married couple. Resource limits are $18,090 for an individual and $36,100 for a couple, which include $1,500 per person for burial expenses. These numbers adjust each year, so always verify at ssa.gov or Medicare.gov before you apply.
 
 A few things people regularly get wrong about these limits.
 

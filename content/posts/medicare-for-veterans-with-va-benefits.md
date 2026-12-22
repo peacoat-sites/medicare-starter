@@ -43,7 +43,7 @@ So the question isn't which to pick. For most veterans it's whether you want bot
 
 Think about what the VA can't guarantee. You may live an hour from the nearest VA medical center. Specialist wait times vary by location. An emergency can land you at a community hospital, and VA emergency coverage has specific notification rules and eligibility conditions. [Medicare Part](/medicare-part-a-explained/) A and Part B work at nearly any hospital and doctor's office in the country that accepts Medicare.
 
-If you're getting any meaningful care at the VA and you're also paying a [Part B premium](/medicare-part-d-premium-2026/), you're not wasting money. You're buying freedom of choice and a backstop. The exceptions are real, and they are covered below.
+If you're getting any meaningful care at the VA and you're also paying a [Part B premium](/medicare-part-d-premium/), you're not wasting money. You're buying freedom of choice and a backstop. The exceptions are real, and they are covered below.
 
 Part A is different. If you or a spouse paid Medicare taxes for roughly 10 years, Part A is premium-free, so take it.
 

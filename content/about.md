@@ -13,7 +13,7 @@ person_name: "Dorothy Chen"
 
 ## About Medicare Starter
 
-Medicare Starter is an independent resource dedicated to helping people understand Medicare,  what it covers, how enrollment works, and how to choose the right plan without getting lost in the complexity.
+Medicare Starter is an independent resource dedicated to helping people understand Medicare, what it covers, how enrollment works, and how to choose the right plan without getting lost in the complexity.
 
 ## Meet the Editor
 
@@ -23,17 +23,17 @@ Dorothy Chen is a retired benefits professional and researcher who writes about 
 
 ## What We Cover
 
-Medicare Starter covers Medicare from the ground up,  Original Medicare (Parts A and B), Medicare Advantage (Part C), prescription drug coverage (Part D), Medigap supplement plans, enrollment windows and penalties, and how to compare plans for your specific health needs and budget.
+Medicare Starter covers Medicare from the ground up, Original Medicare (Parts A and B), Medicare Advantage (Part C), prescription drug coverage (Part D), Medigap supplement plans, enrollment windows and penalties, and how to compare plans for your specific health needs and budget.
 
 ## Our Approach
 
-We are not affiliated with Medicare, CMS, or any insurance carrier. We don’t sell plans or collect commissions. Our only goal is to make this system easier to understand.
+We are not affiliated with Medicare, CMS, or any insurance carrier. We don't sell plans, and no insurer pays us for sending you to one. The site is paid for by display ads and Amazon links. Our only goal is to make this system easier to understand.
 
-Every article is researched from official Medicare.gov guidance, CMS publications, and the Medicare & You handbook,  updated annually to reflect current plan options and enrollment rules.
+Every article is researched from official Medicare.gov guidance, CMS publications, and the Medicare & You handbook, updated annually to reflect current plan options and enrollment rules.
 
 ## Important Disclaimer
 
-Medicare Starter provides general informational content about Medicare. Dorothy Chen is a retired benefits professional and researcher,  not a licensed insurance agent or financial advisor. Medicare rules and available plans vary by location and change annually. Contact Medicare at 1-800-MEDICARE or a licensed benefits counselor for advice specific to your situation.
+Medicare Starter provides general informational content about Medicare. Dorothy Chen is a retired benefits professional and researcher, not a licensed insurance agent or financial advisor. Medicare rules and available plans vary by location and change annually. Contact Medicare at 1-800-MEDICARE or a licensed benefits counselor for advice specific to your situation.
 
 ## Affiliate Disclosure
 

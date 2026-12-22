@@ -66,7 +66,7 @@ Talk to your doctor. If you meet the BMI criteria and want to try this, that con
 
 Check what you're currently taking. If you're already on a GLP-1 for diabetes, nothing changes for you. Your coverage stays under Part D. If you're taking Wegovy or Zepbound for obesity and paying out of pocket or through Part D, the Bridge could mean real savings starting July 1.
 
-Call your Part D or Medicare Advantage plan with specific questions about how the Bridge works with your coverage. The [CMS beneficiary information page](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-medicare-beneficiaries) is the most straightforward source directly from the agency.
+Call your Part D or Medicare Advantage plan with specific questions about how the Bridge works with your coverage. The [CMS beneficiary information page](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge) is the most straightforward source directly from the agency.
 
 One more: if your income is limited, check the [Extra Help program](/what-the-2026-medicare-trustees-report-means-for-beneficiaries/) (also called the Low Income Subsidy), which reduces Part D costs across the board. The National Council on Aging has solid guidance at NCOA.org.
 

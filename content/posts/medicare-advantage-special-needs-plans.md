@@ -33,7 +33,7 @@ Most of the confusion comes from the fact that "SNP" sounds like one product. It
 
 ## What makes a plan "special needs"
 
-A SNP is still Medicare Advantage (Part C). That means a private insurer runs it under contract with Medicare, you keep Part A and Part B, and you generally must use the plan's network. Like other [Medicare Advantage plans](/best-medicare-advantage-plans-2026/), you still pay your Part B premium ($202.90 a month in 2026) unless the plan or Medicaid covers it for you.
+A SNP is still Medicare Advantage (Part C). That means a private insurer runs it under contract with Medicare, you keep Part A and Part B, and you generally must use the plan's network. Like other [Medicare Advantage plans](/best-medicare-advantage-plans/), you still pay your Part B premium ($202.90 a month in 2026) unless the plan or Medicaid covers it for you.
 
 What's different is the design. SNPs have to include Part D drug coverage, a model of care (a written plan for how they coordinate your health needs), and care coordination services. That last piece is the real selling point. A regular plan might leave you to sort out specialists on your own. A good SNP assigns someone to help.
 
@@ -48,7 +48,7 @@ There are levels of integration, and this is worth understanding:
 - **Coordination-only D-SNPs** mostly share information between Medicare and Medicaid.
 - **Highly integrated (HIDE) and fully integrated (FIDE) D-SNPs** cover some or all Medicaid benefits too, such as long-term care, under one plan. These are usually the strongest options where they exist.
 
-If you qualify for full Medicaid and a fully or highly integrated D-SNP is offered in your area with your doctors in network, it deserves serious consideration. If you only get partial help (a Medicare Savings Program), compare more carefully, because Original Medicare with a [Part D plan](/best-medicare-part-d-plans-2026/) and your Medicaid help can sometimes work just as well, with a much wider choice of doctors.
+If you qualify for full Medicaid and a fully or highly integrated D-SNP is offered in your area with your doctors in network, it deserves serious consideration. If you only get partial help (a Medicare Savings Program), compare more carefully, because Original Medicare with a [Part D plan](/medicare-part-d-donut-hole-2026/) and your Medicaid help can sometimes work just as well, with a much wider choice of doctors.
 
 ## C-SNPs: chronic conditions
 

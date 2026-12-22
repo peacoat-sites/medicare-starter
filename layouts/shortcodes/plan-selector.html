@@ -36,7 +36,7 @@
     <div class="mpw-result-title" id="mpw-rt"></div>
     <ul class="mpw-reasons" id="mpw-rl"></ul>
     <div class="mpw-nextsteps" id="mpw-ns"></div>
-    <div class="mpw-ship">&#128222; <strong>Get free help:</strong> SHIP counselors are trained Medicare experts who work for your state — not an insurance company. Find your local counselor at <a href="https://www.shiphelp.org" target="_blank" rel="noopener">shiphelp.org</a> or call 1-800-MEDICARE.</div>
+    <div class="mpw-ship">&#128222; <strong>Get free help:</strong> SHIP counselors are trained Medicare experts who work for your state, not an insurance company. Find your local counselor at <a href="https://www.shiphelp.org" target="_blank" rel="noopener">shiphelp.org</a> or call 1-800-MEDICARE.</div>
     <button class="mpw-restart" onclick="mpwRestart()">Start Over</button>
   </div>
 </div>
@@ -44,11 +44,11 @@
 <script>
 (function(){
 var Qs=[
-  {q:"Do you travel frequently or split time between states?",opts:["Yes, I travel often or live in multiple states","Occasionally — a few trips per year","No, I stay in one local area"]},
-  {q:"Do you have specific doctors or specialists you must continue seeing?",opts:["Yes — I have several doctors I need to keep","1–2 key doctors I'd like to keep if possible","I'm flexible and can switch providers"]},
-  {q:"How often do you typically use medical care?",opts:["Rarely — 1 to 2 visits per year","Occasionally — 3 to 6 visits per year","Frequently — monthly visits or ongoing treatment"]},
+  {q:"Do you travel frequently or split time between states?",opts:["Yes, I travel often or live in multiple states","Occasionally, a few trips per year","No, I stay in one local area"]},
+  {q:"Do you have specific doctors or specialists you must continue seeing?",opts:["Yes, I have several doctors I need to keep","1–2 key doctors I'd like to keep if possible","I'm flexible and can switch providers"]},
+  {q:"How often do you typically use medical care?",opts:["Rarely, 1 to 2 visits per year","Occasionally, 3 to 6 visits per year","Frequently: monthly visits or ongoing treatment"]},
   {q:"Which matters more to you: predictable costs or lower monthly premiums?",opts:["Predictable out-of-pocket costs, even if the premium is higher","Lower monthly premiums, even if I pay more when I use care","A balance of both"]},
-  {q:"Do you want vision, dental, or hearing coverage included in your plan?",opts:["Yes — these benefits matter to me","Maybe — it would be a nice bonus","Not really — I can handle these separately"]}
+  {q:"Do you want vision, dental, or hearing coverage included in your plan?",opts:["Yes, these benefits matter to me","Maybe, it would be a nice bonus","Not really, I can handle these separately"]}
 ];
 var answers=[];
 var cur=0;
@@ -95,23 +95,26 @@ function showResult(){
 
   if(score>=2){
     rt.textContent='Original Medicare + Medigap (Supplement) Plan G';
-    var reasons=['Your travel pattern or multi-state living requires access to any Medicare-accepting provider nationwide — Original Medicare works everywhere, Medicare Advantage is network-restricted.'];
+    var reasons=[];
+    if(answers[0]<=1)reasons.push('You travel. Original Medicare works with any provider in the country who accepts Medicare, while most Medicare Advantage plans use a local network.');
     if(answers[1]<=1)reasons.push('You have specific doctors you want to keep. Original Medicare lets you see any provider who accepts Medicare without referrals or network approval.');
     if(answers[2]===2)reasons.push('You use care frequently. A Medigap Plan G eliminates most out-of-pocket costs (covering the 20% Original Medicare co-insurance), giving you predictable, capped spending.');
     if(answers[3]===0)reasons.push('You prioritize predictable costs. Original Medicare + Medigap is the most cost-predictable combination available.');
     reasons.push('Plan G is the most comprehensive Medigap plan available to new Medicare enrollees and covers nearly all gaps except the Part B deductible.');
     rl.innerHTML=reasons.map(function(r){return '<li>'+r+'</li>';}).join('');
-    ns.innerHTML='<strong>Suggested Next Steps</strong>1. Enroll in Medicare Part A and Part B during your Initial Enrollment Period.<br>2. Compare Medigap Plan G premiums in your ZIP code at <a href="https://www.medicare.gov/medigap-supplemental-insurance-plans" target="_blank" rel="noopener">medicare.gov</a> — prices vary widely by insurer for identical coverage.<br>3. Also consider a separate Part D prescription drug plan.<br>4. Contact <a href="https://www.shiphelp.org" target="_blank" rel="noopener">SHIP</a> for free help comparing specific plans in your area.';
+    ns.innerHTML='<strong>Suggested Next Steps</strong>1. Enroll in Medicare Part A and Part B during your Initial Enrollment Period.<br>2. Compare Medigap Plan G premiums in your ZIP code at <a href="https://www.medicare.gov/medigap-supplemental-insurance-plans" target="_blank" rel="noopener">medicare.gov</a>. Prices vary widely by insurer for identical coverage.<br>3. Also consider a separate Part D prescription drug plan.<br>4. Contact <a href="https://www.shiphelp.org" target="_blank" rel="noopener">SHIP</a> for free help comparing specific plans in your area.';
   } else {
     rt.textContent='Medicare Advantage (Part C)';
-    var reasons=['You stay local and are comfortable with a provider network, which is how Medicare Advantage plans are structured.'];
-    if(answers[1]===2)reasons.push('You\'re flexible on providers — Medicare Advantage plans require you to use in-network providers (or pay more for out-of-network), which works well if you don\'t have strong provider preferences.');
+    var reasons=[];
+    if(answers[0]===2)reasons.push('You stay in one area, which suits the local networks most Medicare Advantage plans use.');
+    if(answers[0]===0)reasons.push('You told us you travel often. Check this one carefully: many Medicare Advantage plans cover only emergencies and urgent care outside their area.');
+    if(answers[1]===2)reasons.push('You\'re flexible on providers. Medicare Advantage plans usually need you to use in-network providers or pay more, which works well if you don\'t have strong provider preferences.');
     if(answers[2]===0)reasons.push('You rarely use medical care. Medicare Advantage plans typically have $0 or very low monthly premiums, which can mean significant savings if you don\'t use much care.');
     if(answers[3]===1)reasons.push('You prefer lower monthly premiums. Many Medicare Advantage plans have $0 premiums (you still pay Part B).');
     if(answers[4]===0)reasons.push('You want vision, dental, and hearing coverage. Most Medicare Advantage plans bundle these extras, which Original Medicare does not cover.');
     reasons.push('Important: review the plan\'s network, formulary (drug list), and out-of-pocket maximum carefully each year during Open Enrollment (Oct 15 – Dec 7).');
     rl.innerHTML=reasons.map(function(r){return '<li>'+r+'</li>';}).join('');
-    ns.innerHTML='<strong>Suggested Next Steps</strong>1. Use the <a href="https://www.medicare.gov/plan-compare/" target="_blank" rel="noopener">Medicare Plan Finder at medicare.gov</a> to compare available Advantage plans in your ZIP code.<br>2. Check that your doctors and preferred hospital are in-network for any plan you consider.<br>3. Review the plan\'s Annual Out-of-Pocket Maximum — this is your financial safety net.<br>4. Contact <a href="https://www.shiphelp.org" target="_blank" rel="noopener">SHIP</a> for free, unbiased plan comparison help.';
+    ns.innerHTML='<strong>Suggested Next Steps</strong>1. Use the <a href="https://www.medicare.gov/plan-compare/" target="_blank" rel="noopener">Medicare Plan Finder at medicare.gov</a> to compare available Advantage plans in your ZIP code.<br>2. Check that your doctors and preferred hospital are in-network for any plan you consider.<br>3. Review the plan\'s Annual Out-of-Pocket Maximum, which is your financial safety net.<br>4. Contact <a href="https://www.shiphelp.org" target="_blank" rel="noopener">SHIP</a> for free, unbiased plan comparison help.';
   }
 }
 function mpwRestart(){cur=0;answers=[];document.getElementById('mpw-result').style.display='none';document.getElementById('mpw-quiz').style.display='block';render();}

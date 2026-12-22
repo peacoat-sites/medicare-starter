@@ -90,11 +90,6 @@ Identical benefits for a given plan letter means price shopping actually works. 
 
 **Step 4: Check how each insurer prices their plans.**
 
-| Pricing Method | How It Works | Long-Term Cost |
-|---|---|---|
-| Community-rated | Same price for everyone regardless of age | Often lower over time for older enrollees |
-| Issue-age-rated | Price based on your age when you buy | Stays fairly stable |
-| Attained-age-rated | Price increases as you age | Can spike in your 70s and 80s |
 This matters way more than people know. [Medigap insurers use three approaches](/how-much-does-medigap-cost/):
 
 | Pricing Method | How It Works | Long-Term Cost |

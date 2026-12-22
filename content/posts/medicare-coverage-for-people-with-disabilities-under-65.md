@@ -68,7 +68,7 @@ For people under 65 on Medicare due to disability? Federal law does not require 
 
 Consider Maria, a hypothetical 38-year-old with multiple sclerosis in a state with no under-65 Medigap protections. She'd accumulated significant out-of-pocket costs because she couldn't get a supplemental plan and was managing cost-sharing on her own. When she turned 65, she immediately enrolled in a Medigap Plan G during her Open Enrollment Period and her financial exposure dropped dramatically. But she'd spent 11 years with no supplemental coverage first. That's the reality for a lot of people.
 
-To find out what your state requires, contact your State Health Insurance Assistance Program (SHIP), which you can locate through [Medicare.gov's SHIP locator](https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/other-coverage/ship-local-medicare-counseling). The counseling is free.
+To find out what your state requires, contact your State Health Insurance Assistance Program (SHIP), which you can locate through [Medicare.gov's SHIP locator](https://www.shiphelp.org/). The counseling is free.
 
 ## Costs at a Glance: Under-65 Disability Enrollment
 
@@ -91,6 +91,8 @@ Someone who gets Medicare at age 40 and skips Part D will pay a penalty that con
 
 Worked example: A 44-year-old woman on SSDI decided Part D wasn't worth it since she only took two generic medications. She went 36 months without creditable coverage. Her penalty was calculated as 1% of the national base beneficiary premium ($38.99 in 2026) per uncovered month, so 36% of $38.99, about $14.00 (rounded to the nearest $0.10), added to her monthly premium permanently. That's an extra $14.00 every single month, every year, for the rest of her [Medicare enrollment](/medicare-enrollment-at-65/). Over 20 years: more than $3,300 in penalties for skipping a plan that would have cost her far less than that.
 
+The system is complicated, and pretending otherwise does not help. But the most expensive thing a younger Medicare beneficiary can do is assume the rules that apply to their retired neighbor also apply to them, because often they don't. If you're not sure where to start, the SHIP program in your state offers free one-on-one counseling from trained volunteers, and it's one of the best-kept secrets in Medicare. Use it.
+
 ## Sources
 
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official Medicare enrollment data, eligibility criteria, and premium figures, updated 2026.
@@ -100,8 +102,6 @@ Worked example: A 44-year-old woman on SSDI decided Part D wasn't worth it since
 - [National Multiple Sclerosis Society](https://www.nationalmssociety.org/): Practical guides on Medicare access for working-age adults with disabilities, including Medigap state-by-state breakdowns.
 
 ---
-
-The system is complicated, and pretending otherwise does not help. But the most expensive thing a younger Medicare beneficiary can do is assume the rules that apply to their retired neighbor also apply to them, because often they don't. If you're not sure where to start, the SHIP program in your state offers free one-on-one counseling from trained volunteers, and it's one of the best-kept secrets in Medicare. Use it.
 
 *Photo: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) via Pexels*
 

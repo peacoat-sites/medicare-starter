@@ -44,7 +44,7 @@ Only one level of Extra Help exists right now. Since 2024, there is no partial t
 
 This is where people get confused. The income and resource limits shift every year and depend on your situation.
 
-In 2026, full Extra Help covers people with income below 150% of the federal poverty level who meet the resource limit. There is no longer a partial tier. For a single person, the income limit is about $23,475 annually. Married couples living together get higher limits, about $31,725. Don't rule yourself out based on something you heard from a neighbor. Run the actual numbers first.
+In 2026, full Extra Help covers people with income below 150% of the federal poverty level who meet the resource limit. There is no longer a partial tier. For a single person, the income limit is about $23,940 annually. Married couples living together get higher limits, about $32,460. Don't rule yourself out based on something you heard from a neighbor. Run the actual numbers first.
 
 Resources matter too. This means money in checking and savings accounts, stocks, bonds. Your home doesn't count. Neither does one car, personal belongings, or life insurance policies under a certain value. For a single person in 2026, the resource limit is $18,090. Married couples get $36,100. Both figures include $1,500 per person for burial expenses. Check [Medicare.gov](https://www.medicare.gov/) for the current figures before you assume you're disqualified.
 

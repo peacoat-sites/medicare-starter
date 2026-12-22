@@ -65,14 +65,6 @@ Healthy and rarely seeing doctors? A Medigap plan feels expensive for insurance 
 
 The table above won't give you exact numbers (those vary wildly by location, age, plan, and health). It shows how costs *structure* differently across situations.
 
-| Situation | Medicare Advantage | Medigap + Part D |
-|---|---|---|
-| Healthy year, minimal care | Low total cost (low or $0 premium, few copays) | Higher total cost (monthly premium with little use) |
-| Moderate use (a few specialist visits, one procedure) | Moderate cost (copays add up but stay manageable) | Low-to-moderate cost (premium paid, minimal extra costs) |
-| Major illness, surgery, or hospitalization | Potentially high cost, up to the out-of-pocket max | Generally low extra cost beyond the monthly premium |
-| Ongoing chronic conditions, frequent specialist care | Costs vary, network restrictions may matter a lot | Predictable monthly cost, broad provider access |
-| Travel or use of out-of-network providers | May be limited or not covered outside network | Covered anywhere Medicare is accepted nationwide |
-
 The pattern is obvious. Medicare Advantage looks better when you're well. Medigap looks better when you're sick or need frequent specialist care.
 
 ## The Hidden Factors That Change the Math

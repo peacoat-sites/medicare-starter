@@ -51,7 +51,7 @@ Most people assume they won't qualify and stop reading. Please don't. The income
 
 The SSA looks at two things: your income and your resources (assets).
 
-For income, the general guideline is earning below 150% of the Federal Poverty Level. For 2026, the income limit is about $23,475 for a single person and $31,725 for a married couple (higher in Alaska and Hawaii). These thresholds shift yearly, so check ssa.gov or [Medicare.gov](https://www.medicare.gov/) for current numbers.
+For income, the general guideline is earning below 150% of the Federal Poverty Level. For 2026, the income limit is about $23,940 for a single person and $32,460 for a married couple (higher in Alaska and Hawaii). These thresholds shift yearly, so check ssa.gov or [Medicare.gov](https://www.medicare.gov/) for current numbers.
 
 For resources, the SSA looks at bank accounts, stocks, and bonds. Your home, one car, personal belongings, and life insurance aren't counted. For 2026, the resource limit is $18,090 for an individual and $36,100 for a married couple (these include $1,500 per person for burial expenses).
 
