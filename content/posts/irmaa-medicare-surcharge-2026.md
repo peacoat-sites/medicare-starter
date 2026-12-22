@@ -22,7 +22,7 @@ faqs:
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
-author_bio: "Dorothy Chen is a benefits counselor who has helped hundreds of seniors navigate Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
+author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **IRMAA applies in 2027 if your 2025 income was above $112,000 on a single return or $224,000 on a joint return.** The surcharge raises the Part B premium from the standard $209.40 a month to as high as $711.80, and adds $15.40 to $96.40 a month for Part D. Each threshold is a cliff, so going $1 over puts you in the whole next tier.

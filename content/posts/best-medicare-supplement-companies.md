@@ -24,7 +24,7 @@ faqs:
 author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
-author_bio: "Dorothy Chen is a benefits counselor who has helped hundreds of seniors navigate Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
+author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
 lastmod: 2026-12-22T16:00:00Z
 ---
 **The best supplemental insurance for Medicare is the Medigap plan letter that fits your health and budget, bought from a financially strong carrier with the lowest stable price in your ZIP code.** The federal government standardizes benefits, so a Plan G covers the same things at every company, yet premiums for the same plan can differ by 50% or more. Plan G and Plan N are the most popular choices, and the right one depends on your health, your doctors and your tolerance for risk.

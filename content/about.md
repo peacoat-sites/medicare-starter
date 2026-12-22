@@ -19,7 +19,7 @@ Medicare Starter is an independent resource dedicated to helping people understa
 
 **Dorothy Chen** is the editor behind Medicare Starter.
 
-Dorothy Chen is a retired benefits professional and researcher who writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65.
+Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65.
 
 ## What We Cover
 
@@ -33,7 +33,7 @@ Every article is researched from official Medicare.gov guidance, CMS publication
 
 ## Important Disclaimer
 
-Medicare Starter provides general informational content about Medicare. Dorothy Chen is a retired benefits professional and researcher, not a licensed insurance agent or financial advisor. Medicare rules and available plans vary by location and change annually. Contact Medicare at 1-800-MEDICARE or a licensed benefits counselor for advice specific to your situation.
+Medicare Starter provides general informational content about Medicare. Dorothy Chen has a professional background in benefits and is not a licensed insurance agent or financial advisor. Medicare rules and available plans vary by location and change annually. Contact Medicare at 1-800-MEDICARE or a licensed benefits counselor for advice specific to your situation.
 
 ## Affiliate Disclosure
 
