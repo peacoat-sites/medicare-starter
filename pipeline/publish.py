@@ -1179,6 +1179,13 @@ def _render_takeaways(content: str) -> str:
 _LINK_STOP = {"2024", "2025", "2026", "the", "and", "for", "with", "your", "what", "when", "how",
               "why", "guide", "best", "you", "can", "does", "much", "get", "top", "new", "actually", "really", "explained"}
 
+# A link phrase needs at least one word outside this list ("make sense" matched a refinance page)
+_LINK_WEAK = {"make", "makes", "sense", "real", "work", "works", "working", "that", "this", "actually", "before", "after",
+              "cost", "costs", "low", "high", "need", "needs", "know", "worth", "take", "takes", "give", "help", "helps",
+              "start", "stop", "keep", "find", "use", "using", "long", "last", "time", "times", "day", "days", "week",
+              "weeks", "month", "months", "year", "years", "first", "next", "more", "less", "most", "right", "good",
+              "better", "without", "during", "between", "should", "people", "things", "ways", "often", "now", "one", "two"}
+
 def _inject_internal_links(content: str, published, url_prefix: str = "/", max_links: int = 3) -> str:
     # Anchor must cover >=70% of the target slug's IDF-weighted words (so generic phrases like
     # "homeowners insurance" never point at a narrow page); never in the opening paragraph or Sources.
@@ -1200,6 +1207,8 @@ def _inject_internal_links(content: str, published, url_prefix: str = "/", max_l
         for size in (5, 4, 3, 2):
             for i in range(len(toks) - size + 1):
                 ph = toks[i:i + size]
+                if all(w in _LINK_WEAK for w in ph):
+                    continue
                 cov = sum(idf[t] for t in ph) / total
                 if cov >= 0.7:
                     pat = r"(?i)\b(" + r"\s+(?:[a-z]{1,4}\s+)?".join(tok_re(t) for t in ph) + r")\b"
