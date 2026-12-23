@@ -266,6 +266,7 @@
         <style>
           .ra-list{display:flex;flex-direction:column;gap:10px}
           .ra-card{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:center;padding:8px;border-radius:8px;border:1px solid var(--border,#e7e5e4);background:var(--surface,#fff);text-decoration:none;color:inherit;transition:background .2s,transform .2s}
+          .ra-card:not(:has(img)){grid-template-columns:1fr}
           .ra-card:hover{transform:translateY(-1px);background:var(--surface2,#f5f2ec)}
           .ra-thumb{width:70px;height:50px;object-fit:cover;border-radius:5px}
           .ra-body{display:flex;flex-direction:column;gap:3px;min-width:0}
