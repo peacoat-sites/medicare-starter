@@ -1,8 +1,8 @@
 ---
-title: "Medicare Coverage Ending for 300,000 Legal Immigrants in February"
+title: "Medicare Termination Notices for Legal Immigrants: What to Do"
 date: 2026-11-26T22:57:19.980735+00:00
 draft: false
-description: "Medicare Coverage Ending for 300,000 Legal Immigrants in February. Learn about eligibility changes, what immigrants need to know, and available alternatives."
+description: "Got a letter saying your Medicare ends February 1, 2027? See who the new law covers, why many notices may be wrong, and how to respond within 30 days."
 image: "/img/heroes/6918479.jpg"
 categories: ["trending"]
 tags: ["eligibility", "policy changes"]

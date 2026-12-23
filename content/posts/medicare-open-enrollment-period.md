@@ -101,7 +101,7 @@ You don't have to figure this out alone, and trying to do so is not recommended.
 
 The State Health Insurance Assistance Program, known as SHIP, offers free, unbiased Medicare counseling through a network of trained volunteers across every state. These aren't salespeople. They have no plans to sell you and no commissions to earn. Find your local SHIP counselor at [shiphelp.org](https://www.shiphelp.org/). SHIP counselors are trained to explain your options without steering you toward any particular plan.
 
-If you're comfortable online, the Medicare Plan Finder is a solid starting point. If you prefer talking to someone, calling 1-800-MEDICARE (1-800-633-4227) connects you to a representative who can walk you through your options. And if you want a deeper dive into supplement plans or want to understand your choices in writing, resources like a [Medicare supplement insurance guide](https://amzn.to/medicare-supplement) can be a helpful reference to have on hand. (Full disclosure: this site may earn a small commission on purchases, at no extra cost to you.)
+If you're comfortable online, the Medicare Plan Finder is a solid starting point. If you prefer talking to someone, calling 1-800-MEDICARE (1-800-633-4227) connects you to a representative who can walk you through your options. And if you want a deeper dive into supplement plans or want to understand your choices in writing, resources like a Medicare supplement insurance guide can be a helpful reference to have on hand.
 
 Be cautious about unsolicited calls or mailers that seem urgent or alarmist during open enrollment season. It's prime time for aggressive insurance marketing. A legitimate counselor will never pressure you to decide on the spot.
 
@@ -125,7 +125,6 @@ Open enrollment doesn't have to feel like a chore you dread every fall. Think of
 
 - [medicare.gov](https://www.medicare.gov/plan-compare/)
 - [shiphelp.org](https://www.shiphelp.org/)
-- [Medicare supplement insurance guide](https://amzn.to/medicare-supplement)
 
 ---
 
