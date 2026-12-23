@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Buy Plan F",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Get several insurer quotes",
+   "",
+   "Apply during open enrollment",
+   "Know the rules outside that window"
+  ],
+  "watch": {
+   "4": "What goes wrong: people drop a Medicare Advantage plan hoping to buy Plan F, then get declined. Unless you have a guaranteed issue right, don't cancel your current coverage until the new policy is approved."
+  }
+ }
+}
