@@ -83,13 +83,9 @@ What the DCF application form (CF-ES 2337, if you want the specific number) asks
 
 Processing typically takes 30 to 45 days. If you're approved for QMB, your Medicare card will show "QMB" on it, which tells providers they can't charge you cost-sharing. If that notation doesn't appear within 60 days of approval, call DCF back, as clerical delays can cause it to fall through the cracks.
 
-**Three real scenarios that show how this plays out:**
+**How this can play out:**
 
-Consider a 72-year-old in Tampa, single, with income of $1,410/month from Social Security → Applies for QMB through DCF ACCESS → If approved, Part B premium eliminated ($202.90/month), copays eliminated. Estimated annual savings: $3,800+.
-
-Robert, 68, in Jacksonville, income $1,580/month from a small pension plus Social Security → Too high for QMB, qualified for SLMB → Part B premium ($202.90/month) covered. Annual savings: $2,434.80.
-
-Dorothy, 75, in Orlando, income $1,620/month, had $18,000 in savings (would have disqualified her pre-2023) → Applied under new no-asset-test rules, qualified for QI → Part B premium covered, automatically enrolled in Extra Help for prescriptions. Combined annual savings estimated at $3,600.
+For example, suppose a single 72-year-old in Tampa has income of $1,410/month from Social Security and applies for QMB through DCF ACCESS. If approved, the Part B premium ($202.90/month in 2026) would be covered, and Medicare cost-sharing such as copays would be eliminated.
 
 ## The Extra Help Connection
 

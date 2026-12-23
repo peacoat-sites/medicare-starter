@@ -96,7 +96,7 @@ Your Initial Enrollment Period (IEP) is a 7-month window: 3 months before your 6
 
 If you miss your IEP and aren't covered by employer insurance, you may face a late enrollment penalty on Part B (10% added to your premium for every 12-month period you were eligible but didn't enroll, and that penalty is permanent). Even a short delay can follow you for life. For example, a six-month delay at 65 does not count as a full 12-month period, but a delay of 12 months or more adds the 10% to your premium every month for as long as you have Part B.
 
-Scenario: A Columbus woman retired at 63, continued on her husband's employer plan until 65, then enrolled in Medicare within her IEP. No penalty, seamless coverage. Her neighbor, same age, didn't realize her COBRA coverage didn't count as "qualifying employer coverage" for Medicare delay purposes, waited eight months past her IEP, and now pays an extra 80 cents per month per year she was late, permanently. A small number but an irritating and preventable one.
+For example, suppose someone is turning 65, has COBRA coverage, and assumes it allows them to delay Medicare. COBRA does not count as qualifying employer coverage for Medicare delay purposes, so waiting past the IEP on that assumption could lead to a permanent Part B late enrollment penalty.
 
 ## Sources
 

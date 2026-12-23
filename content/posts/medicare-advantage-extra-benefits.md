@@ -68,9 +68,9 @@ A concrete scenario helps here.
 
 **Consider a hypothetical 71-year-old woman in suburban Phoenix, Arizona.** She has well-controlled type 2 diabetes, wears hearing aids, and wants dental coverage because she needs a crown soon.
 
-Action taken: She compares three local MA plans using Medicare.gov's plan comparison tool, specifically filtering for hearing and dental benefits.
+Suppose she compares three local MA plans using Medicare.gov's plan comparison tool, filtering for hearing and dental benefits.
 
-Result: Plan A offers a $0 premium and a $1,500 dental allowance but uses a narrow dental network with no providers near her home. Plan B charges $42/month, includes a $2,000 comprehensive dental benefit, and has a dentist she already knows in-network. Plan B also offers a $1,500 hearing aid benefit through TruHearing. The $42/month premium over 12 months is $504. If the crown costs $2,400 and the hearing aids $900 out of pocket and Plan B covers both, she would come out about $2,800 ahead by year's end ($2,400 + $900 - $504 = $2,796).
+Imagine that Plan A has a $0 premium and a $1,500 dental allowance, but its narrow dental network has no providers near her home. Plan B charges $42 a month ($504 a year), includes a $2,000 comprehensive dental benefit and a $1,500 hearing aid benefit, and has her dentist in-network. To judge whether Plan B is worth the premium, she would compare that $504 with what the plan would actually pay toward her crown and hearing aids after any limits and cost sharing.
 
 ---
 

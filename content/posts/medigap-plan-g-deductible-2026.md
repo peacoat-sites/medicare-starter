@@ -45,7 +45,7 @@ If you want a full picture of how Medicare works before diving into supplements,
 
 The Medicare Part B deductible for 2026 is $283. That's what Plan G doesn't cover, and it's the only out-of-pocket cost you'll face once you've met it. Every calendar year, you pay that $283 before Medicare Part B starts covering its share of your outpatient costs. After you've hit it, Plan G covers your Part B coinsurance (usually 20%) for the rest of the year.
 
-Real example: that $300 doctor's visit. You pay $283 (the deductible) plus 20% of the remaining $17, which is about $3.40. Plan G covers that $3.40. After your first visit, assuming your deductible's met, you owe nothing for covered Part B services for the rest of the year.
+For example, suppose your first doctor's visit of the year costs $300 in Medicare-approved charges and you haven't paid any of your deductible yet. You would pay the $283 deductible, and Plan G would cover the 20% coinsurance on the remaining $17, which is $3.40. For the rest of that year, you would owe nothing for Medicare-covered Part B services.
 
 Most people find that once they understand the deductible is the only variable, healthcare budgeting becomes straightforward.
 

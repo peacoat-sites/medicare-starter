@@ -67,19 +67,19 @@ Here's what most people don't realize: there's a whole category of situations wh
 
 The most common one: you or your spouse were still working and covered by an employer group health plan when you turned 65. If that coverage was through a current employer (not COBRA, not retiree coverage, not individual coverage through the marketplace), you get an SEP to sign up for Medicare after that coverage ends. Specifically, you have 8 months after employment ends or the coverage ends, whichever comes first, to enroll in Part A and B without any penalty.
 
-This is where the woman in the example above went wrong. She had retiree coverage, which sounds like employer coverage but legally isn't treated the same. Retiree coverage doesn't qualify you for an SEP. Neither does COBRA. If you're relying on either of those as your reason for delaying Medicare, you likely don't have the protection you think you do.
+This is a common and costly mistake. Retiree coverage sounds like employer coverage but legally isn't treated the same. Retiree coverage doesn't qualify you for an SEP. Neither does COBRA. If you're relying on either of those as your reason for delaying Medicare, you likely don't have the protection you think you do.
 
 **Scenario 1:** Consider Robert, 67, who retired at 66 after working at a company with 400 employees, where his employer health plan was his primary coverage. He delays Medicare Part B until he retires.
 Action taken: Robert enrolls during his 8-month SEP after his employer coverage ends.
 Result: Zero penalty. He pays the standard $202.90/month Part B premium. His delay was fully protected.
 
-**Scenario 2:** Margaret, 68, retired at 62 and went on COBRA until it ran out at 64, then onto a marketplace plan. She didn't realize marketplace coverage doesn't count as qualifying employer coverage for Medicare SEP purposes.
-Action taken: She finally enrolls in Part B at 68, three years after her IEP closed.
-Result: A 30% permanent penalty added to her Part B premium. At 2026 rates, that's roughly an extra $60.87/month for life.
+**Scenario 2:** For example, suppose someone retires at 62, goes on COBRA until it runs out, then moves to a marketplace plan, not realizing that marketplace coverage doesn't count as qualifying employer coverage for Medicare SEP purposes.
+Action taken: Suppose this person finally enrolls in Part B at 68, three years after their IEP closed.
+Result: That would mean a 30% permanent penalty added to the Part B premium. At 2026 rates, that's roughly an extra $60.87/month for life.
 
-**Scenario 3:** David, 70, missed Part D enrollment entirely. He takes four medications, one of which costs over $400/month without insurance.
-Action taken: He enrolls in Part D during a General Enrollment Period and applies for Extra Help (the federal subsidy for low-income beneficiaries).
-Result: Extra Help waives the Part D late enrollment penalty for people who qualify, and reduces drug costs significantly, with copays of up to $5.10 for generics and $12.65 for brand-name drugs in 2026. This provision is underused and worth checking if your income is modest.
+**Scenario 3:** For example, suppose someone with a modest income missed Part D enrollment entirely and takes several medications that are expensive without insurance.
+Action taken: This person applies for Extra Help (the federal subsidy for low-income beneficiaries) and enrolls in Part D.
+Result: If they qualify, Extra Help waives the Part D late enrollment penalty and reduces drug costs significantly, with copays of up to $5.10 for generics and $12.65 for brand-name drugs in 2026. This provision is underused and worth checking if your income is modest.
 
 ## What Actually Happens Now: Your Enrollment Options
 

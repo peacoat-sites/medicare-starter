@@ -66,7 +66,7 @@ This is where people get taken advantage of simply because they don't know what 
 
 If a plan misses these deadlines, it's a violation you can report to your State Health Insurance Assistance Program (SHIP) or to 1-800-MEDICARE. Such reports can trigger audits. They matter.
 
-A few things only someone who's been through this process knows: when you call to check on a prior auth status, get the reference number for every call, write down the representative's name, and note the exact time. Plans occasionally lose paperwork. That paper trail is your protection.
+When you call to check on a prior auth status, get the reference number for every call, write down the representative's name, and note the exact time. Plans can lose paperwork. That paper trail is your protection.
 
 ## When You Get Denied: The Appeal Ladder
 

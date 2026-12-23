@@ -103,7 +103,7 @@ Original Medicare's biggest structural gap is no out-of-pocket maximum for Parts
 
 Most people fix this with a Medicare Supplement plan, or Medigap. These private plans pay Medicare's cost-sharing: deductibles, coinsurance, copays. Plans are standardized by letter (Plan G and Plan N are popular), so a Plan G from one company covers the same things as Plan G from another. Price is the only real difference.
 
-For a solid breakdown of Medigap options, the *[Medicare Supplement Insurance Guide](https://www.amazon.com/dp/B09B56LG76?tag=contentportfo-20)* is a helpful reference many clients find useful.
+For a solid breakdown of Medigap options, the *[Medicare Supplement Insurance Guide](https://www.amazon.com/dp/B09B56LG76?tag=contentportfo-20)* is a helpful reference.
 
 Beyond Medigap, these gaps trip people up consistently:
 

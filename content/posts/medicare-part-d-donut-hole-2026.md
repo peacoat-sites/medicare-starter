@@ -80,13 +80,6 @@ What does *not* count: your monthly Part D premium (that's separate from drug co
 
 The formulary point is one that catches people off guard constantly. If your drug isn't covered by your plan, every dollar you spend on it is essentially invisible to Medicare's accounting. It doesn't count. This is a strong argument for reviewing your plan's formulary every single Open Enrollment period. That point cannot be stated too firmly.
 
-**A worked example:**
-Margaret, 71, takes Eliquis (apixaban) for atrial fibrillation and two generic medications. Her plan has a $615 deductible. She uses a preferred network pharmacy.
-
-Scenario: Eliquis is on her formulary at Tier 3 coinsurance.
-Action: She hits her deductible by late January, enters initial coverage, and her out-of-pocket spending on all three drugs accumulates month by month.
-Result: She reaches $2,100 in true out-of-pocket costs by mid-April. From mid-April through December 31, she pays nothing for all three covered drugs. Estimated savings versus the old catastrophic structure: roughly $1,800-$2,200 for the year depending on Eliquis pricing at her pharmacy.
-
 ---
 
 ## The Medicare Extra Help Program: If You're Struggling, Please Read This
@@ -107,12 +100,7 @@ Here is the step to take before every Open Enrollment:
 
 Run a comparison using the Medicare Plan Finder tool on Medicare.gov. Plug in every drug you take, the exact doses, and your preferred pharmacy. The tool will show you estimated total annual costs including premiums, deductibles, and expected out-of-pocket drug costs. Use that number, not just the monthly premium, to make your decision. Some people can save meaningful money by switching plans based on this comparison.
 
-**A worked example:**
-Tom, 68, diabetes and high cholesterol, on three generics and one brand-name drug. He's been on the same Part D plan for five years because "it's fine."
-Action: His daughter runs the Medicare Plan Finder comparison in October 2025 during Open Enrollment.
-Result: She finds a different plan, same network pharmacy, that places his brand-name drug at a lower tier. Estimated annual out-of-pocket cost drops from $1,840 to $1,210. He switches. Saves roughly $630 that year just from the tier difference.
-
-Many people in Tom's position skip the comparison because they assume it is not worth the hassle. It almost always is, since a single tier change on one drug can shift a year of costs.
+Many people skip the comparison because they assume it is not worth the hassle. It is usually worth doing, since a single tier change on one drug can shift a year of costs.
 
 ---
 

@@ -39,7 +39,7 @@ Assuming. Every SEP has a specific triggering event. You don't get one because y
 
 ## The Employer Coverage SEP: The One That Matters Most
 
-If you or your spouse has been covered by a group health plan through active employment past age 65, you qualify for a Special Enrollment Period. This is the big one. It's why your neighbor who retired at 70 didn't pay a late penalty even though he "missed" his 65th birthday window.
+If you or your spouse has been covered by a group health plan through active employment past age 65, you qualify for a Special Enrollment Period. This is the big one. It's why someone who retires well after 65 may not owe a late penalty even after "missing" the 65th birthday window.
 
 Two specific conditions matter. Pay attention.
 

@@ -26,7 +26,7 @@ faqs:
     a: "Your existing policy stays in force, but your premium may change because rates are filed state by state. If you move to a state with higher claims costs or different regulations, your insurer can adjust your rate to match their filed rates for your new state. You'll also have the option to shop new plans in your new state, though you'll face underwriting if you're outside a guaranteed issue period."
 ---
 
-Most people have no idea that a 65-year-old woman in Florida can pay nearly three times more for the exact same [Medigap plan](/what-is-a-medigap-plan/) than a 64-year-old woman who signed up just twelve months earlier. Same plan letter. Same benefits. Radically different bill.
+Two people can pay very different premiums for the exact same [Medigap plan](/what-is-a-medigap-plan/). Same plan letter. Same benefits. Different bill.
 
 A common mistake is misunderstanding how insurers actually price [Medicare supplement](/medicare-supplement-plan-g-explained/) plans over time. Insurers use one of three rating methods, and understanding which one applies to your plan can help you make choices that save thousands of dollars over a retirement.
 

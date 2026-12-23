@@ -99,15 +99,11 @@ The math shifts at the extremes. Healthy people who stay healthy save money with
 
 A common mistake is assuming the $0 premium is always a bad deal. It isn't. For a healthy 65-year-old in a major metro with good plan options, Advantage can work well for years. The risk is what happens if your health changes and you want to switch back to Original Medicare: you may face medical underwriting for a Medigap plan and get denied or charged significantly more. That exit ramp gets expensive.
 
-## Three Real-World Cost Scenarios
+## Three Hypothetical Cost Scenarios
 
 **Scenario 1:** Consider a healthy 68-year-old on Original Medicare + Medigap Plan G + Part D. One annual wellness visit, one sick visit, three generic prescriptions. Total annual spending: approximately $5,100. Predictable, manageable, no surprises.
 
-Scenario: Minimal claims, solid supplement coverage. Action: Chose Medigap G at $148/month. Result: Out-of-pocket claims under $300 for the year.
-
 **Scenario 2:** Consider a 73-year-old with Type 2 diabetes, on four prescriptions including one brand-name medication, on a Medicare Advantage plan. Two specialist visits, one ER trip. Total: approximately $6,800, including $45 ER copay, four specialist copays at $40 each, and brand-name drug costs.
-
-Scenario: Chronic condition, Advantage plan. Action: Stayed with Advantage for low premium. Result: Spent $6,800 vs. an estimated $5,600 had he had Medigap G, despite the $0 Advantage premium.
 
 **Scenario 3:** Consider a 79-year-old hospitalized twice in one year (both stays over 60 days apart, triggering two Part A deductible periods), on Original Medicare with no supplement. Total Part A deductibles alone: $3,352. Add Part B coinsurance and Part D costs. Total out-of-pocket year: over $11,000.
 

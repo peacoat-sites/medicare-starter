@@ -80,7 +80,7 @@ The research on whether Medigap is "worth it" is actually mixed, because it depe
 
 Medicare Advantage (Part C) plans are the other route. These private plans replace original Medicare and always include an out-of-pocket maximum, which can be no higher than $9,250 in network for 2026. Many plans set lower limits. That cap is valuable. The tradeoff is that you're usually working within a network and may need referrals, which matters a lot depending on where you live and which doctors you use.
 
-**Scenario → Action taken → Result:** Someone choosing between a $0-premium Medicare Advantage plan and a Medigap Plan G (running about $140/month in a given area) while managing Type 2 diabetes and seeing specialists every few months faces a trade-off. Mapping out projected annual utilization shows the coinsurance exposure under original Medicare alone. The Medigap plan costs about $1,680/year in premiums but effectively eliminates that unpredictable exposure. For someone with frequent specialist visits, Plan G can make sense. The right choice depends on individual health needs and risk tolerance.
+For example, suppose someone with Type 2 diabetes who sees specialists every few months is choosing between a $0-premium Medicare Advantage plan and a Medigap Plan G that costs $140 a month. The Plan G premiums would come to $1,680 a year, in exchange for much more predictable costs for Medicare-covered care. Comparing that with the expected cost sharing and out-of-pocket maximum under the Advantage plan, along with each option's doctor access, would help show which fits. The right choice depends on individual health needs and risk tolerance.
 
 ## Extra Help, Low-Income Subsidies, and Coinsurance Relief Programs
 

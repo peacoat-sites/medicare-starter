@@ -36,7 +36,7 @@ The appeals process is your right. It's written into the law. A well-prepared ap
 
 ## Why Denials Happen (And Why They're Not Always Final)
 
-Medicare denials land for all kinds of reasons. Sometimes it's a billing code that doesn't match the diagnosis. Sometimes a service gets flagged as "not medically necessary" based on automated review. Consider a woman from a small town who was denied a CPAP (Continuous Positive Airway Pressure) machine even though her sleep study showed severe apnea. The denial letter cited "insufficient documentation." Her doctor's notes were right there in the file. We requested a Redetermination, her doctor wrote two paragraphs clarifying the medical necessity, and the denial was reversed within 60 days. No lawyer, no complicated forms. Just persistence and the right paperwork.
+Medicare denials land for all kinds of reasons. Sometimes it's a billing code that doesn't match the diagnosis. Sometimes a service gets flagged as "not medically necessary" based on automated review.
 
 The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) reports that denial reversal rates vary significantly by type, but the consistent finding across years of data is that beneficiaries who appeal often win, and beneficiaries who don't appeal almost never do. That math alone should change how you look at a denial letter.
 

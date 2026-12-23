@@ -70,7 +70,7 @@ That last row trips people up constantly. COBRA coverage after you leave a job d
 
 ## The COBRA Trap and Other Classic Mistakes
 
-The scenarios below show real outcomes so the stakes are obvious.
+The hypothetical scenarios below show how these mistakes can play out, so the stakes are obvious.
 
 **Scenario 1: Retired to COBRA, delayed Part B**
 Consider a 65-year-old who leaves a job at a 500-employee company and chooses COBRA. She assumes COBRA extends her Special Enrollment Period. It doesn't. She delays Part B for 18 months. → She owes a permanent 10% penalty on her Part B premium, roughly an extra $20/month for the rest of her life. Over 20 years, that's $4,800 in unnecessary costs.

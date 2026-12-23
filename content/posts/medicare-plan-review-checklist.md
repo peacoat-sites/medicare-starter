@@ -50,7 +50,7 @@ Start by going to [Medicare.gov's plan finder tool](https://www.medicare.gov/pla
 
 Prior authorization means your doctor has to get the plan's permission before you can fill the prescription. Step therapy means the plan wants you to try a cheaper drug first. Both can delay treatment and add stress you don't need.
 
-One specific thing only someone who's done this will tell you: the formulary tool on Medicare.gov is updated for the upcoming year in October, not September. So your September review should focus on your current plan's formulary documents (available on your plan's website) and the next-year changes listed in the ANOC. Don't wait for October to start this piece.
+The plan compare tool on Medicare.gov is updated for the upcoming year in October, not September. So your September review should focus on your current plan's formulary documents (available on your plan's website) and the next-year changes listed in the ANOC. Don't wait for October to start this piece.
 
 Consider a hypothetical patient taking Eliquis (apixaban) for atrial fibrillation. Her 2025 plan covered it at Tier 3. She notices in her ANOC that it is moving to Tier 4 in 2026, which would raise her cost from roughly $47 per fill to $115. By switching to a plan where it stays Tier 3, she would save an estimated $816 over the year.
 

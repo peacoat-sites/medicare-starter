@@ -80,7 +80,7 @@ A few scenarios worth walking through, because the abstract stuff only goes so f
 
 **Scenario 2:** Consider a 68-year-old who moves from Miami to Tallahassee and keeps an Aetna MA HMO plan, not realizing the plan's network coverage is county-specific. Most of her existing doctors don't have contracts in her new county. → She's locked in until Open Enrollment in October, which is four months away. → She qualifies for an SEP based on change of residence and switches to a local plan with a broader provider network in her new area. She saved months of out-of-network costs by knowing to ask.
 
-**Scenario 3:** A couple from suburban Philadelphia both enrolled in a regional BlueCross MA HMO because it had a $0 premium. When the husband needed a knee replacement, the hospital their orthopedic surgeon operated out of had just been dropped from the network. → By invoking continuity-of-care protections and documenting the active treatment plan in writing, they secured coverage at in-network rates for the surgery, saving an estimated $4,200 in cost-sharing.
+**Scenario 3:** For example, suppose a couple enrolls in a regional MA HMO with a $0 premium, and before one of them has a scheduled knee replacement, the hospital where the orthopedic surgeon operates is dropped from the network. → They would want to ask the plan about continuity-of-care protections and document the active treatment plan in writing, to request in-network cost-sharing for the surgery.
 
 ## Checking a Network Before You Commit
 

@@ -15,7 +15,7 @@ slug: "medicare-glp-1-bridge-who-qualifies-for-the-50-weight-loss-drugs"
 affiliate_disclosure: true
 ---
 
-My phone has been ringing since July 1st. Seniors, caregivers, plan brokers, all asking the same thing: "I heard Medicare is covering Wegovy for $50 a month. Is that real?" It is real. But the details matter enormously right now, and a lot of people are already hitting walls they didn't see coming.
+Is Medicare really covering Wegovy for $50 a month? It is real. But the details matter enormously, and some people may run into requirements they didn't see coming.
 
 The Medicare GLP-1 Bridge launched July 1, 2026, and it's a big deal. For years, Medicare was legally prohibited from covering weight-loss drugs. That changed with recent legislation, and CMS (the Centers for Medicare & Medicaid Services, the agency that runs Medicare) moved quickly to stand up this Bridge program as a stopgap while longer-term coverage models get sorted out. The program runs through December 31, 2027, and right now it's the only Medicare pathway for getting Wegovy, Zepbound, or Foundayo covered for weight loss. For Part D enrollees wondering whether this applies to them, here's what you actually need to know.
 

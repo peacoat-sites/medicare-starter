@@ -113,8 +113,6 @@ Florida is not one market. It's more like four or five separate insurance enviro
 
 **The Panhandle** sits in an interesting spot. Counties like Escambia and Leon have decent coverage, but some rural Panhandle counties look more like rural Georgia than Miami. Check your specific county.
 
-Worked example: A 68-year-old retiree in Sarasota, managing Type 2 diabetes and taking three name-brand medications, was on an Original Medicare plus Plan G combination, paying $178/month for her Medigap plan plus separate Part D drug coverage of about $55/month. She compared those costs against a local Humana PPO Advantage plan that covered her same drugs, included her endocrinologist in-network, and carried a $0 premium. She switched. First-year savings were roughly $2,500, and she kept her same specialist. Not everyone gets that result, but it's real.
-
 ---
 
 ## The Prescription Drug Trap (And How to Avoid It)

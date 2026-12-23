@@ -1013,8 +1013,8 @@ Write with the judgment and practical detail of an experienced practitioner, wit
             "concrete and valuable, not a bare restatement of the keyword. Lead with the substance or a "
             "genuine answer where it fits. Never invent a specific statistic, percentage, or dollar "
             "savings figure -- you do not have the article's data yet, so any such number would be "
-            "fabricated; a count of items ('5 Options', '3 Signs') is fine since it just describes "
-            "the list. No em dashes, no clickbait, no year unless essential. "
+            "fabricated; the same goes for a count of items ('5 Options', '7 Steps'), because you "
+            "have not seen how many the article lists. No em dashes, no clickbait, no year unless essential. "
             "Never claim or imply that a professional wrote, reviewed, approved, or recommends the article (no 'A Vet\'s Guide', "
             "'Therapist\'s Guide', 'Vet-Approved', 'Doctor-Recommended', 'Expert-Reviewed'). "
             'Example: keyword \'average whiplash settlement\' -> \'Whiplash Settlements: What Insurers Actually Pay\'.", '

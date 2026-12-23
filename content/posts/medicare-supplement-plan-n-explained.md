@@ -105,7 +105,7 @@ Buying a Medigap plan doesn't have to be complicated, but it does require some t
 
 **Step 5: Review the carrier's financial stability.** Look for a carrier with an A.M. Best financial strength rating of A or better. You want a company that will be paying claims reliably for decades.
 
-**Step 6: Reach out to your local SHIP counselor.** The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased counseling from trained volunteers in every state. A SHIP counselor can review your specific quotes and situation without trying to sell you anything. This step alone has saved clients from costly mistakes.
+**Step 6: Reach out to your local SHIP counselor.** The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, unbiased counseling from trained volunteers in every state. A SHIP counselor can review your specific quotes and situation without trying to sell you anything. This step can help you avoid costly mistakes.
 
 **Step 7: Submit your application.** Once you've chosen a carrier, the application is usually straightforward. You'll provide your Medicare information, confirm your Part B effective date, and set up premium payment. Coverage typically begins the first of a month.
 
@@ -115,14 +115,10 @@ Buying a Medigap plan doesn't have to be complicated, but it does require some t
 
 ---
 
-### Question?
-
 ## Sources
 
 - [AARP Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
-
-*Submit your question via email or chat.*
 
 ---
 

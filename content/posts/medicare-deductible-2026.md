@@ -65,9 +65,7 @@ Medicare's own summary documents don't always make the "per benefit period" lang
 After you pay the Part A deductible, days 1 through 60 of a hospital stay carry no daily coinsurance. Days 61 through 90 come with a daily coinsurance charge of $434 per day. Days beyond that, if you ever get into what Medicare calls "lifetime reserve days," cost $868 per day. Those numbers are 2026 figures and they do adjust annually.
 
 **Worked example:**
-Frank, age 72, is admitted for pneumonia and stays 5 days. He hasn't been hospitalized in over 60 days.
-Action: He owes the full $1,736 Part A deductible for the benefit period.
-Result: Medicare pays the rest of his covered hospital costs for that stay. If he's readmitted for a separate condition 45 days later, no new deductible applies because his first benefit period is still open.
+For example, suppose you are admitted for pneumonia, stay 5 days, and have not been in a hospital or skilled nursing facility in the past 60 days. You would owe the $1,736 Part A deductible for that benefit period. If you were readmitted 45 days after going home, even for a separate condition, no new deductible would apply because the first benefit period would still be open.
 
 ---
 
@@ -80,9 +78,7 @@ The catch with Part B isn't the deductible itself. It's the 20% coinsurance that
 For example, in a moderately bad health year with two specialist visits, one outpatient surgery, and some physical therapy, the Part B deductible becomes almost a rounding error. The coinsurance is typically the real variable.
 
 **Worked example:**
-Maria, age 68, has outpatient knee surgery in March 2026. Total Medicare-approved amount: $8,400.
-Action: She pays her $283 deductible (already met earlier in the year), then 20% of $8,400.
-Result: Maria owes $1,680 in coinsurance. With a Medigap Plan G policy, that $1,680 is covered. Plan G does not cover the Part B deductible, so her $283 deductible was her own cost. Net out-of-pocket: $283 instead of $1,963.
+For example, suppose you have outpatient knee surgery with a Medicare-approved amount of $8,400, and you already met the $283 Part B deductible earlier in the year. Your 20% coinsurance would be $1,680. A Medigap Plan G policy would cover that $1,680, but not the $283 deductible, so your share of these two costs would be $283 instead of $1,963, not counting premiums.
 
 ---
 
@@ -109,9 +105,7 @@ The Part A deductible is covered by most Medigap plans, including G and N. That'
 Medigap policies do not cover Part D costs at all. That's a separate policy.
 
 **Worked example:**
-Robert, 74, enrolled in Medicare in 2018 and has a Medigap Plan F. He's hospitalized twice in 2026, with each admission separated by more than 60 days.
-Action: His Plan F covers both $1,736 Part A deductibles and all the Part B deductible and coinsurance.
-Result: Robert's out-of-pocket costs for both hospitalizations: $0 for the covered services (beyond his premium). Total deductibles that would have applied: $3,472. Whether the premium pays off depends on how much care he uses in a given year. New enrollees can't replicate this with Plan F, but Plan G gets close.
+For example, suppose you enrolled in Medicare in 2018, have a Medigap Plan F, and are hospitalized twice in 2026, more than 60 days apart. Plan F would cover both $1,736 Part A deductibles ($3,472 total) as well as the Part B deductible and coinsurance, leaving $0 out of pocket for covered services beyond your premium. Whether the premium pays off depends on how much care you use in a given year. New enrollees can't buy Plan F, but Plan G gets close.
 
 ---
 

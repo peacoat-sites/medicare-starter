@@ -25,9 +25,9 @@ author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
 lastmod: 2026-11-26
 ---
-Your neighbor paid almost nothing out of pocket after her knee replacement. Your cousin paid thousands for the exact same surgery. Both have Medicare. Same program, wildly different bills.
+For example, suppose two people with Medicare have the same knee replacement surgery, and one pays far less out of pocket than the other. Same program, very different bills.
 
-The difference usually comes down to one thing: your neighbor had a Medigap plan. Your cousin didn't.
+One possible reason for a difference like that is supplement coverage: suppose the first person has a Medigap plan and the second doesn't.
 
 ## What Medigap Actually Is (And What People Get Wrong About It)
 

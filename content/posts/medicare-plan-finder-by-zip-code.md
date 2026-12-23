@@ -80,7 +80,7 @@ You can choose any stand-alone Part D plan regardless of where you got your Medi
 
 When comparing Part D plans, watch for three numbers: the monthly premium, the annual deductible, and the drug tier your medications fall into. A plan with a $12-a-month premium might have a $615 deductible (the standard maximum deductible, which CMS adjusts each year) that applies before your drug benefits kick in. A plan with a $35 monthly premium might waive the deductible entirely. Do the math before you assume cheaper is better.
 
-Consider a hypothetical man in rural Tennessee who takes two medications, both brand-name. He found a Part D plan with a $14 monthly premium. When we entered his drugs, the Plan Finder estimated $2,800 in annual drug costs under that plan. A different plan in his zip code at $31 a month estimated $1,100 in annual drug costs because it had negotiated better pricing for one of his specific medications. Switching would save roughly $1,500 in a year, even after paying the higher premium. That's the drug cost comparison feature doing exactly what it's supposed to do.
+For example, suppose someone takes two brand-name medications and is comparing a plan with a $14 monthly premium against one with a $31 monthly premium. The second plan would cost $204 more in premiums over a year, but if it had better pricing on one of those drugs and cut drug costs by more than $204, it would be the cheaper choice overall. The Plan Finder's drug cost comparison is designed to show that difference.
 
 ## A Few Things Medicare.gov's Tool Won't Tell You
 

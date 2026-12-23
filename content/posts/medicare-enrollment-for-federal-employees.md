@@ -70,9 +70,6 @@ Here's the practical calculus. Many FEHB plans have a sweetener specifically for
 
 Example: Consider a hypothetical federal retiree who has a $3,500 knee replacement surgery. Without Medicare Part B, her FEHB plan pays 75% after a $350 deductible, leaving her with around $1,225 out of pocket. With Medicare Part B as primary, Medicare covers 80% of the approved amount, and her FEHB plan picks up nearly all the remainder. Her out-of-pocket costs drop to close to $0.
 
-Action taken: Enrolled in Part B at 65 during Initial Enrollment Period.
-Result: Annual out-of-pocket maximum essentially eliminated for major medical events.
-
 The break-even math depends on your specific FEHB plan, your health status, and how much healthcare you actually use. If you're generally healthy and your FEHB plan has strong coverage, the roughly $2,220 annual Part B premium might exceed what you'd save in cost-sharing for a few years. The research here is mixed for low-utilizers. But once you factor in that a single hospitalization or outpatient surgery can easily trigger four-figure cost-sharing, most retirees come out ahead with Part B.
 
 For personalized help running these numbers, your state's SHIP counselors (you can find them at [shiphelp.org](https://www.shiphelp.org/)) offer free, unbiased guidance. They're not selling anything, so they're a good first stop before you decide.

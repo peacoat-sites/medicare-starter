@@ -66,7 +66,7 @@ Medicare Supplement plans (also called Medigap) are private insurance policies t
 
 For people under 65 on Medicare due to disability? Federal law does not require insurers to sell you a Medigap policy at all. States can, and some do, require insurers to offer at least one Medigap plan to under-65 beneficiaries. But only some states have this protection, and the rules vary enormously. Some states require coverage but allow much higher premiums. Some only require coverage of one specific plan type.
 
-Consider Maria, a hypothetical 38-year-old with multiple sclerosis in a state with no under-65 Medigap protections. She'd accumulated significant out-of-pocket costs because she couldn't get a supplemental plan and was managing cost-sharing on her own. When she turned 65, she immediately enrolled in a Medigap Plan G during her Open Enrollment Period and her financial exposure dropped dramatically. But she'd spent 11 years with no supplemental coverage first. That's the reality for a lot of people.
+For example, suppose someone qualifies for Medicare at 54 because of multiple sclerosis and lives in a state with no under-65 Medigap protections. If no insurer will sell that person a supplement plan, they could be managing Medicare's cost-sharing without one for 11 years, until the Medigap Open Enrollment Period at 65.
 
 To find out what your state requires, contact your State Health Insurance Assistance Program (SHIP), which you can locate through [Medicare.gov's SHIP locator](https://www.shiphelp.org/). The counseling is free.
 
@@ -89,7 +89,7 @@ Part D, Medicare's prescription drug program, is optional. You choose a stand-al
 
 Someone who gets Medicare at age 40 and skips Part D will pay a penalty that continues across potentially decades of enrollment. Don't make that call.
 
-Worked example: A 44-year-old woman on SSDI decided Part D wasn't worth it since she only took two generic medications. She went 36 months without creditable coverage. Her penalty was calculated as 1% of the national base beneficiary premium ($38.99 in 2026) per uncovered month, so 36% of $38.99, about $14.00 (rounded to the nearest $0.10), added to her monthly premium permanently. That's an extra $14.00 every single month, every year, for the rest of her [Medicare enrollment](/medicare-enrollment-at-65/). Over 20 years: more than $3,300 in penalties for skipping a plan that would have cost her far less than that.
+For example, suppose a 44-year-old on SSDI skips Part D because she takes only two generic medications, and goes 36 months without creditable coverage before enrolling. The penalty is 1% of the national base beneficiary premium ($38.99 in 2026) per uncovered month, so it would be 36% of $38.99, or about $14.00 (rounded to the nearest $0.10), added to her monthly premium on top of the plan's own cost for her [Medicare enrollment](/medicare-enrollment-at-65/).
 
 The system is complicated, and pretending otherwise does not help. But the most expensive thing a younger Medicare beneficiary can do is assume the rules that apply to their retired neighbor also apply to them, because often they don't. If you're not sure where to start, the SHIP program in your state offers free one-on-one counseling from trained volunteers, and it's one of the best-kept secrets in Medicare. Use it.
 

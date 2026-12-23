@@ -30,7 +30,7 @@ lastmod: 2026-12-21T16:00:00Z
 
 **A Medicare plan comparison should rank plans by total estimated annual cost, not monthly premium, and the right choice depends on your health, medications, and doctors.** Original Medicare has no out-of-pocket maximum, while Medicare Advantage plans cap yearly spending (as high as $9,250 in-network in 2026). A $0-premium plan can cost more than a higher-premium plan in a bad year, though for a healthy person the reverse can be true.
 
-The rest of the article covers the cost numbers to compare, how to use the Medicare.gov Plan Finder and model both a typical year and a bad year, and three worked examples. It also covers easily forgotten costs such as networks and dental coverage, and where to get free help from SHIP counselors.
+The rest of the article covers the cost numbers to compare, how to use the Medicare.gov Plan Finder and model both a typical year and a bad year, and a worked example. It also covers easily forgotten costs such as networks and dental coverage, and where to get free help from SHIP counselors.
 
 ## The Numbers That Actually Matter (And the Ones That Don't)
 
@@ -79,10 +79,9 @@ For free, unbiased help, a SHIP counselor can walk through the same comparison u
 | --- | --- | --- |
 | Monthly Premium | $235 ($198 Medigap + $37 Part D) | $0 |
 | Annual Premium Cost | $2,820 | $0 |
-| Typical Year Out-of-Pocket (Carol's example) | ~$283 (Part B deductible; Plan G covers most other costs) | Varies; heavy specialist use can push this toward the $7,900 max |
+| Typical Year Out-of-Pocket (excluding premiums) | ~$283 (Part B deductible; Plan G covers most other costs) | Varies; heavy specialist use can push this toward the $7,900 max |
 | Out-of-Pocket Maximum | N/A (Plan G covers costs) | $7,900 |
 | Worst-Case Annual Cost | ~$3,103 | ~$7,900 |
-| Typical Year Out-of-Pocket (Robert's example) | ~$2,820 (premiums only) | ~$340 (copays + drugs) |
 
 This is the step most comparison articles gloss over, so the details here are specific.
 
@@ -92,19 +91,9 @@ One more step the Plan Finder won't fully handle: modeling a bad year.
 
 Look at the plan's out-of-pocket maximum and ask yourself: if I hit that number this year, what does my total annual cost look like? Add the out-of-pocket max to your annual premiums. That's your worst-case cost under that plan. Compare that number across your finalist plans. Sometimes a plan with a higher monthly premium is dramatically cheaper in a bad year because its out-of-pocket cap is $2,000 lower.
 
-**Worked example 1:**
+For example, suppose someone who sees specialists often is comparing a $0-premium Medicare Advantage plan that has a $7,900 out-of-pocket maximum with Original Medicare plus a Plan G Medigap policy ($198/month) and a Part D plan ($37/month). The second option would cost $2,820 a year in premiums, or about $3,103 with the $283 Part B deductible, before drug costs. A bad year on the Advantage plan could reach $7,900. Someone who rarely needs care, however, might pay far less with the Advantage plan, as long as its network restrictions are acceptable.
 
-Situation: Carol, 69, in suburban Ohio, takes three daily medications and sees her cardiologist and endocrinologist regularly.
-Action: She compared a $0-premium Medicare Advantage plan (out-of-pocket max: $7,900) against Original Medicare plus a Plan G Medigap supplement ($198/month) and a Part D plan ($37/month).
-Result: In a typical healthy year, the Advantage plan saved her roughly $2,820 in premiums. But when she ran the bad-year scenario, her worst-case cost under Original Medicare plus Plan G was about $3,103 total (the $2,820 in premiums plus the $283 Part B deductible, since Plan G covers most other costs). Her worst case under the Advantage plan was $7,900 (its out-of-pocket maximum), and she would reach that level far more easily with her specialist visits. The "free" plan wasn't free at all.
-
-**Worked example 2:**
-
-Situation: Robert, 72, relatively healthy, takes only a blood pressure medication, sees one primary care doctor twice a year.
-Action: He compared the same plan types as Carol.
-Result: In his actual usage pattern, the $0-premium Advantage plan cost him about $340 in copays and drug costs all year. Original Medicare plus Plan G cost him $2,820 in premiums with minimal additional out-of-pocket. The Advantage plan was the right financial call for him, as long as he's comfortable with the network restrictions.
-
-See the difference? Same plan types, completely different right answers. This is why blanket advice is useless here.
+The same plan types can lead to completely different right answers. This is why blanket advice is useless here.
 
 Start comparing your own numbers using Medicare's official Plan Finder at [Medicare.gov](https://www.medicare.gov/), which lets you enter your specific drugs and see estimated total annual costs.
 
@@ -131,12 +120,6 @@ Here's something that should be more widely known: free, unbiased Medicare couns
 SHIP is worth a call before you choose a plan. Counselors can walk you through the Plan Finder, help you understand your specific plan documents, and flag costs you might have missed. Bring your medication list and any plan documents you are considering.
 
 SHIP is also underused. Appointments are often available within a week or two, and they're completely free, so there is little reason to wait until the enrollment deadline to ask.
-
-**Worked example 3:**
-
-Situation: Margaret, 67, recently widowed, newly Medicare-eligible, overwhelmed by the options in her county in Tennessee.
-Action: She scheduled a SHIP appointment. The counselor spent 90 minutes with her, entered her eight medications into the Plan Finder, and compared her realistic annual costs across six plans.
-Result: The plan she'd been about to pick based on a TV commercial would have cost her thousands more per year in drug costs than the plan she ultimately enrolled in. Same benefit structure. Very different formulary.
 
 Build your short list of plans to compare before your SHIP appointment using the [Medicare.gov](https://www.medicare.gov/) Plan Finder, then bring your questions to the counselor.
 
