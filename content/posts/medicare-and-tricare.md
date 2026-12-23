@@ -242,6 +242,12 @@ No additional premium beyond your Medicare Part B payment ($202.90/month standar
 
 No. TRICARE Prime isn't available to Medicare-eligible beneficiaries. You transition to TRICARE for Life. If you're not yet eligible for Medicare, you can stay on Prime until you turn 65.
 
+## Further reading
+
+- [When to Sign Up for Medicare (Medicare.gov)](https://www.medicare.gov/basics/get-started-with-medicare/sign-up)
+- [How to Avoid Late Enrollment Penalties (Medicare.gov)](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties)
+- [What Part B Covers (Medicare.gov)](https://www.medicare.gov/what-medicare-covers/what-part-b-covers)
+
 ---
 
 *Photo by [Vlada Karpovich](https://www.pexels.com/@vlada-karpovich) on Pexels*
