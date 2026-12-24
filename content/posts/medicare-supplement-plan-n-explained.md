@@ -18,7 +18,7 @@ faqs:
  - q: "Is Plan N available in all 50 states?"
    a: "Plan N is available in most states, but Massachusetts, Minnesota, and Wisconsin have their own standardized Medigap systems that work differently from the rest of the country. If you live in one of those three states, work with a local broker who knows the state-specific options. In all other states, Plan N should be available from multiple carriers."
  - q: "Are there any situations where Plan N is clearly the wrong choice?"
-   a: "Yes. If you regularly see providers who don't accept Medicare assignment, Plan N's lack of excess charge coverage can turn into real out-of-pocket expenses. Also, if you find yourself visiting the doctor frequently, say 12 or more times a year, the $20 copays can accumulate until they approach or exceed the premium savings over Plan G. Run the math for your actual usage pattern. There's no shame in choosing the more comprehensive plan if the numbers support it. The reality about Plan N is that it's a strong plan for the right person, and a poor fit for someone else. What makes i"
+   a: "Yes. If you regularly see providers who don't accept Medicare assignment, Plan N's lack of excess charge coverage can turn into real out-of-pocket expenses. Also, if you find yourself visiting the doctor frequently, say 12 or more times a year, the $20 copays can accumulate until they approach or exceed the premium savings over Plan G. Run the math for your actual usage pattern. There's no shame in choosing the more comprehensive plan if the numbers support it. The reality about Plan N is that it's a strong plan for the right person, and a poor fit for someone else."
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"

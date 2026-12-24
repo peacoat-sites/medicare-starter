@@ -724,6 +724,9 @@ def _llm(_batch: bool = True, **kw):
             print(f"    [llm] batch unavailable ({e}); standard call")
     if msg is None or not any(getattr(c, "type", "") == "text" for c in msg.content):
         msg = client.messages.create(**kw)
+    if msg.stop_reason == "max_tokens" and kw["max_tokens"] < 16000:
+        print(f"    [llm] reply cut off at {kw['max_tokens']} tokens, asking again with more room")
+        msg = client.messages.create(**{**kw, "max_tokens": 16000})
     u = msg.usage
     print(f"    [llm] {model} batch={used_batch} in={u.input_tokens} out={u.output_tokens}")
     return types.SimpleNamespace(content=[c for c in msg.content if getattr(c, "type", "") == "text"],
@@ -987,7 +990,7 @@ Write with the judgment and practical detail of an experienced practitioner, wit
 
     msg = _llm(
         model=_draft_model(site_config.get("repo", "")),
-        max_tokens=4000,
+        max_tokens=8000,
         system=system_prompt,
         messages=[{"role": "user", "content": user_prompt}]
     )
@@ -1255,6 +1258,15 @@ def _strip_faq_body(content):
     top-level heading, an hr, the photo credit, or end — so closing prose/credits survive."""
     return _FAQ_STRIP_RE.sub('\n', content, count=1)
 
+def _whole_sentences(t, limit=600):
+    """Shorten to the last full sentence inside the limit, never mid-sentence."""
+    if len(t) <= limit:
+        return t
+    ends = [m.end() for m in re.finditer(r"[.!?][\"')\]]*(?=\s)", t)]
+    fit = [e for e in ends if e <= limit]
+    return t[:fit[-1]] if fit else (t[:ends[0]] if ends else t)
+
+
 def _extract_faqs(body):
     """Extract FAQ Q&A pairs (### Question? + answer) from article body for FAQPage schema."""
     import re as _re
@@ -1273,7 +1285,7 @@ def _extract_faqs(body):
                     break
                 if ln: ans.append(ln)
                 i += 1
-            a = _sm(" ".join(ans))[:600]
+            a = _whole_sentences(_sm(" ".join(ans)))
             if q and len(a) > 20:
                 faqs.append((q.replace('"', "'"), a.replace("\\", "").replace('"', "'")))
         else:
@@ -1552,9 +1564,8 @@ def _intent_dup(candidate: str, existing) -> str:
     if not existing or not candidate:
         return ''
     try:
-        client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
-        msg = client.messages.create(
-            model="claude-haiku-4-5-20251001", max_tokens=150,
+        msg = _llm(
+            _batch=False, model="claude-haiku-5-5", max_tokens=1000,
             messages=[{"role": "user", "content": (
                 "Existing articles on a website (URL slugs, one per line):\n" + "\n".join(existing) +
                 f"\n\nProposed new article: \"{candidate}\"\n\n"
@@ -1674,7 +1685,7 @@ Structure:
 
     try:
         wmsg = _llm(
-            model=WRITER_MODEL, max_tokens=4000, system=system,
+            model=WRITER_MODEL, max_tokens=8000, system=system,
             messages=[{"role": "user", "content": user}],
         )
     except Exception as e:
@@ -1938,7 +1949,7 @@ def publish_site(site_name: str, count: int):
     # Intent-duplicate guard: skip keywords whose reader question an existing article already answers
     to_publish, _pool, _checks = [], set(published), 0
     for _kw in unpublished:
-        if len(to_publish) >= count or _checks >= count + 10:
+        if len(to_publish) >= count or _checks >= count + 25:
             break
         _checks += 1
         _m = _intent_dup(_kw.get("keyword", ""), _pool)

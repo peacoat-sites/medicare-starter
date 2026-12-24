@@ -10,7 +10,7 @@ slug: "plan-g-vs-plan-n-medicare-supplement"
 affiliate_disclosure: true
 faqs:
  - q: "Can I switch from Plan N to Plan G later if my health needs change?"
-   a: "You can try to switch, but there's a catch. After your Open Enrollment Period ends, most states allow insurers to require medical underwriting before approving a switch between Medigap plans. If you've developed significant health issues, you might be declined. A few states, including Connecticut and New York, have stronger protections that allow year-round switching without underwriting, but most don't. This is one reason some people start with Plan G when they're younger and healthier, even if it costs more, rather than getting locked into Plan N when switching later becomes"
+   a: "You can try to switch, but there's a catch. After your Open Enrollment Period ends, most states allow insurers to require medical underwriting before approving a switch between Medigap plans. If you've developed significant health issues, you might be declined. A few states, including Connecticut and New York, have stronger protections that allow year-round switching without underwriting, but most don't."
  - q: "Does Plan N still cover me if I go to the emergency room but don't get admitted?"
    a: "Yes, Plan N covers ER visits, but you'll owe a copay of up to $50. If the ER visit results in an inpatient admission, that copay is waived. So if you go to the ER for chest pain and get admitted overnight, you pay nothing for the ER visit itself under Plan N. If you're treated and sent home, you could owe up to $50."
  - q: "What's the difference between Plan G and Plan G High Deductible?"

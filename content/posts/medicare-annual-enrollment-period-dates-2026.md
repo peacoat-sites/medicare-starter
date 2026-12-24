@@ -10,7 +10,7 @@ slug: "medicare-annual-enrollment-period-dates"
 affiliate_disclosure: true
 faqs:
  - q: "What if I miss the December 7, 2026 deadline?"
-   a: "If you miss the AEP deadline, your options narrow considerably. You'll generally stay in your current plan through December 31, 2027. There is a separate period called the Medicare Advantage Open Enrollment Period, which runs January 1 through March 31 each year. During that window, if you're already enrolled in a Medicare Advantage plan, you can switch to a different Advantage plan or drop Advantage and return to Original Medicare (and join a Part D plan). But you can't use it to join Advantage for the first time. Outside of these windows, you'd need to qualify for a Special Enrollment Period"
+   a: "If you miss the AEP deadline, your options narrow considerably. You'll generally stay in your current plan through December 31, 2027. There is a separate period called the Medicare Advantage Open Enrollment Period, which runs January 1 through March 31 each year. During that window, if you're already enrolled in a Medicare Advantage plan, you can switch to a different Advantage plan or drop Advantage and return to Original Medicare (and join a Part D plan). But you can't use it to join Advantage for the first time."
  - q: "Can I make multiple changes during AEP, or does my first choice lock me in?"
    a: "You can change your mind as many times as you like before December 7. If you enroll in Plan A on October 20 and then decide Plan B is a better fit on November 10, you can enroll in Plan B and that will supersede the earlier enrollment. Only the last enrollment you make before the deadline takes effect on January 1."
  - q: "Do I need to do anything if I'm happy with my current plan?"
