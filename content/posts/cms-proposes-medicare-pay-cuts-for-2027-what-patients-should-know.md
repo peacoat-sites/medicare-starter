@@ -3,7 +3,7 @@ title: "CMS Proposes Medicare Pay Cuts for 2027: What Patients Should Know"
 date: 2026-07-15T15:43:17.544837+00:00
 lastmod: 2026-11-26
 draft: false
-description: "CMS proposes significant Medicare payment cuts for 2027. Learn how these changes may affect your healthcare costs, coverage options, and access to medical servi"
+description: "CMS proposes significant Medicare payment cuts for 2027. Learn how these changes may affect your healthcare costs and coverage options."
 image: "/img/heroes/6129035.jpg"
 categories: ["trending"]
 tags: ["policy changes", "part b", "out-of-pocket costs"]

@@ -1,5 +1,5 @@
 ---
-title: "Plan F Medicare Supplement: Coverage And Enrollment Options"
+title: "Plan F Medicare Supplement: Coverage and Enrollment Options"
 date: 2026-12-23T19:58:31.224298+00:00
 draft: false
 description: "Learn about Medicare supplement Plan F availability, what it covers, and how to enroll. Understand your options for comprehensive supplemental coverage."

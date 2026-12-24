@@ -2,7 +2,7 @@
 title: "What Part B Really Covers Under Medicare"
 date: 2026-05-24T20:16:13.665636+00:00
 draft: false
-description: "Learn what Medicare Part B covers, including doctor visits, outpatient care, and preventive services, plus costs, eligibility, and how to enroll in this medical"
+description: "Learn what Medicare Part B covers, including doctor visits, outpatient care, and preventive services, plus costs and how to enroll."
 image: "/img/heroes/5439398.jpg"
 categories: ["Medicare Basics"]
 tags: ["part b", "preventive care", "original medicare"]

@@ -733,6 +733,26 @@ def _llm(_batch: bool = True, **kw):
                                  usage=u, stop_reason=msg.stop_reason)
 
 
+def _clip_desc(t: str, limit: int = 160) -> str:
+    """Shorten a meta description without stopping mid-sentence."""
+    import re
+    t = " ".join((t or "").split())
+    if len(t) <= limit:
+        return t
+    cut = t[:limit + 1]
+    ends = [m.end() for m in re.finditer(r"[.!?](?=\s|$)", cut)]
+    if ends and ends[-1] >= 70:
+        return cut[:ends[-1]]
+    cut = cut[:limit].rsplit(" ", 1)[0]
+    i = max(cut.rfind(", "), cut.rfind("; "))
+    if i >= 90:
+        cut = cut[:i]
+        j = cut.rfind(", ")
+        if j > 0 and len(cut[j + 2:].split()) <= 5 and not re.search(r"\b(and|or)\b", cut[j:]):
+            cut = cut[:j] + " and " + cut[j + 2:]
+    return re.sub(r"(?:[\s,;:]+(?:and|or|the|a|an|to|of|for|with|in|on|your|that|so|how|what|by|from))+$", "", cut).rstrip(" ,;:") + "."
+
+
 def _pick_tags(title: str, description: str) -> list:
     """2-4 reader-facing tags from the site's fixed vocabulary (data/tag_vocab.json)."""
     try:
@@ -1048,7 +1068,7 @@ Write with the judgment and practical detail of an experienced practitioner, wit
         _lines = [l.strip().strip('"').strip("'") for l in _raw.split("\n") if l.strip()]
         _clean = [l for l in _lines if not re.search(r"meta description|character range|^here\b|^sure\b|^certainly\b", l, re.I)]
         description = (_clean[0] if _clean else (_lines[0] if _lines else _raw))
-    description = description.strip().strip('"').strip("'")[:160]
+    description = _clip_desc(description.strip().strip('"').strip("'"))
     if not image_query:
         image_query = _derive_image_query(keyword)
 
@@ -1188,6 +1208,23 @@ _LINK_WEAK = {"make", "makes", "sense", "real", "work", "works", "working", "tha
               "start", "stop", "keep", "find", "use", "using", "long", "last", "time", "times", "day", "days", "week",
               "weeks", "month", "months", "year", "years", "first", "next", "more", "less", "most", "right", "good",
               "better", "without", "during", "between", "should", "people", "things", "ways", "often", "now", "one", "two"}
+
+def _live_slugs(published) -> set:
+    """Addresses of pages that are actually live, so links never point at an unpublished draft."""
+    import re
+    from pathlib import Path
+    folder = Path(__file__).resolve().parent.parent / "content" / "posts"
+    if not folder.is_dir():
+        return set(published)
+    live = set()
+    for p in folder.glob("*.md"):
+        head = p.read_text(encoding="utf-8", errors="replace").split("\n---", 1)[0]
+        if p.stem == "_index" or re.search(r"^draft:\s*true", head, re.M | re.I):
+            continue
+        m = re.search(r'^slug:\s*["\']?([^"\'\n]+?)["\']?\s*$', head, re.M)
+        live.add(m.group(1) if m else p.stem)
+    return live
+
 
 def _inject_internal_links(content: str, published, url_prefix: str = "/", max_links: int = 3) -> str:
     # Anchor must cover >=70% of the target slug's IDF-weighted words (so generic phrases like
@@ -1703,7 +1740,7 @@ Structure:
             model="claude-haiku-4-5-20251001", max_tokens=80,
             messages=[{"role": "user", "content": f"Write a 140-155 character SEO meta description for an article titled '{title}'. Plain text, no quotes."}],
         )
-        description = dmsg.content[0].text.strip().replace('"', "'")[:160]
+        description = _clip_desc(dmsg.content[0].text.strip().replace('"', "'"))
     except Exception:
         description = (brief.get("angle", "") or title)[:155]
 
@@ -2036,7 +2073,7 @@ def publish_site(site_name: str, count: int):
             _prefix = "/posts/" if "gamedev" in repo else "/"
             article["content"] = _render_takeaways(article["content"])
             article["content"] = _render_charts(article["content"])
-            article["content"] = _inject_internal_links(article["content"], published, _prefix)
+            article["content"] = _inject_internal_links(article["content"], _live_slugs(published), _prefix)
             article["content"] = _dedupe_sentences(_scrub_slop(article["content"]))
             _blocks = None
             try:

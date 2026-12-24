@@ -2,7 +2,7 @@
 title: "New York Medicare Plans: Your Complete Coverage Guide"
 date: 2026-06-12T16:57:26.325736+00:00
 draft: false
-description: "Explore Medicare options in New York, including eligibility, enrollment periods, plan types, and state-specific programs to help you maximize your healthcare be"
+description: "Explore Medicare options in New York, including eligibility, enrollment periods, plan types, and state-specific programs to help you choose coverage."
 image: "/img/heroes/35167760.jpg"
 categories: ["State Medicare Resources"]
 tags: ["state plans", "eligibility", "enrollment"]

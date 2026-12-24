@@ -3,7 +3,7 @@ title: "Original Medicare Now Requires Prior Authorization in Six States"
 date: 2026-07-21T15:50:34.307907+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Original Medicare expands prior authorization requirements in six states. Learn which states are affected and how this impacts your healthcare coverage and clai"
+description: "Original Medicare expands prior authorization requirements in six states."
 image: "/img/heroes/8441787.jpg"
 categories: ["trending"]
 tags: ["prior authorization", "original medicare", "policy changes"]

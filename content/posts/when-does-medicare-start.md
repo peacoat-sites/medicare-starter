@@ -2,7 +2,7 @@
 title: "Your Complete Guide to Medicare Eligibility Age"
 date: 2026-05-18T19:34:32.141917+00:00
 draft: false
-description: "Find out exactly when Medicare starts, including key enrollment ages, eligibility dates, and important deadlines to avoid coverage gaps or costly late penalties"
+description: "Find out exactly when Medicare starts, including key enrollment ages, eligibility dates, and deadlines to avoid coverage gaps."
 image: "/img/heroes/5583974.jpg"
 categories: ["Medicare Basics"]
 tags: ["eligibility", "enrollment", "late enrollment penalty"]

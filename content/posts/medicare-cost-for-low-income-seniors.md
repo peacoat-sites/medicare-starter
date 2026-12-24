@@ -2,7 +2,7 @@
 title: "Low Income Medicare Benefits: What You Actually Qualify For"
 date: 2026-06-11T17:41:39.390688+00:00
 draft: false
-description: "Discover how low income seniors can reduce Medicare costs through savings programs, Medicaid, and extra help benefits that cover premiums, deductibles, and copa"
+description: "Discover how low income seniors can reduce Medicare costs through savings programs, Medicaid, and extra help benefits that cover premiums."
 image: "/img/heroes/14599250.jpg"
 categories: ["Medicare Costs"]
 tags: ["low income assistance", "medicaid", "premiums"]

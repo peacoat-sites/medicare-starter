@@ -2,7 +2,7 @@
 title: "Your State's Medicare Extra Help: Who Qualifies"
 date: 2026-06-03T14:12:45.623474+00:00
 draft: false
-description: "Learn how Medicare Extra Help benefits vary by state. Find eligibility requirements, income limits, and how to apply for prescription drug cost assistance near "
+description: "Learn how Medicare Extra Help benefits vary by state, including eligibility requirements, income limits, and how to apply for prescription drug cost assistance."
 image: "/img/heroes/6919776.jpg"
 categories: ["State Medicare Resources"]
 tags: ["low income assistance", "eligibility", "prescription drugs"]

@@ -3,7 +3,7 @@ title: "What the 2027 Medicare Physician Fee Schedule Means for Patients"
 date: 2026-07-23T16:03:25.534751+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Understand how the 2027 Medicare Physician Fee Schedule impacts your healthcare costs, access to care, and doctor reimbursements. Learn what patients need to kn"
+description: "Understand how the 2027 Medicare Physician Fee Schedule impacts your healthcare costs, access to care, and doctor reimbursements."
 image: "/img/heroes/6285399.jpg"
 categories: ["trending"]
 tags: ["policy changes", "out-of-pocket costs", "original medicare"]

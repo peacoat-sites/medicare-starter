@@ -2,7 +2,7 @@
 title: "When Medicare Open Enrollment Starts This Year"
 date: 2026-05-18T17:46:53.244450+00:00
 draft: false
-description: "Compare 2026 Medicare Annual Enrollment Period dates, deadlines, and coverage changes. Learn when AEP starts, what you can change, and how to pick the right pla"
+description: "Compare 2026 Medicare Annual Enrollment Period dates, deadlines, and coverage changes."
 image: "/img/heroes/17668838.jpg"
 categories: ["Enrollment Periods"]
 tags: ["open enrollment", "enrollment", "switching plans"]

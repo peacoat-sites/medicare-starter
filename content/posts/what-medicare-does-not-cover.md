@@ -2,7 +2,7 @@
 title: "The Coverage Gaps Medicare Won't Fill for You"
 date: 2026-05-19T20:55:45.531369+00:00
 draft: false
-description: "Medicare has coverage gaps that can cost you. Learn what services Medicare does not cover, including dental, vision, hearing, and long-term care, so you can pla"
+description: "Medicare has coverage gaps that can cost you, including dental, vision, hearing, and long-term care. Learn what it leaves out so you can plan ahead."
 image: "/img/heroes/5583972.jpg"
 categories: ["Medicare Basics"]
 tags: ["dental coverage", "vision care", "hearing aids"]

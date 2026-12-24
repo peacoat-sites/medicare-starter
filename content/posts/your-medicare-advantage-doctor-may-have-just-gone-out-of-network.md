@@ -2,7 +2,7 @@
 title: "Your Medicare Advantage Doctor May Have Just Gone Out of Network"
 date: 2026-07-06T17:13:53.250644+00:00
 draft: false
-description: "Find out why your Medicare Advantage doctor may now be out of network, what it means for your coverage, and the steps you can take to protect your healthcare ac"
+description: "Find out why your Medicare Advantage doctor may now be out of network and what steps you can take to protect your coverage."
 image: "/img/heroes/9893512.jpg"
 categories: ["trending"]
 tags: ["plan networks", "medicare advantage", "switching plans"]

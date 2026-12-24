@@ -2,7 +2,7 @@
 title: "Medicare GLP-1 Bridge Starts July 1: The $50 Copay Catch"
 date: 2026-06-30T16:29:08.927726+00:00
 draft: false
-description: "Medicare will cover GLP-1 drugs starting July 1, but a $50 copay catch may surprise beneficiaries. Learn what the new bridge program means for your wallet and c"
+description: "Medicare will cover GLP-1 drugs starting July 1, but a $50 copay catch may surprise beneficiaries."
 image: "/img/heroes/32532049.jpg"
 categories: ["trending"]
 tags: ["glp-1 bridge", "out-of-pocket costs", "prescription drugs"]

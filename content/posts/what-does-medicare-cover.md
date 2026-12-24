@@ -2,7 +2,7 @@
 title: "What Medicare Actually Covers: The Complete Breakdown"
 date: 2026-05-18T23:22:04.788613+00:00
 draft: false
-description: "Medicare covers hospital stays, doctor visits, preventive care, and more. Learn exactly what's included in each part of Medicare and what costs you may still ow"
+description: "Medicare covers hospital stays, doctor visits, preventive care, and more."
 image: "/img/heroes/8413340.jpg"
 categories: ["Medicare Basics"]
 tags: ["part a", "part b", "preventive care"]

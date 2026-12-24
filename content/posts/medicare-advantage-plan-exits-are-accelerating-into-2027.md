@@ -3,7 +3,7 @@ title: "Medicare Advantage Plan Exits Are Accelerating Into 2027"
 date: 2026-07-10T16:34:20.113278+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Medicare Advantage plan exits are rising heading into 2027. Learn what these changes mean for beneficiaries, coverage options, and how to prepare for open enrol"
+description: "Medicare Advantage plan exits are rising heading into 2027. Learn what these changes mean for beneficiaries and coverage options."
 image: "/img/heroes/8439679.jpg"
 categories: ["trending"]
 tags: ["medicare advantage", "policy changes", "open enrollment"]

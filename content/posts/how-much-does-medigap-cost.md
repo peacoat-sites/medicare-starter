@@ -2,7 +2,7 @@
 title: "Medigap Plans: What You'll Actually Spend Monthly"
 date: 2026-05-22T02:27:34.584511+00:00
 draft: false
-description: "Compare Medigap costs by plan type, age, and location. Monthly premiums range from $50 to $300+. Learn what affects your rate and how to find affordable coverag"
+description: "Compare Medigap costs by plan type, age, and location. Monthly premiums range from $50 to $300+."
 image: "/img/heroes/4255039.jpg"
 categories: ["Medigap Plans"]
 tags: ["medigap", "premiums", "out-of-pocket costs"]

@@ -2,7 +2,7 @@
 title: "Medicare Advantage Plans: Trade-Offs Worth Knowing"
 date: 2026-05-23T17:25:16.269803+00:00
 draft: false
-description: "Medicare Advantage offers an alternative to Original Medicare with potential cost savings and extra benefits, but may include network restrictions and higher ou"
+description: "Medicare Advantage offers an alternative to Original Medicare with potential cost savings and extra benefits, but may include network restrictions."
 image: "/img/heroes/7821684.jpg"
 categories: ["Medicare Advantage"]
 tags: ["medicare advantage", "plan networks", "out-of-pocket costs"]

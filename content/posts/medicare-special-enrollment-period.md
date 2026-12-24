@@ -2,7 +2,7 @@
 title: "When You Can Switch Medicare Plans Outside Open Enrollment"
 date: 2026-05-29T14:21:11.851480+00:00
 draft: false
-description: "Learn about Medicare Special Enrollment Periods, when you qualify, key deadlines, and how to avoid coverage gaps or late penalties when signing up outside open "
+description: "Learn about Medicare Special Enrollment Periods, when you qualify, and key deadlines to avoid coverage gaps or late penalties."
 image: "/img/heroes/8441782.jpg"
 categories: ["Enrollment Periods"]
 tags: ["enrollment", "switching plans", "late enrollment penalty"]

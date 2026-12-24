@@ -2,7 +2,7 @@
 title: "Medicare ACCESS Model Launches: Wearables and Telehealth for Chronic Care"
 date: 2026-07-01T16:38:25.074911+00:00
 draft: false
-description: "Medicare launches the ACCESS Model, using wearables and telehealth to improve chronic care management. Learn how this initiative transforms patient outcomes and"
+description: "Medicare launches the ACCESS Model, using wearables and telehealth to improve chronic care management."
 image: "/img/heroes/5942025.jpg"
 categories: ["trending"]
 tags: ["policy changes", "preventive care"]

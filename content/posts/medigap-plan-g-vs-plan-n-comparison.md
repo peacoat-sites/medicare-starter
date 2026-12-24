@@ -2,7 +2,7 @@
 title: "Plan G vs Plan N: Which Medigap Covers More"
 date: 2026-06-08T17:28:31.494340+00:00
 draft: false
-description: "Compare Medigap Plan G vs Plan N costs, coverage, and out-of-pocket expenses to find the best Medicare supplement insurance for your healthcare needs and budget"
+description: "Compare Medigap Plan G and Plan N costs, coverage, and out-of-pocket expenses to find the best Medicare supplement for your needs and budget."
 image: "/img/heroes/7947744.jpg"
 categories: ["Medigap Plans"]
 tags: ["medigap", "out-of-pocket costs", "premiums"]

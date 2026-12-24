@@ -2,7 +2,7 @@
 title: "Sanders and Wyden Outline Phased Path to Medicare Expansion"
 date: 2026-12-11T07:08:06.974472+00:00
 draft: false
-description: "Sanders and Wyden propose a gradual strategy to expand Medicare coverage, detailing phase-by-phase implementation plans to extend benefits and reach more Americ"
+description: "Sanders and Wyden propose a gradual strategy to expand Medicare coverage, detailing phase-by-phase plans to extend benefits to more Americans."
 image: "/img/heroes/9697590.jpg"
 categories: ["trending"]
 tags: ["policy changes", "original medicare", "eligibility"]

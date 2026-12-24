@@ -3,7 +3,7 @@ title: "CMS Proposed Rule Would Cut Hospital Outpatient Costs for Seniors"
 date: 2026-07-12T15:08:56.728591+00:00
 lastmod: 2026-11-26
 draft: false
-description: "CMS proposed rule aims to reduce hospital outpatient costs for seniors, potentially lowering out-of-pocket expenses and improving access to affordable healthcar"
+description: "The CMS proposed rule aims to reduce hospital outpatient costs for seniors, potentially lowering out-of-pocket expenses for them."
 image: "/img/heroes/236380.jpg"
 categories: ["trending"]
 tags: ["hospital care", "out-of-pocket costs", "policy changes"]

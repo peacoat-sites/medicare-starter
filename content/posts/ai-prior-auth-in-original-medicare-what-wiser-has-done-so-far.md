@@ -3,7 +3,7 @@ title: "AI Prior Auth in Original Medicare: What WISeR Has Done So Far"
 date: 2026-07-09T16:35:05.192456+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Discover how WISeR is transforming prior authorization in Original Medicare using AI, streamlining approvals, reducing delays, and improving outcomes for patien"
+description: "See how the WISeR model uses AI for prior authorization in Original Medicare, and what it has done so far."
 image: "/img/heroes/8376320.jpg"
 categories: ["trending"]
 tags: ["prior authorization", "original medicare", "claims and appeals"]

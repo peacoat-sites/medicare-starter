@@ -2,7 +2,7 @@
 title: "CMS Just Proposed Lower Medicare Part B Pay Rates for 2027"
 date: 2026-07-22T15:49:22.165319+00:00
 draft: false
-description: "CMS proposed lower Medicare Part B payment rates for 2027. Learn how the changes may impact healthcare providers and what physicians need to know about the cuts"
+description: "CMS proposed lower Medicare Part B payment rates for 2027. Learn how the changes may affect healthcare providers and what physicians need to know."
 image: "/img/heroes/6129115.jpg"
 categories: ["trending"]
 tags: ["policy changes", "part b"]
