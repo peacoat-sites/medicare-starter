@@ -1,0 +1,15 @@
+{
+ "steps": {
+  "title": "Apply for help with Medicare costs",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "2": "If you're denied, you can appeal."
+  }
+ }
+}
