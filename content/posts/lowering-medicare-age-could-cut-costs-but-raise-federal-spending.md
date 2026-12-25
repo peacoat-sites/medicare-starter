@@ -15,42 +15,45 @@ slug: "lowering-medicare-age-could-cut-costs-but-raise-federal-spending"
 affiliate_disclosure: true
 ---
 
-Calls to lower the Medicare eligibility age from 65 are back in the news. Lawmakers including Hakeem Jefferies and Bernie Sanders have revived the idea as healthcare affordability became a top concern for voters in the 2026 midterms. A Peterson-KFF analysis, reported in a December 23, 2026 article, adds a wrinkle: lowering the age could cut costs for workers, but it could also raise federal spending.
+Calls to lower the Medicare eligibility age from 65 are back in the news. Lawmakers including Hakeem Jeffries and Bernie Sanders have endorsed the idea. A [Peterson-KFF analysis](https://www.healthsystemtracker.org/spending/employer-health-spending-vs-medicare-lowering-the-eligibility-age/) from December 21, 2026 adds a wrinkle: lowering the age could cut costs for workers, but it could also raise federal spending.
 
-Nothing has changed in the law. Medicare still starts at 65 for most people. But the debate touches real decisions, from how people near 60 think about employer coverage to how the country pays for a program that's already growing fast.
+Nothing has changed in the law. Medicare still starts at 65 for most people. But the debate touches real decisions, from how people near 60 think about employer coverage to how the country pays for the program.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Employer-covered adults 60 to 64 had monthly costs 37% higher than Medicare enrollees 65 to 69.</li><li style="margin:5px 0">Employer plans pay hospitals well above Medicare rates, per RAND hospital price studies.</li><li style="margin:5px 0">Medicare spending is projected to keep growing faster than the economy in the coming years.</li><li style="margin:5px 0">Savings depend on whether Medicare would be the primary or secondary payer.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Employer-covered adults 60 to 64 had monthly costs 37% higher than Medicare enrollees 65 to 69.</li><li style="margin:5px 0">Medicare generally pays lower prices for care than employer plans do.</li><li style="margin:5px 0">Federal costs would likely rise, because Medicare would cover more people.</li><li style="margin:5px 0">Savings depend on whether Medicare would be the primary or secondary payer.</li></ul></div>
 
 
 ## What the Peterson-KFF analysis compared
 
-The analysts looked at 22.8 million people up to age 65 with employer-sponsored coverage in 2024. They compared them with a nearly equal number of people in traditional Medicare. [Medicare Advantage plans](/best-medicare-advantage-plans/), the private plans that replace Original Medicare, were left out.
+The analysts used 2024 claims for 22.8 million people under 65 with employer coverage and 22.9 million people in traditional Medicare. [Medicare Advantage plans](/best-medicare-advantage-plans/), the private plans that replace Original Medicare, were left out.
 
 The question was simple: what does care cost per person in each group? Here's how it came out.
 
-| Group | Average monthly healthcare cost compared with traditional Medicare |
-| --- | --- |
-| Ages 60 to 64, employer coverage | 37% higher than Medicare ages 65 to 69 |
-| Ages 60 to 64, employer coverage | 8% higher than Medicare ages 70 to 74 |
+| Group | Average monthly cost per person, 2024 | Employer plans, ages 60 to 64, compared |
+| --- | --- | --- |
+| Employer plans, ages 60 to 64 | $1,401 | |
+| Traditional Medicare, ages 65 to 69 | $1,026 | 37% higher |
+| Traditional Medicare, ages 70 to 74 | $1,291 | 8% higher |
+
+These figures include what patients paid themselves. They leave out insurers' overhead and Medicare's administrative costs.
 
 The gap shrinks with age, which makes sense. Older people tend to use more care, so Medicare's older enrollees cost more than its younger ones. Still, the 60 to 64 group on employer plans costs more than either Medicare group.
 
 ## Why employer plans cost more
 
-A big reason is price, not just how much care people use. RAND Corporation hospital price studies have found that employer plans pay hospitals well above what Medicare pays for the same services. Medicare sets its payment rates. Employer plans negotiate theirs, and the results are often much higher.
+A big reason is price, not just how much care people use. An earlier KFF study, cited in the analysis, found large employer plans paid between 1.6 and 2.5 times what Medicare paid for certain hospital stays. Medicare sets its payment rates. Employer plans negotiate theirs.
 
 So if people ages 60 to 64 moved into Medicare, the same care could be paid at lower rates. That's the basis for the argument that workers and employers could save money.
 
 ## Why federal spending could still rise
 
-Here's the catch. Those savings accrue to employers and workers. The federal government would pick up the bill for people who now sit on private plans. Medicare is already one of the largest sources of federal spending, and CMS projects it will keep growing as more people enroll. Adding millions of people would add to that.
+Here's the catch. Those savings accrue to employers and workers. The federal government would pick up the bill for people who now sit on private plans. Medicare spending is already [expected to grow 7.7% a year on average through 2034](https://www.yahoo.com/news/politics/articles/lowering-medicare-eligibility-age-could-152017380.html), according to federal projections cited by Healthcare Dive. Adding millions of people would add to that.
 
 The analysis says the outcome depends heavily on whether Medicare is the primary or secondary payer. Primary means Medicare pays first. Secondary means another plan, such as an employer plan, pays first and [Medicare covers](/what-does-medicare-cover/) some of what's left. If Medicare is primary, employers would shift costs to the government and the federal bill would grow more. If it's secondary, employer plans would keep paying their higher rates first, so savings would be smaller, but federal costs would be too.
 
 ## What people think about it
 
-Public opinion is mixed. Polls on government-run healthcare versus private insurance have shown a divided public. Yet many Americans with employer plans report being satisfied with their own coverage. Both can be true: people may like their own coverage while worrying about the system's cost.
+Two surveys [cited in the same report](https://www.yahoo.com/news/politics/articles/lowering-medicare-eligibility-age-could-152017380.html) point in different directions. In a West Health-Gallup poll, over half of U.S. adults said they'd prefer government-run healthcare to private insurance. In a survey by AHIP, the health insurers' trade group, nearly nine in 10 people with employer plans said they were satisfied with them.
 
 ## What this means for you now
 
@@ -64,7 +67,8 @@ The Peterson-KFF findings don't settle the argument. They show that lowering the
 
 ## Sources
 
-- [Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending](https://www.yahoo.com/news/politics/articles/lowering-medicare-eligibility-age-could-152017380.html) (Wed, 23 Dec 2026)
+- [Peterson-KFF Health System Tracker, employer health spending compared with Medicare](https://www.healthsystemtracker.org/spending/employer-health-spending-vs-medicare-lowering-the-eligibility-age/) (December 21, 2026)
+- [Healthcare Dive via Yahoo, "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending"](https://www.yahoo.com/news/politics/articles/lowering-medicare-eligibility-age-could-152017380.html) (December 23, 2026)
 
 ---
 
