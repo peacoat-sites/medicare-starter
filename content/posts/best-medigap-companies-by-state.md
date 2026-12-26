@@ -79,7 +79,7 @@ Miss it, and in most states you may face medical underwriting, meaning the compa
 ## A way to shop that works
 
 {{< ib "steps" >}}
-1. **Pick the plan letter first.** Plan G is among the most popular plans for new enrollees. Plan N costs less but has copays and doesn't cover Part B excess charges. Plan G still has the [Part B deductible](/medicare-part-d-deductible-2026/), which is $283 in 2026.
+1. **Pick the plan letter first.** Plan G is among the most popular plans for new enrollees. Plan N costs less but has copays and doesn't cover Part B excess charges. Plan G still has the [Part B deductible](/medicare-deductible-2026/), which is $283 in 2026.
 2. **Get quotes from at least five carriers.** Use Medicare.gov's plan finder, your state insurance department's shopper's guide, or an independent agent who represents many companies. Agents are paid by the carrier, not by you. That doesn't change the price you pay.
 3. **Ask the pricing method and rate history** for each finalist.
 4. **Check complaints and financial ratings.**

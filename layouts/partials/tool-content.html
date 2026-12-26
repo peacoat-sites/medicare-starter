@@ -1,0 +1,7 @@
+{{- /* front matter ad_before: id of the heading the in-article ad goes above, kept clear of calculator controls */ -}}
+{{- $c := .Content -}}
+{{- with .Params.ad_before -}}
+  {{- $h := printf "<h2 id=\"%s\"" . -}}
+  {{- $c = replace $c $h (printf "%s%s" (partial "ad-inarticle.html" $) $h) 1 -}}
+{{- end -}}
+{{- $c | safeHTML -}}

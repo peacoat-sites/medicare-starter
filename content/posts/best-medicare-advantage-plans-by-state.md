@@ -40,7 +40,7 @@ You spent decades paying into Medicare, and now that you're finally eligible, yo
 
 Original Medicare is straightforward: Part A covers hospital stays, Part B covers doctor visits and outpatient care. Medicare Advantage (Part C) flips the model. A private insurance company takes over the whole thing. The federal government pays that company a set monthly amount to cover you, and the company is legally required to cover everything [Original Medicare covers](/medicare-advantage-vs-original-medicare/).
 
-Many plans then add extras: dental, vision, hearing, gym memberships, sometimes even food allowances or over-the-counter medication stipends.
+Many plans then add extras: dental, vision, hearing, gym memberships, sometimes even food allowances or [over-the-counter allowances](/medicare-advantage-otc-benefits/).
 
 If the idea of leaving Original Medicare makes you nervous, here's the key point: you're not losing your benefits. You're changing who manages them. The real trade-off is choice. Most Medicare Advantage plans lock you into a network of doctors and hospitals. Want to see a specialist? You might need a referral. Want to go out of network? You'll either pay significantly more or, with [HMO plans](/medicare-advantage-hmo-vs-ppo/), might not be covered at all except for emergencies.
 

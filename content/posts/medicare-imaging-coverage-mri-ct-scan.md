@@ -43,7 +43,7 @@ There are a few preventive exceptions. Medicare covers an annual low-dose CT sca
 
 ## What you'll pay
 
-Under Original Medicare, once you've met the [Part B deductible](/medicare-part-d-deductible-2026/) ($283 in 2026), you pay 20% coinsurance. There's no yearly cap on that 20% unless you have a Medigap policy or other secondary coverage.
+Under Original Medicare, once you've met the [Part B deductible](/medicare-deductible-2026/) ($283 in 2026), you pay 20% coinsurance. There's no yearly cap on that 20% unless you have a Medigap policy or other secondary coverage.
 
 Contrast agents (the dye used in many CT and some MRI scans) are generally billed with the scan. Radiologist reading fees can show up as a separate line item too, which surprises people who thought they'd already paid.
 

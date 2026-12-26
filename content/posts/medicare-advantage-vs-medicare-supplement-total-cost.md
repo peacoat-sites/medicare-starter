@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-26
 ---
 
-Most people shopping for Medicare coverage fixate on the monthly premium. That number shows up first, it's easy to compare, and a $0 premium Medicare Advantage plan looks like an obvious winner against a Medigap Plan G that might run $140 a month or more. But the premium is almost the worst number to focus on. Total annual cost is what actually matters, and those two plans might end up costing you more or less the same, or wildly different, depending entirely on how much healthcare you use.
+Most people shopping for Medicare coverage fixate on the monthly premium. That number shows up first, it's easy to compare, and a $0 premium Medicare Advantage plan looks like an obvious winner against a Medigap Plan G that might run $140 a month or more. But the premium is almost the worst number to focus on. [Total annual cost](/total-medicare-costs-per-year-average/) is what actually matters, and those two plans might end up costing you more or less the same, or wildly different, depending entirely on how much healthcare you use.
 
 Here is what the comparison shows once you look past the premium, because a few of the results may surprise you.
 

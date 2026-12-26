@@ -60,7 +60,7 @@ The 20 percent Part B coinsurance gets most of the focus, but other gaps matter 
 
 **Prescription drugs.** Original Medicare doesn't cover most outpatient medications. That's where Part D comes in, a separate plan you buy from a private insurer. Skip enrollment, and you're paying full pharmacy price. It seems obvious once you know it, but plenty of newly enrolled seniors miss the window and get saddled with a lifetime penalty.
 
-**Dental, vision, and hearing.** Original Medicare doesn't touch routine dental work, eyeglasses, or hearing aids. Period. This gap gets almost no media attention compared to how much it actually costs. Hearing aids can cost thousands of dollars. AARP and other groups have pushed for decades to expand coverage. Still waiting.
+**Dental, vision, and hearing.** Original Medicare doesn't touch routine dental work, [eyeglasses](/medicare-vision-coverage-cost/), or hearing aids. Period. This gap gets almost no media attention compared to how much it actually costs. Hearing aids can cost thousands of dollars. AARP and other groups have pushed for decades to expand coverage. Still waiting.
 
 **Skilled nursing facility care past day 20.** Part A covers the first 20 days of SNF stays at 100 percent (following a qualifying hospital stay). Days 21 through 100 have daily coinsurance ($217 per day in 2026). Day 101 onward, Medicare pays zero. A major surgery recovery in a rehab facility? Those costs blow up fast.
 

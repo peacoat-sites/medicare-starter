@@ -1,7 +1,7 @@
 ---
 title: "Does Medicare Cover Vision? Eye Exams, Glasses and Costs"
 date: 2026-07-27T16:31:21.974755+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-26T21:02:49Z
 draft: false
 description: "Medicare vision coverage is limited: Original Medicare skips routine eye exams, glasses and contacts. See costs, Advantage benefits and standalone plans."
 image: "/img/heroes/7179233.jpg"
@@ -42,7 +42,7 @@ Many families budget carefully for retirement and completely miss this gap. It's
 
 To be direct, the list of vision services Original Medicare covers is short.
 
-[Medicare Part](/how-to-choose-medicare-part-d-plan/) B will pay 80% of the approved cost (after your Part B deductible, which is $283 in 2026) for these specific situations:
+[Medicare Part](/how-to-choose-medicare-part-d-plan/) B will pay 80% of the approved cost (after your Part B deductible, which is [$292 in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles), up from $283 in 2026) for these specific situations:
 
 - **Glaucoma screening** once per year if you're at high risk (diabetes, a family history of glaucoma, African American and 50 or older, or Hispanic and 65 or older)
 - **Diabetic retinopathy exams** once per year if you have diabetes, performed by an eye care professional
@@ -53,7 +53,7 @@ That last point matters more than people realize. If your ophthalmologist discov
 
 What Medicare absolutely won't touch: annual [eye exams](/does-medicare-cover-eye-exams/) to update your glasses prescription, the glasses themselves, contact lenses outside of post-cataract situations, or any kind of low-vision aids. Period.
 
-Routine eye exams, glasses and contacts are all excluded under Original Medicare.
+[Routine eye exams](https://www.medicare.gov/coverage/eye-exams-routine), [glasses and contacts](https://www.medicare.gov/coverage/eyeglasses-contact-lenses) are all excluded under Original Medicare, apart from the pair covered after cataract surgery.
 
 ## The Real Costs You're Looking At
 
@@ -114,7 +114,8 @@ This is one of those areas where talking to a real human saves money. [The State
 
 ## Sources
 
-- [Medicare.gov](https://www.medicare.gov/): Official Medicare benefits information, plan finder tool, 2026 Part B deductible and premium figures
+- [Medicare.gov: Eyeglasses and contact lenses](https://www.medicare.gov/coverage/eyeglasses-contact-lenses), [routine eye exams](https://www.medicare.gov/coverage/eye-exams-routine) and [glaucoma screenings](https://www.medicare.gov/coverage/glaucoma-screenings)
+- [CMS: 2027 Medicare Parts A and B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)
 - [KFF (Kaiser Family Foundation)](https://www.kff.org/): Medicare Advantage enrollment data and plan benefit surveys, 2026
 - [SHIP National Technical Assistance Center (shiphelp.org)](https://www.shiphelp.org/): Free Medicare counseling program directory and benefit guidance
 - [CMS: Medicare Benefit Policy Manual, Chapter 15](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.pdf): Covered medical and other health services.

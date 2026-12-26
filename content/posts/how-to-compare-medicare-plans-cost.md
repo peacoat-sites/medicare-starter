@@ -58,7 +58,7 @@ Check our [Medicare plan comparison guide](/medicare-advantage-vs-medicare-suppl
 
 ## How do you compare Medicare plans?
 
-Compare Medicare plans by total estimated yearly cost, not monthly premium alone, and then check each plan's worst-case cost. The right pick depends on your health, your medications, and your doctors.
+Compare Medicare plans by total estimated [yearly cost](/total-medicare-costs-per-year-average/), not monthly premium alone, and then check each plan's worst-case cost. The right pick depends on your health, your medications, and your doctors.
 
 ![A balance scale with a small house on one side and coins on the other, a magnifying glass in front](/img/heroes/z2-how-to-compare-medicare-plans-cost.jpg)
 

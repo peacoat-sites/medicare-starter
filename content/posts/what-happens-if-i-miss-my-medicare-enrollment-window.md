@@ -1,7 +1,7 @@
 ---
 title: "Missed Medicare Enrollment? Here Are Your Real Options"
 date: 2026-07-09T16:37:42.174979+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-26T21:04:48Z
 draft: false
 description: "Missing your Medicare enrollment window can trigger penalties and coverage gaps. Learn exactly what happens next and how to get covered as soon as possible."
 image: "/img/heroes/7734569.jpg"
@@ -34,9 +34,9 @@ Missing your enrollment window is serious, but it's rarely catastrophic. The pen
 
 This matters a lot, because "Medicare" is actually several different programs stitched together, and each one has its own enrollment rules. Mixing them up is how people end up with wrong information.
 
-**Part A** covers hospital stays. Most people get it premium-free if they've paid Medicare taxes for at least 10 years, and they're automatically enrolled when they claim Social Security. If you have to pay a premium for Part A (currently $311 or $565 per month depending on your work history), missing that window carries its own penalty.
+**Part A** covers hospital stays. Most people get it premium-free if they've paid Medicare taxes for at least 10 years, and they're automatically enrolled when they claim Social Security. If you have to pay a premium for Part A ([$328 or $597 a month in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles), depending on your work history), missing that window carries its own penalty.
 
-**Part B** covers doctor visits and outpatient care. This is where most missed-enrollment pain happens. The standard monthly premium in 2026 is $202.90, though higher earners pay more through IRMAA (Income-Related Monthly Adjustment Amount). If you miss your Initial Enrollment Period (IEP) for Part B and don't have a qualifying exception, you'll face a late enrollment penalty.
+**Part B** covers doctor visits and outpatient care. This is where most missed-enrollment pain happens. The standard monthly premium in 2027 is $209.40, though higher earners pay more through IRMAA (Income-Related Monthly Adjustment Amount). If you miss your Initial Enrollment Period (IEP) for Part B and don't have a qualifying exception, you'll face a late enrollment penalty.
 
 **Part D** covers prescription drugs. Separate enrollment, separate penalty structure.
 
@@ -48,9 +48,9 @@ So which one did you miss? Your next steps depend entirely on the answer.
 
 The Part B late enrollment penalty catches many people off guard. It's easy to assume it's a one-time fee. It's not. It's permanent.
 
-For every 12-month period you were eligible for Part B but didn't sign up, your premium goes up by 10%. And that penalty rides with you for as long as you have Medicare. So if you delayed three years unnecessarily, your Part B premium is 30% higher forever. On a $202.90 monthly premium, that's an extra $60.87 a month, $730.44 a year, for the rest of your life.
+For every 12-month period you were eligible for Part B but didn't sign up, your premium goes up by 10%. And that penalty rides with you for as long as you have Medicare. So if you delayed three years unnecessarily, your Part B premium is 30% higher forever. On the 2027 premium of $209.40, that's about an extra $62.80 a month, or roughly $754 a year, and it rises as the premium does.
 
-Part D works similarly but slightly differently: the penalty is 1% of the national base beneficiary premium for each month you went without qualifying drug coverage. In 2026, that national base is $38.99. So 18 months without Part D coverage means a 18% penalty on that base (about $7.00 a month), added to your monthly premium permanently.
+Part D works similarly but slightly differently: the penalty is 1% of the national base beneficiary premium for each month you went without qualifying drug coverage. In 2027, that national base is [$41.33](https://www.medicare.gov/health-drug-plans/part-d/basics/costs). So 18 months without Part D coverage means an 18% penalty on that base (about $7.40 a month), added to your monthly premium permanently.
 
 | Coverage | Penalty Per Year Missed | Penalty Type | Duration |
 |---|---|---|---|
@@ -71,11 +71,11 @@ This is a common and costly mistake. Retiree coverage sounds like employer cover
 
 **Scenario 1:** Consider Robert, 67, who retired at 66 after working at a company with 400 employees, where his employer health plan was his primary coverage. He delays Medicare Part B until he retires.
 Action taken: Robert enrolls during his 8-month SEP after his employer coverage ends.
-Result: Zero penalty. He pays the standard $202.90/month Part B premium. His delay was fully protected.
+Result: Zero penalty. He pays the standard Part B premium. His delay was fully protected.
 
 **Scenario 2:** For example, suppose someone retires at 62, goes on COBRA until it runs out, then moves to a marketplace plan, not realizing that marketplace coverage doesn't count as qualifying employer coverage for Medicare SEP purposes.
 Action taken: Suppose this person finally enrolls in Part B at 68, three years after their IEP closed.
-Result: That would mean a 30% permanent penalty added to the Part B premium. At 2026 rates, that's roughly an extra $60.87/month for life.
+Result: That would mean a 30% permanent penalty added to the Part B premium. At 2027 rates, that's roughly an extra $62.80 a month for life.
 
 **Scenario 3:** For example, suppose someone with a modest income missed Part D enrollment entirely and takes several medications that are expensive without insurance.
 Action taken: This person applies for Extra Help (the federal subsidy for low-income beneficiaries) and enrolls in Part D.
@@ -85,7 +85,7 @@ Result: If they qualify, Extra Help waives the Part D late enrollment penalty an
 
 If you've already missed your window and don't qualify for an SEP, you're not frozen out forever. You just have to wait for one of the general enrollment periods.
 
-For Part B, the General Enrollment Period runs January 1 through March 31 each year, and coverage begins the first day of the month after you sign up. You'll owe the late penalty going forward, but you will get covered. Part D has no separate General Enrollment Period. Most people can join a drug plan during the Annual Enrollment Period from October 15 through December 7, with coverage starting January 1, or during a Special Enrollment Period if they qualify.
+For Part B, the General Enrollment Period runs January 1 through March 31 each year, and [coverage begins the first day of the month after you sign up](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start). You'll owe the late penalty going forward, but you will get covered. Part D has no separate General Enrollment Period. Most people can join a drug plan during the Annual Enrollment Period from October 15 through December 7, with coverage starting January 1, or during a Special Enrollment Period if they qualify.
 
 The waiting is hard if you're uninsured in the gap, and there's no way around that. A few months without coverage for someone managing a chronic condition can mean real out-of-pocket exposure. If you're in that situation right now, check whether your state has a Medicaid program that could bridge the gap (income limits vary widely by state), or look into whether any community health centers or federally qualified health clinics are near you.
 

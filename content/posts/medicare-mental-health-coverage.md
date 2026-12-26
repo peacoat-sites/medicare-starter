@@ -49,7 +49,7 @@ Part A (hospital insurance) pays for inpatient psychiatric care, whether it's in
 
 In a general hospital, there's no special limit on mental health days beyond the normal Part A benefit period rules. In a freestanding psychiatric hospital, [Medicare covers](/what-does-medicare-cover/) a **190-day lifetime limit**. Once you've used those days, Part A won't pay for more psychiatric hospital stays, though a general hospital psychiatric unit still counts under the regular rules.
 
-The costs are the same ones you'd face for any hospital stay. In 2026, the [Part A deductible](/medicare-part-d-deductible-2026/) is $1,736 per benefit period. After the deductible, days 1 through 60 carry no daily coinsurance. Days 61 to 90 cost $434 per day, and lifetime reserve days cost $868 per day.
+The costs are the same ones you'd face for any hospital stay. In 2026, the [Part A deductible](/medicare-deductible-2026/) is $1,736 per benefit period. After the deductible, days 1 through 60 carry no daily coinsurance. Days 61 to 90 cost $434 per day, and lifetime reserve days cost $868 per day.
 
 ## Costs at a glance
 

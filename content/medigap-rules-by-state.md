@@ -22,6 +22,7 @@ faqs:
     a: "Yes, but after your one-time open enrollment you generally must answer health questions, and the insurer can decline you or charge more. That is why locking in the right plan at 65 matters most in states with no special switching rule."
   - q: "Do Massachusetts, Minnesota, and Wisconsin have Plan G?"
     a: "No. These three waiver states standardize Medigap their own way: Massachusetts sells Core and Supplement 1A plans, Minnesota sells Basic and Extended Basic, and Wisconsin sells a Basic Plan with optional riders."
+ad_before: "rating-methods-decide-what-you-pay-at-80-not-65"
 ---
 
 The most misunderstood fact about Medigap is this: your rights depend almost entirely on your state. Two neighbors with identical health can have completely different options simply because one lives across a state line. Federal law sets a floor, and about a third of states have built something better on top of it.

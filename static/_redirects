@@ -561,3 +561,23 @@
 # old URLs still requested (GA4, 2026-12-21)
 /tags/sanders/ / 301
 /tags/sanders / 301
+
+# 2026-12-26: weight-loss drug articles merged; Part D deductible page moved to a year-free address
+/medicare-glp-1-bridge-how-to-get-weight-loss-drugs-for-50/ /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-how-to-get-weight-loss-drugs-for-50 /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-is-live-what-beneficiaries-must-know-now/ /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-is-live-what-beneficiaries-must-know-now /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-starts-july-1-the-50-copay-catch/ /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-starts-july-1-the-50-copay-catch /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-what-beneficiaries-need-to-know-before-july-1/ /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-what-beneficiaries-need-to-know-before-july-1 /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-who-qualifies-for-the-50-weight-loss-drugs/ /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-glp-1-bridge-who-qualifies-for-the-50-weight-loss-drugs /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-now-covers-weight-loss-drugs-the-glp-1-bridge-explained/ /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-now-covers-weight-loss-drugs-the-glp-1-bridge-explained /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-will-cover-weight-loss-drugs-for-50-starting-july-1/ /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-will-cover-weight-loss-drugs-for-50-starting-july-1 /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicares-obesity-drug-breakthrough-launches-july-1-what-seniors-need-/ /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicares-obesity-drug-breakthrough-launches-july-1-what-seniors-need- /how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/ 301
+/medicare-part-d-deductible-2026/ /medicare-part-d-deductible/ 301
+/medicare-part-d-deductible-2026 /medicare-part-d-deductible/ 301

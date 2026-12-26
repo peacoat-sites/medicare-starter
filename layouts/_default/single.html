@@ -260,9 +260,10 @@
     </div>
     {{ end }}
     <div class="post-content">
-      {{ .Content }}
+      {{ partial "tool-content.html" . }}
     </div>
     {{ partial "article-feedback.html" . }}
+    {{ if .Params.ad_before }}{{ partial "ad-inarticle.html" . }}{{ end }}
 
 
   

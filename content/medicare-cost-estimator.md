@@ -8,6 +8,7 @@ layout: "page"
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
+ad_before: "where-to-get-the-prices"
 ---
 # Medicare cost estimator for 2027
 

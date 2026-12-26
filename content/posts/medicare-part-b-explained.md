@@ -37,7 +37,7 @@ Medically necessary services are what your doctor orders to diagnose or treat a 
 
 Preventive services catch problems early or keep you healthy in the first place. Part B covers a solid list of these free when you see a participating provider. Your annual "Welcome to Medicare" visit costs nothing. Same with mammograms, colonoscopies, flu shots, cardiovascular screenings, depression screenings, and diabetes prevention programs.
 
-Here's what matters: Part B doesn't cover prescription drugs you take at home. That's [Part D](/medicare-part-d-explained/). It does cover some drugs given in a clinical setting, like chemotherapy infusions or injections you get in a doctor's office. Your everyday pills are a completely separate thing.
+Here's what matters: Part B doesn't cover prescription drugs you take at home. That's [Part D](/medicare-part-d-explained/). It does cover some drugs given in a clinical setting, like [chemotherapy infusions](/medicare-cost-for-chemotherapy/) or injections you get in a doctor's office. Your everyday pills are a completely separate thing.
 
 Part B also covers certain outpatient mental health services: psychiatrists, psychologists, licensed clinical social workers. Mental health care has historically gotten the short end of the stick under insurance, so it's worth knowing Medicare actually covers it seriously.
 

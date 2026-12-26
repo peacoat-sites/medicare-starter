@@ -23,7 +23,7 @@ The headline is reasonably good news. The standard [Medicare Part](/medicare-par
 
 ## What the Part B Changes Actually Mean for Your Budget
 
-The Part B deductible, the amount you pay out of pocket before Medicare starts covering your share, rises $9 to $292 in 2027, up from $283 this year. Put the two changes together and a standard enrollee faces $87 more in total annual Part B costs. That's about $7.25 extra [per month](/how-much-does-medicare-cost-per-month/). Not painful for most people, but real money nonetheless, especially for those on a fixed income.
+The Part B deductible, the amount you pay out of pocket before Medicare starts covering your share, rises $9 to $292 in 2027, up from $283 this year. Put the two changes together and a standard enrollee faces $87 more in total [annual Part B costs](/total-medicare-costs-per-year-average/). That's about $7.25 extra [per month](/how-much-does-medicare-cost-per-month/). Not painful for most people, but real money nonetheless, especially for those on a fixed income.
 
 As the CMS fact sheet published November 17 makes clear, these standard figures apply to most Medicare beneficiaries. But "most" isn't everyone, and that distinction matters a lot depending on your income.
 

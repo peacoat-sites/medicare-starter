@@ -131,7 +131,7 @@ Worked example: Consider a reader at a senior center in Clearwater who was auto-
 
 ## The Extra Benefits Question: Don't Get Distracted
 
-Every MA plan now markets its extras: dental, vision, hearing, fitness memberships, transportation, grocery allowances. Some plans offer $500-$2,000 in annual over-the-counter (OTC) benefits loaded onto a debit card.
+Every MA plan now markets its extras: dental, vision, hearing, fitness memberships, transportation, grocery allowances. Some plans offer $500-$2,000 in annual [over-the-counter (OTC) benefits](/medicare-advantage-otc-benefits/) loaded onto a debit card.
 
 These benefits are real. They're also frequently oversold.
 

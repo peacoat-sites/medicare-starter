@@ -120,7 +120,6 @@ Medicare in Georgia,State Medicare Resources,medium
 Medicare SHIP counselors by state,State Medicare Resources,medium
 Medicare Medicaid dual eligible,State Medicare Resources,medium
 Medicare Extra Help by state,State Medicare Resources,high
-Medicare Advantage plans by state 2026,State Medicare Resources,high
 best Medicare plans in Florida 2026,State Medicare Resources,high
 best Medicare plans in California 2026,State Medicare Resources,high
 Medicare Medicaid coordination by state,State Medicare Resources,medium
@@ -128,7 +127,6 @@ state pharmaceutical assistance programs,State Medicare Resources,medium
 Medicare in rural areas,State Medicare Resources,medium
 Medicare plan finder by zip code,State Medicare Resources,high
 Medicare Part B premium 2026,Medicare Costs,high
-Medicare Part A premium 2026,Medicare Costs,high
 Medicare deductible 2026,Medicare Costs,high
 IRMAA Medicare surcharge 2026,Medicare Costs,high
 how to lower Medicare costs,Medicare Costs,high
@@ -166,7 +164,6 @@ Medicare supplement rate increases,Medicare Costs,high
 why Medicare premiums increase,Medicare Costs,medium
 Medicare premium tax deduction,Medicare Costs,medium
 what does medicare part a and b cover for seniors,Medicare Basics,high
-best medigap plan g for 2026,Medigap Plans,high
 medigap plan g vs plan n comparison,Medigap Plans,high
 medicare advantage vs original medicare pros and cons,Medicare Advantage,high
 can i switch from medicare advantage back to original medicare,Medicare Advantage,medium
@@ -174,7 +171,6 @@ how to choose a medicare part d prescription drug plan,Part D Drug Coverage,high
 what is the medicare part d donut hole coverage gap,Part D Drug Coverage,medium
 medicare part d late enrollment penalty how to avoid,Part D Drug Coverage,medium
 medicare initial enrollment period when to sign up at 65,Enrollment Periods,high
-what is the medicare general enrollment period deadline,Enrollment Periods,low
 medicare coverage for people with disabilities under 65,Special Situations,medium
 medicare savings programs for low income seniors in florida,State Medicare Resources,medium
 does medicare cover hearing aids,Does Medicare Cover,high
@@ -187,3 +183,10 @@ do i need medicare if im still working,Enrollment Scenarios,high
 how to switch medicare advantage plans,Enrollment Scenarios,medium
 medicare late enrollment penalty explained,Costs and Penalties,high
 how much does medicare cost per month,Costs and Penalties,medium
+medicare advantage open enrollment period january to march,Enrollment Periods,demand
+medicare part b giveback 2027,Medicare Costs,demand
+how to appeal irmaa with form ssa-44,Medicare Costs,demand
+how to sign up during medicare general enrollment period,Enrollment Periods,demand
+what to do if your medicare advantage plan is discontinued,Medicare Advantage,demand
+medicare prescription payment plan 2027,Part D Drug Coverage,demand
+medicare flex card what it covers,Medicare Advantage,demand

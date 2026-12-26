@@ -78,7 +78,7 @@ Beyond that, the big selling point for Medicare Advantage is "extra benefits" th
 - Hearing aids or hearing exams
 - Fitness memberships (SilverSneakers is common)
 - Transportation to medical appointments
-- Over-the-counter allowances for vitamins or pain relievers
+- [Over-the-counter allowances](/medicare-advantage-otc-benefits/) for vitamins or pain relievers
 - Telehealth and remote monitoring
 
 Many people are surprised to learn that [dental and vision are often included](/medicare-advantage-dental-coverage/) in Medicare Advantage plans. Original Medicare covers almost no dental and very limited vision, so if you wear glasses and see the dentist twice a year, these extras can add real value.
