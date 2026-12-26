@@ -78,7 +78,7 @@ If you're denied, you can appeal. SHIP counselors can help with that too.
 
 Dual eligible people have two main paths. With Original Medicare, you can see any doctor who accepts Medicare, and Medicaid fills in the gaps. A Medigap policy is rarely needed in that case, so skip paying for one unless a counselor tells you your situation is unusual.
 
-The other path is a Dual Eligible Special Needs Plan (D-SNP), a type of Medicare Advantage plan built for people with both coverages. Many D-SNPs include extras like dental, vision, and over-the-counter allowances, often with $0 premiums. Some coordinate Medicare and Medicaid benefits under one roof, which can mean one card and one number to call.
+The other path is a Dual Eligible Special Needs Plan (D-SNP), a type of Medicare Advantage plan built for people with both coverages. Most D-SNPs include extras like dental, vision, and over-the-counter allowances, and they [generally don't charge a premium](https://www.kff.org/medicare/10-things-to-know-about-medicare-advantage-dual-eligible-special-needs-plans-d-snps/), according to KFF. Some coordinate Medicare and Medicaid benefits under one roof, which can mean one card and one number to call.
 
 A D-SNP makes sense if your doctors are in its network and you value the extras and coordination. If you have a specialist you can't give up, or you travel a lot, Original Medicare plus Part D often gives you more freedom. Check each plan's provider directory before you enroll, and verify your key medications on its formulary (its list of covered drugs). The [Plan Quiz](/medicare-plan-quiz/) can help you sort out which type of plan fits.
 
@@ -96,6 +96,7 @@ You also don't have to wait for fall open enrollment to make some changes. With 
 - [Medicare.gov, "Programs that help pay Medicare costs"](https://www.medicare.gov/basics/costs/help/medicare-savings-programs): Official description of QMB, SLMB, QI, and QDWI.
 - [Medicare.gov, "Medicaid"](https://www.medicare.gov/basics/costs/help/medicaid): Which program pays first, and how drug coverage works when you have both.
 - [Medicare.gov, "Special Enrollment Periods"](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods): When people with Medicaid or Extra Help can change plans.
+- [KFF, "10 Things to Know About D-SNPs"](https://www.kff.org/medicare/10-things-to-know-about-medicare-advantage-dual-eligible-special-needs-plans-d-snps/): What these plans offer and who enrolls.
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): Free, local Medicare counseling, including help with MSP applications.
 - [AARP Medicare resource center](https://www.aarp.org/medicare/): Plain-English guides to Medicare costs and enrollment.
 
