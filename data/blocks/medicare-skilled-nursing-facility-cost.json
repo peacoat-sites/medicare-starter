@@ -1,0 +1,15 @@
+{
+ "steps": {
+  "title": "Check if you qualify for SNF coverage",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Confirm three inpatient hospital days",
+   "Enter the SNF within 30 days",
+   "Get a doctor's skilled care certification",
+   "Choose a Medicare-certified facility"
+  ],
+  "watch": {
+   "1": "Hospitals sometimes keep patients \"under observation,\" which is outpatient status, even in a hospital bed for several nights. Those nights don't count toward the three days."
+  }
+ }
+}
