@@ -1,5 +1,5 @@
 ---
-title: "Medicare Medicaid Dual Eligible: Benefits and Coverage You May Not Know"
+title: "Medicare Medicaid Dual Eligible: Benefits and Coverage Explained"
 date: 2026-12-24T19:59:49.786251+00:00
 draft: false
 description: "Learn how dual eligible coverage works, what benefits you receive, and how to navigate Medicare and Medicaid together."

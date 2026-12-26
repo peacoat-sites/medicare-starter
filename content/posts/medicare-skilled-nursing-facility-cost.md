@@ -21,9 +21,9 @@ faqs:
   - q: "Does observation status count toward the 3-day rule?"
     a: "No. Only days as a formally admitted inpatient count, so ask your hospital team which status you're in."
   - q: "Will my Medigap plan pay the $217 or $222 a day?"
-    a: "Plans K and L pay 50% and 75% of the SNF coinsurance. Other Medigap plans, apart from Plan A, are set up to cover more of it, so check your plan's benefit chart. Plan A does not. Check your plan's benefit chart or call your insurer."
+    a: "Plans C, D, F, G, M, and N pay all of it. Plan K pays 50% and Plan L pays 75%. Plans A and B pay none of it."
   - q: "Can the 100 days start over?"
-    a: "Yes, after a new benefit period begins, meaning 60 days in a row without inpatient hospital or SNF care. A new qualifying hospital stay then restores the days, along with a new Part A deductible. For plan-specific questions, your State Health Insurance Assistance Program (SHIP) offers free, unbiased counseling, and Medicare.gov or 1-800-MEDICARE can confirm anything above for your situation."
+    a: "Yes, after a new benefit period begins, meaning 60 days in a row without inpatient hospital or SNF care. A new qualifying hospital stay then restores the days, along with a new Part A deductible."
 ---
 
 The first 20 days of Medicare-covered skilled nursing facility (SNF) care cost you $0 per day, but from day 21 through day 100 you pay a daily coinsurance. After day 100, you pay everything. That daily amount is $217 through the end of 2026 and rises to $222 on January 1, 2027.
@@ -76,7 +76,7 @@ That excludes doctor bills under Part B, which carry their own deductible and co
 
 ## How other coverage changes the bill
 
-**Medigap (Medicare Supplement).** Plans B, C, D, F, G, M, and N cover the daily SNF coinsurance for days 21-100, while Plans K and L cover part of it. Plan A does not. Plans K and L pay a share (50% and 75%) and have yearly out-of-pocket limits, which are $8,000 for K and $4,000 for L in 2026. If you already have a Medigap plan other than A, check its benefit chart, since it may cover much of the SNF coinsurance. If you're deciding on a plan and a rehab stay is a realistic worry, that's a point in favor of keeping the supplement.
+**Medigap (Medicare Supplement).** Plans C, D, F, G, M, and N pay the full daily SNF coinsurance for days 21-100, according to [Medicare's guide to choosing a Medigap policy](https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf). Plan K pays 50% and Plan L pays 75%. Plans A and B pay nothing toward it. K and L also have yearly out-of-pocket limits, which are $8,000 for K and $4,000 for L in 2026. If you're deciding on a plan and a rehab stay is a realistic worry, that difference is a good reason to look past A and B.
 
 **Medicare Advantage.** These plans must cover what Original Medicare covers, but the cost structure differs. Many use set daily copays, often starting at day 1 or after a short stretch, and some waive the 3-day hospital rule. They may also limit you to in-network facilities and require prior authorization. Before agreeing to a facility, call the number on the back of your card and ask three things: is this facility in network, is the stay authorized, and what's my daily copay for each day range. The "Evidence of Coverage" document spells out the schedule.
 
@@ -96,6 +96,7 @@ Also remember the 100 days is a ceiling, not a promise. Medicare covers a maximu
 - [CMS, 2027 Medicare Parts A & B premiums and deductibles fact sheet](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): 2026 and 2027 deductible and SNF coinsurance figures.
 - [Federal Register, CY 2027 inpatient hospital deductible and extended care services notice](https://www.federalregister.gov/documents/2026/11/19/2026-23603/medicare-program-cy-2027-inpatient-hospital-deductible-and-hospital-and-extended-care-services): the formal rate announcement.
 - [Medicare Coverage of Skilled Nursing Facility Care (CMS publication 10153)](https://es.medicare.gov/publications/10153-medicare-coverage-of-skilled-nursing-facility-care-508.pdf): the booklet on eligibility and the 100-day limit.
+- [Medicare, Choosing a Medigap Policy](https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf): the chart of what each Medigap plan letter pays.
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/): plain-language explainers on supplements and Advantage.
 
 
