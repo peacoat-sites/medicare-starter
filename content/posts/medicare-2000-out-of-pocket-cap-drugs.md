@@ -23,9 +23,9 @@ author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-12-26T21:02:49Z
+lastmod: 2026-12-27T00:47:37Z
 ---
-If you're taking a specialty drug for rheumatoid arthritis, multiple sclerosis, or cancer, you know exactly how fast the bills pile up. Before 2025, some Medicare Part D enrollees were paying $10,000, $15,000, sometimes more out of pocket on prescriptions in a single year, with nothing to stop it. That's over. Starting January 1, 2025, Medicare Part D introduced an out-of-pocket cap on covered drugs in a calendar year. That cap started at $2,000 in 2025, rose to $2,100 in 2026 and is [$2,400 in 2027](https://www.medicare.gov/health-drug-plans/part-d/basics/costs). Full stop. If you've been white-knuckling through expensive drug costs or quietly skipping doses because you couldn't afford the refill, this is the change you've been waiting for.
+If you're taking a specialty drug for rheumatoid arthritis, multiple sclerosis, or cancer, you know exactly how fast the bills pile up. In 2023, a year of a single cancer drug such as Revlimid or Ibrance cost someone on Part D [from over $11,000 to nearly $15,000 out of pocket](https://www.kff.org/medicare/changes-to-medicare-part-d-in-2024-and-2025-under-the-inflation-reduction-act-and-how-enrollees-will-benefit/), with nothing to stop it. That's over. Starting January 1, 2025, Medicare Part D introduced an out-of-pocket cap on covered drugs in a calendar year. That cap started at $2,000 in 2025, rose to $2,100 in 2026 and is [$2,400 in 2027](https://www.medicare.gov/health-drug-plans/part-d/basics/costs). Full stop. If you've been white-knuckling through expensive drug costs or quietly skipping doses because you couldn't afford the refill, this is the change you've been waiting for.
 
 ## What the $2,400 Cap Actually Means (And What It Doesn't)
 
@@ -45,9 +45,9 @@ The cap also only applies to Part D prescription coverage. Medicare Part A (hosp
 
 ## How We Got Here: The Inflation Reduction Act
 
-This $2,400 cap didn't appear out of nowhere. It came from the [Inflation Reduction Act](/medicare-part-d-coverage-gap/), signed into law in August 2022, which overhauled Medicare drug coverage for the first time in roughly two decades. The law rolled out its changes in phases: a cap on insulin in 2023, changes to manufacturer discount programs in 2024, and the full $2,000 out-of-pocket cap in 2025, rising to $2,100 in 2026 and $2,400 in 2027.
+This $2,400 cap didn't appear out of nowhere. It came from the [Inflation Reduction Act](/medicare-part-d-coverage-gap/), signed into law in August 2022, which overhauled Medicare drug coverage for the first time in roughly two decades. The law rolled out its changes in phases: a cap on insulin costs in 2023, an end to the 5% share of very high drug costs in 2024, and the full $2,000 out-of-pocket cap in 2025, rising to $2,100 in 2026 and $2,400 in 2027.
 
-Before 2025, Part D included a coverage gap (people called it the "donut hole") and a catastrophic phase where seniors paid a percentage of drug costs with no upper limit. Consider someone who hit the catastrophic phase thinking they'd finally caught a break, only to realize they were still on the hook for 5% of a $60,000 drug. Five percent doesn't sound like much until you do the math. The Inflation Reduction Act eliminated both the coverage gap and the unlimited catastrophic exposure entirely.
+Through 2023, Part D included a coverage gap (people called it the "donut hole") and a catastrophic phase where you kept paying [5% of drug costs](https://www.kff.org/medicare/changes-to-medicare-part-d-in-2024-and-2025-under-the-inflation-reduction-act-and-how-enrollees-will-benefit/) with no upper limit. For the most expensive cancer drugs, that 5% alone came to about $8,000 to $12,000 a year. The Inflation Reduction Act ended the 5% share in 2024, then removed the coverage gap and set the yearly cap in 2025.
 
 For 2027, Part D has a simpler structure: a deductible phase (up to $700, though many plans set theirs lower), an initial coverage phase where you pay your plan's normal copays or coinsurance, then the cap. Once you hit $2,400 TrOOP, you're done paying for covered drugs that year.
 
@@ -73,13 +73,13 @@ You can opt in or out at certain points during the year, though rules apply to t
 
 Not everyone will see a huge change. If you're generally healthy and drug costs are modest, you probably never approached the old catastrophic threshold. But for a specific group of Medicare beneficiaries, this is life-changing.
 
-**Those taking specialty or biologics drugs.** Treatments for multiple sclerosis, rheumatoid arthritis, Crohn's disease, psoriasis, and certain cancers can run tens of thousands of dollars per year. With the cap, your exposure ends at $2,400 regardless of the drug's sticker price.
+**Those taking specialty or biologics drugs.** Treatments for multiple sclerosis, rheumatoid arthritis, Crohn's disease, psoriasis, and certain cancers often sit on a specialty tier, where you pay a percentage of the price instead of a flat copay. With the cap, your exposure ends at $2,400 regardless of the drug's sticker price.
 
-**Cancer patients on [oral chemotherapy](/medicare-cost-for-chemotherapy/).** Many oral cancer drugs are covered under Part D. Before the cap, someone on a $15,000-per-month oral chemotherapy drug faced enormous ongoing exposure. Now they reach $2,400 and stop paying.
+**Cancer patients on [oral chemotherapy](/medicare-cost-for-chemotherapy/).** Most cancer pills are covered under Part D, though [Part B covers some that also come in injectable form](https://www.medicare.gov/coverage/prescription-drugs-outpatient). Under Part D, you reach $2,400 and stop paying.
 
 **People with multiple chronic conditions.** Even if no single drug is wildly expensive, four or five brand-name medications with cost-sharing can add up fast. The cap protects against that accumulation.
 
-**Anyone who previously rationed doses.** Many people have had to ration doses by splitting pills, skipping refills, or choosing between medication and groceries. The cap doesn't make drugs free, but it does put a ceiling on what you'll face in a given year.
+**Anyone who previously rationed doses.** In 2021, [1.5 million people](https://www.kff.org/medicare/millions-of-people-with-medicare-will-benefit-from-the-new-out-of-pocket-drug-spending-cap-over-time/) with Part D and no low-income help spent $2,000 or more out of pocket on prescriptions. The cap doesn't make drugs free, but it does put a ceiling on what you'll face in a given year.
 
 If you're not sure where you fall, [Medicare.gov](https://www.medicare.gov/) has a Plan Finder tool that lets you enter your specific medications and see projected annual costs under different plans, including how quickly you'd hit the cap.
 
@@ -93,15 +93,15 @@ The cap is good news, but real pitfalls exist.
 
 **Extra Help and Low Income Subsidy interaction.** If you qualify for Extra Help (also called the Low Income Subsidy or LIS), your cost-sharing is already reduced, and the $2,400 cap works somewhat differently. Your out-of-pocket costs may be so low that you'd never approach $2,400. If you think you might qualify for Extra Help, check eligibility through the Social Security Administration.
 
-**Manufacturer coupons and patient assistance programs.** This gets complex. Starting in 2025, contributions from drug manufacturer patient assistance programs count toward your TrOOP in some cases. The rules are nuanced and can vary. Don't assume a coupon or copay card will work the same way. Ask your pharmacist or plan.
+**Manufacturer coupons and patient assistance programs.** Don't assume that help from a drug maker counts toward your cap. Ask your plan before you rely on it.
 
 For specific questions about how the cap applies to your situation, a free unbiased counselor through your state's [SHIP (State Health Insurance Assistance Program)](https://www.shiphelp.org/) can walk you through the details without selling you anything.
 
 ## Comparing the Old Structure vs. the New One
 
-| Phase | Pre-2025 Structure | 2025 and Later |
+| Phase | 2023 | 2025 and Later |
 |---|---|---|
-| Deductible | Up to $545 (2024) | Up to $590 (2025); $615 (2026); $700 (2027) |
+| Deductible | Up to $505 | Up to $590 (2025); $615 (2026); $700 (2027) |
 | Initial Coverage | Pay copays/coinsurance | Pay copays/coinsurance |
 | Coverage Gap (Donut Hole) | 25% cost-sharing up to threshold | Eliminated |
 | Catastrophic Phase | 5% of drug cost, no limit | Eliminated |

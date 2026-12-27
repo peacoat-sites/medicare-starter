@@ -2,7 +2,7 @@
 title: "Medicare Part D Deductible 2027: What You'll Pay"
 date: 2026-11-28T21:41:58.413837+00:00
 draft: false
-lastmod: 2026-12-26T21:02:49Z
+lastmod: 2026-12-27T00:47:37Z
 description: "No Medicare drug plan can have a deductible above $700 in 2027, up from $615 in 2026. See which drugs it applies to and how it counts toward the $2,400 cap."
 image: "/img/heroes/4210615.jpg"
 categories: ["Part D Drug Coverage"]
@@ -15,7 +15,7 @@ slug: "medicare-part-d-deductible"
 affiliate_disclosure: true
 faqs:
   - q: "Does every Medicare Part D plan charge the maximum $700 deductible?"
-    a: "No. The $700 is the ceiling for 2027, up from $615 in 2026, and not the standard. Many plans charge less, and some charge nothing. Premiums, drug tier structure, and your specific medications all affect which deductible level actually costs you less overall."
+    a: "No. The $700 is the ceiling for 2027, up from $615 in 2026, and not the standard. Some plans charge less or nothing, but most people will have one: KFF puts the average 2027 deductible at $643 for stand-alone drug plans and $489 for Medicare Advantage drug plans. Premiums, drug tier structure, and your specific medications all affect which deductible level actually costs you less overall."
   - q: "Does my Part D deductible count toward the $2,400 out-of-pocket cap?"
     a: "Yes. Spending that counts toward your deductible also counts toward your $2,400 annual cap. So if you meet your deductible early in the year on expensive drugs, that money is already progress toward the cap."
   - q: "Do GoodRx discounts count toward my Part D deductible?"
@@ -48,16 +48,17 @@ Check your plan's [Summary of Benefits](/medicare-summary-of-benefits/) to see e
 
 CMS (the Centers for Medicare and Medicaid Services) sets the maximum allowed deductible each year. For 2027, that limit is $700. No Part D plan, whether it's a standalone Prescription Drug Plan (PDP) or one embedded in a Medicare Advantage (MA-PD) plan, can charge more than that.
 
-Here's how the range shakes out in practice:
+Most people will pay one. [KFF's analysis of 2027 plans](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/) shows where they land:
 
-| Deductible Level | What It Means | Who Tends to Offer It |
+| 2027 | Stand-alone drug plan | Medicare Advantage drug plan |
 |---|---|---|
-| $0 | No deductible; plan pays its share from dollar one | Typically higher-premium plans, some MA-PDs |
-| $1 to $299 | Partial deductible; moderate coverage trade-off | Common mid-range PDPs |
-| $300 to $699 | Substantial deductible; often paired with lower premiums | Budget-conscious standalone PDPs |
-| $700 | Maximum allowed for 2027 | Lower-premium, higher cost-sharing plans |
+| Share of people with a deductible | 99.8% | 85% |
+| Average deductible | $643 | $489 |
+| Highest allowed | $700 | $700 |
 
-The relationship between premium and deductible is real but imperfect. A plan with a $0 deductible and a $45/month premium can cost less overall than a plan with a $700 deductible and a $12/month premium, or more, depending entirely on how many brand-name drugs you take and at what tiers they fall. There's no universal answer. The only way to know is to run your specific drug list through the [Medicare Plan Finder at Medicare.gov](https://www.medicare.gov/), which shows you estimated annual costs including premiums, deductibles, and copays.
+These figures assume people stay in the plan they had in 2026.
+
+A lower deductible isn't always the cheaper choice. **Example:** Plan A has no deductible and costs $45 a month. Plan B has the full $700 deductible and costs $12 a month. Plan A costs $396 more a year in premiums, so it only wins if you'd spend more than that on Plan B's deductible. There's no universal answer. The only way to know is to run your specific drug list through the [Medicare Plan Finder at Medicare.gov](https://www.medicare.gov/), which shows you estimated annual costs including premiums, deductibles, and copays.
 
 ## How the $2,400 out-of-pocket cap reshapes the math
 

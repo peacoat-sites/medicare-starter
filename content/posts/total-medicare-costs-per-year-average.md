@@ -1,7 +1,7 @@
 ---
 title: "Average Medicare Costs Per Year, With 2027 Totals"
 date: 2026-08-07T00:51:18.388569+00:00
-lastmod: 2026-12-26T21:01:56Z
+lastmod: 2026-12-27T00:47:37Z
 draft: false
 description: "People with Medicare spent an average of $6,459 out of pocket in 2023, per KFF. See 2027 premiums, deductibles and the most you could pay in a year."
 image: "/img/heroes/27086488.jpg"
@@ -51,21 +51,21 @@ The hospital deductible isn't yearly. A benefit period ends once you've been out
 
 ## Three ways the year can add up
 
-The prices for Medigap, drug plans and Medicare Advantage below are assumptions, because those depend on where you live. Swap in your own quotes.
+The Medigap, drug plan and Medicare Advantage figures below are national averages. Yours depend on where you live, so swap in your own quotes.
 
-**Example: Original Medicare with Plan G and a drug plan.** Assume Plan G costs $150 a month and the drug plan costs $41 a month.
+**Example: Original Medicare with Plan G and a drug plan.** Plan G is priced at $194 a month, [the 2025 average](https://www.kff.org/medicare/key-facts-about-medigap-enrollment-and-premiums-for-medicare-beneficiaries/), and the drug plan at $36 a month, [the 2027 average CMS projects](https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027).
 
 | Item | Year |
 | --- | --- |
 | Part B premium | $2,512.80 |
-| Medigap Plan G premium | $1,800.00 |
-| Drug plan premium | $492.00 |
+| Medigap Plan G premium | $2,328.00 |
+| Drug plan premium | $432.00 |
 | Part B deductible | $292.00 |
-| **Total before drug copays** | **$5,096.80** |
+| **Total before drug copays** | **$5,564.80** |
 
-Plan G pays the hospital deductible and the 20% share of Part B services, so a bad year adds little for covered care. Drug copays can add up to $2,400. That makes about $7,497 the most this person would pay for covered care and covered drugs.
+Plan G pays the hospital deductible and the 20% share of Part B services, so a bad year adds little for covered care. Drug copays can add up to $2,400. That makes about $7,965 the most this person would pay for covered care and covered drugs.
 
-**Example: Medicare Advantage with a $0 premium.** Assume the plan's yearly limit for medical care is $5,000. A quiet year could cost little more than the $2,512.80 Part B premium. A year with surgery could reach the $5,000 limit, plus up to $2,400 for drugs, for a total of $9,912.80. Check the [out-of-pocket maximum](/medicare-advantage-out-of-pocket-maximum/) of any plan you compare, because it matters more than the premium in a hard year.
+**Example: Medicare Advantage with a $0 premium.** KFF estimates the average in-network limit at [$5,811 for 2027](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/), and no plan can set it above $9,850. A quiet year could cost little more than the $2,512.80 Part B premium. A year of heavy care could reach the $5,811 limit, plus up to $2,400 for drugs, for a total of $10,723.80. Check the [out-of-pocket maximum](/medicare-advantage-out-of-pocket-maximum/) of any plan you compare, because it matters more than the premium in a hard year.
 
 **Example: Original Medicare with no extra coverage.** Assume $50,000 of approved outpatient treatment. You'd pay the $292 deductible, then 20% of the remaining $49,708, which is $9,941.60. With the Part B premium, the year comes to $12,746.40 before any drugs or hospital stays. There's no point at which the 20% stops.
 
@@ -93,6 +93,9 @@ For the month-by-month view, see [how much Medicare costs per month](/how-much-d
 
 - [KFF: Key Facts About Health Care Affordability for People With Medicare](https://www.kff.org/medicare/key-facts-about-health-care-affordability-for-people-with-medicare/) (average spending in 2023, published May 2026)
 - [CMS: 2027 Medicare Parts A and B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)
+- [KFF: Medigap enrollment and premiums](https://www.kff.org/medicare/key-facts-about-medigap-enrollment-and-premiums-for-medicare-beneficiaries/)
+- [CMS: 2027 Medicare Advantage and Part D premiums](https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027)
+- [KFF: Medicare Advantage in 2027](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/)
 - [Medicare.gov: Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs)
 - [Social Security: Form SSA-44](https://www.ssa.gov/forms/ssa-44.pdf)
 

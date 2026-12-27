@@ -1,7 +1,7 @@
 ---
 title: "Missed Medicare Enrollment? Here Are Your Real Options"
 date: 2026-07-09T16:37:42.174979+00:00
-lastmod: 2026-12-26T21:04:48Z
+lastmod: 2026-12-27T00:47:37Z
 draft: false
 description: "Missing your Medicare enrollment window can trigger penalties and coverage gaps. Learn exactly what happens next and how to get covered as soon as possible."
 image: "/img/heroes/7734569.jpg"
@@ -48,7 +48,7 @@ So which one did you miss? Your next steps depend entirely on the answer.
 
 The Part B late enrollment penalty catches many people off guard. It's easy to assume it's a one-time fee. It's not. It's permanent.
 
-For every 12-month period you were eligible for Part B but didn't sign up, your premium goes up by 10%. And that penalty rides with you for as long as you have Medicare. So if you delayed three years unnecessarily, your Part B premium is 30% higher forever. On the 2027 premium of $209.40, that's about an extra $62.80 a month, or roughly $754 a year, and it rises as the premium does.
+For every 12-month period you were eligible for Part B but didn't sign up, your premium [goes up by 10%](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties). And that penalty rides with you for as long as you have Medicare. So if you delayed three years unnecessarily, your Part B premium is 30% higher forever. On the 2027 premium of $209.40, that's about an extra $62.80 a month, or roughly $754 a year, and it rises as the premium does.
 
 Part D works similarly but slightly differently: the penalty is 1% of the national base beneficiary premium for each month you went without qualifying drug coverage. In 2027, that national base is [$41.33](https://www.medicare.gov/health-drug-plans/part-d/basics/costs). So 18 months without Part D coverage means an 18% penalty on that base (about $7.40 a month), added to your monthly premium permanently.
 
@@ -79,7 +79,7 @@ Result: That would mean a 30% permanent penalty added to the Part B premium. At 
 
 **Scenario 3:** For example, suppose someone with a modest income missed Part D enrollment entirely and takes several medications that are expensive without insurance.
 Action taken: This person applies for Extra Help (the federal subsidy for low-income beneficiaries) and enrolls in Part D.
-Result: If they qualify, Extra Help waives the Part D late enrollment penalty and reduces drug costs significantly, with copays of up to $5.10 for generics and $12.65 for brand-name drugs in 2026. This provision is underused and worth checking if your income is modest.
+Result: If they qualify, Extra Help waives the Part D late enrollment penalty and reduces drug costs significantly, with copays of [up to $5.80 for generics and $14.40 for brand-name drugs in 2027](https://www.medicare.gov/basics/costs/help/drug-costs). This provision is underused and worth checking if your income is modest.
 
 ## What Actually Happens Now: Your Enrollment Options
 
