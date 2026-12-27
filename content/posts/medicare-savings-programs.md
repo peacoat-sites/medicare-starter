@@ -83,7 +83,7 @@ MSPs are worth applying for even if you think you're "just barely over" the inco
 
 Why? Because many states use a "disregard" for income, meaning certain types of income don't count toward the limit at all. Food assistance payments, some earned income, irregular income sources, and in some states, portions of Social Security itself get excluded from the calculation. The number you see in your bank account is not necessarily the number the state uses to determine eligibility. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) has a good overview of how income disregards work if you want to dig into it before you apply.
 
-My advice: apply anyway. The worst that happens is you get a denial letter. The best that happens is you've been leaving thousands of dollars on the table and you stop.
+Apply anyway. The worst that happens is you get a denial letter. The best that happens is you've been leaving thousands of dollars on the table and you stop.
 
 ## Staying Enrolled Year to Year
 

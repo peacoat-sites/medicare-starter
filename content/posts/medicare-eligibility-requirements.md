@@ -135,7 +135,7 @@ Visit Medicare.gov or call 1-800-MEDICARE (1-800-633-4227) to start the enrollme
 
 ---
 
-Medicare eligibility has more layers than most people expect, and the stakes are real. A missed enrollment window or a misunderstanding about what coverage "counts" can lead to penalties you'll pay for decades. My honest advice: don't wait until 64 and a half to look into this. Start reviewing your work credits and coverage situation at least two years out. If your situation is complicated, reach out to a licensed Medicare counselor or your local SHIP office before you make any decisions. Getting this right the first time is always worth the effort.
+Medicare eligibility has more layers than most people expect, and the stakes are real. A missed enrollment window or a misunderstanding about what coverage "counts" can lead to penalties you'll pay for decades. Don't wait until 64 and a half to look into this. Start reviewing your work credits and coverage situation at least two years out. If your situation is complicated, reach out to a licensed Medicare counselor or your local SHIP office before you make any decisions. Getting this right the first time is always worth the effort.
 
 ## Sources & References
 

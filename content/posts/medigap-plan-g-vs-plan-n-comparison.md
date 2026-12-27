@@ -81,7 +81,7 @@ Here's where people reasonably disagree. Some counselors say excess charges are 
 
 But consider the exception. If you live in a major city with lots of concierge practices or academic medical centers, or if you're dealing with serious specialist care, excess charges pile up fast. For example, say a handful of specialist visits each carried an excess charge, and the total came to $300 or $400 you didn't anticipate. Not catastrophic, but it eats into your Plan N savings.
 
-My honest assessment: if you're in a major metropolitan area with many specialists, or if you have a chronic condition requiring visits to multiple providers, check whether the doctors you actually see accept Medicare assignment before you commit to Plan N. Use Medicare.gov's physician search tool (takes two minutes) and get this information.
+If you're in a major metropolitan area with many specialists, or if you have a chronic condition requiring visits to multiple providers, check whether the doctors you actually see accept Medicare assignment before you commit to Plan N. Use Medicare.gov's physician search tool (takes two minutes) and get this information.
 
 ## Who Plan N Actually Works Well For
 

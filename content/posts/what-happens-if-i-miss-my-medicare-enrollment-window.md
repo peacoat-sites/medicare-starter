@@ -69,9 +69,9 @@ The most common one: you or your spouse were still working and covered by an emp
 
 This is a common and costly mistake. Retiree coverage sounds like employer coverage but legally isn't treated the same. Retiree coverage doesn't qualify you for an SEP. Neither does COBRA. If you're relying on either of those as your reason for delaying Medicare, you likely don't have the protection you think you do.
 
-**Scenario 1:** Consider Robert, 67, who retired at 66 after working at a company with 400 employees, where his employer health plan was his primary coverage. He delays Medicare Part B until he retires.
-Action taken: Robert enrolls during his 8-month SEP after his employer coverage ends.
-Result: Zero penalty. He pays the standard Part B premium. His delay was fully protected.
+**Scenario 1:** For example, suppose someone works until 66 at a company with 400 employees, where the employer health plan is their primary coverage. They delay Medicare Part B until they retire.
+Action taken: They enroll during the 8-month SEP after the employer coverage ends.
+Result: Zero penalty. They pay the standard Part B premium, because the delay was fully protected.
 
 **Scenario 2:** For example, suppose someone retires at 62, goes on COBRA until it runs out, then moves to a marketplace plan, not realizing that marketplace coverage doesn't count as qualifying employer coverage for Medicare SEP purposes.
 Action taken: Suppose this person finally enrolls in Part B at 68, three years after their IEP closed.

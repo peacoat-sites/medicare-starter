@@ -46,7 +46,7 @@ That sounds generous. Here's the catch most people miss.
 
 If you wait until the last few months to sign up, your coverage won't start right away. Sign up in the three months before your birthday month, and your Part B (medical insurance) starts the first day of your birthday month. Sign up in your birthday month, and coverage starts the following month. Wait until the one to three months after your birthday month, and there's a gap of up to three months before you're covered. This matters enormously if you're in the middle of treatment for anything.
 
-My strong advice: enroll in the three months before you turn 65 unless you have a very specific reason not to. Don't let the full seven months lull you into thinking it doesn't matter when within that window you act.
+Enroll in the three months before you turn 65 unless you have a very specific reason not to. Don't let the full seven months lull you into thinking it doesn't matter when within that window you act.
 
 One more thing. The IEP covers Part A (hospital insurance) and Part B. Part D, which covers prescription drugs, has its own enrollment window that is separate from the Part A and B signup but follows the same seven-month timing, and you enroll through a private insurer. You can also use this period to enroll in a Medicare Advantage plan (Part C, an all-in-one alternative to Original Medicare offered through private insurance). It all happens at the same time, but you need to be intentional about each piece.
 

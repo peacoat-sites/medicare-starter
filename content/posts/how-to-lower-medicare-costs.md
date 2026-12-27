@@ -66,7 +66,7 @@ A lot of people pick a [Medicare Advantage plan (Part C)](/medicare-advantage-vs
 
 Conversely, some people buy the most expensive Medigap plan (Plan G is currently the most comprehensive for new enrollees) without doing the math on whether it makes sense for their health situation. If you're relatively healthy and rarely use medical services, a lower-premium supplement or even a Medicare Advantage plan with good cost-sharing might save you money.
 
-My honest take: do the math every single year during Open Enrollment (October 15 to December 7). Plans change. Your health changes. What was the right fit a few years ago might be costing you hundreds of dollars more a year today.
+Do the math every single year during Open Enrollment (October 15 to December 7). Plans change. Your health changes. What was the right fit a few years ago might be costing you hundreds of dollars more a year today.
 
 One worked example: Consider a couple in their late 60s, both with controlled chronic conditions, each on a Medicare Advantage plan with a $40 monthly premium and a decent network. When they compare plans during Open Enrollment, they find a competing plan in their county with the same network, lower drug costs for their specific medications, and a $0 premium. If they switch, between the two of them they would save about $960 per year in premiums, plus an estimated $600 in lower Part D copays. That's $1,560 a year, just from taking two hours to compare.
 

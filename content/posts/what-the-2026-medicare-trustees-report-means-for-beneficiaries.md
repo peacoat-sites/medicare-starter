@@ -52,7 +52,7 @@ If you're confused about how a policy change might affect your specific situatio
 
 If you're in your late 50s or early 60s, this report is worth paying attention to, not because your benefits will evaporate, but because the political conversation around Medicare financing is going to intensify. Possible responses from Congress could include payroll tax adjustments, premium changes for higher-income enrollees, or modifications to hospital payment formulas. The Bipartisan Policy Center's June 2026 analysis points out that the window for less disruptive fixes is narrowing, which means decisions made in the next few years will shape the program you enroll in.
 
-My honest advice: don't make any retirement or financial planning decisions based on worst-case projections alone. But do talk to a financial advisor who understands Medicare's role in your retirement income picture. The intersection of Social Security timing, Medicare premiums, and investment income is more connected than most people realize, and the One Big Beautiful Bill Act is a good reminder that policy changes in one area can ripple into another.
+Don't make any retirement or financial planning decisions based on worst-case projections alone. But do talk to a financial advisor who understands Medicare's role in your retirement income picture. The intersection of Social Security timing, Medicare premiums, and investment income is more connected than most people realize, and the One Big Beautiful Bill Act is a good reminder that policy changes in one area can ripple into another.
 
 ## Should You Be Worried?
 
