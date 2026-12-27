@@ -23,7 +23,7 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 You've just turned 65, there's a stack of Medicare mail on your kitchen table, and one envelope promises to protect you from "unlimited out-of-pocket costs." You open it. The monthly premium makes your coffee go cold. Is that price reasonable? Too high? Is there something cheaper that does the same job?
 
@@ -47,9 +47,9 @@ So why does Medigap cost money on top of your Part B premium? Because you're buy
 
 | Medigap Plan | Monthly Premium Range (65yo) | Coverage Level | Key Limitation |
 | --- | --- | --- | --- |
-| Plan G | Varies widely by insurer, age, and location | Most comprehensive | Doesn't cover Part B deductible ($283/year in 2026) |
+| Plan G | Varies widely by insurer, age, and location | Most comprehensive | Doesn't cover Part B deductible ($292/year in 2027) |
 | Plan N | $80-$300+ | Moderate | $20 office visit copays, $50 ER copay, no Part B excess coverage |
-| High-Deductible Plan G | Under $50-$300+ | Comprehensive after deductible | $2,800 annual deductible (2026) |
+| High-Deductible Plan G | Under $50-$300+ | Comprehensive after deductible | $3,050 annual deductible (2027) |
 | Plan K | Lower | Limited | Only partial cost-sharing coverage |
 | Plan L | Lower | Limited | Only partial cost-sharing coverage |
 
@@ -57,9 +57,9 @@ There is no single "typical" Medigap premium. The range is wide.
 
 Monthly premiums for [Plan G and Plan N](/medigap-plan-g-vs-plan-n-comparison/), the most popular options, generally fall somewhere between $80 and $300 or more per month for a 65-year-old woman in good health. Men often pay slightly more because insurers can factor in gender in most states. A 75-year-old shopping for the same coverage can see premiums that are significantly higher, sometimes double what a 65-year-old pays, depending on how the insurance company prices its policies.
 
-Plan G is currently the most comprehensive plan available to new Medicare enrollees. Plan F, which was slightly richer, closed to new enrollees in 2020. Plan G covers everything except the Part B deductible, which in 2026 is $283 per year. Plan N is a step down. It has lower premiums, but you'll pay up to $20 copays for office visits and up to $50 for emergency room visits, and it doesn't cover Part B excess charges.
+Plan G is currently the most comprehensive plan available to new Medicare enrollees. Plan F, which was slightly richer, closed to new enrollees in 2020. Plan G covers everything except the Part B deductible, which in 2027 is $292 per year. Plan N is a step down. It has lower premiums, but you'll pay up to $20 copays for office visits and up to $50 for emergency room visits, and it doesn't cover Part B excess charges.
 
-High-deductible Plan G is a third option worth knowing about. It carries a deductible of $2,800 in 2026, meaning you pay that amount in costs before the plan kicks in. In exchange, monthly premiums can be dramatically lower, sometimes under $50 per month for a healthy 65-year-old in a favorable zip code. If you're relatively healthy and rarely use medical care, this version can save you significant money over time.
+High-deductible Plan G is a third option worth knowing about. It carries a deductible of [$3,050 in 2027](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits), meaning you pay that amount in costs before the plan kicks in. In exchange, monthly premiums can be dramatically lower, sometimes under $50 per month for a healthy 65-year-old in a favorable zip code. If you're relatively healthy and rarely use medical care, this version can save you significant money over time.
 
 The lowest-cost options, Plan K and Plan L, cover only a portion of your cost-sharing and have annual out-of-pocket limits. They're less common, but they might suit someone who wants catastrophic protection without comprehensive first-dollar coverage.
 
@@ -134,6 +134,8 @@ The real takeaway: Medigap pricing rewards people who shop actively, enroll at t
 
 ## Sources
 
+- [Medicare.gov, Compare Medigap plan benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): 2027 high-deductible amount for Plan G, and out-of-pocket limits for Plans K and L
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/medigap-supplemental-insurance-plans)
 - [aarp.org](https://www.aarp.org/health/medicare-insurance/)
 - [shiphelp.org](https://www.shiphelp.org/)

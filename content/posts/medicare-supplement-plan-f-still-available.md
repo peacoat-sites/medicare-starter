@@ -14,23 +14,24 @@ author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and hel
 slug: "medicare-supplement-plan-f-still-available"
 affiliate_disclosure: true
 faqs:
-  - q: "Can I still get Plan F if I turn 65 in 2026?"
+  - q: "Can I still get Plan F if I turn 65 in 2027?"
     a: "No. Anyone first eligible on or after January 1, 2020 can't buy it. Plan G is the closest option."
   - q: "Will my Plan F be canceled?"
     a: "No. Medigap policies are guaranteed renewable as long as you pay your premium."
   - q: "Is Plan F worth the higher premium?"
-    a: "Only if the yearly premium gap over Plan G is smaller than the $283 Part B deductible. Get actual quotes to check."
+    a: "Only if the yearly premium gap over Plan G is smaller than the $292 Part B deductible. Get actual quotes to check."
   - q: "Can I switch from Plan G to Plan F?"
     a: "If you're eligible, you can apply, but outside a guaranteed-issue situation most insurers can underwrite you and may decline."
   - q: "Does Plan F cover prescriptions?"
-    a: "No. You need a separate Part D plan, which has a $2,100 out-of-pocket cap in 2026."
+    a: "No. You need a separate Part D plan, which has a $2,400 out-of-pocket cap in 2027."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Yes, Medicare Supplement Plan F is still sold, but only to some people. If you became eligible for Medicare (turned 65, or otherwise qualified for Part A and Part B) before January 1, 2020, you can still buy it. If you became eligible on or after that date, you can't. That's the whole rule, and most of the confusion online comes from people mixing up "eligible" with "enrolled."
 
 Plan F is one of the standardized [Medigap plans](/what-is-a-medigap-plan/) (Medigap is private insurance that fills gaps in Original Medicare, like deductibles and coinsurance). Federal law, not the insurer, decided who can buy it.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Plan F is open only if you were first eligible for Medicare before January 1, 2020.</li><li style="margin:5px 0">Eligible, not enrolled, is the test: delaying Part B doesn't cost you Plan F access.</li><li style="margin:5px 0">Plan F pays the 2026 Part B deductible of $283 and Part A deductible of $1,736.</li><li style="margin:5px 0">Plan G is the closest alternative and often costs less overall.</li><li style="margin:5px 0">Outside your first Part B window, insurers in most states can use medical underwriting.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Plan F is open only if you were first eligible for Medicare before January 1, 2020.</li><li style="margin:5px 0">Eligible, not enrolled, is the test: delaying Part B doesn't cost you Plan F access.</li><li style="margin:5px 0">Plan F pays the 2027 Part B deductible of $292 and Part A deductible of $1,776.</li><li style="margin:5px 0">Plan G is the closest alternative and often costs less overall.</li><li style="margin:5px 0">Outside your first Part B window, insurers in most states can use medical underwriting.</li></ul></div>
 
 ## Why people can't buy it anymore
 
@@ -46,7 +47,7 @@ You also qualify if you got Medicare earlier through disability. Check your Medi
 
 ## What Plan F actually covers
 
-Plan F pays nearly everything Original Medicare leaves behind: the Part A deductible, Part A hospital coinsurance, Part B coinsurance, the Part B deductible, Part B excess charges, skilled nursing coinsurance, blood, hospice coinsurance, and emergency care abroad (after a $250 deductible, up to a lifetime limit). You still pay your [Part B premium](/medicare-part-b-premium-2026/), which is $202.90 a month in 2026.
+Plan F pays nearly everything Original Medicare leaves behind: the Part A deductible, Part A hospital coinsurance, Part B coinsurance, the Part B deductible, Part B excess charges, skilled nursing coinsurance, blood, hospice coinsurance, and emergency care abroad (after a $250 deductible, up to a lifetime limit). You still pay your [Part B premium](/medicare-part-b-premium-2026/), which is $209.40 a month in 2027.
 
 There's also a high-deductible version of Plan F, sold in many states. You pay a set deductible out of pocket before it pays anything, in exchange for a lower premium. Check the current deductible amount on Medicare.gov.
 
@@ -54,17 +55,17 @@ There's also a high-deductible version of Plan F, sold in many states. You pay a
 
 Plan G is the practical comparison. It covers everything Plan F does except the Part B deductible.
 
-| Item (2026) | Plan F | Plan G |
+| Item (2027) | Plan F | Plan G |
 | --- | --- | --- |
-| Part A deductible ($1,736) | Covered | Covered |
-| Part B deductible ($283) | Covered | You pay |
+| Part A deductible ($1,776) | Covered | Covered |
+| Part B deductible ($292) | Covered | You pay |
 | Part B excess charges | Covered | Covered |
-| Hospital coinsurance ($434/day, days 61-90) | Covered | Covered |
+| Hospital coinsurance ($444/day, days 61-90) | Covered | Covered |
 | Open to people eligible after 2019 | No | Yes |
 
-**Example:** Suppose Plan F costs $40 more per month than Plan G in your area (check real quotes, because the gap varies a lot by age, state, and insurer). That's $480 a year. Plan G leaves you with the $283 Part B deductible. Under those assumptions, Plan G saves about $197 for the year. If the premium gap is only $20 a month ($240), Plan F comes out ahead by about $43 for the year, since the $283 deductible is more than $240.
+**Example:** Suppose Plan F costs $40 more per month than Plan G in your area (check real quotes, because the gap varies a lot by age, state, and insurer). That's $480 a year. Plan G leaves you with the $292 Part B deductible. Under those assumptions, Plan G saves about $188 for the year. If the premium gap is only $20 a month ($240), Plan F comes out ahead by about $52 for the year, since the $292 deductible is more than $240.
 
-So the decision rule: compare the annual premium difference to $283. If Plan F costs more than $283 extra per year, Plan G wins on paper. Also, Plan F premiums tend to rise faster over time, since its pool of buyers is closed to new people and gets older.
+So the decision rule: compare the annual premium difference to $292. If Plan F costs more than $292 extra per year, Plan G wins on paper. Also, Plan F premiums tend to rise faster over time, since its pool of buyers is closed to new people and gets older.
 
 ## How to buy it, step by step
 
@@ -86,6 +87,8 @@ Plan F makes sense if you want predictable costs and you're likely to use a lot 
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov, Medigap policies](https://www.medicare.gov/health-drug-plans/medigap): plan benefit charts and how to shop.
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/): 2026 Medicare premium and deductible announcements.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): free local counseling.

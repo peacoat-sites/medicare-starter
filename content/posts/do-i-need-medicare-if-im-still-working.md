@@ -1,7 +1,7 @@
 ---
 title: "Working Past 65? When Medicare Is Actually Required"
 date: 2026-07-08T16:10:15.520240+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Find out if you can skip Medicare while still working, how employer coverage interacts with it, and when enrolling could save you money."
 image: "/img/heroes/3931597.jpg"
@@ -48,13 +48,13 @@ A common mistake is assuming employer coverage is enough and skipping Medicare e
 
 Part A covers hospital stays, skilled nursing facility care, and some home health. For most people, it's premium-free (you or your spouse paid Medicare taxes for at least 10 years). There's almost no reason to delay Part A.
 
-The one genuine exception: if you contribute to an HSA (Health Savings Account) through a high-deductible health plan, enrolling in any part of Medicare makes you ineligible to contribute to that HSA going forward. Not retroactively penalized, but you can't put new money in. If you're maxing out your HSA (currently $4,300 for individuals in 2026, $8,550 for families) as a tax strategy, that's worth factoring in.
+The one genuine exception: if you contribute to an HSA (Health Savings Account) through a high-deductible health plan, enrolling in any part of Medicare makes you ineligible to contribute to that HSA going forward. Not retroactively penalized, but you can't put new money in. If you're maxing out your HSA ([$4,500 for individuals and $9,000 for families in 2027](https://www.irs.gov/pub/irs-drop/rp-26-24.pdf)) as a tax strategy, that's worth factoring in.
 
 Beyond that scenario, sign up for Part A at 65. It's free, it layers onto your employer coverage, and skipping it saves you nothing.
 
 ## What Part B Will Actually Cost You
 
-Part B has a standard monthly premium of $202.90 in 2026 ($209.40 in 2027), and higher earners pay more. Higher earners pay more through what's called IRMAA, the Income-Related Monthly Adjustment Amount. If your modified adjusted gross income from two years earlier was above $109,000 as a single filer ($218,000 joint), your 2026 premium is higher.
+Part B has a standard monthly premium of $209.40 in 2027 ($202.90 in 2026). Higher earners pay more through what's called IRMAA, the Income-Related Monthly Adjustment Amount. If your modified adjusted gross income from two years earlier was above $112,000 as a single filer ($224,000 joint), your 2027 premium is higher.
 
 Here's a realistic comparison of how the math shakes out depending on your situation:
 
@@ -103,6 +103,7 @@ Also worth saying clearly: turning 65 is not the same thing as Medicare being au
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov: When to Sign Up for Medicare](https://www.medicare.gov/basics/get-started-with-medicare/sign-up): Official enrollment rules and windows, updated annually by CMS.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Primary source for coordination of benefits rules, employer size thresholds, and penalty calculations.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): State-by-state free counseling resources for Medicare beneficiaries.

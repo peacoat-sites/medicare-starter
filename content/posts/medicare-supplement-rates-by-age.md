@@ -1,7 +1,7 @@
 ---
 title: "Medicare Supplement Rates at 65: What to Expect"
 date: 2026-08-12T15:09:28.831619+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "See typical Medigap Plan G premiums at ages 65 to 85 under community, issue-age and attained-age rating, and why your enrollment window matters."
 image: "/img/heroes/8439676.jpg"
@@ -92,12 +92,13 @@ That gap compounds every year. Over thirteen years, the difference in cumulative
 
 One point that is easy to miss: the pricing method interacts with which plan you choose. Plan N currently runs about 15-20% cheaper than Plan G at enrollment for most 65-year-olds. That sounds great. But Plan N has cost-sharing (up to $20 copays for office visits, up to $50 for ER visits, and you're exposed to Part B excess charges). As you age and use more healthcare, those out-of-pocket costs add up alongside a rising attained-age premium.
 
-Plan G covers nearly everything except the Part B deductible (currently $283 in 2026). For someone who sees specialists frequently or anticipates complex care, the math often favors Plan G by the mid-70s even if Plan N looked cheaper at 65.
+Plan G covers nearly everything except the Part B deductible ($292 in 2027). For someone who sees specialists frequently or anticipates complex care, the math often favors Plan G by the mid-70s even if Plan N looked cheaper at 65.
 
 Second worked example: *Consider a 65-year-old man who enrolls in attained-age Plan N at $92/month, expecting to save money* → *by 73, his premium is $178/month and he's paying an average of $340/year in copays due to regular specialist visits* → *total annual cost: $2,476. A hypothetical neighbor who enrolled in community-rated Plan G at $155/month pays $1,860/year with zero additional cost-sharing. The Plan G buyer saves $616 annually at that point, with the gap widening each year.*
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official federal resource on Medigap pricing methods, standardized plan letters, and enrollment rules.
 - [Medicare.gov Plan Finder](https://www.medicare.gov/): Current premium quotes by zip code, plan letter, and age; updated regularly with carrier data.
 - [AARP Public Policy Institute](https://www.aarp.org/ppi/): Research on Medigap enrollment patterns, state-by-state market analysis, and affordability trends for Medicare beneficiaries.

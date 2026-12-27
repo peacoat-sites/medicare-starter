@@ -1,7 +1,7 @@
 ---
 title: "Medicare Enrollment for Federal Employees: Your Complete Guide"
 date: 2026-08-01T15:11:53.585178+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Learn how federal employees can enroll in Medicare, including timing, coverage options, and coordination with FEHB benefits."
 image: "/img/heroes/7163944.jpg"
@@ -36,9 +36,9 @@ The enrollment rules for federal employees are different from the general popula
 
 ## How Federal Employment Changes the Medicare Picture
 
-Let's start with Part A, the hospital insurance piece. Most federal employees qualify for premium-free Part A because they've paid Medicare taxes throughout their careers. If you have at least 40 quarters of Medicare-covered employment, which works out to 10 years, you pay $0 per month for Part A. As of 2026, the Part A premium for those who don't qualify for premium-free coverage is $311 per month (30-39 quarters) or $565 per month (under 30 quarters), so this is not a trivial number. Federal employees hired before 1983 are a special case, since [Social Security](/medicare-and-social-security/) and Medicare taxes weren't always deducted from federal paychecks before that date. If you started federal work before January 1, 1983, and haven't accumulated 40 quarters through other jobs, you may not qualify for premium-free Part A. Worth checking.
+Let's start with Part A, the hospital insurance piece. Most federal employees qualify for premium-free Part A because they've paid Medicare taxes throughout their careers. If you have at least 40 quarters of Medicare-covered employment, which works out to 10 years, you pay $0 per month for Part A. As of 2027, the Part A premium for those who don't qualify for premium-free coverage is $328 per month (30-39 quarters) or $597 per month (under 30 quarters), so this is not a trivial number. Federal employees hired before 1983 are a special case, since [Social Security](/medicare-and-social-security/) and Medicare taxes weren't always deducted from federal paychecks before that date. If you started federal work before January 1, 1983, and haven't accumulated 40 quarters through other jobs, you may not qualify for premium-free Part A. Worth checking.
 
-Part B, the outpatient coverage, is where most of the real decisions happen. The standard Part B premium in 2026 is $202.90 per month, though higher-income individuals pay more under IRMAA (Income-Related Monthly Adjustment Amount) surcharges.
+Part B, the outpatient coverage, is where most of the real decisions happen. The standard Part B premium in 2027 is $209.40 per month, though higher-income individuals pay more under IRMAA (Income-Related Monthly Adjustment Amount) surcharges.
 
 While you're still actively working for the federal government, you can delay Part B enrollment without any penalty. Your FEHB coverage counts as creditable coverage, meaning Medicare recognizes it as equivalent. This is the same protection that applies to anyone covered by a large employer group plan. The trouble starts when someone retires and doesn't realize their protection changes. Before your last day of work, check your retirement date and mark the start of your eight-month window.
 
@@ -78,7 +78,7 @@ For personalized help running these numbers, your state's SHIP counselors (you c
 
 Medicare Part D covers prescription drugs. Here's what's different for federal retirees: FEHB plans all include prescription drug coverage that Medicare has certified as "creditable," meaning it's at least as good as standard Part D coverage. So you don't need to enroll in a standalone Part D plan while you have FEHB.
 
-What surprises most people is that you also don't need to worry about the Part D late enrollment penalty as long as you keep your FEHB coverage active. The moment you drop FEHB, though, you need to pick up Part D coverage within 63 days or the penalty kicks in: 1% of the national base beneficiary premium per month you were without creditable coverage. As of 2026, that base premium is $38.99 per month, so the penalty grows with every month you go without coverage and stays for as long as you have Part D.
+What surprises most people is that you also don't need to worry about the Part D late enrollment penalty as long as you keep your FEHB coverage active. The moment you drop FEHB, though, you need to pick up Part D coverage within 63 days or the penalty kicks in: 1% of the national base beneficiary premium per month you were without creditable coverage. As of 2027, that base premium is $41.33 per month, so the penalty grows with every month you go without coverage and stays for as long as you have Part D.
 
 One thing to flag: some federal retirees drop FEHB thinking Medicare Advantage (Part C) will cover everything. It might, but you can never re-enroll in FEHB if you drop it. That door closes permanently. This is one of the most consequential and irreversible decisions a federal retiree can make, so confirm the rules with OPM before you cancel anything.
 
@@ -90,6 +90,8 @@ And again: if you drop FEHB to enroll in Medicare Advantage and later want FEHB 
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [Medicare.gov](https://www.medicare.gov/): Official federal Medicare enrollment rules, costs, and plan comparison tools.
 - [OPM.gov FEHB Program](https://www.opm.gov/healthcare-insurance/healthcare/): Office of Personnel Management guidance on FEHB and Medicare coordination.
 - [SHIP National Technical Assistance Center (shiphelp.org)](https://www.shiphelp.org/): Free state-by-state Medicare counseling for beneficiaries and caregivers.

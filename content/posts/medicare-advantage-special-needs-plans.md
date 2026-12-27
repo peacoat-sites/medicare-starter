@@ -23,17 +23,18 @@ faqs:
     a: "It depends on your needs. A SNP can offer coordinated care and extra benefits, while Original Medicare offers broader doctor choice. Compare both against your own doctors and drugs."
   - q: "Where can I get free help choosing?"
     a: "Call your local SHIP, or call 1-800-MEDICARE (1-800-633-4227). Both give free guidance, and neither is trying to sell you a plan. This article is general information, not personal advice. Some links on this site may earn a commission, and a licensed agent or your SHIP counselor can review your specific situation."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Medicare Advantage special needs plans, called SNPs (pronounced "snips"), are Medicare Advantage plans built for a specific group of people, and you can only join one if you fit that group. There are three kinds: D-SNPs for people with both Medicare and Medicaid, C-SNPs for people with certain chronic conditions, and I-SNPs for people who live in an institution such as a nursing home. If you qualify, one of these can be a very good deal. If you don't, you can't enroll at all.
 
 Most of the confusion comes from the fact that "SNP" sounds like one product. It's really three different kinds of plan with different rules, different enrollment windows, and different pitfalls.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Three types exist: D-SNP (Medicare plus Medicaid), C-SNP (chronic condition), I-SNP (institutional residents).</li><li style="margin:5px 0">You must meet the eligibility rule to join; you can't enroll just because the benefits look good.</li><li style="margin:5px 0">D-SNP members have special enrollment options that are more flexible than the once-a-year fall window, though recent rules have narrowed them.</li><li style="margin:5px 0">Every SNP covers Part D drugs, and the 2026 Part D out-of-pocket cap is $2,100.</li><li style="margin:5px 0">Check that your doctors, hospital, and drugs are in the plan's network before you join.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Three types exist: D-SNP (Medicare plus Medicaid), C-SNP (chronic condition), I-SNP (institutional residents).</li><li style="margin:5px 0">You must meet the eligibility rule to join; you can't enroll just because the benefits look good.</li><li style="margin:5px 0">D-SNP members have special enrollment options that are more flexible than the once-a-year fall window, though recent rules have narrowed them.</li><li style="margin:5px 0">Every SNP covers Part D drugs, and the 2027 Part D out-of-pocket cap is $2,400.</li><li style="margin:5px 0">Check that your doctors, hospital, and drugs are in the plan's network before you join.</li></ul></div>
 
 ## What makes a plan "special needs"
 
-A SNP is still Medicare Advantage (Part C). That means a private insurer runs it under contract with Medicare, you keep Part A and Part B, and you generally must use the plan's network. Like other [Medicare Advantage plans](/best-medicare-advantage-plans/), you still pay your Part B premium ($202.90 a month in 2026) unless the plan or Medicaid covers it for you.
+A SNP is still Medicare Advantage (Part C). That means a private insurer runs it under contract with Medicare, you keep Part A and Part B, and you generally must use the plan's network. Like other [Medicare Advantage plans](/best-medicare-advantage-plans/), you still pay your Part B premium ($209.40 a month in 2027) unless the plan or Medicaid covers it for you.
 
 What's different is the design. SNPs have to include Part D drug coverage, a model of care (a written plan for how they coordinate your health needs), and care coordination services. That last piece is the real selling point. A regular plan might leave you to sort out specialists on your own. A good SNP assigns someone to help.
 
@@ -81,7 +82,7 @@ For C-SNPs, a special enrollment window typically opens once you're diagnosed wi
 {{< ib "steps" >}}
 1. **Confirm eligibility.** Have your Medicaid card or diagnosis paperwork ready.
 2. **Check your doctors.** Use the plan's provider directory, then call the doctor's office to confirm they take that exact plan. Directories are sometimes out of date.
-3. **Check your drugs.** Look at the formulary (the plan's list of covered drugs) and see which tier each of your medications sits in. The 2026 Part D cap is $2,100 out of pocket, but plans still differ on which drugs are covered.
+3. **Check your drugs.** Look at the formulary (the plan's list of covered drugs) and see which tier each of your medications sits in. The 2027 Part D cap is $2,400 out of pocket, but plans still differ on which drugs are covered.
 4. **Look at the maximum out-of-pocket limit.** Ask for the in-network maximum. D-SNP members with Medicaid often owe little, but C-SNP members generally do not get that protection.
 5. **Ask about care coordination.** Who is my care coordinator, and how do I reach them?
 6. **Compare with Original Medicare.** Don't skip this step if you want to keep seeing doctors across the country.
@@ -97,6 +98,8 @@ If you travel often or split the year between states, a network-based plan can b
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov, "Special Needs Plans (SNP)"](https://www.medicare.gov/): official descriptions of D-SNP, C-SNP, and I-SNP eligibility and enrollment.
 - [Centers for Medicare & Medicaid Services (CMS), Medicare Advantage and Part D guidance](https://www.cms.gov/): rules for SNP models of care and enrollment periods.
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): free, unbiased counseling on plan choices in your state.

@@ -2,7 +2,7 @@
 title: "Medicare Telehealth Coverage 2026: What's Changing"
 date: 2026-12-20T18:19:56.441484+00:00
 draft: false
-description: "Learn what telehealth services Medicare covers in 2026, eligibility requirements, and how to access virtual care benefits."
+description: "Medicare covers telehealth from home through December 31, 2027. See what is covered, what you pay in 2027, and how to set up a visit."
 image: "/img/heroes/z-medicare-telehealth-coverage-2026.jpg"
 image_alt: "A tablet on a kitchen table showing a doctor on a video call, beside a teacup and a blood pressure cuff"
 categories: ["Medicare Costs"]
@@ -14,23 +14,24 @@ author_bio: "Frank Thompson is a retirement planning researcher who focuses on t
 slug: "medicare-telehealth-coverage-2026"
 affiliate_disclosure: true
 faqs:
-  - q: "Is telehealth covered by Medicare in 2026?"
-    a: "Yes. Part B covers eligible telehealth services, and you pay 20% of the approved amount after the $283 deductible. Medicare Advantage plans set their own copays."
+  - q: "Is telehealth covered by Medicare in 2027?"
+    a: "Yes. Part B covers eligible telehealth services, and you pay 20% of the approved amount after the $292 deductible. Medicare Advantage plans set their own copays."
   - q: "Can I use telehealth from home?"
-    a: "Currently, yes, under the extended flexibilities. Those have been renewed in short stretches, so confirm the current end date at Medicare.gov."
+    a: "Yes, through December 31, 2027, from anywhere in the U.S. The rules after that date depend on Congress."
   - q: "Does Medicare cover phone-only visits?"
     a: "Often, yes, for many services. Some require video, so ask the office when you schedule."
   - q: "Does Medigap pay for telehealth?"
     a: "Most Medigap plans cover the Part B 20% coinsurance on a covered telehealth visit, just like an office visit. Check your specific plan letter, since Plans K and L pay only a share."
   - q: "Is a visit through a consumer app covered?"
     a: "Only if the clinician bills Medicare or your Advantage plan. If the app charges you a flat fee directly, you pay it yourself. Your own situation may differ, so if you're weighing a plan change because of telehealth, it's worth a call to 1-800-MEDICARE or your state's SHIP (State Health Insurance Assistance Program) for free, unbiased counseling."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
-Medicare covers telehealth in 2026, and for most people the cost is the same as an in-person visit: 20% of the Medicare-approved amount after you meet the $283 Part B deductible. What changed over the past few years is where you can be during the visit, and that's where the confusion lives.
+Medicare covers telehealth in 2027, and for most people the cost is the same as an in-person visit: 20% of the Medicare-approved amount after you meet the $292 Part B deductible. What changed over the past few years is where you can be during the visit, and that's where the confusion lives.
 
-The broad pandemic-era flexibilities (care from your living room, no rural-only restriction) have been kept alive through a series of short-term congressional extensions rather than made permanent. Because the flexibilities have been extended only in short stretches, the current end date should be confirmed before you rely on them. Because Congress has tended to act close to deadlines, it's worth a quick check at [Medicare.gov](https://www.medicare.gov/) or telehealth.hhs.gov before you count on a specific service.
+The broad pandemic-era flexibilities (care from your living room, no rural-only restriction) have been kept alive through a series of short-term congressional extensions rather than made permanent. The current one runs [through December 31, 2027](https://www.medicare.gov/coverage/telehealth). Until then, you can get covered telehealth services from anywhere in the U.S., including your home. Congress has tended to act close to its deadlines, so check again if you plan care for 2028.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Original Medicare pays for telehealth under Part B: 20% coinsurance after the $283 2026 deductible.</li><li style="margin:5px 0">You can currently take most telehealth visits from home, in any part of the country.</li><li style="margin:5px 0">Audio-only visits are covered in many cases, but not for every service or provider.</li><li style="margin:5px 0">Medicare Advantage plans may add extra virtual benefits, but rules and networks vary by plan.</li><li style="margin:5px 0">Consumer apps that don't bill Medicare aren't covered by Original Medicare.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Original Medicare pays for telehealth under Part B: 20% coinsurance after the $292 2027 deductible.</li><li style="margin:5px 0">You can take most telehealth visits from home, in any part of the country, through December 31, 2027.</li><li style="margin:5px 0">Audio-only visits are covered in many cases, but not for every service or provider.</li><li style="margin:5px 0">Medicare Advantage plans may add extra virtual benefits, but rules and networks vary by plan.</li><li style="margin:5px 0">Consumer apps that don't bill Medicare aren't covered by Original Medicare.</li></ul></div>
 
 ## What Original Medicare covers
 
@@ -61,13 +62,13 @@ Behavioral health has its own set of rules. Telehealth for [mental health](/medi
 
 For Original Medicare, the math is the same as any Part B service.
 
-**Example:** Suppose a video visit has a Medicare-approved amount of $120, and you've already met your $283 Part B deductible for 2026. You pay 20%, which is $24, and Medicare pays $96. If you haven't met any of the deductible yet, you'd pay the full $120 (it counts toward the deductible), and Medicare pays nothing on that visit. These are assumed numbers for illustration; real approved amounts vary by service and provider.
+**Example:** Suppose a video visit has a Medicare-approved amount of $120, and you've already met your $292 Part B deductible for 2027. You pay 20%, which is $24, and Medicare pays $96. If you haven't met any of the deductible yet, you'd pay the full $120 (it counts toward the deductible), and Medicare pays nothing on that visit. These are assumed numbers for illustration; real approved amounts vary by service and provider.
 
 A Medigap (Medicare Supplement) policy, if you have one, usually picks up the 20% coinsurance on a covered telehealth visit just as it would for an office visit. Most [Medigap plans](/best-medigap-plans/) cover Part B coinsurance. Plans K and L cover only part of it.
 
 | Coverage type | Typical cost for a covered video visit | Who sets the rules |
 | --- | --- | --- |
-| Original Medicare (no supplement) | 20% of approved amount after $283 deductible | Medicare |
+| Original Medicare (no supplement) | 20% of approved amount after $292 deductible | Medicare |
 | Original Medicare + Medigap (most plans) | Often $0 for the coinsurance; deductible depends on plan | Medicare, plus your Medigap plan |
 | Medicare Advantage | Copay set by your plan; can be $0 | Your plan |
 | Consumer app that doesn't bill Medicare | Flat fee you pay yourself | The app |
@@ -102,6 +103,7 @@ The thing that can go wrong most often is a surprise bill from an out-of-network
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/): official page on telehealth coverage and costs under Part B.
 - [Telehealth.HHS.gov](https://telehealth.hhs.gov/): the federal government's guide to Medicare telehealth policy and flexibilities.
 - [CMS Medicare Telehealth Services List](https://www.cms.gov/medicare/coverage/telehealth): which services are eligible for telehealth billing.

@@ -23,7 +23,7 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 You've just retired, sitting across from an insurance agent, and they slide two brochures at you: Plan G and Plan N. Both promise to cover most of what Original Medicare leaves behind. Both look decent on paper. But the premiums differ, the out-of-pocket exposure differs, and the agent's watching the clock. You don't want to pick wrong and pay for it for years.
 
@@ -33,7 +33,7 @@ Once you understand what each plan actually does, the choice usually becomes muc
 
 Let's start with the basics. Medigap is another name for [Medicare Supplement Insurance](/best-medigap-plans/), private health insurance designed to work alongside Original Medicare (Parts A and B) and cover costs Medicare doesn't fully pay.
 
-Here's what people often miss: Original Medicare isn't free once you start using it. Part A covers hospital stays, but you owe a deductible each benefit period ($1,736 in 2026). Part B covers outpatient care, but it only pays 80% of approved costs after your annual deductible. You're responsible for the other 20%, with no cap on that exposure. A serious illness could leave you with tens of thousands of dollars in coinsurance.
+Here's what people often miss: Original Medicare isn't free once you start using it. Part A covers hospital stays, but you owe a deductible each benefit period ($1,776 in 2027). Part B covers outpatient care, but it only pays 80% of approved costs after your annual deductible. You're responsible for the other 20%, with no cap on that exposure. A serious illness could leave you with tens of thousands of dollars in coinsurance.
 
 That's the gap Medigap fills. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) standardizes Medigap plans by letter, so a Plan G from Aetna covers exactly what a Plan G from Blue Cross Blue Shield covers. The only difference between insurers is the premium and sometimes customer service quality. This standardization matters because you can shop purely on price once you've chosen a plan letter.
 
@@ -41,12 +41,12 @@ Plan G and Plan N are the two most popular Medigap options for new Medicare enro
 
 ## Plan G: The Close-to-Complete Coverage Option
 
-Plan G is about as comprehensive as it gets for new enrollees. Pay your Part B deductible ($283 in 2026), and Plan G covers virtually everything else Original Medicare leaves behind.
+Plan G is about as comprehensive as it gets for new enrollees. Pay your Part B deductible ($292 in 2027), and Plan G covers virtually everything else Original Medicare leaves behind.
 
 What Plan G covers:
 
 - **Part A hospital coinsurance and hospital costs** up to an additional 365 days after Medicare benefits are exhausted
-- **Part A deductible** (that $1,736 per benefit period)
+- **Part A deductible** (that $1,776 per benefit period)
 - **Part A hospice care coinsurance or copayments**
 - **Part B coinsurance or copayments** (the 20% you'd otherwise owe)
 - **[Part B excess charges](/medigap-plan-g-vs-plan-n-comparison/)** (more below)
@@ -54,7 +54,7 @@ What Plan G covers:
 - **First three pints of blood**
 - **80% of foreign travel emergency costs** (up to plan limits)
 
-The one thing Plan G doesn't cover? Your Part B deductible. Pay that $283 once at the start of the year, and for the rest of the year you essentially have zero out-of-pocket costs for Medicare-covered services. This predictability is exactly why many people choose Plan G, especially if they have chronic conditions or expect to use benefits frequently.
+The one thing Plan G doesn't cover? Your Part B deductible. Pay that $292 once at the start of the year, and for the rest of the year you essentially have zero out-of-pocket costs for Medicare-covered services. This predictability is exactly why many people choose Plan G, especially if they have chronic conditions or expect to use benefits frequently.
 
 The "Part B excess charges" benefit deserves special mention because it catches people off guard. Some doctors don't accept Medicare assignment, meaning they can charge up to 15% more than the Medicare-approved amount. Plan G pays that extra 15%. Plan N does not. If you live in a state without restrictions on excess charges (most don't), and you want to see any Medicare-accepting doctor, Plan G gives you that freedom without surprise bills.
 
@@ -123,6 +123,7 @@ Choosing between Plan G and Plan N doesn't have to feel overwhelming. You're wei
 
 ## Sources & References
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, What Medigap policies cover](https://www.medicare.gov/health-drug-plans/medigap), Official explanation of standardized Medigap plan benefits
 - [Medicare.gov, Medicare costs at a glance](https://www.medicare.gov/basics/costs/medicare-costs), Confirms Part A and Part B deductibles and cost-sharing
 - [CMS.gov, Choosing a Medigap Policy guide](https://www.cms.gov/medicare/health-drug-plans/medigap), Federal guide explaining how Medigap works with Original Medicare

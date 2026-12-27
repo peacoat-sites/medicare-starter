@@ -25,7 +25,7 @@ faqs:
    a: "Part A is premium-free for most people who've worked 40 or more quarters, so declining it has a real cost. You'd give up hospital coverage to preserve HSA contribution ability. For most people, that trade doesn't pencil out unless they have another specific reason to delay and are still building significant HSA assets. Run the numbers before deciding."
  - q: "Can I contribute to an HSA while on Medicare?"
    a: "No. Once enrolled in any part of Medicare, including Part A alone, new HSA contributions are not allowed. Your existing balance remains yours and can still pay qualified medical expenses."
-lastmod: 2026-12-22T16:00:00Z
+lastmod: 2026-12-27T01:16:02Z
 ---
 Most people get the Medicare-HSA relationship completely backwards. They assume an HSA is just a savings account, so it shouldn't matter what insurance you have. Wrong. The IRS ties HSA eligibility directly to your health coverage type, not your age or income, and the moment Medicare enters the picture, everything changes.
 
@@ -58,7 +58,7 @@ An HSA and Medicare work together in one direction only: once enrolled in any pa
 
 The root issue is that HSA eligibility requires enrollment in what the IRS calls a High-Deductible Health Plan, or HDHP. Medicare isn't an HDHP. It's not structured that way, it doesn't qualify under IRS rules, and you can't be enrolled in both simultaneously. That disqualification is automatic, not something you opt into or out of.
 
-The IRS has a specific definition for HDHPs: in 2026, the minimum deductible is $1,650 for self-only coverage and $3,300 for family coverage, with specific out-of-pocket maximums to match. Medicare's structure, with its various parts and supplemental coverage options, simply doesn't fit that box.
+The IRS has a specific definition for HDHPs: in 2026, the minimum deductible is [$1,700 for self-only coverage and $3,400 for family coverage](https://www.irs.gov/publications/p969), with specific out-of-pocket maximums to match. Medicare's structure, with its various parts and supplemental coverage options, simply doesn't fit that box.
 
 Here's the distinction that matters: the prohibition is on *contributions*, not spending. Your existing HSA balance can pay for Medicare premiums (Part B, Part D, Medicare Advantage), deductibles, copays, and a wide range of qualified medical expenses. The account keeps working for you. You just can't add to it.
 
@@ -91,7 +91,7 @@ People dramatically underestimate this. An HSA that's been building for years th
 
 What you can pay for with HSA funds in retirement:
 
-- Medicare Part B premiums (currently $202.90/month for most enrollees in 2026)
+- Medicare Part B premiums ($209.40/month for most enrollees in 2027)
 - Medicare Part D premiums (prescription drug coverage)
 - Medicare Advantage plan premiums
 - Medigap supplemental insurance premiums? **No.** This is a common misconception. Medigap premiums are NOT qualified HSA expenses. The IRS has never included them.
@@ -106,7 +106,7 @@ After age 65, HSA withdrawals for non-medical expenses become penalty-free (you'
 
 If you're still working at 65 and have good employer coverage, you have options most people don't take advantage of. You can delay [Medicare enrollment](/medicare-enrollment-at-65/) without penalty as long as you're actively employed and covered by employer-sponsored health insurance (through your own employer, not a spouse's in all cases, verify with your HR team). Delaying Medicare lets you keep contributing to your HSA.
 
-The math works. HSA contribution limits in 2026 allow $4,300 for self-only coverage plus a $1,000 catch-up contribution for those 55 and over, so $5,300 per year in tax-advantaged savings you'd lose the moment you enroll in Medicare. For someone who stays employed from 65 to 67, that's potentially over $10,000 in additional tax-free savings.
+The math works. HSA contribution limits [in 2027 allow $4,500 for self-only coverage](https://www.irs.gov/pub/irs-drop/rp-26-24.pdf) plus a $1,000 catch-up contribution for those 55 and over, so $5,500 per year in tax-advantaged savings you'd lose the moment you enroll in Medicare. For someone who stays employed from 65 to 67, that's potentially over $10,000 in additional tax-free savings.
 
 AARP's Medicare resource center has a useful breakdown of coordination-of-benefits rules that helps clarify when employer coverage is considered "primary" versus when Medicare would be. Worth reading before you assume your employer plan lets you delay.
 
@@ -139,6 +139,7 @@ The interaction between Medicare and HSAs is one of those areas where the IRS ru
 
 The cost-assistance details here draw on official and nonprofit references:
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare Interactive (Medicare Rights Center)](https://www.medicareinteractive.org/)
 - [Medicare.gov (official U.S. government site)](https://www.medicare.gov/)
 - [KFF (Kaiser Family Foundation): Medicare](https://www.kff.org/medicare/)

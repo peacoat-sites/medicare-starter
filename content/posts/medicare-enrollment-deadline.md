@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 Every year, plenty of people hit late November convinced they've already missed their chance to sign up for Medicare. Sometimes they're right. More often, they're wrong about which deadline actually applies to them, and the difference costs them either a lifetime penalty or months of uncovered medical bills while they wait for the next window. Before you assume the worst, work out which enrollment period applies to you.
 
@@ -60,7 +60,7 @@ When that employer coverage ends, you get an eight-month [Special Enrollment Per
 
 It is also worth cautioning against confusing "creditable coverage" with just having insurance. The IRS and Medicare definitions are specific. If your employer plan is considered creditable drug coverage (your plan administrator is required to tell you this in writing each year), you're protected. If it isn't, penalties can apply even if you technically had insurance. When in doubt, get that notice in writing and keep it somewhere you can actually find it.
 
-A common mistake is assuming that coverage under a spouse's retiree health plan provides protected status to delay Medicare. It doesn't. The late enrollment penalty is 10% added to the Part B premium for every full 12-month period of delay. On a base premium of $202.90 per month (the 2026 standard Part B premium), even a two-year delay means paying roughly $243.48 a month instead. For the rest of your life. That's not a hypothetical. It's exactly how the penalty works.
+A common mistake is assuming that coverage under a spouse's retiree health plan provides protected status to delay Medicare. It doesn't. The late enrollment penalty is 10% added to the Part B premium for every full 12-month period of delay. On a base premium of $209.40 per month (the 2027 standard Part B premium), even a two-year delay means paying [$251.30 a month](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties) instead. For the rest of your life. That's not a hypothetical. It's exactly how the penalty works.
 
 ## The Annual Enrollment Period Is Not Your Backup for Late Signups
 
@@ -86,7 +86,7 @@ One that surprises people: if you're receiving Social Security benefits when you
 
 The Part D penalty is the most punishing of the Medicare penalties because it's calculated differently than most people expect.
 
-For every full month you go without Part D or creditable drug coverage after your IEP ends, you'll owe 1% of the national base beneficiary premium (which is $38.99 in 2026) for every month you were late. The penalty gets added to your monthly Part D premium permanently.
+For every full month you go without Part D or creditable drug coverage after your IEP ends, you'll owe 1% of the national base beneficiary premium (which is $41.33 in 2027) for every month you were late. The penalty gets added to your monthly Part D premium permanently.
 
 If you're healthy and don't take any prescriptions, skipping Part D might feel financially logical. It's an understandable temptation. But the math changes fast. Say you skip Part D at 65, then at 72 you suddenly need three or four medications. At that point, you either pay inflated premiums forever because of the penalty, or you wait for AEP and spend months paying full retail for prescriptions.
 
@@ -104,6 +104,8 @@ Deadlines feel abstract until they aren't. The people who end up paying penaltie
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [Medicare.gov](https://www.medicare.gov/)
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 - [Medicare Plan Finder on Medicare.gov](https://www.medicare.gov/plan-compare/)

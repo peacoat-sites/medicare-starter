@@ -23,6 +23,7 @@ faqs:
     a: "Not under Part B. Shingles vaccines fall under Part D. Under the Inflation Reduction Act, recommended adult vaccines on Part D carry no cost sharing, but check your plan's formulary."
   - q: "Can I get these services in my first year without Part B?"
     a: "You need Part B for most outpatient preventive services. If you delayed it, check the enrollment rules so you don't pay a late penalty."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Most Medicare preventive care costs you nothing, as long as the provider accepts Medicare assignment and the service is one Medicare actually lists. That "as long as" matters more than people expect, and it's where surprise bills come from.
@@ -30,7 +31,7 @@ Most Medicare preventive care costs you nothing, as long as the provider accepts
 Original Medicare (Part A and Part B) covers a long list of screenings, shots, and one-time visits with no deductible and no coinsurance. [Medicare Advantage plans](/best-medicare-advantage-plans/) (Part C) must cover the same services, though you may need to use the plan's network. Below is what's covered, how often, and the spots where a free visit turns into a billed one.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Covered preventive services have $0 cost when your provider accepts assignment, even before you meet the $283 Part B deductible (2026).</li><li style="margin:5px 0">The "Welcome to Medicare" visit must happen within your first 12 months of Part B.</li><li style="margin:5px 0">The Annual Wellness Visit is free every 12 months, but it isn't a physical.</li><li style="margin:5px 0">Problems found or treated during a screening can trigger a bill.</li><li style="margin:5px 0">Colonoscopy, mammogram, flu shot, and diabetes screening are all covered at set intervals.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Covered preventive services have $0 cost when your provider accepts assignment, even before you meet the $292 Part B deductible (2027).</li><li style="margin:5px 0">The "Welcome to Medicare" visit must happen within your first 12 months of Part B.</li><li style="margin:5px 0">The Annual Wellness Visit is free every 12 months, but it isn't a physical.</li><li style="margin:5px 0">Problems found or treated during a screening can trigger a bill.</li><li style="margin:5px 0">Colonoscopy, mammogram, flu shot, and diabetes screening are all covered at set intervals.</li></ul></div>
 
 
 ## The two visits people confuse
@@ -95,6 +96,7 @@ If you're unsure how your coverage handles any of this, your state's [State Heal
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, Preventive & screening services](https://www.medicare.gov/coverage/preventive-screening-services): CMS's searchable list of covered services and frequencies.
 - [Medicare & You handbook (CMS)](https://www.medicare.gov/medicare-and-you): Annual overview of benefits, including wellness visits.
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): Free local Medicare counseling.

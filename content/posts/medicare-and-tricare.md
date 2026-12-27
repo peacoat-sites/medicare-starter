@@ -11,7 +11,7 @@ author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 You've earned it. After years of military service, you have access to one of the most comprehensive health coverage combinations in America: Medicare paired with TRICARE. The problem? Figuring out how they actually work together feels like navigating a bureaucratic minefield. Which one pays first? Do you even need both? What happens when you hit 65? These questions cost military retirees real money every year, unexpected bills, coverage gaps, missed savings, and they're completely avoidable once you know the rules.
 
@@ -68,7 +68,7 @@ Consider a $1,000 procedure. Medicare pays $800. TRICARE for Life covers the rem
 
 Don't skip Medicare Part B. If you don't enroll, you lose TRICARE for Life. Many retirees make this mistake, thinking TRICARE alone is enough. It isn't, TRICARE for Life requires active Part B enrollment.
 
-The standard Medicare Part B premium in 2026 is $202.90 per month (higher if your income exceeds certain thresholds). That's real money, but it's tiny compared to what TFL gives you back in coverage and peace of mind.
+The standard Medicare Part B premium in 2027 is $209.40 per month (higher if your income exceeds certain thresholds). That's real money, but it's tiny compared to what TFL gives you back in coverage and peace of mind.
 
 [RELATED: Medicare Part B Enrollment Guide, Avoiding Costly Late Penalties]
 
@@ -168,7 +168,7 @@ Medicare's Annual Enrollment Period runs October 15 through December 7 each year
 | Coverage Component | Cost to Beneficiary |
 |---|---|
 | Medicare Part A Premium | $0 (if 40+ work quarters) |
-| Medicare Part B Premium | $202.90/month (2026 standard) |
+| Medicare Part B Premium | $209.40/month (2027 standard) |
 | TRICARE for Life Premium | $0 additional |
 | TFL Annual Deductible | $0 (Medicare deductible applies) |
 | Inpatient Hospital (after Medicare) | $0 (TFL covers Medicare cost-share) |
@@ -236,7 +236,7 @@ Technically, yes. Practically, it's complicated. TRICARE for Life is designed to
 
 ### Question: What's the cost of TRICARE for Life?
 
-No additional premium beyond your Medicare Part B payment ($202.90/month standard in 2026). TRICARE for Life itself is free. You'll have minimal out-of-pocket costs after that.
+No additional premium beyond your Medicare Part B payment ($209.40/month standard in 2027). TRICARE for Life itself is free. You'll have minimal out-of-pocket costs after that.
 
 ### Question: Can I keep TRICARE Prime after I turn 65?
 
@@ -244,6 +244,7 @@ No. TRICARE Prime isn't available to Medicare-eligible beneficiaries. You transi
 
 ## Further reading
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [When to Sign Up for Medicare (Medicare.gov)](https://www.medicare.gov/basics/get-started-with-medicare/sign-up)
 - [How to Avoid Late Enrollment Penalties (Medicare.gov)](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties)
 - [What Part B Covers (Medicare.gov)](https://www.medicare.gov/what-medicare-covers/what-part-b-covers)

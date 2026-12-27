@@ -17,12 +17,13 @@ faqs:
     a: "Sometimes, yes, but it must follow CMS notice rules and generally offer a temporary supply or an exception path. Brand-to-generic swaps are the most common midyear change."
   - q: "What's the difference between a tier exception and a formulary exception?"
     a: "A formulary exception asks the plan to cover a drug it doesn't list or to waive a restriction. A tier exception asks for a lower cost level for a drug that's already covered."
-  - q: "Does a formulary exception count toward the $2,100 cap?"
+  - q: "Does a formulary exception count toward the $2,400 cap?"
     a: "If the plan approves coverage, the covered costs count. A drug that isn't covered at all generally doesn't count."
   - q: "How long do I have to appeal a denial?"
     a: "The denial notice gives your deadline, which is typically 65 days from the date of the notice for a first-level appeal. Check your letter, since timing can differ."
   - q: "Will my pharmacy tell me if my drug changed?"
     a: "Often only when a claim rejects. Read your Annual Notice of Change in the fall rather than waiting for the counter."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Your plan can change which drugs it covers, what tier they sit on, or what rules apply to them, and it can do so in the middle of the year. If a drug you take is affected, you have real options: ask for an exception, switch to an alternative, or change plans during the right window. Which one makes sense depends on timing and on how the drug is changing.
@@ -30,7 +31,7 @@ Your plan can change which drugs it covers, what tier they sit on, or what rules
 Formulary is just the plan's list of covered drugs. Every [Medicare Part D plan](/medicare-part-d-donut-hole-2026/) (the prescription drug coverage sold by private insurers) and every Medicare Advantage plan that includes drug coverage has one. Plans must follow federal rules about what the list includes, but they get a lot of freedom in how they price and manage it.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Plans can change formularies midyear, but must follow notice and transition rules.</li><li style="margin:5px 0">The 2026 Part D out-of-pocket cap is $2,100, and the maximum deductible is $615.</li><li style="margin:5px 0">You can request a formulary exception if a drug is dropped or restricted.</li><li style="margin:5px 0">Open enrollment runs October 15 to December 7 for next year's coverage.</li><li style="margin:5px 0">Check Medicare.gov's Plan Finder with your exact drug list before switching.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Plans can change formularies midyear, but must follow notice and transition rules.</li><li style="margin:5px 0">The 2027 Part D out-of-pocket cap is $2,400, and the maximum deductible is $700.</li><li style="margin:5px 0">You can request a formulary exception if a drug is dropped or restricted.</li><li style="margin:5px 0">Open enrollment runs October 15 to December 7 for next year's coverage.</li><li style="margin:5px 0">Check Medicare.gov's Plan Finder with your exact drug list before switching.</li></ul></div>
 
 
 ## What counts as a formulary change
@@ -80,9 +81,9 @@ Usually not, and that surprises people. Here are the main windows.
 
 A formulary change on its own generally doesn't open a special enrollment period. That's why the fall review matters. If the December 7 open enrollment deadline hasn't passed, check your drug list now. If it has passed, look at the January to March window if you have Medicare Advantage, or watch for a special enrollment trigger.
 
-## Costs to keep in mind in 2026
+## Costs to keep in mind in 2027
 
-Part D now has a hard ceiling. For 2026, the out-of-pocket cap is $2,100, and no Part D plan's deductible can exceed $615. Once your covered drug spending reaches the cap, you pay nothing more for covered drugs that year. That's a major protection, though only for drugs your plan covers. A drug dropped from the formulary generally doesn't count toward the cap, which is another reason an exception matters.
+Part D now has a hard ceiling. For 2027, the out-of-pocket cap is $2,400, and no Part D plan's deductible can exceed $700. Once your covered drug spending reaches the cap, you pay nothing more for covered drugs that year. That's a major protection, though only for drugs your plan covers. A drug dropped from the formulary generally doesn't count toward the cap, which is another reason an exception matters.
 
 **Example:** Say your plan moves a medication from tier 3 (a $47 copay per month) to tier 4 (a 40% coinsurance on a $300 drug). Assumptions: a 30-day fill, and you're past your deductible. Before: $47 × 12 = $564 a year. After: $300 × 0.40 = $120 a month, or $1,440 a year. That's $876 more, and the difference is exactly why you'd ask for a tier exception or compare plans.
 
@@ -98,6 +99,7 @@ One last practical habit: keep an up-to-date list of your drugs, doses, and pres
 
 ## Sources
 
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov](https://www.medicare.gov/): Plan Finder, Part D coverage rules, and enrollment periods.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Annual Part D parameters and formulary guidance.
 - [Social Security Administration](https://www.ssa.gov/): Extra Help (Low-Income Subsidy) applications.

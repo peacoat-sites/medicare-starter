@@ -23,7 +23,7 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 Most people don't discover the Medicare Part D late enrollment penalty by reading about it ahead of time. They find out when their first monthly premium arrives and it's higher than they expected. Sometimes significantly higher. That surprise bill is the result of a straightforward but unforgiving rule: if you go without creditable prescription drug coverage for 63 or more consecutive days after your Initial Enrollment Period ends, Medicare adds a permanent penalty to your Part D premium for as long as you have drug coverage. Permanent. Not a one-time fee. Not a short-term surcharge. A monthly addition to your bill that follows you for the rest of your life.
 
@@ -31,9 +31,9 @@ Most people don't discover the Medicare Part D late enrollment penalty by readin
 
 The math isn't complicated, but the result can be painful.
 
-Medicare calculates your penalty using the national base beneficiary premium, which changes every year. For 2026, that figure is $38.99. Your penalty equals 1% of that base premium, multiplied by the number of months you went without creditable coverage.
+Medicare calculates your penalty using the national base beneficiary premium, which changes every year. For 2027, that figure is $41.33. Your penalty equals 1% of that base premium, multiplied by the number of months you went without creditable coverage.
 
-So if you waited 20 months to enroll, your penalty is 20% of $38.99, which works out to roughly $7.80 per month. That gets rounded to the nearest $0.10 and added to your monthly Part D premium permanently. Because the base premium adjusts annually, your penalty amount can also shift slightly from year to year, even though the percentage is locked in.
+So if you waited 20 months to enroll, your penalty is 20% of $41.33, which works out to roughly $8.27 per month. That gets rounded to the nearest $0.10 and added to your monthly Part D premium permanently. Because the base premium adjusts annually, your penalty amount can also shift slightly from year to year, even though the percentage is locked in.
 
 A 20-month gap might not sound long. But consider what happens when someone doesn't think they need drug coverage because they aren't taking prescriptions yet. If they turn 68, get a diagnosis, and suddenly need several medications, a 36-month gap will have built a penalty of 36% baked into every premium they'd ever pay going forward.
 
@@ -69,7 +69,7 @@ The annual creditable coverage notice your insurer sends every fall isn't just p
 | Initial Enrollment Period (IEP) | 7 months | 3 months before 65th birthday month + birthday month + 3 months after; missing this starts the penalty clock after 63 or more days with no creditable coverage |
 | Special Enrollment Period (SEP) | 2 months | Available if you lose creditable employer coverage; window opens the day coverage ends |
 | Annual Enrollment Period (AEP) | October 15 - December 7 | Anyone can join, switch, or drop Part D; penalty already accumulating if enrolling after a gap |
-| Penalty Accumulation | 1% per month | Based on national base beneficiary premium ($38.99 in 2026); permanent addition to monthly premium |
+| Penalty Accumulation | 1% per month | Based on national base beneficiary premium ($41.33 in 2027); permanent addition to monthly premium |
 
 Medicare gives you a defined window to sign up for Part D without penalty. Miss it, and the meter starts running.
 
@@ -124,9 +124,9 @@ People sometimes rationalize skipping Part D by comparing the premium cost to wh
 | Annual out-of-pocket on no medications | $0 | $360-$720 |
 | New diagnosis requiring 3 brand drugs | Can be $400-$2,000+/month | Capped with plan coverage |
 | Late penalty after 24-month gap | 24% added permanently | N/A |
-| Annual out-of-pocket cap (2026) | None | $2,100 out-of-pocket max |
+| Annual out-of-pocket cap (2027) | None | $2,400 out-of-pocket max |
 
-The Inflation Reduction Act changes to Part D also added an annual out-of-pocket cap on covered drug costs, which started at $2,000 in 2025 and is $2,100 in 2026. That's a significant protection that people without Part D simply don't get.
+The Inflation Reduction Act changes to Part D also added an annual out-of-pocket cap on covered drug costs, which started at $2,000 in 2025 and is $2,400 in 2027. That's a significant protection that people without Part D simply don't get.
 
 The math for skipping coverage almost never works in your favor once a real health event occurs.
 
@@ -142,6 +142,8 @@ Getting hit with a penalty you didn't expect is frustrating, especially when it 
 
 ## Sources
 
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [Medicare.gov](https://www.medicare.gov/)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 

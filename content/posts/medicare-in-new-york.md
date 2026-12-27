@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 New York has some of the most generous Medicare rules in the country, and many people living here never take advantage of them. Plenty of seniors in this state can end up overpaying, sometimes by hundreds of dollars a month, simply because nobody explained what New York does differently. This guide covers those differences.
 
@@ -31,9 +31,9 @@ Medicare itself is a federal program, the same basic structure whether you live 
 
 ## Original Medicare: What You're Starting With
 
-Medicare has two core parts. Part A covers hospital stays, skilled nursing facility care, hospice, and some home health services. Most people don't pay a premium for Part A if they (or their spouse) worked and paid Medicare taxes for at least 10 years, which is 40 quarters. Part B covers doctor visits, outpatient care, preventive services, and medical equipment. In 2026, the standard Part B premium is $202.90 per month, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount).
+Medicare has two core parts. Part A covers hospital stays, skilled nursing facility care, hospice, and some home health services. Most people don't pay a premium for Part A if they (or their spouse) worked and paid Medicare taxes for at least 10 years, which is 40 quarters. Part B covers doctor visits, outpatient care, preventive services, and medical equipment. In 2027, the standard Part B premium is $209.40 per month, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount).
 
-These two parts together still leave significant gaps. There's no cap on out-of-pocket costs under Original Medicare alone. The Part A deductible in 2026 is $1,736 per benefit period (not per year), and a benefit period can span more than one hospital stay. Part B has a $283 annual deductible and then covers 80% of approved costs, leaving you responsible for the other 20% with no ceiling. For someone dealing with a serious illness, that 20% can spiral into tens of thousands of dollars fast.
+These two parts together still leave significant gaps. There's no cap on out-of-pocket costs under Original Medicare alone. The Part A deductible in 2027 is $1,776 per benefit period (not per year), and a benefit period can span more than one hospital stay. Part B has a $292 annual deductible and then covers 80% of approved costs, leaving you responsible for the other 20% with no ceiling. For someone dealing with a serious illness, that 20% can spiral into tens of thousands of dollars fast.
 
 This is why most New Yorkers need to choose something beyond Original Medicare: either a Medicare Supplement plan (also called Medigap) or a Medicare Advantage plan. And here's where New York's rules start working in your favor in ways that surprise people.
 
@@ -54,7 +54,7 @@ The practical consequence is significant. If you've been on Medicare Advantage a
 
 Switching from an Advantage plan to a Medigap Plan G can significantly reduce total out-of-pocket costs for people in their late 70s with serious health conditions. That option is legally protected here. Take advantage of it.
 
-The most popular Medigap plans in New York right now are Plan G and Plan N. Plan G covers almost everything Original Medicare doesn't, except the Part B deductible ($283 in 2026). Plan N covers most of the same things but requires small copays for some office visits and doesn't cover Part B excess charges. Plan G tends to run roughly $150 to $300 per month in New York depending on the insurer and your borough or county, though prices vary enough that shopping around matters. Plan N runs lower, often in the $100 to $200 range.
+The most popular Medigap plans in New York right now are Plan G and Plan N. Plan G covers almost everything Original Medicare doesn't, except the Part B deductible ($292 in 2027). Plan N covers most of the same things but requires small copays for some office visits and doesn't cover Part B excess charges. Plan G tends to run roughly $150 to $300 per month in New York depending on the insurer and your borough or county, though prices vary enough that shopping around matters. Plan N runs lower, often in the $100 to $200 range.
 
 One thing worth knowing: New York also still offers Plan C and Plan F to people who became eligible for Medicare before January 1, 2020. These plans cover the Part B deductible too, making them the most comprehensive available, but they're no longer sold to new Medicare enrollees. If you were already enrolled before 2020, you can still buy one. Ask specifically about this if you enrolled before that cutoff.
 
@@ -98,6 +98,7 @@ If you're just starting Medicare in New York, the single most useful thing you c
 
 ## Sources & References
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, What Medicare covers](https://www.medicare.gov/what-medicare-covers), supports Part A/B coverage details
 - [Medicare.gov, Costs for Medicare drug coverage](https://www.medicare.gov/basics/costs/medicare-costs), supports deductibles, premiums, IRMAA information
 

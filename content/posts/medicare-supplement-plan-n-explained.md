@@ -23,7 +23,7 @@ author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 You're standing in the pharmacy checkout line, prescription in hand, and you suddenly wonder whether you picked the right Medicare supplement plan. Your neighbor swears by her Plan G. Your brother-in-law says Plan N saves him a bundle every month. And you have absolutely no idea who's right for your situation. That confusion is completely normal, and it's exactly why Plan N deserves a close, honest look.
 
@@ -43,7 +43,7 @@ So what does Plan N cover? Here's the core package:
 - **Foreign travel emergency care** (at 80%, after a small deductible)
 - **The first three pints of blood**
 
-What Plan N doesn't cover is just as important. It does not pay the Part B deductible, which in 2026 is $283 per year ($292 in 2027). It does not cover Part B excess charges. And it does not cover prescription drugs. You'll need a separate Part D plan for medications.
+What Plan N doesn't cover is just as important. It does not pay the Part B deductible, which is $292 in 2027 ($283 in 2026). It does not cover Part B excess charges. And it does not cover prescription drugs. You'll need a separate Part D plan for medications.
 
 ## How Plan N Compares to Plans G and F
 
@@ -117,6 +117,7 @@ Buying a Medigap plan doesn't have to be complicated, but it does require some t
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [AARP Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 

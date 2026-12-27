@@ -23,7 +23,7 @@ author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 You turned 64 a few months ago, and suddenly your mailbox is drowning in Medicare mailers. Your neighbor swears you need to sign up at 65. Your HR department says something completely different. And your brother-in-law is certain you can wait until you retire, whenever that happens. Everyone has an opinion. Almost nobody agrees.
 
@@ -35,7 +35,7 @@ Most people become eligible for Medicare the day they turn 65. That's the anchor
 
 But "eligible" and "enrolled" aren't the same thing. You can be eligible at 65 and still have choices to make about whether to sign up right then or wait. Those choices carry consequences.
 
-If you've worked and paid Medicare taxes for at least 10 years (40 quarters), you qualify for premium-free [Medicare Part A](/medicare-part-a-explained/), which covers hospital stays, skilled nursing facility care, and some home health services. If you have fewer than 40 quarters, you can still buy Part A for $311 or $565 per month in 2026, depending on your work history. Medicare Part B covers outpatient care, doctor visits, and preventive services. It comes with a monthly premium. In 2026, the standard Part B premium is $202.90 per month, though higher-income beneficiaries pay more through IRMAA (Income-Related Monthly Adjustment Amount).
+If you've worked and paid Medicare taxes for at least 10 years (40 quarters), you qualify for premium-free [Medicare Part A](/medicare-part-a-explained/), which covers hospital stays, skilled nursing facility care, and some home health services. If you have fewer than 40 quarters, you can still buy Part A for $328 or $597 per month in 2027, depending on your work history. Medicare Part B covers outpatient care, doctor visits, and preventive services. It comes with a monthly premium. In 2027, the standard Part B premium is $209.40 per month, though higher-income beneficiaries pay more through IRMAA (Income-Related Monthly Adjustment Amount).
 
 You're also eligible before 65 if you've received Social Security Disability Insurance (SSDI) for 24 months. People with ALS or End-Stage Renal Disease qualify on faster timelines.
 
@@ -139,6 +139,7 @@ Getting your Medicare start date right is one of those things that's easy to ove
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/)
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 

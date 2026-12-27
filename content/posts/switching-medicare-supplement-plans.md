@@ -23,6 +23,7 @@ faqs:
     a: "Your current policy stays in force, as long as you didn't cancel it. That's the reason to wait for written approval first."
   - q: "Do I have to tell my old insurer I'm switching?"
     a: "Yes, ask to terminate it, and request written confirmation of the end date so you aren't billed after the new plan begins."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Can you switch Medigap plans whenever you want? Yes. Can you do it without a health questionnaire? Usually not. That second answer is what trips people up, and it's why most of this article is about timing.
@@ -83,12 +84,13 @@ Another trap: some people assume a premium increase means they're being singled 
 
 Also, Medigap only works alongside Original Medicare. If you're in a Medicare Advantage plan, you can't use a Medigap policy with it. Moving from Advantage to Medigap generally involves underwriting unless a guaranteed issue right applies. If you're still deciding between the two paths, the site's [Plan Quiz](/medicare-plan-quiz/) can point you in a direction.
 
-Finally, for 2026 the Part B premium is $202.90 a month and the Part B deductible is $283. Medigap doesn't change the Part B premium, which you pay to Medicare no matter which supplement you choose. Plan G, for example, does not cover the Part B deductible. You pay that yourself each year, then Plan G picks up the rest of covered costs.
+Finally, for 2027 the Part B premium is $209.40 a month and the Part B deductible is $292. Medigap doesn't change the Part B premium, which you pay to Medicare no matter which supplement you choose. Plan G, for example, does not cover the Part B deductible. You pay that yourself each year, then Plan G picks up the rest of covered costs.
 
 [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) can help you understand the plan letters. Note that this site may earn a commission if you buy a plan through our partner links, which doesn't affect the advice here.
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, "Switching Medigap policies"](https://www.medicare.gov/): official rules on guaranteed issue rights and the Medigap Open Enrollment Period.
 - [Medicare.gov, "Choosing a Medigap policy" guide (CMS Publication)](https://www.medicare.gov/): CMS's booklet explaining plan letters and rating methods.
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): free local counseling, including state-specific switching rules.

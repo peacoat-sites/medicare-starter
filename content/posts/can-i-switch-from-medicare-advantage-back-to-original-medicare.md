@@ -23,7 +23,7 @@ faqs:
     a: "Yes, but it requires a qualifying life event that triggers a Special Enrollment Period. Examples include moving to an area your plan doesn't serve, your plan leaving your area, or qualifying for Medicaid or Extra Help. If you think a life event might apply, call 1-800-MEDICARE or check with your local SHIP counselor to confirm eligibility."
   - q: "Does switching back to Original Medicare affect my Part A or Part B benefits?"
     a: "No. Your underlying Medicare Part A (hospital insurance) and Part B (medical insurance) coverage remains in place the whole time you're in a Medicare Advantage plan. You're not giving those up when you join MA, and you're not re-enrolling in them when you leave. You're simply changing how those benefits are delivered."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 You're probably sitting with a stack of Explanation of Benefits forms, a provider directory that somehow keeps shrinking, and a growing suspicion that your Medicare Advantage plan isn't quite what it was sold to you as. Maybe your cardiologist just left the network. Maybe you're facing a big procedure and the prior authorization process has you ready to scream. Whatever got you here, you're not alone, and the question you're asking is one of the most important ones you can ask: can I actually go back to Original Medicare?
@@ -58,7 +58,7 @@ When you first enrolled in Medicare Part B, you had what's called a "guaranteed 
 
 A few states (California, Connecticut, Maine, Massachusetts, Missouri, New York, and a handful of others) have ongoing guaranteed issue protections, meaning insurers must sell you a Medigap policy regardless of your health. If you live in one of those states, this is a much smaller concern. But if you're in Texas, Florida, Ohio, or most other states, this is a real risk.
 
-For example, someone switching back to Original Medicare at 71 after their plan's network dropped a key provider might qualify for a Plan G Medigap policy at around $180 a month if they're in good health. However, those with diabetes, heart disease, or a recent cancer diagnosis may face quotes of $400 a month or denial altogether. Original Medicare without any supplement means you're on the hook for 20% of Part B costs after the $283 annual deductible, with no cap, which can be devastating in a serious illness.
+For example, someone switching back to Original Medicare at 71 after their plan's network dropped a key provider might qualify for a Plan G Medigap policy at around $180 a month if they're in good health. However, those with diabetes, heart disease, or a recent cancer diagnosis may face quotes of $400 a month or denial altogether. Original Medicare without any supplement means you're on the hook for 20% of Part B costs after the $292 annual deductible, with no cap, which can be devastating in a serious illness.
 
 This is not meant to discourage anyone. It is included because this information is needed before switching, not after.
 
@@ -91,6 +91,7 @@ As of July 2026, CMS continues to allow most of this process to be completed onl
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare): Official CMS tool for comparing Medicare Advantage and Part D plans, including cost and coverage details.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official federal source for Medicare enrollment rules, Special Enrollment Period criteria, and coverage guidelines.
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): Federally funded, free counseling program for Medicare beneficiaries in every state.

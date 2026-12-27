@@ -1,7 +1,7 @@
 ---
 title: "Medicare Coverage in Georgia: Your Complete Enrollment Guide"
 date: 2026-11-24T23:28:28.326277+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Learn how to enroll in Medicare in Georgia, understand coverage options, find local resources, and avoid common enrollment mistakes."
 image: "/img/heroes/5790828.jpg"
@@ -30,7 +30,7 @@ Georgia has more Medicare options than most people realize, and choosing wrong i
 
 The basics work the same everywhere. Part A covers hospital stays, skilled nursing facility (SNF) care, hospice, and some home health. Part B covers outpatient care, doctor visits, and preventive services. Part D covers prescription drugs. Medicare Advantage (also called Part C) bundles A, B, and usually D into a private plan. What changes by state is plan availability, premium variation, Medicaid expansion rules, and the local resources you can tap for free help.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Georgia seniors can get free, unbiased Medicare counseling from Georgia's SHIP program, GeorgiaCares.</li><li style="margin:5px 0">In 2026, the standard Part B premium is $202.90/month; higher earners pay more through IRMAA surcharges.</li><li style="margin:5px 0">Georgia has not fully expanded Medicaid under the ACA; its "Pathways to Coverage" program is a partial expansion with specific work requirements.</li><li style="margin:5px 0">Medicare Advantage enrollment in Georgia is high; always compare plan networks carefully before enrolling.</li><li style="margin:5px 0">The Part D out-of-pocket cap is $2,100 in 2026, a significant protection for people on expensive medications.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Georgia seniors can get free, unbiased Medicare counseling from Georgia's SHIP program, GeorgiaCares.</li><li style="margin:5px 0">In 2027, the standard Part B premium is $209.40/month; higher earners pay more through IRMAA surcharges.</li><li style="margin:5px 0">Georgia has not fully expanded Medicaid under the ACA; its "Pathways to Coverage" program is a partial expansion with specific work requirements.</li><li style="margin:5px 0">Medicare Advantage enrollment in Georgia is high; always compare plan networks carefully before enrolling.</li><li style="margin:5px 0">The Part D out-of-pocket cap is $2,400 in 2027, a significant protection for people on expensive medications.</li></ul></div>
 
 ## Original Medicare vs. Medicare Advantage in Georgia
 
@@ -65,15 +65,15 @@ FPL stands for Federal Poverty Level. These income thresholds are adjusted annua
 
 **Georgia Pathways to Coverage** is the state's partial Medicaid expansion program. Unlike most states that expanded Medicaid broadly under the Affordable Care Act, Georgia implemented a modified version with work requirements (at least 80 hours per month of qualifying activities). This affects people ages 19-64 who aren't yet on Medicare, so it's most relevant to people approaching Medicare eligibility who have a coverage gap. It doesn't directly affect Medicare, but it does affect what happens if you're uninsured before you turn 65.
 
-## What Medicare Actually Costs in Georgia in 2026
+## What Medicare Actually Costs in Georgia in 2027
 
-The premiums are federal and apply regardless of where you live. In 2026, most people pay $202.90 per month for Part B. The Part A deductible is $1,736 per benefit period (not per year, an important distinction). The Part B deductible is $283 per year.
+The premiums are federal and apply regardless of where you live. In 2027, most people pay $209.40 per month for Part B. The Part A deductible is $1,776 per benefit period (not per year, an important distinction). The Part B deductible is $292 per year.
 
-Higher earners pay more through IRMAA (Income-Related Monthly Adjustment Amount). IRMAA is based on your income from two years prior, so your 2024 tax return determines your 2026 premium. If your 2024 modified adjusted gross income (MAGI) was above $109,000 as a single filer or $218,000 filing jointly, you'll pay more. The tiers go up from there, with Part B totals ranging from $284.10 to $689.90 per month depending on income. If that applies to you, the [IRMAA Medicare Calc](/irmaa-medicare-calculator/) can help you estimate exactly where you fall.
+Higher earners pay more through IRMAA (Income-Related Monthly Adjustment Amount). IRMAA is based on your income from two years prior, so your 2025 tax return determines your 2027 premium. If your 2025 modified adjusted gross income (MAGI) was above $112,000 as a single filer or $224,000 filing jointly, you'll pay more. The tiers go up from there, with Part B totals ranging from $293.10 to $711.80 per month depending on income. If that applies to you, the [IRMAA Medicare Calc](/irmaa-medicare-calculator/) can help you estimate exactly where you fall.
 
-**Example:** Assume a retired Georgia teacher filing single with 2024 income of $125,000 (above the $109,000 threshold but below $137,000). She falls into the first IRMAA tier, paying a total Part B premium of $284.10/month in 2026. That's $81.20 more per month than the standard rate, or roughly $974 more per year. She should factor that into her retirement income planning.
+**Example:** Assume a retired Georgia teacher filing single with 2025 income of $125,000 (above the $112,000 threshold but below $141,000). She falls into the first IRMAA tier, paying a total Part B premium of $293.10/month in 2027. That's $83.70 more per month than the standard rate, or roughly $1,004 more per year. She should factor that into her retirement income planning.
 
-For prescription drugs, the Part D out-of-pocket cap in 2026 is $2,100. Once you hit that limit in covered drug costs, you pay nothing for covered drugs for the rest of the year. This is a relatively new protection and changes the calculus for people on expensive medications, particularly cancer drugs or specialty biologics.
+For prescription drugs, the Part D out-of-pocket cap in 2027 is $2,400. Once you hit that limit in covered drug costs, you pay nothing for covered drugs for the rest of the year. This is a relatively new protection and changes the calculus for people on expensive medications, particularly cancer drugs or specialty biologics.
 
 Medigap premiums in Georgia vary by plan type, your age, and the insurer. Plan G is the most popular option for people new to Medicare since Plan F is no longer available to those who became eligible after January 1, 2020. Plan G premiums vary widely by age and insurer, so use Medicare.gov's Medigap plan finder for actual Georgia quotes.
 
@@ -81,7 +81,7 @@ Medigap premiums in Georgia vary by plan type, your age, and the insurer. Plan G
 
 Late enrollment penalties are permanent. That's one of the harshest features of Medicare, and it trips up a surprising number of people.
 
-Your Initial Enrollment Period (IEP) is a 7-month window: 3 months before the month you turn 65, the month you turn 65, and 3 months after. If you miss it without a qualifying reason, you'll pay a 10% Part B penalty for every full 12-month period you were eligible but not enrolled. For Part D, the penalty is 1% of the national base premium ($38.99 in 2026) for each full month you went without Part D or creditable drug coverage. Both penalties last for life.
+Your Initial Enrollment Period (IEP) is a 7-month window: 3 months before the month you turn 65, the month you turn 65, and 3 months after. If you miss it without a qualifying reason, you'll pay a 10% Part B penalty for every full 12-month period you were eligible but not enrolled. For Part D, the penalty is 1% of the national base premium ($41.33 in 2027) for each full month you went without Part D or creditable drug coverage. Both penalties last for life.
 
 The exception is if you have creditable coverage through a current employer (yours or a spouse's). In that case, you have a Special Enrollment Period (SEP) starting when that employment or coverage ends. "Creditable" has a specific definition: the coverage must be at least as good as Medicare. COBRA and retiree coverage generally don't qualify as coverage that delays enrollment, and they don't give you a Special Enrollment Period when they end, so enroll in Part B during your Initial Enrollment Period if that's your only coverage.
 
@@ -110,6 +110,9 @@ Step 6 is where things can go wrong. Online directories aren't always current. A
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [Medicare.gov](https://www.medicare.gov/): Official Medicare website from CMS with plan finder, cost information, and enrollment resources.
 - [Centers for Medicare & Medicaid Services (CMS.gov)](https://www.cms.gov/): Official CMS homepage with Medicare program information, including premiums and cost-sharing.
 - [GeorgiaCares](https://www.georgiacares.com): Georgia's State Health Insurance Assistance Program offering free, unbiased local Medicare counseling.

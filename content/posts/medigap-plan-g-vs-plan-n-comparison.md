@@ -23,7 +23,7 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 Most people choosing between Medigap Plan G and Plan N aren't struggling with the Medicare basics anymore. They've done the reading. What gets them stuck is a deceptively simple question: "Is the cheaper plan actually worth it, or will I regret saving that money?"
 
@@ -31,8 +31,8 @@ Most people choosing between Medigap Plan G and Plan N aren't struggling with th
 
 | Coverage Item | Plan G | Plan N |
 | --- | --- | --- |
-| Part A Deductible ($1,736 in 2026) | Covered | Covered |
-| Part B Deductible ($283 in 2026) | Not Covered | Not Covered |
+| Part A Deductible ($1,776 in 2027) | Covered | Covered |
+| Part B Deductible ($292 in 2027) | Not Covered | Not Covered |
 | Part B Excess Charges | Covered | Not Covered |
 | Office Visit Copayments | None | Up to $20 |
 | Emergency Room Copayments | None | Up to $50 (if not admitted) |
@@ -44,7 +44,7 @@ Both Plan G and Plan N are Medigap (Medicare Supplement Insurance) plans. Privat
 
 Plan G is about as close to comprehensive coverage as you can get in today's Medigap world. Plans C and F can't be bought by people who became eligible for Medicare on or after January 1, 2020, so Plan G became the top-tier choice for most new enrollees. Here's what it covers:
 
-- The Medicare Part A (hospital insurance) deductible: $1,736 in 2026
+- The Medicare Part A (hospital insurance) deductible: $1,776 in 2027
 - Part A coinsurance and hospital costs up to an additional 365 days after Medicare benefits run out
 - Part A hospice care coinsurance or copayments
 - Part B (outpatient insurance) coinsurance or copayments
@@ -53,9 +53,9 @@ Plan G is about as close to comprehensive coverage as you can get in today's Med
 - The first three pints of blood
 - 80% of foreign travel emergency costs, up to plan limits
 
-One thing Plan G doesn't cover: the Medicare Part B deductible, which is $283 in 2026. You pay that once a year, then Plan G handles everything else.
+One thing Plan G doesn't cover: the Medicare Part B deductible, which is $292 in 2027. You pay that once a year, then Plan G handles everything else.
 
-Plan N covers what Plan G covers, with three key differences. It doesn't cover Part B excess charges. It has copayments up to $20 for some office visits and up to $50 for emergency room visits that don't turn into hospital admissions. Like Plan G, Plan N also leaves the Part B deductible ($283 in 2026) for you to pay.
+Plan N covers what Plan G covers, with three key differences. It doesn't cover Part B excess charges. It has copayments up to $20 for some office visits and up to $50 for emergency room visits that don't turn into hospital admissions. Like Plan G, Plan N also leaves the Part B deductible ($292 in 2027) for you to pay.
 
 That's really it. The question becomes whether those three differences matter for your situation.
 
@@ -97,7 +97,7 @@ Avoid choosing Plan N purely for price without thinking through your actual heal
 
 If you have any moderate health complexity, such as ongoing conditions or regular specialist visits, Plan G is often the better fit because its costs are easier to predict.
 
-Managing diabetes, heart disease, COPD, or any condition involving frequent specialist care? Plan G's predictability matters. There's real peace in knowing that once you've paid your $283 Part B deductible annually, you're done. No copays. No excess charge surprises. No mental math every time you schedule an appointment.
+Managing diabetes, heart disease, COPD, or any condition involving frequent specialist care? Plan G's predictability matters. There's real peace in knowing that once you've paid your $292 Part B deductible annually, you're done. No copays. No excess charge surprises. No mental math every time you schedule an appointment.
 
 People with a history of cancer often choose Plan G. Not because they expect recurrence, but because their care pattern already involves many providers and specialist visits. The math works cleaner with Plan G even if the premium is higher.
 
@@ -123,6 +123,7 @@ If Plan N still comes out ahead or roughly equal in the second scenario, it's pr
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 

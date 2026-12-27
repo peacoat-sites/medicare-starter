@@ -1,7 +1,7 @@
 ---
 title: "Medicare for People Under 65 With Disabilities"
 date: 2026-07-31T16:08:28.831926+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Learn how 24 million disabled Americans under 65 access Medicare coverage, eligibility requirements, and what benefits are available before age 65."
 image: "/img/heroes/6285378.jpg"
@@ -32,7 +32,7 @@ The under-65 population often faces confusion about Medicare eligibility, missed
 
 This section covers how this works, what it costs, what the traps are, and what most people in this situation don't think to ask until it's too late.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">You qualify for Medicare after 24 months of receiving SSDI payments, not 24 months after approval.</li><li style="margin:5px 0">People with ALS (Lou Gehrig's disease) get Medicare immediately, with no waiting period at all.</li><li style="margin:5px 0">In 2026, the standard Part B premium is $202.90/month ($209.40 in 2027); lower-income beneficiaries may qualify for help paying it.</li><li style="margin:5px 0">If you have End-Stage Renal Disease (ESRD), you qualify regardless of age or disability status after a 3-month waiting period.</li><li style="margin:5px 0">Missing your enrollment window can mean permanent premium penalties, so the timeline is not optional.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">You qualify for Medicare after 24 months of receiving SSDI payments, not 24 months after approval.</li><li style="margin:5px 0">People with ALS (Lou Gehrig's disease) get Medicare immediately, with no waiting period at all.</li><li style="margin:5px 0">In 2027, the standard Part B premium is $209.40/month; lower-income beneficiaries may qualify for help paying it.</li><li style="margin:5px 0">If you have End-Stage Renal Disease (ESRD), you qualify regardless of age or disability status after a 3-month waiting period.</li><li style="margin:5px 0">Missing your enrollment window can mean permanent premium penalties, so the timeline is not optional.</li></ul></div>
 
 ## How You Actually Qualify (and the Timeline Trips Everyone Up)
 
@@ -52,7 +52,7 @@ Here are the three situations where the standard wait doesn't apply:
 
 Same benefits, same structure. Medicare doesn't give you a different product because you're under 65. You get Part A (hospital insurance), Part B (medical insurance), and access to Part D ([prescription drug](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) coverage). What's different is the cost in some situations and a handful of rules around supplemental coverage.
 
-Part A is typically premium-free if you or a spouse has enough work credits (40 quarters of Social Security-taxed work). For most people on SSDI, they or their parent or spouse has met that threshold. Part B has a monthly premium, and as of July 2026, the standard amount is $202.90/month. If your income is low enough, a program called the [Medicare Savings](/medicare-savings-programs/) Program (MSP) can pay that premium for you. Anyone on a fixed disability income is encouraged to check eligibility at their state Medicaid office, because a significant portion of beneficiaries qualify and simply don't know it.
+Part A is typically premium-free if you or a spouse has enough work credits (40 quarters of Social Security-taxed work). For most people on SSDI, they or their parent or spouse has met that threshold. Part B has a monthly premium, and in 2027 the standard amount is $209.40/month. If your income is low enough, a program called the [Medicare Savings](/medicare-savings-programs/) Program (MSP) can pay that premium for you. Anyone on a fixed disability income is encouraged to check eligibility at their state Medicaid office, because a significant portion of beneficiaries qualify and simply don't know it.
 
 What most people don't realize: Medicare covers many of the same things for under-65 beneficiaries that it does for seniors: hospitalizations, doctor visits, outpatient therapy, durable medical equipment, mental health services, home health care, and more. Dental, vision, and hearing are the notable gaps. Those gaps hurt younger beneficiaries especially hard, because a 42-year-old with a disability often has decades ahead of them without routine dental coverage.
 
@@ -72,12 +72,12 @@ To find out what your state requires, contact your State Health Insurance Assist
 
 ## Costs at a Glance: Under-65 Disability Enrollment
 
-This table reflects current figures as of July 2026. Actual premium costs vary by plan, location, and income.
+The Part B premium below is the 2027 amount. Actual premium costs vary by plan, location, and income.
 
 | Coverage Type | Standard Monthly Cost | Notes |
 |---|---|---|
 | Part A premium | $0 for most | Requires 40 work quarters (you or spouse/parent) |
-| Part B premium | $202.90/month | Higher for incomes above ~$109,000/year |
+| Part B premium | $209.40/month | Higher for incomes above ~$112,000/year |
 | Part D (drug plan) | Varies, ~$35-$55/month average | Penalty applies if you delay enrollment without coverage |
 | Medicare Advantage (Part C) | $0-$100+/month (varies) | Includes Parts A, B, often D in one plan |
 | Medigap supplement | $50-$400+/month (highly variable) | State rules differ; insurers may deny under-65 applicants |
@@ -89,12 +89,14 @@ Part D, Medicare's prescription drug program, is optional. You choose a stand-al
 
 Someone who gets Medicare at age 40 and skips Part D will pay a penalty that continues across potentially decades of enrollment. Don't make that call.
 
-For example, suppose a 44-year-old on SSDI skips Part D because she takes only two generic medications, and goes 36 months without creditable coverage before enrolling. The penalty is 1% of the national base beneficiary premium ($38.99 in 2026) per uncovered month, so it would be 36% of $38.99, or about $14.00 (rounded to the nearest $0.10), added to her monthly premium on top of the plan's own cost for her [Medicare enrollment](/medicare-enrollment-at-65/).
+For example, suppose a 44-year-old on SSDI skips Part D because she takes only two generic medications, and goes 36 months without creditable coverage before enrolling. The penalty is 1% of the national base beneficiary premium ($41.33 in 2027) per uncovered month, so it would be 36% of $41.33, or about $14.90 (rounded to the nearest $0.10), added to her monthly premium on top of the plan's own cost for her [Medicare enrollment](/medicare-enrollment-at-65/).
 
 The system is complicated, and pretending otherwise does not help. But the most expensive thing a younger Medicare beneficiary can do is assume the rules that apply to their retired neighbor also apply to them, because often they don't. If you're not sure where to start, the SHIP program in your state offers free one-on-one counseling from trained volunteers, and it's one of the best-kept secrets in Medicare. Use it.
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official Medicare enrollment data, eligibility criteria, and premium figures, updated 2026.
 - [Medicare.gov](https://www.medicare.gov/): Plain-language explanation of disability-based Medicare eligibility, enrollment periods, and SHIP locator tool.
 - [Social Security Administration (SSA)](https://www.ssa.gov/): SSDI eligibility rules, waiting periods, and coordination with Medicare enrollment timelines.

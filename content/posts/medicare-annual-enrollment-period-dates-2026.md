@@ -2,7 +2,7 @@
 title: "When Medicare Open Enrollment Starts This Year"
 date: 2026-05-18T17:46:53.244450+00:00
 draft: false
-description: "Compare 2026 Medicare Annual Enrollment Period dates, deadlines, and coverage changes."
+description: "Medicare open enrollment runs October 15 to December 7 each year. See the next dates, what you can change now, and what is different in 2027."
 image: "/img/heroes/17668838.jpg"
 categories: ["Enrollment Periods"]
 tags: ["open enrollment", "enrollment", "switching plans"]
@@ -17,21 +17,21 @@ faqs:
    a: "You don't have to take any action if you want to stay in your current plan. You'll be automatically re-enrolled. That said, please still read your Annual Notice of Change so you know what's different about your plan in 2027. Staying put can be the right call, but it should be an informed one."
  - q: "I have both Medicare and Medicaid. Does AEP apply to me?"
    a: "If you qualify for both Medicare and Medicaid, often called 'dual eligible,' you have additional protections and flexibility. You can generally change your Medicare Advantage or Part D plan once per quarter for the first three quarters of the year, not just during AEP. You may also be eligible for a Dual Eligible Special Needs Plan, or D-SNP, which is designed specifically for people in your situation. A SHIP counselor can help you understand what's available in your area."
- - q: "Are there any changes to the Part D out-of-pocket cap in 2026?"
-   a: "The $2,100 annual out-of-pocket cap on Medicare Part D drug costs applies in 2026, up from $2,000 in 2025. This is a meaningful protection, particularly for people taking expensive specialty medications. However, because plans are restructuring their designs around this cap, you may see changes to premiums, deductibles, or drug tier placement compared to 2025. Running your specific prescriptions through the Medicare Plan Finder will give you the clearest picture of what you'd actually spend in 2026."
+ - q: "Are there any changes to the Part D out-of-pocket cap in 2027?"
+   a: "Yes. The annual out-of-pocket cap on Medicare Part D drug costs is $2,400 in 2027, up from $2,100 in 2026. This is a meaningful protection, particularly for people taking expensive specialty medications. However, because plans are restructuring their designs around this cap, you may see changes to premiums, deductibles, or drug tier placement compared to 2026. Running your specific prescriptions through the Medicare Plan Finder will give you the clearest picture of what you'd actually spend in 2027."
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
-You checked the mail and found a thick envelope from your Medicare plan. Inside is a notice that your premiums are going up next year, or maybe your plan is dropping a drug you take every month, or your favorite doctor is no longer in the network. Your stomach drops a little. Now what? Here's the good news: once a year, Medicare gives you a dedicated window to do something about exactly this kind of situation. That window is called the Annual Enrollment Period, and for 2026 coverage, it runs from **October 15 to December 7, 2025**. If you [miss it](/what-happens-if-i-miss-my-medicare-enrollment-window/), you'll generally be locked into your current plan for another full year. So let's make sure that doesn't happen.
+You checked the mail and found a thick envelope from your Medicare plan. Inside is a notice that your premiums are going up next year, or maybe your plan is dropping a drug you take every month, or your favorite doctor is no longer in the network. Your stomach drops a little. Now what? Here's the good news: once a year, Medicare gives you a dedicated window to do something about exactly this kind of situation. That window is called the Annual Enrollment Period, and it runs from **October 15 to December 7** each year. The window for 2027 coverage closed on December 7, 2026. The next one opens October 15, 2027, for coverage that starts January 1, 2028. If you [miss it](/what-happens-if-i-miss-my-medicare-enrollment-window/), you'll generally be locked into your current plan for another full year. So let's make sure that doesn't happen.
 
 ---
 
 ## What the Annual Enrollment Period Actually Is (and What It Isn't)
 
-The Medicare Annual Enrollment Period, often called the AEP or sometimes "Open Enrollment," is the one stretch of time each year when almost anyone with Medicare can make changes to their coverage. It opens October 15 and closes December 7. Any changes you make during this period take effect January 1, 2026.
+The Medicare Annual Enrollment Period, often called the AEP or sometimes "Open Enrollment," is the one stretch of time each year when almost anyone with Medicare can make changes to their coverage. It opens October 15 and closes December 7. Any changes you make during this period take effect the following January 1.
 
 Here's what you can do during AEP:
 
@@ -48,13 +48,13 @@ A common misconception is that Annual Enrollment Period (AEP) can be used to swi
 
 ---
 
-## Why 2026 Is a Year Worth Paying Close Attention To
+## Why 2027 Is a Year Worth Paying Close Attention To
 
 Every year brings changes to Medicare plans, but some years matter more than others. Plans adjust their formularies (the list of covered drugs), alter their copays and deductibles, add or remove providers from their networks, and sometimes exit a service area entirely. Assuming nothing will change is one of the costlier mistakes seniors make.
 
-For 2026, a few things are worth keeping on your radar. The Medicare Part D landscape continues to shift following the Inflation Reduction Act's phased changes. The annual out-of-pocket cap on Part D drug costs, which started at $2,000 in 2025, is $2,100 in 2026, meaning drug plan designs are restructuring across the board. Premiums, deductibles, and tier placements for specific drugs are shifting as plans adjust their benefits to account for this cap. A plan that was perfect for your prescriptions in 2025 might cost you significantly more in 2026.
+For 2027, a few things are worth keeping on your radar. The Medicare Part D landscape continues to shift following the Inflation Reduction Act's phased changes. The annual out-of-pocket cap on Part D drug costs, which was $2,100 in 2026, is $2,400 in 2027, meaning drug plan designs are restructuring across the board. Premiums, deductibles, and tier placements for specific drugs are shifting as plans adjust their benefits to account for this cap. A plan that was perfect for your prescriptions in 2026 might cost you significantly more in 2027.
 
-So how do you find out what's changing for your specific plan? Every Medicare plan is required to send you an Annual Notice of Change, sometimes called an ANOC, by September 30, 2025. That's the document to read carefully, even if it feels tedious. It tells you exactly how your plan is changing for the upcoming year.
+So how do you find out what's changing for your specific plan? Every Medicare plan is required to send you an Annual Notice of Change, sometimes called an ANOC, by September 30 each year. That's the document to read carefully, even if it feels tedious. It tells you exactly how your plan is changing for the upcoming year.
 
 ---
 
@@ -119,7 +119,7 @@ Knowing what not to do is just as useful as knowing what to do.
 
 **Only looking at the monthly premium.** People sometimes switch to a cheaper plan only to spend thousands more than expected because they didn't account for drug tier costs or higher specialist copays. Always look at your estimated total annual cost, not just the premium.
 
-**Assuming your doctor is still in-network.** Provider networks change every year. Before you re-enroll in a Medicare Advantage plan, call your doctor's office directly and confirm they'll still be accepting that specific plan in 2026. Don't rely on the plan's online directory alone.
+**Assuming your doctor is still in-network.** Provider networks change every year. Before you re-enroll in a Medicare Advantage plan, call your doctor's office directly and confirm they'll still be accepting that specific plan next year. Don't rely on the plan's online directory alone.
 
 **Enrolling in a plan because someone called you.** Medicare plans aren't allowed to call you unsolicited unless you've given them permission. If someone calls claiming to offer a better plan, hang up. Report suspicious calls to 1-800-MEDICARE. Sales tactics targeting seniors during AEP are unfortunately common.
 
@@ -137,6 +137,7 @@ The October 15 start date will arrive before you know it. Getting your informati
 
 ## Sources
 
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare Plan Finder tool on Medicare.gov](https://www.medicare.gov/plan-compare/)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 

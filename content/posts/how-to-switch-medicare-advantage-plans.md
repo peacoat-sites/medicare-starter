@@ -23,9 +23,10 @@ faqs:
     a: "You can return to Original Medicare, but Medigap approval isn't guaranteed in most states. Confirm you'd be accepted before leaving, unless a guaranteed-issue right applies."
   - q: "Does my doctor have to accept the new plan?"
     a: "Yes, that's the key check. Most Advantage plans use networks, so confirm directly with your doctor's office that they're in-network for the exact plan name before enrolling."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
-Right now, in December 2026, you have a narrow window: the Annual Enrollment Period for changing plans for next year ends on December 7. The Annual Enrollment Period (AEP) runs October 15 to December 7 every year. If you're reading this after December 7, the rules change, and those rules are covered below. If you're reading it before, you can still switch, and the new plan starts January 1.
+The main window to switch, the Annual Enrollment Period (AEP), runs October 15 to December 7 every year, and the new plan starts January 1. The window for 2027 closed on December 7, 2026. If you're already in a Medicare Advantage plan, you get another chance: from January 1 to March 31, you can make one change, either to a different Advantage plan or back to Original Medicare.
 
 Switching isn't hard. The mistakes people make are about timing, doctors, and drugs, not paperwork.
 
@@ -64,7 +65,7 @@ If you'd rather talk it through, your State Health Insurance Assistance Program 
 
 ## Prescription drugs deserve their own paragraph
 
-Most Advantage plans bundle Part D drug coverage (these are called MAPDs). For 2026, Part D has a $2,100 out-of-pocket cap, and the maximum standard deductible is $615, though plans can charge less. Formularies, meaning the plan's covered-drug lists, change every year. A drug can move to a higher tier, require [prior authorization](/medicare-advantage-prior-authorization/), or disappear. This is the most common reason a plan that worked last year suddenly doesn't.
+Most Advantage plans bundle Part D drug coverage (these are called MAPDs). For 2027, Part D has a $2,400 out-of-pocket cap, and the maximum standard deductible is $700, though plans can charge less. Formularies, meaning the plan's covered-drug lists, change every year. A drug can move to a higher tier, require [prior authorization](/medicare-advantage-prior-authorization/), or disappear. This is the most common reason a plan that worked last year suddenly doesn't.
 
 **Example:** Say you take one brand-name drug that your current plan moves from Tier 3 to Tier 4 next year, taking your copay from $47 to a 30% coinsurance on a $600 monthly price. Assume that's $180 a month. Over twelve months, that's $2,160 versus $564 before ($47 times 12). A competing plan with a $10 higher monthly premium ($120 a year) that keeps the drug on Tier 3 would still save you roughly $1,476 ($2,160 minus $564 minus $120). These numbers are assumptions for illustration. Your drugs, tiers, and pharmacy will differ, so run your own through the Plan Finder.
 
@@ -80,7 +81,7 @@ Here, real caution is warranted. Leaving Advantage for Original Medicare is easy
 
 Outside your first six months after enrolling in Part B, and a few protected situations, insurers in most states can use medical underwriting. That means they can ask health questions and decline you or charge more. A handful of states (including New York and Connecticut) have year-round guaranteed issue or similar rules, and some have annual windows. Federal "trial right" protections can apply if you joined Advantage when you first became eligible and leave within the first year.
 
-So if you're considering the switch back, get a Medigap quote and confirm you'd be accepted before you drop your Advantage plan. Don't do it in the reverse order. Without Medigap, Original Medicare leaves you with 20% coinsurance and no out-of-pocket limit. For 2026 the Part B premium is $202.90 a month and the deductible is $283. If you want a rough yearly total, the [Cost Estimator](/medicare-cost-estimator/) can help.
+So if you're considering the switch back, get a Medigap quote and confirm you'd be accepted before you drop your Advantage plan. Don't do it in the reverse order. Without Medigap, Original Medicare leaves you with 20% coinsurance and no out-of-pocket limit. For 2027 the Part B premium is $209.40 a month and the deductible is $292. If you want a rough yearly total, the [Cost Estimator](/medicare-cost-estimator/) can help.
 
 If your health is good and you haven't been in Advantage for long, this is less of a worry. If you have a chronic condition and you're past your protected window, it's a serious one.
 
@@ -94,6 +95,8 @@ For a broader look at how plan options compare where you live, the [AARP Medicar
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov, Medicare Plan Finder](https://www.medicare.gov/plan-compare): Official tool to compare Advantage and drug plans by your drugs, doctors, and pharmacy.
 - [Medicare.gov, "When can I join a health or drug plan?"](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan): Official enrollment periods and Special Enrollment Period rules.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Annual figures, plan rules, and star ratings.

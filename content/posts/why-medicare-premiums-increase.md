@@ -1,7 +1,7 @@
 ---
 title: "Why Medicare Premiums Increase Every Year"
 date: 2026-08-10T15:11:05.878933+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Medicare premiums rise when CMS projects higher program costs, and IRMAA adds surcharges for higher earners based on income from two years ago. Here's how it works."
 image: "/img/heroes/8123820.jpg"
@@ -17,11 +17,11 @@ faqs:
   - q: "Why did my Medicare premium go up even though my income didn't change?"
     a: "Part B premiums are adjusted annually based on projected Medicare program spending, not your personal income. Even if nothing changed in your financial life, higher projected costs across the Medicare program will raise everyone's base premium. The standard Part B premium has increased most years for the last decade."
   - q: "What is IRMAA and how do I know if it applies to me?"
-    a: "IRMAA stands for Income-Related Monthly Adjustment Amount, and it's an additional surcharge on top of your regular Part B and Part D premiums. It applies if your Modified Adjusted Gross Income from two years ago exceeded $109,000 (individual) or $218,000 (joint). You'll receive a letter from Social Security if you're subject to IRMAA; it doesn't arrive as a surprise on your bill."
+    a: "IRMAA stands for Income-Related Monthly Adjustment Amount, and it's an additional surcharge on top of your regular Part B and Part D premiums. It applies if your Modified Adjusted Gross Income from two years ago exceeded $112,000 (individual) or $224,000 (joint). You'll receive a letter from Social Security if you're subject to IRMAA; it doesn't arrive as a surprise on your bill."
   - q: "Can I appeal a Medicare premium increase?"
     a: "You can appeal an IRMAA surcharge if your income has dropped due to a qualifying life event (retirement, divorce, death of a spouse, etc.). File Form SSA-44 with your local Social Security office. You can't appeal the base Part B premium increase, as that's set program-wide."
   - q: "Does Medicare Part A have a premium that increases too?"
-    a: "Most people don't pay a Part A premium if they (or a spouse) worked and paid Medicare taxes for at least 40 quarters (about 10 years). Those who do pay a Part A premium will see it adjust annually alongside Part B. The Part A deductible, which applies to hospital stays, does increase most years and currently stands at $1,736 per benefit period in 2026."
+    a: "Most people don't pay a Part A premium if they (or a spouse) worked and paid Medicare taxes for at least 40 quarters (about 10 years). Those who do pay a Part A premium will see it adjust annually alongside Part B. The Part A deductible, which applies to hospital stays, does increase most years and is $1,776 per benefit period in 2027."
   - q: "Will my Medicare Advantage plan premium increase?"
     a: "It can, and it happens more often than people expect. Medicare Advantage plan premiums are set by private insurers and can change every year during open enrollment. Your current plan is required to notify you of changes before October 15, giving you the window to switch if the new terms don't work for you. Don't ignore that Annual Notice of Change letter when it arrives in September."
 ---
@@ -32,7 +32,7 @@ The standard explanations are technically accurate and practically useless. "Hea
 
 Medicare premiums go up for several distinct reasons, and they don't all apply to every person equally. Some increases are universal. Some land only on higher earners. A few are avoidable with the right planning. The [difference between](/medicare-vs-medicaid-difference/) understanding this and not understanding it can be several hundred dollars a year.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Part B premiums are set annually by CMS and tend to increase most years, often tied to projected healthcare spending.</li><li style="margin:5px 0">Higher-income beneficiaries pay IRMAA surcharges on top of base premiums, up to $689.90/month for Part B in 2026 for top earners.</li><li style="margin:5px 0">A two-year income lookback means a good year financially can raise your Medicare bill today.</li><li style="margin:5px 0">Part D (prescription drug) premiums vary by plan and also carry income surcharges for higher earners.</li><li style="margin:5px 0">You can appeal an IRMAA increase if your income dropped due to a qualifying life event.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Part B premiums are set annually by CMS and tend to increase most years, often tied to projected healthcare spending.</li><li style="margin:5px 0">Higher-income beneficiaries pay IRMAA surcharges on top of base premiums, up to $711.80/month for Part B in 2027 for top earners.</li><li style="margin:5px 0">A two-year income lookback means a good year financially can raise your Medicare bill today.</li><li style="margin:5px 0">Part D (prescription drug) premiums vary by plan and also carry income surcharges for higher earners.</li><li style="margin:5px 0">You can appeal an IRMAA increase if your income dropped due to a qualifying life event.</li></ul></div>
 
 ## The Mechanics Behind the Annual Increase
 
@@ -42,44 +42,44 @@ The formula is anchored in law: Part B is designed so that premiums cover roughl
 
 What the brochures don't tell you: a single high-cost drug or a CMS actuarial projection that turns out to be too conservative can swing the following year's premium substantially. The Part B premium jumped sharply between 2021 and 2022, in part because CMS had built in contingency costs for Aduhelm, an Alzheimer's drug with a then-staggering list price. When utilization came in much lower than projected, CMS actually rolled back some of that increase the next year. The system is reactive in a way that most people never realize.
 
-In 2026, the standard Part B premium is $202.90 per month for most beneficiaries, and CMS has announced it will rise to $209.40 on January 1, 2027. That's a concrete number to anchor your planning.
+The standard Part B premium was $202.90 per month in 2026 and is $209.40 in 2027. That's a concrete number to anchor your planning.
 
 ## IRMAA: The Increase Most Articles Underexplain
 
 Income-Related Monthly Adjustment Amounts (IRMAA, pronounced "er-MAH") are premium surcharges added on top of your base Part B and Part D premiums if your income exceeds certain thresholds. IRMAA catches many seniors by surprise, particularly those unaware that Medicare examines income from two years prior.
 
-Here's the part that surprises almost everyone: CMS uses your tax return from two years ago. So your 2026 Medicare premiums are based on your 2024 Modified Adjusted Gross Income (MAGI). If you sold a rental property in 2024, took a large IRA (Individual Retirement Account) distribution, or had a one-time capital gain, that income could push you into a higher IRMAA bracket today even if your 2025 and 2026 income are much lower.
+Here's the part that surprises almost everyone: CMS uses your tax return from two years ago. So your 2027 Medicare premiums are based on your 2025 Modified Adjusted Gross Income (MAGI). If you sold a rental property in 2025, took a large IRA (Individual Retirement Account) distribution, or had a one-time capital gain, that income could push you into a higher IRMAA bracket today even if your 2026 and 2027 income are much lower.
 
-Picture someone who sold a late spouse's business in 2024, a one-time event that pushed their MAGI over $200,000. Two years later, they could be staring at a Part B premium that is more than double what a neighbor pays. The sale is over, and the money may be largely spent on estate costs. But Medicare's two-year lookback doesn't care.
+Picture someone who sold a late spouse's business in 2025, a one-time event that pushed their MAGI over $200,000. Two years later, they could be staring at a Part B premium that is more than double what a neighbor pays. The sale is over, and the money may be largely spent on estate costs. But Medicare's two-year lookback doesn't care.
 
-The table below shows current IRMAA brackets for 2026. These are per-person figures, not per-household.
+The table below shows IRMAA brackets for 2027. These are per-person figures, not per-household.
 
 {{< ib "ranges" >}}
-| 2024 Individual MAGI | 2024 Joint MAGI | Monthly Part B Premium (2026) | Monthly Part D Surcharge (2026) |
+| 2025 Individual MAGI | 2025 Joint MAGI | Monthly Part B Premium (2027) | Monthly Part D Surcharge (2027) |
 |---|---|---|---|
-| Up to $109,000 | Up to $218,000 | $202.90 | $0 |
-| $109,001–$137,000 | $218,001–$274,000 | $284.10 | $14.50 |
-| $137,001–$171,000 | $274,001–$342,000 | $405.80 | $37.50 |
-| $171,001–$205,000 | $342,001–$410,000 | $527.50 | $60.40 |
-| $205,001–$499,999 | $410,001–$749,999 | $649.20 | $83.30 |
-| $500,000 and above | $750,000 and above | $689.90 | $91.00 |
+| $112,000 or less | $224,000 or less | $209.40 | $0 |
+| Above $112,000 to $141,000 | Above $224,000 to $282,000 | $293.10 | $15.40 |
+| Above $141,000 to $177,000 | Above $282,000 to $354,000 | $418.80 | $39.70 |
+| Above $177,000 to $212,000 | Above $354,000 to $424,000 | $544.40 | $64.00 |
+| Above $212,000, less than $500,000 | Above $424,000, less than $750,000 | $670.00 | $88.30 |
+| $500,000 or more | $750,000 or more | $711.80 | $96.40 |
 {{< /ib >}}
 
-*Source: CMS 2026 Medicare premium and IRMAA schedules.*
+*Source: [CMS, 2027 Medicare premiums and income surcharges](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles).*
 
-The jump from the base tier to the first IRMAA tier is $81.20 per month in Part B, plus a $14.50 Part D surcharge, per person. A married couple where both spouses are on Medicare could pay $191.40 more per month, or $2,296.80 more a year, just by crossing that first threshold. That's real money.
+The jump from the base tier to the first IRMAA tier is $83.70 per month in Part B, plus a $15.40 Part D surcharge, per person. A married couple where both spouses are on Medicare could pay $198.20 more per month, or $2,378.40 more a year, just by crossing that first threshold. That's real money.
 
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">2026 Monthly Part B Premium by Income Bracket (single filers)</div><div class="sc-row"><span class="sc-label">Standard (up to $109k)</span><span class="sc-track"><span class="sc-bar" style="width:29%"></span></span><span class="sc-val">$202.90</span></div><div class="sc-row"><span class="sc-label">Tier 1 ($109k-$137k)</span><span class="sc-track"><span class="sc-bar" style="width:41%"></span></span><span class="sc-val">$284.10</span></div><div class="sc-row"><span class="sc-label">Tier 2 ($137k-$171k)</span><span class="sc-track"><span class="sc-bar" style="width:59%"></span></span><span class="sc-val">$405.80</span></div><div class="sc-row"><span class="sc-label">Tier 3 ($171k-$205k)</span><span class="sc-track"><span class="sc-bar" style="width:76%"></span></span><span class="sc-val">$527.50</span></div><div class="sc-row"><span class="sc-label">Tier 4 ($205k-$500k)</span><span class="sc-track"><span class="sc-bar" style="width:94%"></span></span><span class="sc-val">$649.20</span></div><div class="sc-row"><span class="sc-label">Tier 5 ($500k and up)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$689.90</span></div><div class="sc-src">Source: CMS, 2026 Medicare Parts A &amp; B Premiums and Deductibles. Joint-filer thresholds are double, starting above $218k.</div></div>
+<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">2027 Monthly Part B Premium by Income Bracket (single filers)</div><div class="sc-row"><span class="sc-label">Standard (up to $112k)</span><span class="sc-track"><span class="sc-bar" style="width:29%"></span></span><span class="sc-val">$209.40</span></div><div class="sc-row"><span class="sc-label">Tier 1 ($112k-$141k)</span><span class="sc-track"><span class="sc-bar" style="width:41%"></span></span><span class="sc-val">$293.10</span></div><div class="sc-row"><span class="sc-label">Tier 2 ($141k-$177k)</span><span class="sc-track"><span class="sc-bar" style="width:59%"></span></span><span class="sc-val">$418.80</span></div><div class="sc-row"><span class="sc-label">Tier 3 ($177k-$212k)</span><span class="sc-track"><span class="sc-bar" style="width:76%"></span></span><span class="sc-val">$544.40</span></div><div class="sc-row"><span class="sc-label">Tier 4 ($212k-$500k)</span><span class="sc-track"><span class="sc-bar" style="width:94%"></span></span><span class="sc-val">$670.00</span></div><div class="sc-row"><span class="sc-label">Tier 5 ($500k and up)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$711.80</span></div><div class="sc-src">Source: CMS, 2027 Medicare Parts A &amp; B Premiums and Deductibles. Joint-filer thresholds start above $224k.</div></div>
 
 ## You Can Fight an IRMAA Increase
 
 This is the part most people miss entirely because it's buried in CMS documentation and your Medicare Summary Notice certainly doesn't highlight it.
 
-If you receive an IRMAA determination and your income has dropped significantly since the year CMS is looking at, you can file Form SSA-44 to request a review based on a qualifying life event. The list includes: marriage, divorce, death of a spouse, work stoppage or reduction, loss of income-producing property, and a few others. "My income is just lower now" by itself isn't a qualifying life event. But if you retired in 2025 and your income dropped because you stopped working, that qualifies.
+If you receive an IRMAA determination and your income has dropped significantly since the year CMS is looking at, you can file Form SSA-44 to request a review based on a qualifying life event. The list includes: marriage, divorce, death of a spouse, work stoppage or reduction, loss of income-producing property, and a few others. "My income is just lower now" by itself isn't a qualifying life event. But if you retired in 2026 and your income dropped because you stopped working, that qualifies.
 
 The process: Download Form SSA-44 from SSA.gov (the Social Security Administration's website), gather documentation of the life event and your current income, and submit it to your local Social Security office. Processing times typically range from four to eight weeks. When it works, the adjustment applies retroactively to January of the current year, which means a refund if you've been overpaying.
 
-Scenario: Consider a retired teacher, age 67, who sold an investment property in 2024 for a $180,000 gain → income pushed into a higher IRMAA tier → files SSA-44 in February 2026 documenting retirement in 2025 with pension income of $38,000 → if approved, the IRMAA surcharge is removed retroactively and the overpaid premiums are refunded.
+Scenario: Consider a retired teacher, age 67, who sold an investment property in 2025 for a $180,000 gain → income pushed into a higher IRMAA tier → files SSA-44 in February 2027 documenting retirement in 2026 with pension income of $38,000 → if approved, the IRMAA surcharge is removed retroactively and the overpaid premiums are refunded.
 
 That outcome isn't guaranteed. The SSA has to agree that your situation qualifies. But it's absolutely worth filing if you have a legitimate event.
 
@@ -103,7 +103,8 @@ Same Medicare. Different rules. That asymmetry bothers people when they discover
 
 ## Sources
 
-- [CMS Medicare Costs](https://www.medicare.gov/basics/costs/medicare-costs): Official 2026 premium, deductible, and coinsurance amounts from Medicare.gov.
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [CMS Medicare Costs](https://www.medicare.gov/basics/costs/medicare-costs): Official premium, deductible, and coinsurance amounts from Medicare.gov.
 - [Social Security Administration, Form SSA-44](https://www.ssa.gov/forms/ssa-44.pdf): The official form for requesting IRMAA reconsideration based on a life-changing event.
 - [CMS IRMAA Determination](https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/Ratebooks-and-Supporting-Data): CMS documentation on income-related premium adjustments.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): Free Medicare counseling resources by state.

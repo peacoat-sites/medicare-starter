@@ -17,13 +17,13 @@ faqs:
    a: "Yes, but the timing matters. The Annual Enrollment Period (AEP) runs October 15 to December 7 each year, and that's when most people can switch plans. There's also the Medicare Advantage Open Enrollment Period from January 1 to March 31, where you can switch to a different Medicare Advantage plan or return to Original Medicare. Outside of these windows, changes are generally only allowed if you qualify for a Special Enrollment Period."
  - q: "Does Medicare cover dental, vision, or hearing costs?"
    a: "Original Medicare doesn't cover most routine dental, vision, or hearing care, which surprises a lot of people and adds significant out-of-pocket costs. Some Medicare Advantage plans include these benefits, so it's worth comparing plans specifically on this point if those costs are meaningful to you. Stand-alone dental and vision insurance is also available to Medicare enrollees."
- - q: "What is the Medicare Part B deductible for 2026?"
-   a: "As of 2026, the Part B deductible is $283 per year. After you meet the deductible, Medicare typically covers 80% of approved services and you pay the remaining 20%, unless you have a supplement plan or Medicare Advantage that covers that cost-sharing."
+ - q: "What is the Medicare Part B deductible for 2027?"
+   a: "In 2027, the Part B deductible is $292 per year. After you meet the deductible, Medicare typically covers 80% of approved services and you pay the remaining 20%, unless you have a supplement plan or Medicare Advantage that covers that cost-sharing."
  - q: "Is it worth buying a Medigap policy?"
    a: "For many people, yes, particularly if you have ongoing health needs or simply want cost predictability. Medigap Plan G is currently the most comprehensive option for new Medicare enrollees (Plan C and Plan F are no longer available to people who became eligible for Medicare after January 1, 2020). Whether it's worth the premium depends on how often you use medical services; run the numbers for your specific situation before committing."
  - q: "What if I can't afford my Medicare premiums right now?"
    a: "Don't just stop paying. Contact Medicare or Social Security immediately, and check your eligibility for Medicare Savings Programs through your state Medicaid office. If you're in a Medicare Advantage plan, you may also be able to move to a lower-cost plan during an enrollment period. A free SHIP counselor can help you sort through your options without any sales pressure."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Most people don't realize they're overpaying for Medicare until the bill lands and they're already locked in for the year.
@@ -38,7 +38,7 @@ So let's do that now.
 
 You might be wondering whether Medicare is even supposed to be expensive. Isn't it the government health program for seniors? Shouldn't it be mostly covered?
 
-Here's the honest answer: Medicare covers a lot, but it was never designed to cover everything. Original Medicare, meaning Part A (hospital insurance) and Part B (medical insurance), has premiums, deductibles, and coinsurance that can add up fast. As of 2026, the standard Part B premium is around $202.90 per month, but higher earners pay significantly more through what's called IRMAA (Income-Related Monthly Adjustment Amount). Add a Part D (prescription drug) plan, maybe a Medigap (Medicare Supplement) policy, and you can easily hit $400 to $600 a month before you've seen a single doctor.
+Here's the honest answer: Medicare covers a lot, but it was never designed to cover everything. Original Medicare, meaning Part A (hospital insurance) and Part B (medical insurance), has premiums, deductibles, and coinsurance that can add up fast. In 2027, the standard Part B premium is $209.40 per month, but higher earners pay significantly more through what's called IRMAA (Income-Related Monthly Adjustment Amount). Add a Part D (prescription drug) plan, maybe a Medigap (Medicare Supplement) policy, and you can easily hit $400 to $600 a month before you've seen a single doctor.
 
 That's not a complaint about Medicare; it is one of the most valuable programs ever created. But it does mean that "just signing up" without thinking strategically can cost you thousands of dollars a year that you didn't need to spend.
 
@@ -52,7 +52,7 @@ The big one is the [Extra Help program](/medicare-extra-help-program/) (also cal
 
 There's also the [Medicare Savings Program (MSP)](/medicare-savings-programs/), actually a group of four related programs, that can pay your Part B premium, deductibles, and copays if you meet income limits. The income thresholds are higher than most people expect, so don't rule yourself out before you check. Your state Medicaid office handles enrollment.
 
-Don't rule yourself out too quickly. Say a single retiree gets about $1,600 a month from Social Security and assumes that's too much for help. Several states set Medicare Savings Program income limits above the federal minimum or disregard some income, so check your state's limits before deciding. If you qualify for the Qualified Medicare Beneficiary (QMB) program, it pays your Part B premium ($202.90 a month in 2026, or $2,434.80 a year) and most Medicare cost-sharing.
+Don't rule yourself out too quickly. Say a single retiree gets about $1,600 a month from Social Security and assumes that's too much for help. Several states set Medicare Savings Program income limits above the federal minimum or disregard some income, so check your state's limits before deciding. If you qualify for the Qualified Medicare Beneficiary (QMB) program, it pays your Part B premium ($209.40 a month in 2027, or $2,512.80 a year) and most Medicare cost-sharing.
 
 The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) can connect you with a free local counselor who'll go through all of this with you at no charge. SHIP is a highly valuable resource. These are trained volunteers with no financial stake in what you choose.
 
@@ -90,7 +90,7 @@ Fourth: manufacturer patient assistance programs. If you're on an expensive bran
 
 ## The IRMAA Problem (And How to Fight It)
 
-If your income is above a certain threshold, Medicare charges you more for Part B and Part D. This surcharge is called IRMAA (Income-Related Monthly Adjustment Amount), and it's based on your tax return from two years prior. As of this year, if your modified adjusted gross income was above roughly $109,000 (single) or $218,000 (married filing jointly), you're paying more than the standard premium.
+If your income is above a certain threshold, Medicare charges you more for Part B and Part D. This surcharge is called IRMAA (Income-Related Monthly Adjustment Amount), and it's based on your tax return from two years prior. In 2027, if your 2025 modified adjusted gross income was above $112,000 (single) or $224,000 (married filing jointly), you pay more than the standard premium.
 
 You can appeal IRMAA if your income has dropped due to a qualifying life event. Retirement counts. Divorce counts. Death of a spouse counts. The form is SSA-44, available at ssa.gov, and filing may be worthwhile even if you are not completely certain you qualify, since successful appeals can result in significant premium reductions retroactively.
 
@@ -100,6 +100,7 @@ One more thing: if a large Roth conversion or a property sale temporarily spiked
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): Official tool for comparing Medicare Advantage, Part D, and Medigap plans by location and drug needs.
 - [Social Security Administration, Extra Help Program](https://www.ssa.gov/medicare/part-d-extra-help): Details on the Low Income Subsidy for Part D costs, including eligibility and application.
 - [Centers for Medicare & Medicaid Services (CMS), Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs): Overview of state programs that can reduce Part B and other Medicare costs.

@@ -25,11 +25,11 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-27T01:16:02Z
 ---
 **The best Medicare Part D plan is the one that covers your specific drugs at the lowest total yearly cost, not the one with the lowest premium.** Plans are regional, so the right choice depends on your medications, your pharmacy and where you live. Open Enrollment runs October 15 through December 7, and switching plans is allowed every year.
 
-The rest of this article explains what Part D is, the 2026 changes including the $2,100 out-of-pocket cap, and a step-by-step way to compare plans in Medicare's Plan Finder. It also covers what to check beyond the basics and how Extra Help can lower costs for people with limited income.
+The rest of this article explains what Part D is, the 2027 changes including the $2,400 out-of-pocket cap, and a step-by-step way to compare plans in Medicare's Plan Finder. It also covers what to check beyond the basics and how Extra Help can lower costs for people with limited income.
 
 ## What are the best Medicare Part D plans?
 
@@ -44,7 +44,7 @@ Instead of looking for a ranked list, judge any plan on these points:
 - **Mail-order pricing.** A 90-day supply often costs less than a 30-day retail fill.
 - **Prior authorization and specialty drug rules**, especially if you take biologics or cancer drugs.
 
-Every plan in 2026 is covered by the $2,100 out-of-pocket cap, so the differences come down to premiums, deductibles (up to $615), copays and formulary fit. Re-run the comparison each year during Open Enrollment, October 15 through December 7, because plans and formularies change.
+Every plan in 2027 is covered by the $2,400 out-of-pocket cap, so the differences come down to premiums, deductibles (up to $700), copays and formulary fit. Re-run the comparison each year during Open Enrollment, October 15 through December 7, because plans and formularies change.
 
 ## What Part D Actually Is (And Why the Details Matter More Than the Premium)
 
@@ -54,22 +54,22 @@ Part D is Medicare's prescription drug coverage. It's sold by private insurance 
 
 Here's what most people don't realize: the monthly premium is almost never the most important number. A plan with a $0 premium can cost you thousands more per year than a plan with a $35 premium, depending on which drugs you take and how that plan's formulary is structured. A formulary is the list of drugs a plan covers, and each drug gets assigned to a tier that determines your cost. Lower tiers mean lower copays. Your medication might be on Tier 2 in one plan and Tier 4 in another, and that difference adds up fast.
 
-The 2026 plan year also comes with an important milestone. Thanks to the Inflation Reduction Act, the out-of-pocket cap on Part D drug costs is now $2,100 per year. Before this law passed, there was no true cap, and some people with serious illnesses were spending $5,000, $7,000, or more annually just on prescriptions. That $2,100 ceiling is a meaningful protection in 2026, and it applies to every Part D plan. Medicare.gov has a full breakdown of how this cap works and what counts toward it.
+There is also a yearly limit on what you pay. Thanks to the Inflation Reduction Act, the out-of-pocket cap on Part D drug costs is $2,400 in 2027. Before this law passed, there was no true cap, and some people with serious illnesses were spending $5,000, $7,000, or more annually just on prescriptions. That $2,400 ceiling is a meaningful protection in 2027, and it applies to every Part D plan. Medicare.gov has a full breakdown of how this cap works and what counts toward it.
 
-## The Big Changes Heading Into 2026
+## The Big Changes Heading Into 2027
 
 | Phase | Purpose | Key Details |
 | --- | --- | --- |
 | Deductible Phase | Initial out-of-pocket costs before coverage begins | You pay the full cost of drugs until deductible is met |
 | Initial Coverage Phase | Standard coverage after deductible | You pay copays/coinsurance; plan pays its share |
-| Catastrophic Phase | High-cost protection | You pay minimal costs; plan covers the rest (with $2,100 annual cap) |
+| Catastrophic Phase | High-cost protection | You pay minimal costs; plan covers the rest (with $2,400 annual cap) |
 | Coverage Gap | Eliminated beginning in 2025 | Replaced by simplified three-phase structure under Inflation Reduction Act |
 
-Every fall, Medicare releases updated plan data and the landscape shifts. Premiums change. Formularies get restructured. Some plans enter a market, others leave. Going into 2026, here's what you need to know.
+Every fall, Medicare releases updated plan data and the landscape shifts. Premiums change. Formularies get restructured. Some plans enter a market, others leave. Going into 2027, here's what you need to know.
 
-The national benchmark premium that determines whether you owe a [Late Enrollment Penalty](/medicare-part-d-late-enrollment-penalty/) is recalculated each year. For 2026, the national base beneficiary premium is $38.99, up from $36.78 in 2025. What doesn't change is the penalty itself: if you delayed enrolling in Part D when you were first eligible and didn't have other creditable drug coverage, you pay a permanent penalty added to your premium for as long as you have Part D.
+The national benchmark premium that determines whether you owe a [Late Enrollment Penalty](/medicare-part-d-late-enrollment-penalty/) is recalculated each year. For 2027, the national base beneficiary premium is $41.33, up from $38.99 in 2026. What doesn't change is the penalty itself: if you delayed enrolling in Part D when you were first eligible and didn't have other creditable drug coverage, you pay a permanent penalty added to your premium for as long as you have Part D.
 
-Plans are also adjusting to the new cost-sharing structure created by the Inflation Reduction Act. The "coverage gap" (the old "donut hole") has been eliminated in its traditional form, replaced with a simpler three-phase structure: deductible phase, initial coverage phase, and catastrophic phase. With [the $2,100 cap](/medicare-2000-out-of-pocket-cap-drugs/) in place, most people with high drug costs will reach catastrophic coverage and pay nothing for the rest of the year. This is good news, but it also means plan premiums have risen in some markets to offset the insurers' increased costs.
+Plans are also adjusting to the new cost-sharing structure created by the Inflation Reduction Act. The "coverage gap" (the old "donut hole") has been eliminated in its traditional form, replaced with a simpler three-phase structure: deductible phase, initial coverage phase, and catastrophic phase. With [the $2,400 cap](/medicare-2000-out-of-pocket-cap-drugs/) in place, most people with high drug costs will reach catastrophic coverage and pay nothing for the rest of the year. This is good news, but it also means plan premiums have risen in some markets to offset the insurers' increased costs.
 
 One more thing to watch: Medicare is offering a new option called the Medicare Prescription Payment Plan (sometimes called the "smoothing" option), which lets you spread your drug costs across the year in monthly installments rather than paying large lump sums. This doesn't reduce what you owe, but it can prevent situations where you hit a large bill in January and struggle to cover it. You have to opt in each year through your plan.
 
@@ -110,7 +110,7 @@ This quick comparison framework can help you organize your research:
 | Factor | What to Look For |
 |---|---|
 | Monthly premium | One piece of the total cost, not the whole picture |
-| Annual deductible | Up to $615 in 2026 (rising to $700 in 2027); check if your drugs are exempt from the deductible |
+| Annual deductible | Up to $700 in 2027 ($615 in 2026); check if your drugs are exempt from the deductible |
 | Formulary tier for your drugs | Lower tier = lower copay; confirm before enrolling |
 | Preferred pharmacy network | Verify your pharmacy is preferred, not just in-network |
 | Star Rating | Look for 4 or 5 stars |
@@ -126,10 +126,12 @@ Many people who are eligible for Extra Help never apply, often because they assu
 
 Not sure whether you qualify? Your State Health Insurance Assistance Program (SHIP) can help. SHIP counselors provide free, unbiased Medicare counseling. Find your local SHIP at shiphelp.org.
 
-The honest truth is that reviewing your Part D coverage every year is one of the highest-value things you can do for your financial health. It takes about an hour using Medicare's Plan Finder, and the potential savings can be substantial. Plans change, your medications may change, and the plan that was perfect in 2024 may not be the best fit for 2026. Set a reminder now for mid-October, get your medication list ready, and give yourself that hour.
+The honest truth is that reviewing your Part D coverage every year is one of the highest-value things you can do for your financial health. It takes about an hour using Medicare's Plan Finder, and the potential savings can be substantial. Plans change, your medications may change, and the plan that was perfect two years ago may not be the best fit now. Set a reminder now for mid-October, get your medication list ready, and give yourself that hour.
 
 ## Sources & References
 
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [Medicare.gov, Part D Costs](https://www.medicare.gov/drug-coverage-part-d/costs-for-medicare-drug-coverage), Explains Part D premiums, tiers, formularies, and cost structure
 - [CMS.gov, Inflation Reduction Act and Medicare](https://www.cms.gov/inflation-reduction-act-and-medicare), Details IRA provisions including Part D out-of-pocket caps
 

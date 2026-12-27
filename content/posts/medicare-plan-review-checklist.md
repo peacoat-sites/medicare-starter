@@ -1,7 +1,7 @@
 ---
 title: "Medicare Plan Review Checklist: 7 Key Steps"
 date: 2026-07-15T16:40:33.037347+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Use this Medicare plan review checklist to compare coverage options, costs, and benefits during open enrollment season."
 image: "/img/heroes/8123888.jpg"
@@ -75,11 +75,11 @@ A real comparison needs to include: monthly premium, annual deductible, copays f
 | Cost Factor | $0-Premium MA Plan (Example) | $89/mo MA Plan (Example) | Original Medicare + Medigap G |
 |---|---|---|---|
 | Monthly Premium | $0 | $89 ($1,068/yr) | ~$240–$310/mo (varies by age) |
-| Annual Deductible | $500 | $0 | $283 Part B deductible only |
+| Annual Deductible | $500 | $0 | $292 Part B deductible only |
 | Primary Care Copay | $5 | $0 | 20% after deductible |
 | Specialist Copay | $45 | $20 | 20% after deductible |
 | Hospital (per day) | $295/day (days 1-6) | $350/day (days 1-5) | $0 with Medigap G |
-| Annual Out-of-Pocket Max | $7,550 | $5,900 | No cap on Original Medicare, but Plan G leaves only the $283 Part B deductible |
+| Annual Out-of-Pocket Max | $7,550 | $5,900 | No cap on Original Medicare, but Plan G leaves only the $292 Part B deductible |
 | Drug Coverage | Included (check formulary) | Included (check formulary) | Separate Part D plan needed |
 
 *These are illustrative ranges based on common 2026 plan structures, not quotes. Your actual costs will differ by ZIP code, plan, and health status.*
@@ -104,6 +104,7 @@ Consider a hypothetical 78-year-old in rural Kentucky who calls his state SHIP o
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov Plan Compare Tool](https://www.medicare.gov/plan-compare/): Official CMS tool for comparing Medicare Advantage and Part D plans by ZIP code, as updated for 2026.
 - [CMS Annual Notice of Change (ANOC) requirements](https://www.cms.gov/): Federal regulation requiring plans to notify enrollees of changes by September 30 each year.
 - [KFF (Kaiser Family Foundation) Medicare Advantage Fact Sheet](https://www.kff.org/medicare/fact-sheet/medicare-advantage/): Annual analysis of enrollment trends, plan availability, and out-of-pocket cost data.

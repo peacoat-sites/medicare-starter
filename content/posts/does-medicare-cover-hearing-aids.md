@@ -1,7 +1,7 @@
 ---
 title: "Does Medicare Pay for Hearing Aids? What Covers Them Instead"
 date: 2026-07-10T16:31:38.447930+00:00
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Original Medicare pays nothing toward hearing aids. Medicare Advantage benefits of $500 to $2,500 a year, VA coverage and OTC pairs from about $200 can close the gap."
 image: "/img/heroes/8972559.jpg"
@@ -80,7 +80,7 @@ The research on OTC outcomes is mixed. A 2022 JAMA study from Johns Hopkins foun
 
 OTC aids are worth trying seriously for people on a tight budget who have mild loss and are tech-comfortable enough to use an app to adjust settings. Anyone unsure of their severity should get a diagnostic hearing exam first. Medicare Part B covers that exam with a doctor's order, or once a year directly from an audiologist for a non-acute hearing problem, and it provides a baseline audiogram to work from.
 
-Worked example: Consider a 71-year-old retiree in Phoenix who notices difficulty hearing conversations in noisy restaurants. Her primary care doctor refers her for a diagnostic hearing exam (covered by Part B after her $283 deductible). Audiologist confirms mild-to-moderate high-frequency loss. She purchases Jabra Enhance Pro OTC aids for $1,195. Her Medicare Advantage plan provides a $750 hearing aid benefit, reducing her net out-of-pocket to $445. Compare that to a traditional prescription pair at $5,200 with the same $750 benefit: her out-of-pocket would have been $4,450.
+Worked example: Consider a 71-year-old retiree in Phoenix who notices difficulty hearing conversations in noisy restaurants. Her primary care doctor refers her for a diagnostic hearing exam (covered by Part B after her $292 deductible). Audiologist confirms mild-to-moderate high-frequency loss. She purchases Jabra Enhance Pro OTC aids for $1,195. Her Medicare Advantage plan provides a $750 hearing aid benefit, reducing her net out-of-pocket to $445. Compare that to a traditional prescription pair at $5,200 with the same $750 benefit: her out-of-pocket would have been $4,450.
 
 ## What to Actually Do If You Need Hearing Aids
 
@@ -96,6 +96,7 @@ Costco's hearing center offers prescription hearing aids (fitted by licensed aud
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, Medicare Coverage of Hearing Aids](https://www.medicare.gov): Official Medicare coverage database confirming exclusion of hearing aids from Parts A and B.
 - [FDA, Over-the-Counter Hearing Aid Rules (2022)](https://www.fda.gov): Federal Register rule establishing OTC hearing aid category for adults with perceived mild to moderate loss.
 - [JAMA, "Comparison of Over-the-Counter and Prescription Hearing Aids" (2022)](https://jamanetwork.com): Johns Hopkins randomized trial comparing OTC and prescription device outcomes.

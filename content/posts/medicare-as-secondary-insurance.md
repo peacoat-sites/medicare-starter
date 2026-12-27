@@ -23,7 +23,7 @@ faqs:
    a: "Medicare may pursue the primary payer to recover what it paid. This is called a conditional payment. Medicare is allowed to pay conditionally (as a courtesy) when the primary payer hasn't paid yet, but it will seek reimbursement once the primary pays. This comes up most often in workers' comp and liability situations."
  - q: "If my employer plan is primary, do I still need Medicare Part D for prescriptions?"
    a: "It depends on whether your employer plan's drug coverage is 'creditable,' meaning it's at least as good as Medicare's standard Part D coverage. If it is, you can delay Part D enrollment without penalty. Your employer is required to notify you annually whether their drug coverage is creditable. Keep that letter. You'll need it when you eventually enroll in Part D."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Most people think of Medicare as the thing that kicks in first and pays the most. That assumption is wrong often enough to cost real money, and it catches people completely off guard when a medical bill arrives looking much larger than expected.
@@ -79,7 +79,7 @@ One practical thing worth knowing: providers are generally required to bill Medi
 
 This is the decision people most often get wrong, because the cost of a mistake does not show up until years later.
 
-You're turning 65, you're still working, you have good employer coverage, and someone tells you that you should sign up for Medicare Part B (outpatient coverage, with a monthly premium that's currently around $202.90 for most enrollees, though it varies by income). You wonder: if my employer plan covers most things, why pay the Part B premium at all?
+You're turning 65, you're still working, you have good employer coverage, and someone tells you that you should sign up for Medicare Part B (outpatient coverage, with a monthly premium of $209.40 for most enrollees in 2027, though it varies by income). You wonder: if my employer plan covers most things, why pay the Part B premium at all?
 
 Here's the honest answer. If your employer has 20 or more employees, your group plan is primary and Medicare would only be secondary. Depending on how good your employer coverage is, adding Medicare as secondary might add meaningful protection, or it might add almost nothing. The Part B premium is real money every month. Run the math against your actual expected healthcare usage.
 
@@ -130,6 +130,7 @@ The coordination of benefits rules exist because Congress didn't want Medicare p
 
 This guide draws on official Medicare and independent health-policy references:
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [National Council on Aging (NCOA)](https://www.ncoa.org/)
 - [Medicare.gov (official U.S. government site)](https://www.medicare.gov/)
 - [Centers for Medicare and Medicaid Services (CMS)](https://www.cms.gov/)

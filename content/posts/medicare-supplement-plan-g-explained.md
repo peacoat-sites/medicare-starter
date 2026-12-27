@@ -23,9 +23,9 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-27T01:16:02Z
 ---
-**Medicare Plan G is a Medigap (Medicare Supplement) policy that pays most of what Original Medicare leaves behind, so you only cover the Part B deductible ($283 in 2026).** After that, it picks up the Part A deductible, Part B coinsurance, Part B excess charges, skilled nursing facility coinsurance, and hospice copayments. Benefits are standardized, so the same Plan G differs between companies in price and service, not in coverage.
+**Medicare Plan G is a Medigap (Medicare Supplement) policy that pays most of what Original Medicare leaves behind, so you only cover the Part B deductible ($292 in 2027).** After that, it picks up the Part A deductible, Part B coinsurance, Part B excess charges, skilled nursing facility coinsurance, and hospice copayments. Benefits are standardized, so the same Plan G differs between companies in price and service, not in coverage.
 
 This article explains what Plan G covers, how it compares with Plan F, what drives premiums, when the Medigap Open Enrollment Period starts, and who may be better served by Medicare Advantage instead.
 
@@ -45,16 +45,16 @@ Plan G is nearly complete coverage. Here's what it picks up after Medicare pays 
 
 - **Part A hospital coinsurance and hospital costs** up to an additional 365 days after Medicare benefits are exhausted
 - **Part A hospice care coinsurance or copayments**
-- **Part A deductible** ($1,736 per benefit period in 2026)
+- **Part A deductible** ($1,776 per benefit period in 2027)
 - **Part B coinsurance or copayment:** That 20 percent mentioned above
 - **Part B excess charges:** Amounts a non-participating provider can charge above Medicare's approved amount
 - **Skilled nursing facility care coinsurance**
 - **Foreign travel emergency care** (up to plan limits, typically 80 percent after a small deductible, with a lifetime maximum)
 - **Blood (first 3 pints)**
 
-The only gap Plan G leaves is the Part B deductible. In 2026 that's $283 for the year. You pay it once annually, and after that, Plan G covers virtually everything Medicare approves.
+The only gap Plan G leaves is the Part B deductible. In 2027 that's $292 for the year. You pay it once annually, and after that, Plan G covers virtually everything Medicare approves.
 
-Think about what that means practically. You visit your cardiologist. You have an outpatient procedure. You see a physical therapist twice a week for two months. After you've met that $283 Part B deductible at the start of the year, your out-of-pocket cost for all of those Medicare-covered services is essentially zero.
+Think about what that means practically. You visit your cardiologist. You have an outpatient procedure. You see a physical therapist twice a week for two months. After you've met that $292 Part B deductible at the start of the year, your out-of-pocket cost for all of those Medicare-covered services is essentially zero.
 
 ## Plan G vs. Plan F: The Comparison People Ask About Most
 
@@ -74,7 +74,7 @@ Here's the difference:
 | Skilled nursing facility coinsurance | Covered | Covered |
 | Foreign travel emergency | Covered | Covered |
 
-That $283 annual Part B deductible is the only difference. In most markets, Plan G premiums run noticeably lower than Plan F premiums because fewer claims are processed. The math almost always favors Plan G when you add up the annual premium difference plus the Part B deductible and compare it to Plan F costs. Always run the numbers for your specific zip code, though, because premiums vary by location, age, and insurance company.
+That $292 annual Part B deductible is the only difference. In most markets, Plan G premiums run noticeably lower than Plan F premiums because fewer claims are processed. The math almost always favors Plan G when you add up the annual premium difference plus the Part B deductible and compare it to Plan F costs. Always run the numbers for your specific zip code, though, because premiums vary by location, age, and insurance company.
 
 ## How Much Does Plan G Cost?
 
@@ -120,7 +120,7 @@ If you're healthy, rarely use medical care, and prefer lower predictable monthly
 
 Plan G tends to shine for people who see specialists regularly or have ongoing health conditions. You want freedom to see any doctor who accepts Medicare without network restrictions. You travel frequently or split time between states. You've had expensive medical years in the past and want predictable costs going forward. You value simplicity and hate paperwork.
 
-If predictability and freedom matter to you, Plan G is hard to beat. You pay your premium, you meet the $283 Part B deductible once a year, and then you're done. No surprise bills. No checking whether a specialist is in-network. No annual out-of-pocket maximum to worry about hitting.
+If predictability and freedom matter to you, Plan G is hard to beat. You pay your premium, you meet the $292 Part B deductible once a year, and then you're done. No surprise bills. No checking whether a specialist is in-network. No annual out-of-pocket maximum to worry about hitting.
 
 ---
 
@@ -132,6 +132,7 @@ Plan G isn't magic, and no insurance policy is. But for the right person, especi
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/)
 - [Medicare.gov](https://www.medicare.gov/)
 

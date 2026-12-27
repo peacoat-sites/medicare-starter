@@ -1,7 +1,7 @@
 ---
 title: "Medicare Hospital Cost Per Day: What You'll Actually Pay"
 date: 2026-11-20T21:46:50.493405+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Understand Medicare hospital daily costs, including deductibles, copayments, and what coverage includes for inpatient stays."
 image: "/img/heroes/6010874.jpg"
@@ -30,7 +30,7 @@ Medicare covers a lot, but it doesn't cover everything, and the gap that surpris
 
 Part A's hospital cost structure depends on how long your stay is, but the deductible resets based on benefit periods, not calendar years. That's the piece most people miss, and it's the reason a second hospitalization can cost you a second full deductible within the same year.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Medicare Part A charges a single deductible per benefit period, not per year, check Medicare.gov for the current amount.</li><li style="margin:5px 0">Days 1-60 of a hospital stay cost you nothing beyond the deductible (assuming no secondary coverage).</li><li style="margin:5px 0">Days 61-90 carry significant daily coinsurance; "lifetime reserve days" (days 91-150) cost even more per day.</li><li style="margin:5px 0">After 150 days, Medicare Part A pays nothing, you're on your own unless you have a Medigap or employer supplement plan.</li><li style="margin:5px 0">A new benefit period (and a new deductible) starts after you've been out of a hospital or skilled nursing facility for 60 consecutive days.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Medicare Part A charges a single deductible per benefit period, not per year: $1,776 in 2027.</li><li style="margin:5px 0">Days 1-60 of a hospital stay cost you nothing beyond the deductible (assuming no secondary coverage).</li><li style="margin:5px 0">Days 61-90 cost $444 a day in 2027; "lifetime reserve days" (days 91-150) cost $888 a day.</li><li style="margin:5px 0">After 150 days, Medicare Part A pays nothing, you're on your own unless you have a Medigap or employer supplement plan.</li><li style="margin:5px 0">A new benefit period (and a new deductible) starts after you've been out of a hospital or skilled nursing facility for 60 consecutive days.</li></ul></div>
 
 ## How the Benefit Period Works
 
@@ -40,18 +40,18 @@ The practical implication: if you're hospitalized in January, discharged, readmi
 
 ## The Day-by-Day Cost Structure
 
-Here's where the daily costs actually land. Medicare Part A divides a hospital stay into three tiers, and the numbers change each year. Rather than cite figures that may already be shifting, checking Medicare.gov for the current amounts is strongly recommended, but the structure itself is stable.
+Here's where the daily costs actually land. Medicare Part A divides a hospital stay into three tiers, and the amounts change each year. These are [the 2027 figures](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles).
 
 | Stay Length | What You Pay | Notes |
 |---|---|---|
-| Days 1-60 | Deductible only (paid once per benefit period) | No daily coinsurance during this window |
-| Days 61-90 | Daily coinsurance per day | Applies to each of the 30 days in this window |
-| Days 91-150 | Higher daily coinsurance ("lifetime reserve days") | You have exactly 60 lifetime reserve days total, ever |
+| Days 1-60 | $1,776 deductible (paid once per benefit period) | No daily coinsurance during this window |
+| Days 61-90 | $444 per day | Applies to each of the 30 days in this window |
+| Days 91-150 | $888 per day | These are "lifetime reserve days." You have exactly 60 lifetime reserve days total, ever |
 | Day 151 and beyond | 100% of costs | Medicare Part A pays nothing |
 
 The jump from the days 61-90 tier to the lifetime reserve tier is significant. And once you've used your 60 lifetime reserve days, they're gone permanently. This is not a figure that resets annually or per benefit period.
 
-**Example:** Assume the Part A deductible is $1,736 (the 2026 amount; verify the current figure at Medicare.gov). Someone admitted for a 75-day stay would owe: the full deductible once, plus 15 days of daily coinsurance at the days 61-90 rate. That rate is $434/day in 2026, so those 15 days add $6,510. Total out-of-pocket before any supplemental coverage: $8,246. That's a real number for a stay most people would consider "just" two and a half months.
+**Example:** Using the 2027 amounts, someone admitted for a 75-day stay would owe: the full $1,776 deductible once, plus 15 days of daily coinsurance at $444, which adds $6,660. Total out-of-pocket before any supplemental coverage: $8,436. That's a real number for a stay most people would consider "just" two and a half months.
 
 ## Skilled Nursing Facility Costs Are Different
 
@@ -60,7 +60,7 @@ A common misconception: people assume that if Medicare covers their hospital sta
 Part A does cover skilled nursing facility care, but only under specific conditions (you must have had a qualifying three-day inpatient hospital stay, among other requirements), and the cost structure is distinct from hospital costs:
 
 - Days 1-20 in a SNF: $0 coinsurance (the SNF benefit does not require you to pay an additional SNF deductible, though the qualifying hospital stay must have occurred)
-- Days 21-100: Daily coinsurance (a different, lower rate than the hospital coinsurance)
+- Days 21-100: $222 a day in 2027
 - Day 101 and beyond: Medicare pays nothing
 
 The SNF benefit also resets with benefit periods, same as hospital coverage.
@@ -87,6 +87,7 @@ This matters most for people with chronic conditions who cycle in and out of car
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare & You handbook](https://www.medicare.gov/medicare-and-you): Official CMS handbook overview of Medicare benefits and costs, available at Medicare.gov.
 - [Medicare.gov Plan Compare](https://www.medicare.gov/plan-compare): Official Medicare plan finder and cost comparison tool.
 - [Medicare.gov: Inpatient hospital care](https://www.medicare.gov/coverage/inpatient-hospital-care): Official Medicare coverage page for inpatient hospital care benefits and costs.

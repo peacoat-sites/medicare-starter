@@ -2,20 +2,20 @@
 title: "Understanding Medigap Plan G's Annual Deductible"
 date: 2026-05-21T10:41:10.593334+00:00
 draft: false
-description: "Medicare Supplement Plan G deductible for 2026. Learn about current costs, coverage details, and how Plan G compares to other Medigap options."
+description: "Medicare Supplement Plan G deductible for 2027. Learn about current costs, coverage details, and how Plan G compares to other Medigap options."
 image: "/img/heroes/7821554.jpg"
 categories: ["Medigap Plans"]
 tags: ["medigap", "deductible", "out-of-pocket costs"]
 slug: "medigap-plan-g-deductible"
 affiliate_disclosure: true
 faqs:
- - q: "Does Plan G cover the Part B deductible in 2026?"
-   a: "No. The Medicare Part B deductible, which is $283 in 2026, is the one cost Plan G specifically excludes. You pay that amount yourself at the beginning of each calendar year before your Plan G benefits apply to Part B services."
+ - q: "Does Plan G cover the Part B deductible in 2027?"
+   a: "No. The Medicare Part B deductible, which is $292 in 2027, is the one cost Plan G specifically excludes. You pay that amount yourself at the beginning of each calendar year before your Plan G benefits apply to Part B services."
  - q: "Can my Plan G premium change from year to year?"
    a: "Yes, it can. Medigap premiums are set by private insurance companies and can increase over time. How they increase depends on the rating method the insurer uses: community-rated, issue-age-rated, or attained-age-rated. Attained-age plans often start with lower premiums but increase as you get older. It's smart to ask your insurer which rating method they use before you buy."
  - q: "Is there a deductible for hospital stays under Plan G?"
-   a: "No. One of the strongest benefits of Plan G is that it covers the Medicare Part A deductible in full. For 2026, that deductible is $1,736 per benefit period. If you were hospitalized, you'd pay nothing for that Part A deductible. Plan G handles it."
- - q: "What happens if I don't meet my Part B deductible in 2026?"
+   a: "No. One of the strongest benefits of Plan G is that it covers the Medicare Part A deductible in full. For 2027, that deductible is $1,776 per benefit period. If you were hospitalized, you'd pay nothing for that Part A deductible. Plan G handles it."
+ - q: "What happens if I don't meet my Part B deductible in 2027?"
    a: "If you happen to go a whole year without using any Part B services, you simply carry forward without having paid the deductible. It resets each January 1. There's no penalty for not meeting it, and you don't lose any coverage."
  - q: "Can someone who already has Plan F switch to Plan G?"
    a: "Technically, you can apply to switch from Plan F to Plan G if you're willing to go through medical underwriting (health questions). In most states, insurers can decline you or charge higher premiums based on your health. The financial incentive to switch is that Plan G premiums are often lower than Plan F premiums. Whether the premium savings outweigh the loss of the Part B deductible coverage depends on your specific quotes and health situation. A licensed agent or SHIP counselor can help you do the math."
@@ -23,9 +23,9 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
-You just turned 65. Your doctor's visit cost $300. Medicare's share? Nothing yet. Your share? $283, plus 20% of what's left after that. That surprise is exactly why many people pick Medigap Plan G, but there's one thing they all need to know: Plan G has a deductible that changed in 2026, and understanding it could save you real money.
+You just turned 65. Your doctor's visit cost $300. Medicare's share? Nothing yet. Your share? $292, plus 20% of what's left after that. That surprise is exactly why many people pick Medigap Plan G, but there's one thing they all need to know: Plan G leaves you with a deductible that goes up most years, and understanding it could save you real money.
 
 ---
 
@@ -41,15 +41,15 @@ If you want a full picture of how Medicare works before diving into supplements,
 
 ---
 
-## The 2026 Part B Deductible: What You'll Pay Out of Pocket
+## The 2027 Part B Deductible: What You'll Pay Out of Pocket
 
-The Medicare Part B deductible for 2026 is $283. That's what Plan G doesn't cover, and it's the only out-of-pocket cost you'll face once you've met it. Every calendar year, you pay that $283 before Medicare Part B starts covering its share of your outpatient costs. After you've hit it, Plan G covers your Part B coinsurance (usually 20%) for the rest of the year.
+The Medicare Part B deductible for 2027 is $292. That's what Plan G doesn't cover, and it's the only out-of-pocket cost you'll face once you've met it. Every calendar year, you pay that $292 before Medicare Part B starts covering its share of your outpatient costs. After you've hit it, Plan G covers your Part B coinsurance (usually 20%) for the rest of the year.
 
-For example, suppose your first doctor's visit of the year costs $300 in Medicare-approved charges and you haven't paid any of your deductible yet. You would pay the $283 deductible, and Plan G would cover the 20% coinsurance on the remaining $17, which is $3.40. For the rest of that year, you would owe nothing for Medicare-covered Part B services.
+For example, suppose your first doctor's visit of the year costs $300 in Medicare-approved charges and you haven't paid any of your deductible yet. You would pay the $292 deductible, and Plan G would cover the 20% coinsurance on the remaining $8, which is $1.60. For the rest of that year, you would owe nothing for Medicare-covered Part B services.
 
 Most people find that once they understand the deductible is the only variable, healthcare budgeting becomes straightforward.
 
-The Part B deductible is set by the federal government annually and has increased gradually over time. It went from $257 in 2025 to $283 in 2026, so modest increases should be expected in future years. Plan accordingly, but don't lose sleep over it.
+The Part B deductible is set by the federal government annually and has increased gradually over time. It went from $257 in 2025 to $283 in 2026 and $292 in 2027, so modest increases should be expected in future years. Plan accordingly, but don't lose sleep over it.
 
 ---
 
@@ -57,9 +57,9 @@ The Part B deductible is set by the federal government annually and has increase
 
 You might see "High-Deductible Plan G" advertised at a lower price and wonder if it's the same thing cheaper. It's not.
 
-Standard Plan G has the $283 Part B deductible we just discussed. That's it.
+Standard Plan G has the $292 Part B deductible we just discussed. That's it.
 
-High-Deductible Plan G is a different animal. For 2026, it has a $2,870 deductible before any plan benefits kick in. You pay all Medicare-covered costs out of pocket until you hit that threshold. After that, it functions exactly like standard Plan G.
+High-Deductible Plan G is a different animal. For 2027, it has a [$3,050 deductible](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) before any plan benefits kick in. You pay all Medicare-covered costs out of pocket until you hit that threshold. After that, it functions exactly like standard Plan G.
 
 Why would anyone choose it? Lower monthly premiums, sometimes dramatically lower. If you're healthy and don't expect much medical care, the premium savings might beat the risk of a higher deductible. But if you have chronic conditions or see doctors regularly, standard Plan G usually wins.
 
@@ -67,14 +67,14 @@ Standard Plan G offers predictability. High-Deductible Plan G is a calculated be
 
 ---
 
-## How Plan G Compares to Other Popular Medigap Plans in 2026
+## How Plan G Compares to Other Popular Medigap Plans in 2027
 
 Here's how Plan G stacks up against the plans most people actually consider:
 
 | Medigap Benefit | Plan F | Plan G | Plan N |
 |---|---|---|---|
 | Part A deductible | Covered | Covered | Covered |
-| Part B deductible ($283 in 2026) | Covered | **Not covered** | Not covered |
+| Part B deductible ($292 in 2027) | Covered | **Not covered** | Not covered |
 | Part B coinsurance | Covered | Covered | Covered (with copays) |
 | Skilled nursing facility coinsurance | Covered | Covered | Covered |
 | Part B excess charges | Covered | Covered | **Not covered** |
@@ -88,13 +88,13 @@ For a complete comparison across all standardized plans, check out the [Medicare
 
 ---
 
-## Step-by-Step: How to Evaluate Whether Plan G Makes Sense for You in 2026
+## Step-by-Step: How to Evaluate Whether Plan G Makes Sense for You in 2027
 
 **Step 1: Confirm your eligibility window.**
 Your best shot at enrolling without medical underwriting is during your 6-month Medigap Open Enrollment Period, which starts the month you turn 65 and enroll in Part B. Outside that window, insurers can ask health questions and potentially deny coverage or charge more. Check [Medicare eligibility requirements](/medicare-eligibility-requirements/) if you're unsure.
 
 **Step 2: Estimate your likely annual healthcare use.**
-Look back at the past year or two. How many doctor visits? Any hospitalizations? Regular prescriptions? If you're healthy and see your doctor a few times a year, your out-of-pocket under Plan G is basically just the $283 deductible. Chronic conditions make Plan G's comprehensive coverage much more valuable.
+Look back at the past year or two. How many doctor visits? Any hospitalizations? Regular prescriptions? If you're healthy and see your doctor a few times a year, your out-of-pocket under Plan G is basically just the $292 deductible. Chronic conditions make Plan G's comprehensive coverage much more valuable.
 
 **Step 3: Get quotes from multiple insurers.**
 Here's what catches people off guard: Medigap plans are federally standardized. Every insurer selling Plan G in your state offers identical benefits. The only difference is price. So shopping around actually works. [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) has comparison tools, and so does [Medicare.gov](https://www.medicare.gov/) with its Medigap policy search.
@@ -113,15 +113,15 @@ SHIP (State Health Insurance Assistance Program) offers free, unbiased counselin
 
 Let's be clear about the limits.
 
-Plan G doesn't cover the Medicare Part B deductible ($283 in 2026), prescription drugs, dental care, vision exams or glasses, hearing aids, long-term custodial care (most nursing home stays), or private-duty nursing.
+Plan G doesn't cover the Medicare Part B deductible ($292 in 2027), prescription drugs, dental care, vision exams or glasses, hearing aids, long-term custodial care (most nursing home stays), or private-duty nursing.
 
 The Part B deductible gets attention because it overlaps with what Plan G otherwise handles. But the others matter too. Many people are shocked to discover that Medicare doesn't cover dental or vision in any real way. Those gaps usually need separate supplemental coverage.
 
-For the full cost picture in 2026, the [Medigap cost breakdown resource](/how-much-does-medigap-cost/) covers how premiums vary by age, location, and rating method.
+For the full cost picture, the [Medigap cost breakdown resource](/how-much-does-medigap-cost/) covers how premiums vary by age, location, and rating method.
 
 ---
 
-Plan G delivers comprehensive coverage and wide availability in a single package. The $283 Part B deductible in 2026 is manageable and predictable, and once you pay it, you can see any Medicare-accepting doctor anywhere without network limits or surprise bills. That simplicity matters, especially as healthcare needs grow with age. Get multiple quotes, understand the rating method behind each premium, and ask for help when you need it. A good decision now pays off for years.
+Plan G delivers comprehensive coverage and wide availability in a single package. The $292 Part B deductible in 2027 is manageable and predictable, and once you pay it, you can see any Medicare-accepting doctor anywhere without network limits or surprise bills. That simplicity matters, especially as healthcare needs grow with age. Get multiple quotes, understand the rating method behind each premium, and ask for help when you need it. A good decision now pays off for years.
 
 ---
 
@@ -131,6 +131,8 @@ Plan G delivers comprehensive coverage and wide availability in a single package
 
 ## Sources & References
 
+- [Medicare.gov, Compare Medigap plan benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): 2027 high-deductible amount for Plan G, and out-of-pocket limits for Plans K and L
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, What Medigap policies cover](https://www.medicare.gov/health-drug-plans/medigap), Official Medigap coverage details and plan comparison
 - [Medicare.gov, Medicare costs at a glance](https://www.medicare.gov/basics/costs/medicare-costs), 2026 Part B deductible and other cost-sharing amounts
 

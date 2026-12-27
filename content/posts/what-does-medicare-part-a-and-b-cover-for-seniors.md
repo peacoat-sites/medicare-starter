@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 A common pattern among people turning 65 goes like this. They get their Medicare card in the mail, feel a wave of relief, and assume they're basically covered. Then a hospital stay produces a bill of more than $1,700, and it comes as a complete surprise.
 
@@ -37,16 +37,16 @@ Part A is often called "hospital insurance," which is accurate but a little too 
 
 Here's the practical breakdown for inpatient hospital stays. For each benefit period, which begins the day you're admitted and ends after you've been out of the hospital or SNF for 60 consecutive days, you pay:
 
-- A deductible of $1,736 in 2026 for days 1 through 60
-- A daily coinsurance of $434 for days 61 through 90
-- $868 per day for what Medicare calls "lifetime reserve days," which are 60 extra days you can only use once in your entire life
+- A deductible of $1,776 in 2027 for days 1 through 60
+- A daily coinsurance of $444 for days 61 through 90
+- $888 per day for what Medicare calls "lifetime reserve days," which are 60 extra days you can only use once in your entire life
 - Full cost after those reserve days are gone
 
 That structure baffles most people. It's not an annual deductible like you'd have with employer insurance. It resets every benefit period. If you're admitted in March, recover, go back in July, you've got a brand new deductible to meet.
 
-**Skilled nursing facility care** is where things get tricky, because a lot of people assume Medicare pays for long-term nursing home care. It doesn't, with very narrow exceptions. To get SNF coverage at all, you need a qualifying inpatient hospital stay of at least three days. Observation status does not count, which is a whole separate headache. After that three-day stay, Medicare covers SNF days 1 through 20 at 100%. Days 21 through 100 cost you $217 per day in 2026. Day 101 onward? Medicare stops paying entirely. That's where long-term care insurance, Medicaid, or personal savings have to take over.
+**Skilled nursing facility care** is where things get tricky, because a lot of people assume Medicare pays for long-term nursing home care. It doesn't, with very narrow exceptions. To get SNF coverage at all, you need a qualifying inpatient hospital stay of at least three days. Observation status does not count, which is a whole separate headache. After that three-day stay, Medicare covers SNF days 1 through 20 at 100%. Days 21 through 100 cost you $222 per day in 2027. Day 101 onward? Medicare stops paying entirely. That's where long-term care insurance, Medicaid, or personal savings have to take over.
 
-Most people qualify for Part A without paying a premium, as long as they or their spouse worked and paid Medicare taxes for at least 40 quarters (10 years). If you haven't, you can buy in. The premiums in 2026 are up to $565 a month. Not many people face this, but it's worth checking if your work history is complicated.
+Most people qualify for Part A without paying a premium, as long as they or their spouse worked and paid Medicare taxes for at least 40 quarters (10 years). If you haven't, you can buy in. The premiums in 2027 are up to $597 a month. Not many people face this, but it's worth checking if your work history is complicated.
 
 ---
 
@@ -54,22 +54,22 @@ Most people qualify for Part A without paying a premium, as long as they or thei
 
 | Coverage Type | Part A | Part B |
 | --- | --- | --- |
-| Monthly Premium | Usually $0 (if 40 quarters work history); up to $565 if buying in | $202.90 standard in 2026 (higher for IRMAA) |
-| Annual Deductible | ~$1,736 per benefit period | ~$283 per year |
+| Monthly Premium | Usually $0 (if 40 quarters work history); up to $597 if buying in | $209.40 standard in 2027 (higher for IRMAA) |
+| Annual Deductible | ~$1,776 per benefit period | ~$292 per year |
 | Inpatient Hospital (Days 1-60) | Deductible applies | Not covered |
-| Inpatient Hospital (Days 61-90) | ~$434/day coinsurance | Not covered |
+| Inpatient Hospital (Days 61-90) | ~$444/day coinsurance | Not covered |
 | Skilled Nursing Facility (Days 1-20) | 100% covered | Not covered |
-| Skilled Nursing Facility (Days 21-100) | ~$217/day coinsurance | Not covered |
+| Skilled Nursing Facility (Days 21-100) | ~$222/day coinsurance | Not covered |
 | Doctor Visits | Not covered | 20% coinsurance after deductible |
 | Lab Tests, Imaging, Surgery | Not covered (outpatient) | 20% coinsurance after deductible |
 | Prescription Drugs | Not covered | Not covered |
 | Dental, Vision, Hearing | Not covered | Not covered |
 
-Part B covers what the government calls "medically necessary" outpatient services and "preventive" services. The standard monthly premium in 2026 is $202.90, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount). If your income from two years prior was above $109,000 as an individual, expect to pay more. Sometimes significantly more.
+Part B covers what the government calls "medically necessary" outpatient services and "preventive" services. The standard monthly premium in 2027 is $209.40, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount). If your income from two years prior was above $112,000 as an individual, expect to pay more. Sometimes significantly more.
 
 What Part B actually covers is extensive. Doctors' visits, outpatient surgery, lab tests, X-rays, MRIs, CT scans, [chemotherapy](/medicare-cost-for-chemotherapy/), dialysis, durable medical equipment like walkers, wheelchairs, and blood glucose monitors. Mental health services, physical therapy, occupational therapy, second opinions before surgery. It also covers an initial "Welcome to Medicare" preventive visit and an annual wellness visit, both fully covered with no cost to you if your doctor accepts Medicare assignment.
 
-After your Part B deductible ($283 in 2026), Medicare typically pays 80% of approved costs. You pay 20%. There is no out-of-pocket maximum in Original Medicare. None. That 20% can compound in terrifying ways if you have a serious illness, which is the single strongest argument for adding a Medigap (Medicare Supplement) policy.
+After your Part B deductible ($292 in 2027), Medicare typically pays 80% of approved costs. You pay 20%. There is no out-of-pocket maximum in Original Medicare. None. That 20% can compound in terrifying ways if you have a serious illness, which is the single strongest argument for adding a Medigap (Medicare Supplement) policy.
 
 One thing that catches people off guard: Part B covers outpatient mental health at 80% after the deductible, same as physical health services. That parity has improved a lot in recent years. Substance abuse treatment, psychiatric evaluations, individual and group psychotherapy, all covered. If you or someone you're helping has delayed mental health care due to cost concerns, this is worth knowing.
 
@@ -115,8 +115,9 @@ None of this is simple, and the system wasn't designed with your convenience in 
 
 ## Sources & References
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, What Part A covers](https://www.medicare.gov/what-medicare-covers/what-part-a-covers), Official source for Part A coverage details
-- [Medicare.gov, Part A costs](https://www.medicare.gov/basics/costs/medicare-costs), Supports 2026 deductible and coinsurance figures
+- [Medicare.gov, Part A costs](https://www.medicare.gov/basics/costs/medicare-costs), Supports deductible and coinsurance figures
 - [Medicare.gov, What Part B covers](https://www.medicare.gov/what-medicare-covers/what-part-b-covers), Official source for Part B coverage details
 
 *Photo: [Jsme MILA](https://www.pexels.com/@jsme-mila-523821574) via Pexels*

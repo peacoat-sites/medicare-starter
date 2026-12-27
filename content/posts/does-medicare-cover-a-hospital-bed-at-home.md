@@ -23,6 +23,7 @@ faqs:
     a: "Most Medigap plans cover the Part B coinsurance, and some cover the Part B deductible. Check which letter plan you have."
   - q: "Does Medicare cover a hospital bed in assisted living?"
     a: "It can, if you live in a place that isn't a skilled nursing facility, since the bed is treated as home equipment. Facilities that must provide equipment themselves are a different matter, so ask the facility first."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Yes, Original Medicare (Part B) covers a hospital bed for your home, but only as durable medical equipment (DME), only when your doctor orders it because of a medical need, and only from a supplier that's enrolled in Medicare. You'll typically pay 20% of the Medicare-approved amount after your Part B deductible. That's the short version. The details are where people get tripped up.
@@ -30,7 +31,7 @@ Yes, Original Medicare (Part B) covers a hospital bed for your home, but only as
 Most denials come from paperwork or from picking the wrong supplier, not from the bed itself being "not covered."
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Part B covers medically necessary home hospital beds as durable medical equipment, with a doctor's order.</li><li style="margin:5px 0">You pay 20% of the Medicare-approved amount after the 2026 Part B deductible of $283.</li><li style="margin:5px 0">Use a supplier that accepts Medicare assignment, or you could owe more.</li><li style="margin:5px 0">Beds are often rented, not bought; Medicare decides which, not you.</li><li style="margin:5px 0">Medicare Advantage plans must cover the same items as Original Medicare but may require in-network suppliers.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Part B covers medically necessary home hospital beds as durable medical equipment, with a doctor's order.</li><li style="margin:5px 0">You pay 20% of the Medicare-approved amount after the 2027 Part B deductible of $292.</li><li style="margin:5px 0">Use a supplier that accepts Medicare assignment, or you could owe more.</li><li style="margin:5px 0">Beds are often rented, not bought; Medicare decides which, not you.</li><li style="margin:5px 0">Medicare Advantage plans must cover the same items as Original Medicare but may require in-network suppliers.</li></ul></div>
 
 
 ## What Medicare means by "medically necessary"
@@ -59,15 +60,15 @@ Don't buy a bed on your own and submit the receipt later. Medicare won't reimbur
 
 ## What you'd pay
 
-| Cost item | Original Medicare (2026) |
+| Cost item | Original Medicare (2027) |
 | --- | --- |
-| Part B deductible | $283 per year |
+| Part B deductible | $292 per year |
 | Coinsurance after deductible | 20% of Medicare-approved amount |
-| Part B premium | $202.90 per month |
+| Part B premium | $209.40 per month |
 | Supplier doesn't accept assignment | You may owe more than 20% |
 | With Medigap (Supplement) | Often covers the 20% |
 
-**Example:** Say the Medicare-approved monthly rental for a bed is $100 (an assumed number, since real rates vary by item and area). You haven't paid any Part B deductible yet this year. Your first month: you pay the full approved $100 toward the $283 deductible. Month two: you pay the remaining $183 of the deductible across months two and three, so $100 in month two and then $83 plus 20% of the remaining $17, which is $3.40, for $86.40 in month three. After that, you pay 20% of $100, or $20 a month. A Medigap plan would typically cover that 20%, and some plans cover the deductible too.
+**Example:** Say the Medicare-approved monthly rental for a bed is $100 (an assumed number, since real rates vary by item and area). You haven't paid any Part B deductible yet this year. Your first month: you pay the full approved $100 toward the $292 deductible. You then pay the remaining $192 of the deductible across months two and three: $100 in month two, then $92 plus 20% of the last $8, which is $1.60, for $93.60 in month three. After that, you pay 20% of $100, or $20 a month. A Medigap plan would typically cover that 20%, and some plans cover the deductible too.
 
 Check your own situation with the [Cost Estimator](/medicare-cost-estimator/) if you want to see how this fits into a full year.
 
@@ -86,6 +87,7 @@ For general background, the [Centers for Medicare & Medicaid Services](https://w
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/): "Durable medical equipment (DME) coverage" and the supplier directory.
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/): Medicare coverage rules and annual cost announcements.
 - [Medicare & You handbook (CMS)](https://www.medicare.gov/): Annual guide to Original Medicare and Medicare Advantage benefits.

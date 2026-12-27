@@ -24,13 +24,14 @@ faqs:
     a: "It's insurance against a large bill, not a use-based product. Many rural residents value the freedom to go to any hospital, but it's a personal call about premiums versus risk."
   - q: "When is the best time to buy Medigap?"
     a: "During your six-month Medigap open enrollment period, which begins when you're 65 or older and enrolled in Part B. During that time, insurers generally can't deny you or charge more because of health conditions."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Original Medicare works the same in a town of 400 as it does in Chicago. Any doctor or hospital anywhere in the country that accepts Medicare will take your card. What changes in rural areas is everything around that: how many Medicare Advantage plans you can choose from, how far you'll drive to a specialist, and whether a Medigap policy or an Advantage plan makes more sense for you.
 
 My stance, for most rural readers: Original Medicare plus a Medigap policy (and a standalone Part D drug plan) is the safer default. [Advantage plans](/best-medicare-advantage-plans/) can still be a good fit, but the networks deserve far more scrutiny than they usually get.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Original Medicare has no network, so it works at any participating provider nationwide, including out-of-state hospitals.</li><li style="margin:5px 0">Medicare Advantage networks can be thin in rural counties. Check that your actual doctors and hospital are in-network.</li><li style="margin:5px 0">Medicare covers telehealth, but some flexibilities have been extended only temporarily. Confirm current rules at Medicare.gov.</li><li style="margin:5px 0">The 2026 Part B premium is $202.90 a month, and the Part B deductible is $283.</li><li style="margin:5px 0">Medigap is guaranteed-issue only in limited situations, so time your purchase for your first six months of Part B.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Original Medicare has no network, so it works at any participating provider nationwide, including out-of-state hospitals.</li><li style="margin:5px 0">Medicare Advantage networks can be thin in rural counties. Check that your actual doctors and hospital are in-network.</li><li style="margin:5px 0">Medicare covers telehealth, but some flexibilities have been extended only temporarily. Confirm current rules at Medicare.gov.</li><li style="margin:5px 0">The 2027 Part B premium is $209.40 a month, and the Part B deductible is $292.</li><li style="margin:5px 0">Medigap is guaranteed-issue only in limited situations, so time your purchase for your first six months of Part B.</li></ul></div>
 
 ## Why rural coverage is different
 
@@ -55,7 +56,7 @@ Here's the trade-off side by side.
 | Feature | Original Medicare + Medigap + Part D | Medicare Advantage (Part C) |
 | --- | --- | --- |
 | Provider choice | Any provider accepting Medicare, nationwide | Plan network, which may be small in rural areas |
-| Monthly cost | Part B premium ($202.90 in 2026) plus Medigap and Part D premiums | Part B premium plus plan premium (often $0) |
+| Monthly cost | Part B premium ($209.40 in 2027) plus Medigap and Part D premiums | Part B premium plus plan premium (often $0) |
 | Out-of-pocket risk | Low and predictable with most Medigap plans | Capped by plan's annual maximum, but copays add up |
 | Prior authorization | Rarely required | Common |
 | Switching later | Medigap may require medical underwriting | Can switch during open enrollment periods |
@@ -94,7 +95,7 @@ Transportation is worth a mention too. Original Medicare doesn't cover routine r
 
 [Part D plans](/medicare-part-d-donut-hole-2026/) have preferred pharmacy networks, and in rural areas the preferred pharmacy may be 30 miles away while the independent pharmacy in town counts as standard. Standard pricing usually costs more. Compare each plan's total annual cost using your actual drugs in the Plan Finder, with your real pharmacy selected.
 
-For 2026, Part D has an out-of-pocket cap of $2,100, and the maximum deductible is $615. Mail-order is an option for maintenance drugs, but only if your mail is reliable.
+For 2027, Part D has an out-of-pocket cap of $2,400, and the maximum deductible is $700. Mail-order is an option for maintenance drugs, but only if your mail is reliable.
 
 **Example:** Assume your local pharmacy is standard, not preferred, in Plan A, and a preferred pharmacy is 35 miles away. Plan A's premium is $20 a month ($240 a year) and your drug copays at the local pharmacy total $900 a year, so $1,140. Plan B has a $45 monthly premium ($540 a year) but treats your local pharmacy as preferred, with copays totaling $450. That's $990. Plan B wins by $150 despite the higher premium. These numbers are made up to show the arithmetic. Use the Plan Finder for real ones.
 
@@ -106,12 +107,14 @@ Many rural retirees have modest incomes. Check these programs at Medicare.gov or
 - Extra Help, which lowers Part D costs
 - Medicaid, which varies by state
 
-Higher earners should know about IRMAA (income-related surcharges). In 2026 it starts above $109,000 for a single filer, based on 2024 income. Farm and land sales can spike one year's income, so the [IRMAA Calculator](/irmaa-medicare-calculator/) is worth a look if you've sold property or equipment.
+Higher earners should know about IRMAA (income-related surcharges). In 2027 it starts above $112,000 for a single filer, based on 2025 income. Farm and land sales can spike one year's income, so the [IRMAA Calculator](/irmaa-medicare-calculator/) is worth a look if you've sold property or equipment.
 
 Free, unbiased counseling is available through your state's SHIP, and [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) has plain-language guides. If you use a broker, remember some earn commissions from the plans they sell, as can this site for some purchases. Ask any adviser which plans they can't sell you.
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov](https://www.medicare.gov/): Plan Finder, telehealth rules, and Medicare Savings Program details
 - [CMS Rural Health page](https://www.cms.gov/): Information on Critical Access Hospitals, Rural Health Clinics, and FQHCs
 - [State Health Insurance Assistance Program (shiphelp.org)](https://www.shiphelp.org/): Free local Medicare counseling

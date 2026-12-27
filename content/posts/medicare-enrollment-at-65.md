@@ -16,14 +16,14 @@ faqs:
  - q: "Can I enroll in Medicare online?"
    a: "Yes. Go to Medicare.gov and apply through your my Social Security account. It takes about 10 minutes and you receive a confirmation immediately. This is easier than calling or visiting an office."
  - q: "Is Medicare free at 65?"
-   a: "Part A is premium-free for most people. Part B has a standard premium of $202.90 a month in 2026, higher if your income exceeds certain thresholds. You'll also pay deductibles, copays, and coinsurance unless you have a supplement plan. 'Free' is a word Medicare's marketing leans on harder than it should."
+   a: "Part A is premium-free for most people. Part B has a standard premium of $209.40 a month in 2027, higher if your income exceeds certain thresholds. You'll also pay deductibles, copays, and coinsurance unless you have a supplement plan. 'Free' is a word Medicare's marketing leans on harder than it should."
  - q: "When can I change my Medicare plan after I enroll?"
    a: "For Medicare Advantage and Part D, you can make changes during the Annual Enrollment Period (October 15 through December 7). There's also a Medicare Advantage Open Enrollment Period from January 1 through March 31. Medigap is different: outside of your initial six-month window, switching plans requires medical underwriting in most states, and you can be denied."
 author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 Most people miss their Medicare enrollment window not because they're careless, but because the rules are confusing and the official guidance buries the deadline math in bureaucratic language. This article aims to fix that.
 
@@ -33,19 +33,19 @@ That's not a scare tactic. That's the actual rule, and it catches people every y
 
 ## The Parts, Briefly
 
-| Coverage Type | Premium (2026) | What It Covers |
+| Coverage Type | Premium (2027) | What It Covers |
 | --- | --- | --- |
-| Part A | Up to $565/month (if not premium-free) | Hospital stays, skilled nursing facility care, some home health services |
-| Part B | $202.90/month (standard; higher for IRMAA) | Doctor visits, lab work, preventive services, durable medical equipment |
+| Part A | Up to $597/month (if not premium-free) | Hospital stays, skilled nursing facility care, some home health services |
+| Part B | $209.40/month (standard; higher for IRMAA) | Doctor visits, lab work, preventive services, durable medical equipment |
 | Part D | Varies by plan | Prescription drugs |
 | Part C (Advantage) | Often $0 upfront | Parts A, B, and usually D bundled by private insurer; may include dental, vision |
 | Medigap (Plan G example) | $150-$200/month | Supplements Original Medicare coverage; varies by plan and state |
 
 Medicare has four main pieces, and conflating them is where most confusion starts.
 
-**Part A** covers hospital stays, skilled nursing facility care, and some home health services. Most people get it premium-free if they or their spouse paid Medicare taxes for at least 10 years (40 quarters). If you didn't hit that threshold, you can still buy it, but premiums in 2026 run up to $565 a month, so this matters.
+**Part A** covers hospital stays, skilled nursing facility care, and some home health services. Most people get it premium-free if they or their spouse paid Medicare taxes for at least 10 years (40 quarters). If you didn't hit that threshold, you can still buy it, but premiums in 2027 run up to $597 a month, so this matters.
 
-**Part B** covers outpatient care: doctor visits, lab work, preventive services, durable medical equipment. The standard 2026 premium is $202.90 a month, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount). More on that in a moment.
+**Part B** covers outpatient care: doctor visits, lab work, preventive services, durable medical equipment. The standard 2027 premium is $209.40 a month, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount). More on that in a moment.
 
 **Part C** is Medicare Advantage. Private insurers bundle Parts A and B (and usually D) into a single plan, often with extra benefits like dental or vision. Not a separate enrollment so much as an alternative way to get your coverage.
 
@@ -67,7 +67,7 @@ When you eventually leave that qualifying employer coverage, you get a [Special 
 
 ## The IRMAA Trap Most People Don't See Coming
 
-If your modified adjusted gross income from two years prior (your 2024 tax return) exceeded $109,000 (individual) or $218,000 (joint), you'll pay more than the standard $202.90 for Part B. How much more depends on your income bracket, but the top tier can push your monthly premium to $689.90. For Part D, high earners pay a surcharge on top of their plan premium.
+If your modified adjusted gross income from two years prior (your 2025 tax return for 2027 premiums) exceeded $112,000 (individual) or $224,000 (joint), you'll pay more than the standard $209.40 for Part B. How much more depends on your income bracket, but the top tier can push your monthly premium to $711.80. For Part D, high earners pay a surcharge on top of their plan premium.
 
 Two years prior. So if you retire at 63 and your income drops, Medicare looks at your 63-year-old income when you enroll at 65. This stings a lot of recently retired professionals who had a high-earning final year.
 
@@ -117,8 +117,9 @@ The enrollment rules aren't designed to be friendly. They reward people who do a
 
 ## Sources & References
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, Initial Enrollment Period](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start), Explains 7-month IEP and enrollment timing rules
-- [Medicare.gov, Part B costs](https://www.medicare.gov/basics/costs/medicare-costs), Confirms 2026 premiums and late enrollment penalties
+- [Medicare.gov, Part B costs](https://www.medicare.gov/basics/costs/medicare-costs), Confirms premiums and late enrollment penalties
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
 

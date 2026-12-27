@@ -23,7 +23,7 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 You're standing at the pharmacy counter with your new Medicare card, and the pharmacist tells you your prescription costs $340 out of pocket. You assumed Medicare covered your medications. It doesn't. Not automatically. That gap blindsides thousands of people every year, and it's exactly why Medicare Part D exists, and why understanding it before you actually need it can save you real money and real stress.
 
@@ -39,17 +39,17 @@ Original Medicare (Parts A and B) covers plenty, but prescription pills were nev
 
 | Coverage Phase | Key Details | Your Cost |
 | --- | --- | --- |
-| Deductible Phase | You pay full negotiated cost until annual deductible is met | Up to $615 (2026) |
+| Deductible Phase | You pay full negotiated cost until annual deductible is met | Up to $700 (2027) |
 | Initial Coverage Phase | You and plan split costs via copays or coinsurance based on drug tier | Copay/coinsurance per prescription |
-| Catastrophic Coverage | Plan pays most costs after you reach out-of-pocket spending cap | $0 for remainder of year (after $2,100 spent in 2026) |
+| Catastrophic Coverage | Plan pays most costs after you reach out-of-pocket spending cap | $0 for remainder of year (after $2,400 spent in 2027) |
 
 Part D isn't a simple flat copay system. It moves through distinct phases, and knowing where you are in the cycle directly affects how much you pay.
 
-**The Deductible Phase.** Most plans have an annual deductible. In 2026, the maximum Medicare allows is $615. Some plans set theirs lower, and preferred generics often skip it entirely. You pay the full negotiated cost until you hit that deductible.
+**The Deductible Phase.** Most plans have an annual deductible. In 2027, the maximum Medicare allows is $700. Some plans set theirs lower, and preferred generics often skip it entirely. You pay the full negotiated cost until you hit that deductible.
 
 **The Initial Coverage Phase.** Once you've met your deductible, you and your plan split costs. You'll pay copays or coinsurance per prescription depending on which "tier" your drug sits on. Generic drugs typically land on lower tiers. Brand names, specialty drugs, and non-preferred options sit higher, where you pay more.
 
-**Catastrophic Coverage.** This is the good news, and it got way better in 2025. Congress passed the Inflation Reduction Act, which eliminated the old "donut hole" and capped what you pay out of pocket annually. The annual out-of-pocket cap started at $2,000 in 2025 and is $2,100 in 2026, and once you reach it you pay nothing more for covered drugs for the rest of the year. That's massive protection if you're on expensive medications.
+**Catastrophic Coverage.** This is the good news, and it got way better in 2025. Congress passed the Inflation Reduction Act, which eliminated the old "donut hole" and capped what you pay out of pocket annually. The annual out-of-pocket cap started at $2,000 in 2025 and is $2,400 in 2027, and once you reach it you pay nothing more for covered drugs for the rest of the year. That's massive protection if you're on expensive medications.
 
 ## Enrollment Rules and That Late Penalty Nobody Wants
 
@@ -123,6 +123,7 @@ Part D is financially important, especially for people managing multiple chronic
 
 ## Sources
 
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 

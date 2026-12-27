@@ -23,6 +23,7 @@ faqs:
     a: "You can, but it's usually redundant, and you'd be paying twice for overlapping coverage. Medigap makes more sense if you're leaving the union plan."
   - q: "What if my union plan ends or changes?"
     a: "Losing retiree coverage triggers a Special Enrollment Period for Part D and some Medicare Advantage options. For Medigap, rights vary by state, so call your SHIP right away."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Most retirees with union health coverage should enroll in Medicare Part A and Part B when they turn 65, and then decide how the union plan fits around them. The exception is a plan that doesn't actually pay first, which is common for retirees. That one distinction drives almost every decision below.
@@ -30,7 +31,7 @@ Most retirees with union health coverage should enroll in Medicare Part A and Pa
 Union retiree coverage comes in several flavors: a plan run by a single employer under a collective bargaining agreement, a multiemployer Taft-Hartley fund (common in trades like construction, trucking, and entertainment), or a retiree plan that was negotiated years ago and has been changed since. Each coordinates with Medicare differently, and the plan's rules matter more than the union's name.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Retiree coverage is almost always secondary to Medicare, so skipping Part B usually leaves big gaps.</li><li style="margin:5px 0">Part B is $202.90/month in 2026; late enrollment adds 10% to the premium for each full 12-month period you could have had it.</li><li style="margin:5px 0">Working-years coverage can delay Part B penalty-free. Retiree coverage generally can't.</li><li style="margin:5px 0">Ask the fund office for a written "coordination of benefits" statement before you decide.</li><li style="margin:5px 0">Many union plans use Medicare Advantage or wraparound designs, so confirm what you're being enrolled in.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Retiree coverage is almost always secondary to Medicare, so skipping Part B usually leaves big gaps.</li><li style="margin:5px 0">Part B is $209.40/month in 2027; late enrollment adds 10% to the premium for each full 12-month period you could have had it.</li><li style="margin:5px 0">Working-years coverage can delay Part B penalty-free. Retiree coverage generally can't.</li><li style="margin:5px 0">Ask the fund office for a written "coordination of benefits" statement before you decide.</li><li style="margin:5px 0">Many union plans use Medicare Advantage or wraparound designs, so confirm what you're being enrolled in.</li></ul></div>
 
 
 ## Why retiree coverage is different from active-worker coverage
@@ -81,7 +82,7 @@ If you're 65 or older and retire, Part B has its own timeline. After your employ
 
 ## Is it worth paying for Part B?
 
-Usually yes. At $202.90 a month in 2026, Part B costs about $2,435 a year, and the 2026 deductible is $283. Higher earners pay more through IRMAA (the income-related adjustment), which starts above $109,000 for a single filer based on 2024 income. The [IRMAA Medicare Calc](/irmaa-medicare-calculator/) can show whether you're affected.
+Usually yes. At $209.40 a month in 2027, Part B costs about $2,513 a year, and the 2027 deductible is $292. Higher earners pay more through IRMAA (the income-related adjustment), which starts above $112,000 for a single filer based on 2025 income. The [IRMAA Medicare Calc](/irmaa-medicare-calculator/) can show whether you're affected.
 
 **Example:** Assume a retiree plan that, per its written rules, pays only after Medicare and treats you as if you had Part B. You have an outpatient procedure with an allowed amount of $10,000. With Part B, Medicare pays 80% ($8,000, once your deductible is met) and the union plan may cover some or all of the remaining $2,000. Without Part B, the plan may still deduct the $8,000 it expects Medicare to pay, leaving you with a bill near that amount. Your plan's rules will differ, which is why the written statement matters.
 
@@ -95,6 +96,7 @@ The free counselors at [the State Health Insurance Assistance Program (SHIP)](ht
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/): "Working past 65" and "Retiree coverage" pages explaining who pays first.
 - [Social Security Administration](https://www.ssa.gov/medicare/): How to enroll in Part A and Part B.
 - [SHIP (shiphelp.org)](https://www.shiphelp.org/): Free local Medicare counseling by state.

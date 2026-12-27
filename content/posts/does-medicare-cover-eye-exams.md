@@ -1,7 +1,7 @@
 ---
 title: "Does Medicare Cover Eye Exams? What It Pays and Skips"
 date: 2026-07-08T16:07:53.574272+00:00
-lastmod: 2026-12-22T16:00:00Z
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Original Medicare does not cover routine eye exams, only medically necessary ones like diabetic or glaucoma exams. See what Part B pays and where vision help exists."
 image: "/img/heroes/5996597.jpg"
@@ -62,7 +62,7 @@ Cataract surgery is one of the stronger wins for vision coverage. Part B covers 
 
 What Part B won't touch: a routine refraction (the "which is clearer, one or two?" exam to update your glasses prescription), standard frames, contact lenses outside of the post-cataract context, or LASIK.
 
-For example, with Original Medicare and a Medigap plan, a diabetic retinopathy screening would be covered at 80% after the Part B deductible ($283 in 2026), with Medigap covering the remaining 20%. However, a routine refraction at the same visit would not be covered and would cost money out of pocket.
+For example, with Original Medicare and a Medigap plan, a diabetic retinopathy screening would be covered at 80% after the Part B deductible ($292 in 2027), with Medigap covering the remaining 20%. However, a routine refraction at the same visit would not be covered and would cost money out of pocket.
 
 ---
 
@@ -127,6 +127,7 @@ That said, Medicare Advantage isn't the right move for everyone. You give up the
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Centers for Medicare & Medicaid Services (CMS), Medicare & You 2026 Handbook](https://www.medicare.gov/medicare-and-you): Annual official handbook with benefit and cost details.
 - [Kaiser Family Foundation, Medicare Advantage 2025 Spotlight: Extra Benefits](https://www.kff.org): Analysis of supplemental benefits in Medicare Advantage plans, including vision coverage rates.
 - [SHIP National Technical Assistance Center, shiphelp.org](https://www.shiphelp.org): Free Medicare counseling resources and local SHIP finder.

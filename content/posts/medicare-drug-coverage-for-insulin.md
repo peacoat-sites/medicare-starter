@@ -23,7 +23,7 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 If you're paying more than $35 a month for insulin, something's broken in your setup. Not an exaggeration. Since 2023, Medicare has capped out-of-pocket insulin costs at $35 per month per covered insulin under Part D drug plans and Medicare Advantage plans with drug coverage. Most seniors don't know this. Most pharmacies won't tell you. And plenty of people are overpaying because nobody mentioned the rules changed.
 
@@ -80,11 +80,11 @@ Plans must refund overcharges retroactively if you catch them within the coverag
 
 ---
 
-## What Changes in 2026 (The $2,100 Out-of-Pocket Cap)
+## What Changes in 2027 (The $2,400 Out-of-Pocket Cap)
 
-The Part D out-of-pocket cap started in 2025 at $2,000 and rose to $2,100 in 2026. It is a hard annual limit for all covered drugs, including insulin. Once you've spent $2,100 out of pocket on Part D drugs in a calendar year, you pay nothing for the rest of it.
+The Part D out-of-pocket cap started in 2025 at $2,000 and rose to $2,100 in 2026. In 2027 it is $2,400. It is a hard annual limit for all covered drugs, including insulin. Once you've spent $2,400 out of pocket on Part D drugs in a calendar year, you pay nothing for the rest of it.
 
-For people taking only insulin and a handful of generics, this cap probably won't change much. The $35 monthly insulin cap will likely keep your annual insulin spending well below $2,100 anyway. But if you take other expensive medications alongside insulin, the $2,100 cap becomes protective.
+For people taking only insulin and a handful of generics, this cap probably won't change much. The $35 monthly insulin cap will likely keep your annual insulin spending well below $2,400 anyway. But if you take other expensive medications alongside insulin, the $2,400 cap becomes protective.
 
 There's also a new Medicare Prescription Payment Plan, sometimes called the "smoothing" option. It lets you spread your out-of-pocket drug costs evenly across the year in monthly payments instead of paying large amounts upfront. This helps with cash flow, though it doesn't reduce what you owe total. Contact your Part D plan during Open Enrollment (October 15 through December 7) if you're interested.
 
@@ -118,6 +118,7 @@ The rules around Medicare insulin coverage have never been better, and most peop
 
 ## Sources
 
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov](https://www.medicare.gov/)
 - [The State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 

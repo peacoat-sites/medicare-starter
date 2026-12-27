@@ -23,7 +23,7 @@ faqs:
    a: "You're not legally required to enroll, but if you have no qualifying coverage and skip it, you'll face permanent premium penalties when you do sign up. If you're still working with good employer coverage, delaying makes sense. If you're not, enrolling on time is almost always the right call."
  - q: "How do I actually sign up for Medicare?"
    a: "You can enroll online at SSA.gov, call Social Security at 1-800-772-1213, or visit your local Social Security office. If you're already receiving Social Security benefits before 65, you'll typically be enrolled in Parts A and B automatically. Check your mail around your 65th birthday regardless."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Most people get their Medicare timing wrong before they even know the rules exist. They assume it works like regular insurance, that you sign up when you need it, or when it feels right, or when someone at the doctor's office mentions it. That assumption costs some of them hundreds of dollars a month in permanent premium penalties. For the rest of their lives.
@@ -58,7 +58,7 @@ A common assumption among seniors is that bigger employers always mean better co
 
 [Part B late enrollment penalty](/medicare-part-b-late-enrollment-penalty/): 10% added to your monthly premium for every 12-month period you were eligible but didn't sign up. And unlike most financial penalties, this one doesn't expire. It rides with you for as long as you have Part B.
 
-Currently, the standard Part B premium is $202.90 a month for most people. A two-year delay without a qualifying excuse adds 20% to that permanently. That's real money adding up over a 20-year retirement.
+In 2027, the standard Part B premium is $209.40 a month for most people. A two-year delay without a qualifying excuse adds 20% to that permanently. That's real money adding up over a 20-year retirement.
 
 Part D (prescription drug coverage) has its own penalty: 1% of the national base beneficiary premium for every month you went without creditable drug coverage. It's smaller in dollar terms but equally permanent. If you don't have drug coverage from an employer plan, a VA benefit, or another qualifying source, get a Part D plan when you first enroll, even if you take no prescriptions. A low-premium plan can keep the monthly cost small. The penalty for skipping it entirely will eventually cost more.
 
@@ -92,6 +92,7 @@ The timing rules are specific, the penalties are permanent, and the windows move
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 

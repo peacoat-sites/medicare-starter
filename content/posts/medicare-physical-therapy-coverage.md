@@ -16,14 +16,14 @@ faqs:
   - q: "Do I need a referral from my doctor to get physical therapy?"
     a: "Yes. Medicare requires that a doctor, nurse practitioner, or other qualified provider order the therapy and document that it's medically necessary. You can't just walk into a clinic and start therapy on your own."
   - q: "What's the difference between my deductible and the therapy cap?"
-    a: "Your Part B deductible (currently $283 per year) applies to all Part B services, including physical therapy. Once you've met it, Medicare pays 80 percent. Medicare also has an annual threshold for all your outpatient therapy combined in a calendar year; once costs pass it, your therapist must document that the care is still medically necessary. Meet the deductible first, then Medicare pays 80 percent of covered therapy."
+    a: "Your Part B deductible ($292 in 2027) applies to all Part B services, including physical therapy. Once you've met it, Medicare pays 80 percent. Medicare also has an annual threshold for all your outpatient therapy combined in a calendar year; once costs pass it, your therapist must document that the care is still medically necessary. Meet the deductible first, then Medicare pays 80 percent of covered therapy."
   - q: "Can I switch therapists mid-treatment if I don't like the first one?"
     a: "Yes. You can switch therapists anytime. Just tell your clinic you'd like to transfer to a different provider or facility. Medicare will continue coverage with the new therapist as long as the therapy remains medically necessary. There's no penalty for switching."
   - q: "Does Medicare cover in-home physical therapy?"
     a: "Yes, if you're homebound (meaning leaving home is difficult or impossible). Your doctor has to order it, and it's usually covered under Part B as an outpatient service. Some Advantage plans require pre-auth for home visits. This is a good question to confirm with your plan before scheduling."
   - q: "What happens if I've used all my visits and still need therapy?"
     a: "Medicare does not simply stop paying when therapy costs pass the annual threshold. If your therapist documents that the care is still medically necessary, Medicare continues to cover it. If a claim is denied, you can appeal to Medicare (Original) or your plan (Advantage). Success isn't guaranteed, but it's worth asking."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 A common source of confusion is physical therapy coverage after surgery. Someone might get approval from their surgeon, but when they call their Medicare plan, they hear vague terms like "medically necessary" and "needing approval first" without clear answers. Physical therapy is one of those benefits that looks straightforward on paper until you actually try to use it, and then suddenly you're wondering whether you need pre-approval, how many visits you get, and whether that outpatient clinic down the street is in-network.
@@ -42,10 +42,10 @@ Here's the part that trips people up: Original Medicare has an annual dollar thr
 
 | Plan Type | Deductible | Medicare Pays | You Pay | Pre-Auth Required |
 | --- | --- | --- | --- | --- |
-| Original Medicare + Medigap | $283 (Part B) | 80% | 20% (typically covered by Medigap) | Usually no |
+| Original Medicare + Medigap | $292 (Part B) | 80% | 20% (typically covered by Medigap) | Usually no |
 | Medicare Advantage | Varies by plan | Varies by plan | Varies by plan | Often yes |
 
-If you have [Original Medicare and a Medigap](/medicare-advantage-vs-medicare-supplement-total-cost/) (supplement) plan, you'll have more straightforward coverage. Original Medicare pays 80 percent of the cost after you've met your Part B deductible (which for 2026 is $283). Your Medigap plan typically covers that 20 percent coinsurance, depending on which plan you have. Plan G and Plan N are popular because they cover most out-of-pocket costs, though they cost more upfront.
+If you have [Original Medicare and a Medigap](/medicare-advantage-vs-medicare-supplement-total-cost/) (supplement) plan, you'll have more straightforward coverage. Original Medicare pays 80 percent of the cost after you've met your Part B deductible (which for 2027 is $292). Your Medigap plan typically covers that 20 percent coinsurance, depending on which plan you have. Plan G and Plan N are popular because they cover most out-of-pocket costs, though they cost more upfront.
 
 [Medicare Advantage plans](/medicare-advantage-vs-medicare-supplement-total-cost/) (Part C) are different. These plans contract with specific networks of providers, and they often impose their own requirements on top of Medicare's. Some Advantage plans require you to get prior authorization before you start therapy. Some have stricter limits than the standard Medicare cap. For example, an Advantage plan might require physical therapy to be ordered through a primary care physician first, which can add delays to treatment. That's not a Medicare rule; that's the plan's rule. Read your plan's summary of benefits carefully before you assume you know what's covered.
 
@@ -93,6 +93,7 @@ Medicare will pay for services provided by a licensed physical therapist (PT) or
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/): Official information on Medicare coverage, including therapy benefits, plan comparison tools, and the current annual therapy cap.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Government agency administering Medicare; publishes policy updates and coverage rules.
 - [CMS, Medicare Benefit Policy Manual, Chapter 15: Covered Medical and Other Health Services](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.pdf): Policy on Part B coverage of services including physical therapy.

@@ -2,7 +2,7 @@
 title: "How Much Will Your Medicare Part D Premium Cost?"
 date: 2026-05-26T18:53:07.565596+00:00
 draft: false
-description: "Compare 2026 Medicare Part D premium costs, coverage changes, and ways to lower your monthly drug plan expenses with updated pricing and enrollment details."
+description: "Compare 2027 Medicare Part D premium costs, coverage changes, and ways to lower your monthly drug plan expenses with updated pricing and enrollment details."
 image: "/img/heroes/8899976.jpg"
 categories: ["Part D Drug Coverage"]
 tags: ["part d", "premiums", "prescription drugs"]
@@ -13,46 +13,46 @@ faqs:
    a: "No. Once you enroll in a Part D plan for the year, your premium is locked through December 31. The only exception is IRMAA surcharges, which Social Security can adjust if your income changes, but that's separate from your plan premium. Premiums can only change at the start of a new plan year."
  - q: "What happens if I don't have Part D coverage and I don't sign up when I'm first eligible?"
    a: "You'll face a late enrollment penalty: 1% of the national base premium multiplied by the number of months you went without creditable drug coverage. That penalty is added to your premium permanently, every month, for as long as you have Part D. If you went 24 months without coverage, you're paying 24% extra indefinitely. The only exception is if you had creditable prescription coverage elsewhere, such as through an employer or union plan."
- - q: "My income dropped significantly after 2024. Can I get my IRMAA reduced?"
-   a: "Yes. If you had a life-changing event, including retirement, divorce, death of a spouse, or reduced work hours, you can appeal your IRMAA determination using SSA Form SSA-44, available at ssa.gov. You'll need documentation showing your income change. Social Security can adjust your surcharge to reflect your current income rather than the 2024 figure they'd normally use."
+ - q: "My income dropped significantly after 2025. Can I get my IRMAA reduced?"
+   a: "Yes. If you had a life-changing event, including retirement, divorce, death of a spouse, or reduced work hours, you can appeal your IRMAA determination using SSA Form SSA-44, available at ssa.gov. You'll need documentation showing your income change. Social Security can adjust your surcharge to reflect your current income rather than the 2025 figure they'd normally use."
  - q: "Do Medicare Advantage plans with drug coverage count as Part D?"
    a: "Yes. An MAPD plan (Medicare Advantage Prescription Drug plan) satisfies your Part D requirement. You won't need a separate standalone PDP. However, if you're enrolled in a Medicare Advantage plan without drug coverage, you can add a standalone PDP if your MA plan permits it. Check your MA plan's terms, since not all do."
  - q: "Is the $2,000 out-of-pocket cap automatic, or do I need to elect something?"
-   a: "It's automatic. You don't need to enroll in any special program or notify your plan. Every Part D plan, whether standalone or bundled in Medicare Advantage, is required by law to apply the $2,100 annual out-of-pocket maximum in 2026. Once you hit that threshold in a calendar year, your plan covers 100% of covered drug costs for the rest of the year."
+   a: "It's automatic. You don't need to enroll in any special program or notify your plan. Every Part D plan, whether standalone or bundled in Medicare Advantage, is required by law to apply the $2,400 annual out-of-pocket maximum in 2027. Once you hit that threshold in a calendar year, your plan covers 100% of covered drug costs for the rest of the year."
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
-You opened your Medicare plan confirmation letter expecting the usual small tweak to your prescription drug costs. Instead, the 2026 premium figure staring back at you is noticeably higher than what you paid last year. You're not imagining it, and you're not alone. Part D premiums are climbing again in 2026, and the reasons why, and what you can do about it, are worth understanding before you accept whatever plan you're currently enrolled in as your only option.
+You opened your Medicare plan confirmation letter expecting the usual small tweak to your prescription drug costs. Instead, the 2027 premium figure staring back at you is noticeably higher than what you paid last year. You're not imagining it, and you're not alone. Part D premiums are climbing again in 2027, and the reasons why, and what you can do about it, are worth understanding before you accept whatever plan you're currently enrolled in as your only option.
 
-## What's Actually Happening With Part D Premiums in 2026
+## What's Actually Happening With Part D Premiums in 2027
 
 Medicare Part D is the standalone prescription drug coverage program added to Medicare in 2006. You can get it either as a separate plan (a PDP, or Prescription Drug Plan) or bundled into a Medicare Advantage plan (sometimes called MAPD). Either way, you pay a monthly premium for the coverage.
 
-The national base beneficiary premium for 2026 is $38.99, up from $36.78 in 2025. That base figure isn't what most people actually pay. It's a benchmark the government uses to calculate [late enrollment penalties](/medicare-part-d-late-enrollment-penalty/) and income-related surcharges. Your real premium depends on which specific plan you choose and where you live.
+The national base beneficiary premium for 2027 is $41.33, up from $38.99 in 2026. That base figure isn't what most people actually pay. It's a benchmark the government uses to calculate [late enrollment penalties](/medicare-part-d-late-enrollment-penalty/) and income-related surcharges. Your real premium depends on which specific plan you choose and where you live.
 
-A few things are piling up at once. The Inflation Reduction Act of 2022 restructured Part D's benefit design significantly, including capping out-of-pocket drug costs annually starting in 2025 ($2,000 in 2025, $2,100 in 2026). That protection is valuable, but insurance plans are now pricing in the added liability. Specialty drug costs, especially for GLP-1 medications like semaglutide, are straining plan formularies hard. Plans absorb more risk now, and premiums reflect that reality.
+A few things are piling up at once. The Inflation Reduction Act of 2022 restructured Part D's benefit design significantly, including capping out-of-pocket drug costs annually starting in 2025 ($2,000 in 2025, $2,100 in 2026, $2,400 in 2027). That protection is valuable, but insurance plans are now pricing in the added liability. Specialty drug costs, especially for GLP-1 medications like semaglutide, are straining plan formularies hard. Plans absorb more risk now, and premiums reflect that reality.
 
-The Centers for Medicare & Medicaid Services has published the full 2026 Part D landscape data, which shows a wide range of plan premiums available across regions. That range is the important part: across most states, you'll find plans ranging from under $10 per month to well over $100. Most beneficiaries have a wide choice of standalone Part D plans. The difference between the cheapest adequate plan and the one you're defaulting to could easily be $600 or more per year.
+The Centers for Medicare & Medicaid Services expects the average stand-alone drug plan to cost [about $36 a month in 2027](https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027), but premiums vary widely by plan and region. That range is the important part: across most states, you'll find plans ranging from under $10 per month to well over $100. Most beneficiaries have a wide choice of standalone Part D plans. The difference between the cheapest adequate plan and the one you're defaulting to could easily be $600 or more per year.
 
 ## The Income Adjustment Most People Don't Expect: IRMAA
 
 If your income exceeds certain thresholds, you pay an extra surcharge on top of your plan's premium. This is called IRMAA, the Income-Related Monthly Adjustment Amount. It's the Part D surprise that catches higher earners completely off guard.
 
-IRMAA for Part D in 2026 is based on your 2024 tax return. Here's how the brackets work:
+IRMAA for Part D in 2027 is based on your 2025 tax return. Here's how the brackets work:
 
-| 2024 Individual Income | 2024 Joint Income | 2026 IRMAA Surcharge (monthly) |
+| 2025 Individual Income | 2025 Joint Income | 2027 IRMAA Surcharge (monthly) |
 |---|---|---|
-| Up to $109,000 | Up to $218,000 | $0 |
-| $109,001 to $137,000 | $218,001 to $274,000 | $14.50 |
-| $137,001 to $171,000 | $274,001 to $342,000 | $37.50 |
-| $171,001 to $205,000 | $342,001 to $410,000 | $60.40 |
-| $205,001 to $499,999 | $410,001 to $749,999 | $83.30 |
-| $500,000+ | $750,000+ | $91.00 |
+| $112,000 or less | $224,000 or less | $0 |
+| Above $112,000 to $141,000 | Above $224,000 to $282,000 | $15.40 |
+| Above $141,000 to $177,000 | Above $282,000 to $354,000 | $39.70 |
+| Above $177,000 to $212,000 | Above $354,000 to $424,000 | $64.00 |
+| Above $212,000, less than $500,000 | Above $424,000, less than $750,000 | $88.30 |
+| $500,000 or more | $750,000 or more | $96.40 |
 
-These surcharges are billed separately by Social Security, not by your plan. You pay your plan premium plus whatever IRMAA applies. If your income dropped significantly after 2024 due to retirement, a one-time capital gain, or a major life event, you can file a life-change appeal using SSA Form SSA-44 to request a lower IRMAA tier. Many people aren't aware this appeal option exists, even though it can save hundreds of dollars a year.
+These surcharges are billed separately by Social Security, not by your plan. You pay your plan premium plus whatever IRMAA applies. If your income dropped significantly after 2025 due to retirement, a one-time capital gain, or a major life event, you can file a life-change appeal using SSA Form SSA-44 to request a lower IRMAA tier. Many people aren't aware this appeal option exists, even though it can save hundreds of dollars a year.
 
 ## How to Compare Plans the Right Way
 
@@ -67,21 +67,21 @@ Here's how to do it:
 3. Enter each drug. The tool will show you every plan available in your ZIP code and calculate your estimated annual cost for each.
 4. Check the pharmacy. Plans tier their costs by pharmacy network. Your cheapest plan might be significantly cheaper if you use a preferred mail-order pharmacy.
 5. Verify the formulary. Before enrolling, click through to confirm your drugs are covered and note which tier they're on. Formularies can change January 1.
-6. Consider the deductible. The maximum Part D deductible in 2026 is $615. Some plans waive it entirely for lower tiers. If most of your drugs are Tier 1 or Tier 2 generics, a zero-deductible plan may cost you less overall.
+6. Consider the deductible. The maximum Part D deductible in 2027 is $700. Some plans waive it entirely for lower tiers. If most of your drugs are Tier 1 or Tier 2 generics, a zero-deductible plan may cost you less overall.
 
 If you'd rather have guided help, your State Health Insurance Assistance Program, known as SHIP, provides free one-on-one counseling. Find your local SHIP contact through Medicare.gov or call 1-800-MEDICARE (1-800-633-4227).
 
-## The $2,100 Cap and What It Changes for 2026
+## The $2,400 Cap and What It Changes for 2027
 
-The [$2,100 annual out-of-pocket cap](/medicare-2000-out-of-pocket-cap-drugs/) on Part D drug costs, introduced in 2025 as part of the Inflation Reduction Act, continues in 2026. This is the most significant improvement to Part D in years. Before this cap existed, people with expensive specialty medications could face very high annual costs.
+The [$2,400 annual out-of-pocket cap](/medicare-2000-out-of-pocket-cap-drugs/) on Part D drug costs is up from $2,100 in 2026. The Inflation Reduction Act introduced the cap in 2025. This is the most significant improvement to Part D in years. Before this cap existed, people with expensive specialty medications could face very high annual costs.
 
 What changes with the cap:
 
-If you take high-cost medications, say a biologic drug for rheumatoid arthritis or a cancer maintenance drug, your total Part D cost exposure stops at $2,100. Anything above that, the plan and the manufacturer (through the coverage gap discount program) absorb.
+If you take high-cost medications, say a biologic drug for rheumatoid arthritis or a cancer maintenance drug, your total Part D cost exposure stops at $2,400. Anything above that, the plan and the manufacturer (through its discount program) absorb.
 
 The old coverage gap "donut hole" no longer exists: since 2025, the cap stops your out-of-pocket spending earlier.
 
-One thing to watch: plans are now restructuring their formularies and tier systems partly in response to taking on more catastrophic risk. Some plans have moved specialty drugs to Tier 4 or Tier 5, which means higher cost-sharing before you hit the cap. The $2,100 ceiling still applies, but your monthly drug costs before reaching that ceiling might be higher than you'd expect. This is exactly why running the Medicare.gov Plan Finder calculation with your specific drugs matters more than ever.
+One thing to watch: plans are now restructuring their formularies and tier systems partly in response to taking on more catastrophic risk. Some plans have moved specialty drugs to Tier 4 or Tier 5, which means higher cost-sharing before you hit the cap. The $2,400 ceiling still applies, but your monthly drug costs before reaching that ceiling might be higher than you'd expect. This is exactly why running the Medicare.gov Plan Finder calculation with your specific drugs matters more than ever.
 
 AARP's Medicare resource center has plain-language guides on how the restructured Part D benefit design works across different plan types, which is worth bookmarking if you want to understand the benefit structure more deeply.
 
@@ -105,17 +105,19 @@ If your current plan has all your drugs on a low formulary tier, includes your p
 
 Also consider: if you're in a Medicare Advantage plan with drug coverage bundled in, you can't switch just the Part D component. You'd be switching your entire health coverage, which has larger implications.
 
-The calculation changes if your plan has altered its formulary for 2026 and your medications are now on a higher tier, or if a new competitor plan in your area has significantly lower total cost for your drug list. That's when switching is clearly worth it. The Annual Notice of Change letter your plan is required to mail you by September 30 each year should spell out all changes to premiums, deductibles, and formulary coverage. Read it before you set it aside.
+The calculation changes if your plan has altered its formulary for 2027 and your medications are now on a higher tier, or if a new competitor plan in your area has significantly lower total cost for your drug list. That's when switching is clearly worth it. The Annual Notice of Change letter your plan is required to mail you by September 30 each year should spell out all changes to premiums, deductibles, and formulary coverage. Read it before you set it aside.
 
 ---
 
-The 2026 Part D landscape has more moving parts than any year since the program launched. The premium increases are real, but so is the coverage protection that comes with the new benefit structure. Spend 15 minutes on Medicare.gov's Plan Finder before December 7, compare total annual cost rather than premium alone, and if your income changed significantly, check whether an IRMAA appeal applies to you. Those three steps can realistically save you more money than most anything else you'll do this fall.
+The 2027 Part D landscape has a lot of moving parts. The premium increases are real, but so is the coverage protection that comes with the new benefit structure. Spend 15 minutes on Medicare.gov's Plan Finder before December 7, compare total annual cost rather than premium alone, and if your income changed significantly, check whether an IRMAA appeal applies to you. Those three steps can realistically save you more money than most anything else you'll do this fall.
 
 ## Sources & References
 
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [CMS, Medicare Part D Coverage and Costs](https://www.medicare.gov/drug-coverage-part-d), Explains Part D premiums, coverage structure, and enrollment rules
 - [CMS, Medicare Costs at a Glance](https://www.medicare.gov/basics/costs/medicare-costs), Official breakdown of current Medicare premium amounts
-- [CMS, Inflation Reduction Act and Medicare](https://www.cms.gov/inflation-reduction-act-and-medicare), Details IRA changes including $2,100 out-of-pocket cap
+- [CMS, Inflation Reduction Act and Medicare](https://www.cms.gov/inflation-reduction-act-and-medicare), Details IRA changes including $2,400 out-of-pocket cap
 
 *Photo: [SHVETS production](https://www.pexels.com/@shvets-production) via Pexels*
 

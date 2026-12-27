@@ -23,7 +23,7 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 For example, suppose two people with Medicare have the same knee replacement surgery, and one pays far less out of pocket than the other. Same program, very different bills.
 
@@ -60,9 +60,9 @@ Here's what the most popular plans actually cover:
 | Part B deductible | No | No | No | No |
 | [Part B excess charges](/medicare-part-b-premium/) | No | Yes | No | No |
 | Foreign travel emergency | No | Yes (80%) | No | Yes (80%) |
-| Out-of-pocket limit (2026) | None | None | $8,000 | None |
+| Out-of-pocket limit (2027) | None | None | $8,360 | None |
 
-Plan G dominates the market for new enrollees right now. Compared to the old Plan F, it doesn't cover the Part B deductible, which is $283 per year in 2026. You pay that once and Plan G covers everything else. For most people, the premium savings versus Plan F exceed that $283 anyway.
+Plan G dominates the market for new enrollees right now. Compared to the old Plan F, it doesn't cover the Part B deductible, which is $292 per year in 2027. You pay that once and Plan G covers everything else. For most people, the premium savings versus Plan F exceed that $292 anyway.
 
 Plan N deserves a hard look if you're relatively healthy and want lower monthly costs. You'll pay small copays ($20 for office visits, up to $50 for emergency room visits that don't lead to hospital admission), and you're exposed to Part B excess charges. These are the extra amounts doctors who don't accept Medicare assignment can legally charge. Not every doctor does this, but it's a real exposure in certain specialties and markets.
 
@@ -130,6 +130,8 @@ If you're approaching 65 or helping family think through this, talk with a licen
 
 ## Sources & References
 
+- [Medicare.gov, Compare Medigap plan benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): 2027 high-deductible amount for Plan G, and out-of-pocket limits for Plans K and L
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, What's Medicare Supplement Insurance (Medigap)?](https://www.medicare.gov/health-drug-plans/medigap), Official overview of Medigap plans, coverage, and enrollment rules
 - [CMS.gov, Choosing a Medigap Policy Guide](https://www.cms.gov/medicare/health-drug-plans/medigap), Federal guidance on standardized plan benefits and rights
 

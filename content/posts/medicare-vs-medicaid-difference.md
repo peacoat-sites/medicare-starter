@@ -14,7 +14,7 @@ slug: "medicare-vs-medicaid-difference"
 affiliate_disclosure: true
 faqs:
  - q: "Is Medicare free?"
-   a: "Not entirely. Part A (hospital) is free for most people who worked long enough and paid Medicare taxes. Part B has a monthly premium (around $202.90 in 2026 for most). Parts C and D are through private insurers and vary in cost. You'll also pay deductibles and copays when you use services."
+   a: "Not entirely. Part A (hospital) is free for most people who worked long enough and paid Medicare taxes. Part B has a monthly premium (around $209.40 in 2027 for most). Parts C and D are through private insurers and vary in cost. You'll also pay deductibles and copays when you use services."
  - q: "Can you have Medicare and Medicaid at the same time?"
    a: "Yes. People who qualify for both are called 'dual-eligible' beneficiaries. Medicare pays first; Medicaid fills in gaps and may cover your Medicare premiums through Medicare Savings Programs."
  - q: "Does Medicare cover nursing home care?"
@@ -23,7 +23,7 @@ faqs:
    a: "Medicaid eligibility is based on income and (for some categories) assets, and rules vary by state. The fastest way to check is through your state's Medicaid agency website, or at Healthcare.gov. A free SHIP counselor can also help you sort through eligibility and applications."
  - q: "Will applying for Medicaid affect my Medicare benefits?"
    a: "No. Enrolling in Medicaid does not reduce or eliminate your Medicare coverage. If anything, having both gives you more complete coverage, since Medicaid can help cover what Medicare doesn't."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Many people assume Medicaid is for the elderly and Medicare is for the poor. This is a common mix-up that can cost people real money when they get it wrong.
@@ -38,7 +38,7 @@ The full picture is more layered. Medicare has four main parts:
 
 **Part A** covers inpatient hospital care, skilled nursing facility stays (under specific conditions), hospice, and some home health care. Most people don't pay a premium for this.
 
-**Part B** covers outpatient care: doctor visits, preventive services, lab work, durable medical equipment. This one has a standard monthly premium. In 2026 it's around $202.90 a month for most people, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount).
+**Part B** covers outpatient care: doctor visits, preventive services, lab work, durable medical equipment. This one has a standard monthly premium. In 2027 it's around $209.40 a month for most people, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount).
 
 **Part C** is Medicare Advantage. Private insurers bundle Part A and B coverage (and usually Part D drug coverage) into one plan. Think of it as an alternative delivery method, not a separate benefit category.
 
@@ -60,7 +60,7 @@ Medicaid benefits can be more comprehensive than many people expect compared to 
 
 | Program | Eligibility Basis | Monthly Premium (Part B) | Covers Long-Term Care | Covers Dental/Vision |
 | --- | --- | --- | --- | --- |
-| Medicare | Age 65+ or disability | ~$202.90 (2026) | No | No (Original Medicare) |
+| Medicare | Age 65+ or disability | ~$209.40 (2027) | No | No (Original Medicare) |
 | Medicaid | Income and assets | None | Yes | Yes |
 | Dual-Eligible (Both) | Age/disability + low income | Covered by Medicaid (QMB) | Yes (Medicaid) | Yes (Medicaid) |
 
@@ -77,7 +77,7 @@ For someone in this category, Medicaid can also help pay Medicare premiums throu
 - **QI (Qualifying Individual):** Similar to SLMB, with slightly higher income limits.
 - **QDWI (Qualified Disabled and Working Individuals):** Helps a small group pay Part A premiums.
 
-Some people end up paying $202.90 a month (plus their Part A costs if applicable) when they qualified to have Medicaid cover all of it. The paperwork isn't obvious, and many people just... don't apply.
+Some people end up paying $209.40 a month (plus their Part A costs if applicable) when they qualified to have Medicaid cover all of it. The paperwork isn't obvious, and many people just... don't apply.
 
 If you think you or a family member might qualify, [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/) has a solid breakdown of the Medicare Savings Programs, and the [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) can connect you with a free local counselor who'll help you apply. Accepting that help is worthwhile, since the application process through your state Medicaid office can be tedious.
 
@@ -85,7 +85,7 @@ If you think you or a family member might qualify, [AARP's Medicare resource cen
 
 A point that deserves more attention is the long-term care distinction.
 
-Medicare will pay for a skilled nursing facility stay, but only under narrow conditions. You have to have a qualifying hospital inpatient stay of at least three days first. Medicare covers skilled nursing facility care at 100% for days 1-20, and then you pay a daily coinsurance (in 2026, $217 per day) for days 21-100. After day 100, Medicare pays nothing.
+Medicare will pay for a skilled nursing facility stay, but only under narrow conditions. You have to have a qualifying hospital inpatient stay of at least three days first. Medicare covers skilled nursing facility care at 100% for days 1-20, and then you pay a daily coinsurance (in 2027, $222 per day) for days 21-100. After day 100, Medicare pays nothing.
 
 If you need custodial care, meaning you need help with activities of daily living (bathing, dressing, eating) but don't need skilled nursing services, Medicare won't cover that at all.
 
@@ -125,6 +125,7 @@ The biggest mistake families make isn't misunderstanding one program or the othe
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 

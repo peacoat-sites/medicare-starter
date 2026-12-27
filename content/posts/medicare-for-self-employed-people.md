@@ -20,15 +20,15 @@ faqs:
   - q: "What if I don't take Social Security yet, can I still enroll in Medicare at 65?"
     a: "Absolutely. You can enroll in Medicare at 65 without claiming Social Security retirement benefits. Visit Medicare.gov or your local Social Security office to enroll directly. You'll pay your Part B premium by quarterly billing rather than having it deducted from a Social Security check."
   - q: "Is there a penalty for enrolling late in Part D drug coverage?"
-    a: "Yes, same logic as Part B. The penalty is 1% of the 'national base beneficiary premium' (currently $38.99/month in 2026) for every full month you were without creditable drug coverage. It's smaller than the Part B penalty but still permanent. Enroll in Part D when you first become eligible."
+    a: "Yes, same logic as Part B. The penalty is 1% of the 'national base beneficiary premium' ($41.33/month in 2027) for every full month you were without creditable drug coverage. It's smaller than the Part B penalty but still permanent. Enroll in Part D when you first become eligible."
   - q: "Can I deduct my Medicare premiums as a self-employed person?"
     a: "Generally yes. The self-employed health insurance deduction allows you to deduct Medicare Part B premiums, Part D premiums, and Medigap premiums from your federal income taxes, as long as you weren't eligible to be covered under an employer-sponsored plan. Confirm your specific situation with a tax professional, since the rules have nuances."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Many self-employed people assume Medicare is simple: you turn 65, you sign up, done. The part they often miss is that without an employer handling enrollment, the entire thing lands on you, and the penalties for getting it wrong can follow you for life.
 
-That's not a scare tactic. The late enrollment penalty for Part B (medical insurance) is 10% added to your premium permanently for every 12-month period you went without coverage when you were supposed to have it. Permanently. For example, at the 2026 standard premium of $202.90, one missed 12-month period adds about $20.29 a month for the rest of your life, and two missed periods add about $40.58. Nobody sends a reminder, so the cost lands on people who simply were not told.
+That's not a scare tactic. The late enrollment penalty for Part B (medical insurance) is 10% added to your premium permanently for every 12-month period you went without coverage when you were supposed to have it. Permanently. For example, at the 2027 standard premium of $209.40, one missed 12-month period adds about $20.94 a month for the rest of your life, and two missed periods add about $41.88. Nobody sends a reminder, so the cost lands on people who simply were not told.
 
 So let's fix that.
 
@@ -44,10 +44,10 @@ The exception worth knowing: if you're actively working and covered under a grou
 
 ## What You Actually Need to Sign Up For
 
-| Medicare Part | Coverage Type | Premium Cost (2026) | Key Consideration for Self-Employed |
+| Medicare Part | Coverage Type | Premium Cost (2027) | Key Consideration for Self-Employed |
 | --- | --- | --- | --- |
 | Part A | Hospital insurance | Free (if 40+ quarters paid) | Enroll at 65; premium-free for most, so there is little reason to delay |
-| Part B | Medical insurance | $202.90/month standard | 10% permanent penalty per 12-month delay without creditable coverage |
+| Part B | Medical insurance | $209.40/month standard | 10% permanent penalty per 12-month delay without creditable coverage |
 | Part D | Prescription drugs | Varies by plan | Penalty applies if delayed without creditable drug coverage |
 | Part C (Advantage) | Private bundled plan | Often $0 beyond Part B | Network restrictions; may have high specialist copays ($350+) |
 | Medigap (Plan G) | Supplement to Original Medicare | $100-$200/month typical range | Provides nationwide provider access; better for mobile/multi-state self-employed |
@@ -56,7 +56,7 @@ Medicare has four moving parts, and self-employed people need to think about all
 
 **Part A** (hospital insurance) is free for most people because you paid into Medicare through self-employment taxes during your working years. If you've paid into Social Security and Medicare for at least 10 years (40 quarters), you owe nothing for Part A. Enroll at 65 regardless.
 
-**Part B** is where you pay a monthly premium. In 2026, the standard premium is $202.90 per month, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount). If your income from self-employment has been strong, plan for this. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes the current IRMAA brackets every year; it's worth checking before you enroll so the number doesn't blindside you.
+**Part B** is where you pay a monthly premium. In 2027, the standard premium is $209.40 per month, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount). If your income from self-employment has been strong, plan for this. The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) publishes the current IRMAA brackets every year; it's worth checking before you enroll so the number doesn't blindside you.
 
 **Part D** covers prescription drugs. You need this too, even if you currently take no prescriptions. The penalty logic is identical to Part B: delay without creditable drug coverage and you pay more forever. Many people skip this and regret it when they suddenly need medications at 70.
 
@@ -72,7 +72,7 @@ Medicare Advantage plans often have $0 premiums beyond Part B, which is attracti
 
 The honest answer: run the actual numbers for your situation. A local [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) counselor will do this with you for free, with no agenda to sell you anything. Use them. They're one of Medicare's best-kept secrets.
 
-**Example:** A Plan G Medigap policy at $142/month plus $202.90 for Part B totals $344.90/month. By contrast, an Advantage plan might cost $202.90/month but result in $1,200 in out-of-pocket costs in a year with specialist visits. Over 12 months, the Medigap enrollee pays $4,138.80 in premiums (plus the $283 Part B deductible); the Advantage enrollee pays $2,434.80 + $1,200 = $3,634.80. At low utilization the outcomes are similar, but Medigap protection scales much better if serious illness occurs.
+**Example:** A Plan G Medigap policy at $142/month plus $209.40 for Part B totals $351.40/month. By contrast, an Advantage plan might cost $209.40/month but result in $1,200 in out-of-pocket costs in a year with specialist visits. Over 12 months, the Medigap enrollee pays $4,216.80 in premiums (plus the $292 Part B deductible); the Advantage enrollee pays $2,512.80 + $1,200 = $3,712.80. At low utilization the outcomes are similar, but Medigap protection scales much better if serious illness occurs.
 
 ## Enrollment Timing: Don't Miss Your Window
 
@@ -82,11 +82,11 @@ Self-employed people often miss this because they're heads-down in their work. P
 
 One more timing thing worth knowing: you can sign up for Medicare even if you're still working and generating self-employment income. Working past 65 doesn't delay your obligation to enroll if you don't have creditable employer coverage. A lot of self-employed people conflate "still working" with "I don't need Medicare yet." Not the same thing.
 
-**Example:** A self-employed person with no employer plan who delays Part B enrollment past their initial enrollment period until age 66 incurs a 10% permanent penalty on the Part B premium. At $202.90/month, that adds $20.29/month permanently. Over 15 years of retirement, that amounts to roughly $3,652 in unnecessary extra premiums.
+**Example:** A self-employed person with no employer plan who delays Part B enrollment past their initial enrollment period until age 66 incurs a 10% permanent penalty on the Part B premium. At $209.40/month, that adds $20.94/month permanently. Over 15 years of retirement, that amounts to roughly $3,769 in unnecessary extra premiums.
 
 ## What About Self-Employment Income and Premium Costs?
 
-One thing self-employed people often overlook: the IRMAA surcharge is based on your income from two years prior. So if you had a banner year at 63 and then retired at 65, you could start Medicare paying significantly more than the standard premium. In 2026, the highest IRMAA tier adds $487.00/month to your Part B costs.
+One thing self-employed people often overlook: the IRMAA surcharge is based on your income from two years prior. So if you had a banner year at 63 and then retired at 65, you could start Medicare paying significantly more than the standard premium. In 2027, the highest IRMAA tier adds $502.40/month to your Part B costs.
 
 You can appeal IRMAA if your income has dropped due to a "life-changing event." Retiring from self-employment counts. The form is SSA-44; the Social Security Administration handles it. Worth filing if your income dropped substantially since your base year.
 
@@ -94,6 +94,8 @@ Also: the Part B premium is tax-deductible for self-employed individuals. So is 
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official Medicare eligibility rules, premium schedules, and enrollment period information
 - [Medicare.gov](https://www.medicare.gov/): Plan comparison tools and official enrollment guidance
 - [Social Security Administration](https://www.ssa.gov/): IRMAA appeal process (Form SSA-44) and Medicare enrollment for near-retirees

@@ -25,7 +25,7 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-12-22T16:00:00Z
+lastmod: 2026-12-27T01:16:02Z
 ---
 **The best supplemental insurance for Medicare is the Medigap plan letter that fits your health and budget, bought from a financially strong carrier with the lowest stable price in your ZIP code.** The federal government standardizes benefits, so a Plan G covers the same things at every company, yet premiums for the same plan can differ by 50% or more. Plan G and Plan N are the most popular choices, and the right one depends on your health, your doctors and your tolerance for risk.
 
@@ -35,7 +35,7 @@ The rest of this article explains how to judge carriers by AM Best rating, NAIC 
 
 For most people, the best Medicare supplement plans are Plan G and Plan N. Benefits are standardized, so the better choice depends on your health, your doctors and how much cost risk you can tolerate.
 
-- **Choose Plan G** if you want predictable costs and few surprise bills. It covers almost everything except the Part B deductible ($283 in 2026), and it also covers Part B excess charges. It is the most comprehensive option for anyone who became Medicare-eligible on or after January 1, 2020, since Plans C and F are no longer available to them.
+- **Choose Plan G** if you want predictable costs and few surprise bills. It covers almost everything except the Part B deductible ($292 in 2027), and it also covers Part B excess charges. It is the most comprehensive option for anyone who became Medicare-eligible on or after January 1, 2020, since Plans C and F are no longer available to them.
 - **Choose Plan N** if you are relatively healthy, see a moderate number of doctors, and your providers accept Medicare assignment. Premiums run 15-25% lower than Plan G in most markets, but you may pay up to $20 for office visits and up to $50 for emergency room visits, and you are exposed to Part B excess charges.
 
 Once the plan letter is chosen, the carrier is what separates a good deal from a poor one. The same plan can cost 50% or more more at one company than another in your ZIP code. Look for an AM Best rating of A- or better, an NAIC complaint ratio at or below 1.0, and a modest, stable rate increase history.
@@ -98,11 +98,11 @@ There's no single "best" Medigap company for everyone. What can be said is which
 
 For a detailed breakdown of what each plan letter covers and which fits your situation, our [Medicare supplement plan comparison](/medigap-plan-comparison/) guide compares all standardized plans side by side.
 
-## The Most Popular Plan Choices in 2025 and 2026
+## The Most Popular Plan Choices
 
 The plan letter you pick matters just as much as the company. Two plans dominate new Medicare beneficiary enrollment today.
 
-**Plan G** is the most comprehensive option available to people who became Medicare-eligible on or after January 1, 2020, since they can't buy Plans C or F. It covers almost everything except the Part B deductible ($283 in 2026). If you want predictable costs and hate surprise bills, Plan G is built for you. Our [full explanation of Medicare Supplement Plan G](/medicare-supplement-plan-g-explained/) covers every benefit in detail.
+**Plan G** is the most comprehensive option available to people who became Medicare-eligible on or after January 1, 2020, since they can't buy Plans C or F. It covers almost everything except the Part B deductible ($292 in 2027). If you want predictable costs and hate surprise bills, Plan G is built for you. Our [full explanation of Medicare Supplement Plan G](/medicare-supplement-plan-g-explained/) covers every benefit in detail.
 
 **Plan N** is the budget alternative. Premiums run 15-25% lower than Plan G in most markets, but you'll pay copayments: up to $20 for office visits, up to $50 for emergency room visits. You're also exposed to Part B excess charges, which doctors not accepting Medicare assignment can add on. If you're relatively healthy, see a moderate number of doctors, and your providers accept Medicare assignment, Plan N makes financial sense. See our [Medicare Supplement Plan N explained](/medicare-supplement-plan-n-explained/) article for the full picture.
 
@@ -142,6 +142,7 @@ AARP's Medicare resource center at [AARP](https://www.aarp.org/health/medicare-i
 
 ## Sources & References
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, What's Medicare Supplement Insurance (Medigap)](https://www.medicare.gov/health-drug-plans/medigap), Confirms Medigap standardization and what plans cover
 - [AM Best, Insurance Company Ratings](https://www.ambest.com/home/default.aspx), Authoritative source for insurer financial strength ratings
 

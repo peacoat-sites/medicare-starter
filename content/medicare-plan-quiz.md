@@ -2,7 +2,7 @@
 title: "Original Medicare vs. Medicare Advantage: Which Plan Is Right for You?"
 hide_title: true
 date: 2026-06-10
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 description: "Use our free interactive selector to understand whether Original Medicare with a Medigap supplement or Medicare Advantage better fits your health, travel, and budget needs."
 categories: ["Medicare Enrollment"]
 author: "Nancy Davis"
@@ -23,7 +23,7 @@ Original Medicare is the federal program administered by the Centers for Medicar
 
 Original Medicare's biggest advantage is **nationwide freedom**: you can see any doctor or hospital that accepts Medicare, without referrals or network restrictions. This is especially valuable if you travel frequently, spend time in multiple states, or have specialists you need to continue seeing.
 
-The trade-off is cost structure. Original Medicare covers 80% of most Part B costs after the $283 annual Part B deductible in 2026; you pay the remaining 20% with no cap. A serious illness can expose you to substantial out-of-pocket costs. Most people pair Original Medicare with a **Medigap supplement** (like Plan G) to cover that 20% gap and cap their spending.
+The trade-off is cost structure. Original Medicare covers 80% of most Part B costs after the $292 annual Part B deductible in 2027; you pay the remaining 20% with no cap. A serious illness can expose you to substantial out-of-pocket costs. Most people pair Original Medicare with a **Medigap supplement** (like Plan G) to cover that 20% gap and cap their spending.
 
 ## Medicare Advantage: Part C
 

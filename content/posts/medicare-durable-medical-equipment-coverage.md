@@ -1,7 +1,7 @@
 ---
 title: "Medicare Durable Medical Equipment: What Gets Covered"
 date: 2026-07-11T15:10:30.781545+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Learn which durable medical equipment Medicare covers, how to qualify, what you pay, and how to find Medicare-approved suppliers near you."
 image: "/img/heroes/6010887.jpg"
@@ -38,7 +38,7 @@ Part B is the piece of Medicare that covers DME, not Part A. This is an easy mix
 
 ## The Cost Structure (and Where It Gets Expensive)
 
-Here's the honest picture on what you'll pay. Once your Part B deductible is met ($283 in 2026, per the Centers for Medicare & Medicaid Services), Medicare generally pays 80% of the approved amount for covered DME. You're responsible for the remaining 20%, and that 20% has no cap under Original Medicare. On a $6,000 power wheelchair, 20% is $1,200 out of pocket, just like that.
+Here's the honest picture on what you'll pay. Once your Part B deductible is met ($292 in 2027, per the Centers for Medicare & Medicaid Services), Medicare generally pays 80% of the approved amount for covered DME. You're responsible for the remaining 20%, and that 20% has no cap under Original Medicare. On a $6,000 power wheelchair, 20% is $1,200 out of pocket, just like that.
 
 | Equipment Type | Typical Medicare-Approved Amount | Your 20% Share (Approximate) | Notes |
 |---|---|---|---|
@@ -84,7 +84,8 @@ The prior authorization requirement is the one that deserves the most attention.
 
 ## Sources
 
-- [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): 2026 Part B deductible figures, competitive bidding program details, and CMN requirements.
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Part B deductible figures, competitive bidding program details, and CMN requirements.
 - [CMS Competitive Bidding Program documentation](https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/DMEPOSCompetitiveBid): Lists of CBAs and contract suppliers by equipment category.
 - [Medicare & You 2026 Handbook](https://www.medicare.gov/publications/10050-medicare-and-you.pdf): Official annual handbook covering DME cost-sharing and enrollment rules.
 

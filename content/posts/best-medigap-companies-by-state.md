@@ -24,6 +24,7 @@ faqs:
     a: "No. Age, ZIP code, tobacco use, gender in some states, and discounts can all change the price."
   - q: "Where can I get free help comparing companies?"
     a: "Your state's SHIP, reachable through shiphelp.org, offers free counseling. Your state insurance department also publishes shopper's guides and complaint data."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 "Best Medigap company" has no single answer by state, and anyone who hands you a ranked list of one carrier per state is guessing. Here's why: a Medigap (Medicare Supplement) Plan G is standardized. Plan G from one insurer covers the same benefits as Plan G from any other in nearly every state. What differs is the price, how that price rises over time, and how the company treats you when you file a claim or call with a question.
@@ -79,7 +80,7 @@ Miss it, and in most states you may face medical underwriting, meaning the compa
 ## A way to shop that works
 
 {{< ib "steps" >}}
-1. **Pick the plan letter first.** Plan G is among the most popular plans for new enrollees. Plan N costs less but has copays and doesn't cover Part B excess charges. Plan G still has the [Part B deductible](/medicare-deductible-2026/), which is $283 in 2026.
+1. **Pick the plan letter first.** Plan G is among the most popular plans for new enrollees. Plan N costs less but has copays and doesn't cover Part B excess charges. Plan G still has the [Part B deductible](/medicare-deductible-2026/), which is $292 in 2027.
 2. **Get quotes from at least five carriers.** Use Medicare.gov's plan finder, your state insurance department's shopper's guide, or an independent agent who represents many companies. Agents are paid by the carrier, not by you. That doesn't change the price you pay.
 3. **Ask the pricing method and rate history** for each finalist.
 4. **Check complaints and financial ratings.**
@@ -99,6 +100,7 @@ If you're healthy, expect to stay put, and want the lowest cost now, attained-ag
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, Medigap Plan Finder and "Choosing a Medigap Policy" guide](https://www.medicare.gov/medigap-supplemental-insurance-plans): official plan comparison and benefit charts.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): free local counseling by state.
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/): federal rules and annual Medicare figures.

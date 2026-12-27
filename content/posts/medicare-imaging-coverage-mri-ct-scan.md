@@ -23,14 +23,15 @@ faqs:
     a: "Most Medigap plans do. Plan G covers the 20% coinsurance after you pay the Part B deductible, and Plan N covers most of it. Policies differ, so check the one you have."
   - q: "Will Medicare cover a scan I want for peace of mind?"
     a: "Generally no. Medicare covers scans for diagnosis or monitoring, not general screening, apart from specific preventive benefits like lung cancer screening for eligible people. Costs and rules can change, and your situation is your own, so a quick call to your plan or a SHIP counselor before a big scan is time well spent. This site may earn a commission if you buy a plan through our partner links."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
-Original Medicare covers medically necessary MRIs and CT scans, and you'll typically pay 20% of the Medicare-approved amount after meeting the Part B deductible, which is $283 in 2026. That's the short version. The details that actually change your bill are where the scan is done, whether it needs prior approval, and what kind of plan you have.
+Original Medicare covers medically necessary MRIs and CT scans, and you'll typically pay 20% of the Medicare-approved amount after meeting the Part B deductible, which is $292 in 2027. That's the short version. The details that actually change your bill are where the scan is done, whether it needs prior approval, and what kind of plan you have.
 
 Imaging is one of those areas where two people with identical scans can get very different bills. A hospital outpatient department and a freestanding imaging center may both be "covered," yet the price tags differ. Let's sort out why.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Original Medicare Part B pays 80% of approved MRI and CT costs after the $283 deductible (2026).</li><li style="margin:5px 0">Scans must be medically necessary and ordered by a doctor who accepts Medicare.</li><li style="margin:5px 0">Medicare Advantage plans often require prior authorization for MRI and CT; Original Medicare usually doesn't.</li><li style="margin:5px 0">Hospital outpatient scans can cost you more than freestanding imaging centers for the same test.</li><li style="margin:5px 0">Medicare doesn't cover scans as routine screening unless a specific benefit, like lung cancer screening, applies.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Original Medicare Part B pays 80% of approved MRI and CT costs after the $292 deductible (2027).</li><li style="margin:5px 0">Scans must be medically necessary and ordered by a doctor who accepts Medicare.</li><li style="margin:5px 0">Medicare Advantage plans often require prior authorization for MRI and CT; Original Medicare usually doesn't.</li><li style="margin:5px 0">Hospital outpatient scans can cost you more than freestanding imaging centers for the same test.</li><li style="margin:5px 0">Medicare doesn't cover scans as routine screening unless a specific benefit, like lung cancer screening, applies.</li></ul></div>
 
 
 ## What Medicare actually covers
@@ -43,7 +44,7 @@ There are a few preventive exceptions. Medicare covers an annual low-dose CT sca
 
 ## What you'll pay
 
-Under Original Medicare, once you've met the [Part B deductible](/medicare-deductible-2026/) ($283 in 2026), you pay 20% coinsurance. There's no yearly cap on that 20% unless you have a Medigap policy or other secondary coverage.
+Under Original Medicare, once you've met the [Part B deductible](/medicare-deductible-2026/) ($292 in 2027), you pay 20% coinsurance. There's no yearly cap on that 20% unless you have a Medigap policy or other secondary coverage.
 
 Contrast agents (the dye used in many CT and some MRI scans) are generally billed with the scan. Radiologist reading fees can show up as a separate line item too, which surprises people who thought they'd already paid.
 
@@ -53,7 +54,7 @@ Contrast agents (the dye used in many CT and some MRI scans) are generally bille
 | --- | --- | --- |
 | Freestanding imaging center | You pay 20% of approved amount | Confirm it accepts Medicare assignment |
 | Hospital outpatient department | You pay 20% of approved amount, often a higher base | Separate facility and physician fees |
-| Inpatient hospital stay | Covered under Part A; $1,736 deductible per benefit period (2026) | No separate scan bill from Medicare |
+| Inpatient hospital stay | Covered under Part A; $1,776 deductible per benefit period (2027) | No separate scan bill from Medicare |
 | Medicare Advantage plan | Set by your plan: copay or coinsurance | Prior authorization, network rules |
 | Original Medicare + Medigap Plan G or N | Plan G covers the 20%; Plan N covers most of it | Plan N may have a small copay for some visits |
 
@@ -89,6 +90,7 @@ If you want a rough sense of how imaging fits into your yearly costs, the [Cost 
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/): Official pages on diagnostic tests, lung cancer screening, and Part B costs.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Annual Medicare premium and deductible announcements, plus coverage determinations.
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): Free local counseling on Medicare bills and appeals.

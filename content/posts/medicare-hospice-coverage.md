@@ -24,6 +24,7 @@ faqs:
     a: "Yes. You can choose an attending doctor or nurse practitioner to oversee your care alongside the hospice team. Medicare still covers that provider's services."
   - q: "Does hospice cost anything with a Medigap plan?"
     a: "Usually very little, since hospice has minimal cost-sharing. Some Medigap plans cover the small drug copay and respite coinsurance, so check your specific plan's benefits. Some of the links in articles like this may earn the site a commission if you use them to compare plans, though that never changes what Medicare itself covers."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Original Medicare covers hospice care in full for nearly everything related to a terminal illness. You pay $0 for the hospice services themselves, a copay of up to $5 per prescription for outpatient pain and symptom drugs, and 5% of the Medicare-approved amount for inpatient respite care. That's the short version, and it surprises most families, in a good way.
@@ -73,7 +74,7 @@ It also doesn't cover treatments meant to cure the terminal illness, care from a
 | Room and board in a facility | Not covered by hospice |
 | Unrelated conditions (such as a broken hip) | Usual Part A and Part B costs |
 
-That last row trips people up. For care unrelated to the terminal illness, Original Medicare still applies. In 2026, the Part B deductible is $283 and the Part B premium is $202.90 a month, and you keep paying that premium while on hospice. If you want to see how your full year might look, the [Cost Estimator](/medicare-cost-estimator/) can help.
+That last row trips people up. For care unrelated to the terminal illness, Original Medicare still applies. In 2027, the Part B deductible is $292 and the Part B premium is $209.40 a month, and you keep paying that premium while on hospice. If you want to see how your full year might look, the [Cost Estimator](/medicare-cost-estimator/) can help.
 
 ## If you have Medicare Advantage
 
@@ -108,6 +109,7 @@ A professional review is always wise here. The State Health Insurance Assistance
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, "Hospice care"](https://www.medicare.gov/coverage/hospice-care): official coverage rules, costs, and eligibility.
 - [Medicare.gov, Care Compare](https://www.medicare.gov/care-compare/): tool for comparing hospice agencies by quality measures.
 - [CMS, "Medicare Hospice Benefits" booklet](https://www.medicare.gov/publications): the official guide covering election, benefit periods, and rights.

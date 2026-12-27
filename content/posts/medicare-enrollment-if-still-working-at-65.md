@@ -23,7 +23,7 @@ faqs:
    a: "If you miss the 8-month window and don't have another qualifying exception, you'll generally have to wait until the General Enrollment Period (January 1 through March 31 each year), with coverage starting the month after you sign up. You'll also pay the 10% per-year late enrollment penalty on your Part B premium permanently. This is a situation worth going out of your way to avoid."
  - q: "Should I sign up for Medicare Part A even if I have an HSA?"
    a: "This one depends. If you want to keep contributing to your HSA, you should not enroll in Part A (or any Medicare) yet, because Medicare eligibility ends your HSA contribution rights. Stop contributing at least six months before you plan to enroll to avoid the retroactive coverage issue. If you've already stopped contributing, enrolling in Part A at 65 is usually the right call since it's free for most people."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 You're turning 65, still working, and your inbox is suddenly full of Medicare mailers that all seem to assume you're about to retire. You might be wondering whether any of this actually applies to you right now, or whether you can just set it aside until you're ready to stop working. That's exactly the question this article answers, because getting this wrong can cost you real money and create coverage headaches that follow you for years.
@@ -47,9 +47,9 @@ So before you do anything else, ask your HR department two questions: how many e
 
 Assuming you work for a company with 20 or more employees, you can delay Medicare enrollment past 65 without penalty, but only certain parts of it.
 
-Medicare Part A, which covers hospital stays, is free if you've worked and paid Medicare taxes for at least 10 years (40 quarters); with fewer quarters you'd pay a monthly premium of $311 (30-39 quarters) or $565 (under 30 quarters) in 2026. Most people in this situation should go ahead and enroll in Part A at 65 even if they're keeping their employer coverage. There's almost no reason not to, since it costs nothing and can act as a secondary layer of coverage for hospitalizations.
+Medicare Part A, which covers hospital stays, is free if you've worked and paid Medicare taxes for at least 10 years (40 quarters); with fewer quarters you'd pay a monthly premium of $328 (30-39 quarters) or $597 (under 30 quarters) in 2027. Most people in this situation should go ahead and enroll in Part A at 65 even if they're keeping their employer coverage. There's almost no reason not to, since it costs nothing and can act as a secondary layer of coverage for hospitalizations.
 
-Part B is a different story. Part B covers outpatient care and doctor visits, and it has a monthly premium (currently around $202.90, though this changes each year and your income can affect it). If your employer coverage is solid, paying that premium for coverage you don't really need makes no sense. You have the right to delay Part B, and if you qualify under the active employment exception, you will not face a late enrollment penalty for doing so.
+Part B is a different story. Part B covers outpatient care and doctor visits, and it has a monthly premium ($209.40 in 2027, though this changes each year and your income can affect it). If your employer coverage is solid, paying that premium for coverage you don't really need makes no sense. You have the right to delay Part B, and if you qualify under the active employment exception, you will not face a late enrollment penalty for doing so.
 
 Part D, which covers prescription drugs, is where people get confused. The penalty rule for Part D is separate from Part B. If you have creditable drug coverage through your employer (your HR department can tell you if this applies), you can delay Part D enrollment without penalty too. If you're not sure whether your coverage is "creditable," ask your employer plan administrator directly. They're required to notify you each year whether it qualifies.
 
@@ -93,6 +93,7 @@ Getting this right is worth the time it takes. The rules aren't simple, but they
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 
 ---

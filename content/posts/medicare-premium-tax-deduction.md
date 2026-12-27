@@ -1,7 +1,7 @@
 ---
 title: "Medicare Premium Tax Deduction: Who Qualifies and How to Claim It"
 date: 2026-11-25T23:03:14.085531+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 draft: false
 description: "Learn if you can deduct Medicare premiums from your taxes, eligibility requirements, and steps to claim this potential tax benefit."
 image: "/img/heroes/7247409.jpg"
@@ -36,13 +36,15 @@ That 7.5% floor is where most people get tripped up. It's not a dollar-for-dolla
 
 ## Who Actually Benefits
 
-Let's be honest about who this deduction is worth pursuing. For most retirees with standard income and typical medical bills, the standard deduction is simply higher than anything they'd get from itemizing. In 2026, the standard deduction for a single filer 65 or older is roughly $16,550, and for a married couple both over 65 it's higher still. (Always confirm the current figure at IRS.gov before filing.)
+Let's be honest about who this deduction is worth pursuing. For most retirees with standard income and typical medical bills, the standard deduction is simply higher than anything they'd get from itemizing. For tax year 2026, the standard deduction for a single filer 65 or older is $18,150: the [$16,100 basic amount](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill) plus [$2,050 for age](https://www.irs.gov/taxtopics/tc551). For a married couple both 65 or older it's $35,500. (Always confirm the current figure at IRS.gov before filing.)
 
 If you have significant medical expenses beyond premiums, things like dental work, [hearing aids](/does-medicare-cover-hearing-aids/), long-term care insurance premiums, or prescription costs, the picture changes. Those stack on top of your Medicare premiums and may push you past both the 7.5% floor and the standard deduction. That's the scenario where itemizing pays off.
 
 [Self-employed people](/medicare-for-self-employed-people/) are in a different position. If you're running a business and paying Medicare premiums, you can deduct them as an adjustment to income on Schedule 1 of Form 1040, Line 17. No itemizing. No 7.5% hurdle. The only catch: you can't deduct more than your net self-employment income, and you can't take this deduction for any month you were eligible to enroll in an employer-sponsored health plan (through your spouse's job, for example).
 
 ## What Premiums Qualify
+
+The amounts below are for 2026, the tax year you file for in early 2027. For 2027, the standard Part B premium is $209.40 a month.
 
 More premiums qualify than people realize. Here's what the IRS includes:
 
@@ -88,6 +90,8 @@ One scenario worth flagging: if you became eligible for Medicare mid-year while 
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [IRS, Publication 502: Medical and Dental Expenses](https://www.irs.gov/publications/p502): Lists qualifying medical and dental expenses and explains the AGI threshold.
 - [IRS: Instructions for Schedule A (Form 1040)](https://www.irs.gov/instructions/i1040sca): Official instructions for claiming itemized deductions.
 - [IRS: Publication 535, Business Expenses](https://www.irs.gov/forms-pubs/about-publication-535): Business expense guidance; last revised 2022, and the self-employed health insurance worksheet moved to Form 7206.

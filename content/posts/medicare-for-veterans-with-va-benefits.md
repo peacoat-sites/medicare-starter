@@ -23,6 +23,7 @@ faqs:
     a: "Yes. You must have Parts A and B to keep TRICARE For Life."
   - q: "Can I use both a Medicare Advantage plan and the VA?"
     a: "Yes, but they don't coordinate. The plan covers its network care, and the VA covers VA care."
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Yes, most veterans with VA health care should still sign up for Medicare Part B when they turn 65. VA coverage and Medicare don't coordinate with each other, and skipping Part B can cost you a lifetime late penalty and leave you without coverage for anything outside the VA system.
@@ -49,11 +50,11 @@ Part A is different. If you or a spouse paid Medicare taxes for roughly 10 years
 
 ## Part B: the decision that matters most
 
-Part B costs $202.90 a month in 2026, with a $283 annual deductible. Higher earners pay more through IRMAA (income-related monthly adjustment amount), which starts above $109,000 single or $218,000 joint based on 2024 income. You can check where you land with our [IRMAA Calculator](/irmaa-medicare-calculator/).
+Part B costs $209.40 a month in 2027, with a $292 annual deductible. Higher earners pay more through IRMAA (income-related monthly adjustment amount), which starts above $112,000 single or $224,000 joint based on 2025 income. You can check where you land with our [IRMAA Calculator](/irmaa-medicare-calculator/).
 
 If you skip Part B when you're first eligible and have no other creditable coverage, the penalty is 10% of the standard premium for every full 12 months you could have had it. It lasts as long as you have Part B. VA coverage doesn't excuse you from it.
 
-**Example:** Say you wait 3 years (36 months) past your Initial Enrollment Period, which gives three full 12-month periods. The penalty is 30% of the standard premium. Using the 2026 premium of $202.90, that's about $60.87 extra per month, so roughly $263.77 total. The surcharge is recalculated off each year's standard premium, so it grows as premiums rise.
+**Example:** Say you wait 3 years (36 months) past your Initial Enrollment Period, which gives three full 12-month periods. The penalty is 30% of the standard premium. Using the 2027 premium of $209.40, that's about $62.82 extra per month, so roughly $272.22 total. The surcharge is recalculated off each year's standard premium, so it grows as premiums rise.
 
 Waiting is not free, and if you miss your Initial Enrollment Period you can only sign up during the General Enrollment Period (January 1 to March 31) with coverage starting the month after you enroll. Use our [Enrollment Dates](/medicare-enrollment-dates/) tool to check your own windows.
 
@@ -70,7 +71,7 @@ Should you skip it anyway? Often yes, if the VA covers all your medications at l
 - You take drugs the VA formulary doesn't cover, or you use non-VA doctors who prescribe outside it.
 - Your VA eligibility could change, for example if your priority group shifts.
 
-In those cases a Part D plan is a reasonable safety net. Part D's out-of-pocket cap is $2,100 in 2026. Also, if you drop VA drug coverage later, keep documentation. Medicare may ask for proof that your coverage was creditable.
+In those cases a Part D plan is a reasonable safety net. Part D's out-of-pocket cap is $2,400 in 2027. Also, if you drop VA drug coverage later, keep documentation. Medicare may ask for proof that your coverage was creditable.
 
 ## TRICARE For Life and CHAMPVA
 
@@ -104,6 +105,8 @@ This site may earn a commission if you buy a plan through one of our partner lin
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov](https://www.medicare.gov): "Get Started with Medicare" and Part B late enrollment penalty pages.
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/): 2026 Medicare premium and deductible announcements.
 - [U.S. Department of Veterans Affairs](https://www.va.gov/health-care/about-va-health-benefits/va-health-care-and-other-insurance/): VA health care and Medicare information.

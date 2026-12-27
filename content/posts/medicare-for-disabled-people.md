@@ -23,7 +23,7 @@ faqs:
     a: "Technically yes, but it's complicated. Federal law doesn't require insurers to sell Medigap policies to people under 65, though some states do require it. If your state doesn't mandate it, insurers can charge higher premiums or deny you. Check your state insurance commissioner's website for the rules where you live, because this varies significantly."
   - q: "How do I apply for the Extra Help program to lower my drug costs?"
     a: "You can apply online at ssa.gov, call the SSA at 1-800-772-1213, or visit your local Social Security office. If you're already enrolled in Medicaid or a Medicare Savings Program, you may be automatically enrolled in Extra Help without needing a separate application. It's worth checking either way."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Many people think they missed something about Medicare for disabled people, as though there were a memo explaining how it all works that somehow didn't reach them. There wasn't. The rules around qualifying for Medicare before age 65 are confusing, and it's common for smart, capable people to feel blindsided by what they didn't know.
@@ -52,18 +52,18 @@ For example, suppose a worker is approved for SSDI in March 2026, with benefit e
 
 ## What Medicare Actually Covers for Disabled Enrollees
 
-| Medicare Part | What It Covers | Premium (2026) | Notes for Disabled Enrollees |
+| Medicare Part | What It Covers | Premium (2027) | Notes for Disabled Enrollees |
 | --- | --- | --- | --- |
-| Part A | Hospital stays, skilled nursing facility care, hospice, home health care | $0, $311 or $565/month | No premium if you or spouse paid Medicare taxes for 10+ years (40 quarters); otherwise can buy in |
-| Part B | Doctor visits, physical therapy, lab work, durable medical equipment | $202.90/month | Income-adjusted for higher earners |
+| Part A | Hospital stays, skilled nursing facility care, hospice, home health care | $0, $328 or $597/month | No premium if you or spouse paid Medicare taxes for 10+ years (40 quarters); otherwise can buy in |
+| Part B | Doctor visits, physical therapy, lab work, durable medical equipment | $209.40/month | Income-adjusted for higher earners |
 | Part D | Prescription drug coverage | Varies by plan | Optional but late enrollment penalties apply if skipped |
 | Part C (Medicare Advantage) | Bundles A, B, and often D | Varies by plan | May include extra benefits (vision, dental); network restrictions possible |
 
 Once you're in, Medicare for disabled people works almost identically to Medicare for seniors. You get:
 
-**Part A** covers hospital stays, skilled nursing facility care, hospice, and some home health care. Most people don't pay a premium for Part A if they (or a spouse) paid Medicare taxes for at least 10 years (40 quarters). If you haven't hit that threshold, you can still buy into Part A, though the premium is $311 a month (30-39 quarters) or $565 a month (under 30 quarters) in 2026. For many people with disabilities who haven't worked long enough, this is a real issue.
+**Part A** covers hospital stays, skilled nursing facility care, hospice, and some home health care. Most people don't pay a premium for Part A if they (or a spouse) paid Medicare taxes for at least 10 years (40 quarters). If you haven't hit that threshold, you can still buy into Part A, though the premium is $328 a month (30-39 quarters) or $597 a month (under 30 quarters) in 2027. For many people with disabilities who haven't worked long enough, this is a real issue.
 
-**Part B** covers outpatient care: doctor visits, physical therapy, lab work, durable medical equipment (DME, like wheelchairs or walkers), and much more. The standard Part B premium as of 2026 is $202.90 a month, though it's income-adjusted for higher earners.
+**Part B** covers outpatient care: doctor visits, physical therapy, lab work, durable medical equipment (DME, like wheelchairs or walkers), and much more. The standard Part B premium as of 2027 is $209.40 a month, though it's income-adjusted for higher earners.
 
 **Part D** is prescription drug coverage. It's separate, it's optional (though there are late enrollment penalties if you skip it and want it later), and it's purchased through private insurers.
 
@@ -93,6 +93,7 @@ There is no firm nationwide figure here on how often people use this pathway suc
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Social Security Administration: Disability Benefits and Medicare](https://www.ssa.gov/benefits/medicare/): Official SSA guidance on how SSDI recipients become Medicare eligible, including the 24-month waiting period and exceptions for ALS and ESRD.
 - [Centers for Medicare & Medicaid Services: Medicare & You Handbook](https://www.medicare.gov/medicare-and-you): The official annual Medicare handbook, current as of 2026, covering all parts and enrollment rules.
 - [Medicare.gov: Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs): Information on income-based state programs that help pay Medicare premiums and cost-sharing.

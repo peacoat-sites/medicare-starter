@@ -23,7 +23,7 @@ author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 Picture this: your 65th birthday is two months away, and a neighbor mentions offhandedly that you were supposed to sign up for Medicare *before* your birthday. Your stomach drops. You had no idea. You thought you'd handle it afterward, maybe wait until you actually needed it. Now you're not sure if you've missed something, if there are penalties, or whether your doctor visits next month will even be covered.
 
@@ -53,7 +53,7 @@ When people say "signing up for Medicare," they usually mean enrolling in Origin
 
 Part A covers hospital stays, skilled nursing facility care, hospice, and some home health care. Most people don't pay a premium for Part A if they or their spouse worked and paid Medicare taxes for at least 10 years (40 quarters). Because it's usually free, enrolling in Part A is almost always a yes.
 
-Part B covers outpatient care: doctor visits, preventive services, lab work, durable medical equipment. Part B has a standard monthly premium set each year by the federal government. For 2026, that's $202.90 per month, though higher earners pay more through something called IRMAA (Income-Related Monthly Adjustment Amount).
+Part B covers outpatient care: doctor visits, preventive services, lab work, durable medical equipment. Part B has a standard monthly premium set each year by the federal government. For 2027, that's $209.40 per month, though higher earners pay more through something called IRMAA (Income-Related Monthly Adjustment Amount).
 
 Unlike Part A, Part B isn't automatic and it's not free. Some people hesitate because of the cost. And there are legitimate situations where you might delay Part B without penalty, which are covered below. But for most people turning 65, the answer is to enroll in both parts during the IEP and not overthink it.
 
@@ -131,6 +131,7 @@ The seven months of your Initial Enrollment Period go fast, especially when you'
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [SSA.gov](https://www.ssa.gov/medicare/)
 - [Medicare.gov's plan finder](https://www.medicare.gov/plan-compare)
 - [shiphelp.org](https://www.shiphelp.org/)

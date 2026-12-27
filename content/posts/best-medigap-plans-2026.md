@@ -2,7 +2,7 @@
 title: "Best Medigap Plans"
 date: 2026-05-26T19:53:02.740104+00:00
 draft: false
-description: "The best Medigap insurance for 2026 by who each plan suits, with how premiums are set, when to enroll, costly mistakes to avoid and a quick comparison table."
+description: "The best Medigap insurance for 2027 by who each plan suits, with how premiums are set, when to enroll, costly mistakes to avoid and a quick comparison table."
 image: "/img/heroes/4175023.jpg"
 categories: ["Medigap Plans"]
 tags: ["medigap", "premiums", "enrollment"]
@@ -11,8 +11,8 @@ affiliate_disclosure: true
 faqs:
  - q: "Can I be denied a Medigap plan if I have pre-existing conditions?"
    a: "During your six-month Medigap Open Enrollment Period, no. Insurance companies are legally required to sell you any plan they offer at standard rates, regardless of your health history. Outside that window, in most states, they can use medical underwriting and may deny you or charge more. A handful of states, including New York, Connecticut, and Massachusetts, have year-round guaranteed issue laws. Check your state's rules."
- - q: "Is Plan G better than Plan F in 2026?"
-   a: "For anyone newly eligible for Medicare, this is a moot point: Plan F isn't available to you. For those who already have Plan F, it's usually worth keeping if the premium is reasonable. Plan G covers nearly everything Plan F does except the Part B deductible. Since that deductible is $283 in 2026, Plan G is often the smarter financial choice even for those who could still access Plan F."
+ - q: "Is Plan G better than Plan F in 2027?"
+   a: "For anyone newly eligible for Medicare, this is a moot point: Plan F isn't available to you. For those who already have Plan F, it's usually worth keeping if the premium is reasonable. Plan G covers nearly everything Plan F does except the Part B deductible. Since that deductible is $292 in 2027, Plan G is often the smarter financial choice even for those who could still access Plan F."
  - q: "Does Medigap cover prescription drugs?"
    a: "No. Medigap plans sold after 2006 don't include prescription drug coverage. You'll need to enroll in a separate Medicare Part D prescription drug plan. Missing your Part D enrollment window can result in a late enrollment penalty that lasts as long as you have Part D, so don't delay that enrollment either."
  - q: "How much does Medigap cost per month?"
@@ -23,9 +23,9 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
-You just turned 65, enrolled in Original Medicare, and your first Explanation of Benefits shows a 20% coinsurance charge plus a $1,736 hospital deductible for 2026. One serious illness or two surgeries in a year and you're looking at thousands in out-of-pocket costs. That gap is exactly why Medigap exists. Pick the right plan in 2026 and you could save thousands, or sleep better at night knowing you're covered.
+You just turned 65, enrolled in Original Medicare, and your first Explanation of Benefits shows a 20% coinsurance charge plus a $1,776 hospital deductible for 2027. One serious illness or two surgeries in a year and you're looking at thousands in out-of-pocket costs. That gap is exactly why Medigap exists. Pick the right plan and you could save thousands, or sleep better at night knowing you're covered.
 
 ## What Medigap Actually Is (and What It Isn't)
 
@@ -35,13 +35,13 @@ There are 10 standardized Medigap plans, labeled A through N (C and F can't be b
 
 What Medigap does NOT cover: prescription drugs (that's Part D), dental, vision, hearing, or long-term care. Many people assume a Medigap card covers everything Medicare leaves out, and dental is the most common surprise. Before you commit, ask the insurer for a written list of what the plan excludes. If you want routine dental, glasses, or hearing aids covered, you will need a separate policy or a different type of coverage. Know the boundaries before you buy.
 
-## The Top Medigap Plans for 2026 and Who They're Best For
+## The Top Medigap Plans for 2027 and Who They're Best For
 
 | Medigap Plan | Hospital Deductible | Part B Coinsurance | Office Visit Copay | ER Copay | Part B Excess Charges | Monthly Premium (Relative) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plan G | Covered | Covered | None | None | Covered | Higher |
 | Plan N | Covered | Covered | Up to $20 | Up to $50 | Not covered | Lower |
-| High-Deductible Plan G | Covered (after ~$2,870 deductible) | Covered | None | None | Covered | Lowest |
+| High-Deductible Plan G | Covered (after $3,050 deductible in 2027) | Covered | None | None | Covered | Lowest |
 | Plan K | 50% covered | 50% covered | Not specified | Not specified | Not covered | Low |
 | Plan L | 75% covered | 75% covered | Not specified | Not specified | Not covered | Low-Medium |
 
@@ -51,7 +51,7 @@ Not every plan fits every person.
 
 If you became Medicare-eligible on or after January 1, 2020, Plan G is the most comprehensive option available to you. It covers your Part A hospital deductible, Part A coinsurance and hospital costs for up to 365 days after Medicare benefits end, Part B coinsurance or copayments, the first three pints of blood, Part A hospice care coinsurance, skilled nursing facility coinsurance, and 80% of foreign travel emergency costs (up to limits).
 
-The only thing Plan G doesn't cover is the Part B deductible, which is $283 in 2026. You pay that yourself at the start of each year, then you're covered for Medicare-approved services. If you see specialists regularly or expect surgery, that tradeoff almost always makes sense.
+The only thing Plan G doesn't cover is the Part B deductible, which is $292 in 2027. You pay that yourself at the start of each year, then you're covered for Medicare-approved services. If you see specialists regularly or expect surgery, that tradeoff almost always makes sense.
 
 **Plan N: A Smart Choice for the Relatively Healthy**
 
@@ -61,13 +61,13 @@ The benefit is a noticeably lower monthly premium. Plan N may work well for peop
 
 **High-Deductible Plan G: For Budget-Conscious Seniors**
 
-This is Plan G's lower-premium cousin. You get the same coverage, but you pay an annual deductible (about $2,870 in 2025; it is adjusted every year, so confirm the 2026 amount) before the plan kicks in. After you hit that deductible, coverage works like standard Plan G.
+This is Plan G's lower-premium cousin. You get the same coverage, but you pay an annual deductible ([$3,050 in 2027](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits), up from $2,950 in 2026) before the plan kicks in. After you hit that deductible, coverage works like standard Plan G.
 
 This works for people who are healthy, have some savings for an unexpected medical bill, and want to keep monthly premiums down. Think of it as a high-deductible health plan for your retirement.
 
 **Plan K and Plan L: Partial Coverage at Lower Premiums**
 
-Plans K and L cover a percentage of benefits rather than 100%. Plan K covers 50% of most cost-sharing; Plan L covers 75%. Both have out-of-pocket maximums ($8,000 for Plan K and $4,000 for Plan L in 2026), which matters. They're less popular but can work for people on tight budgets who still want catastrophic protection.
+Plans K and L cover a percentage of benefits rather than 100%. Plan K covers 50% of most cost-sharing; Plan L covers 75%. Both have out-of-pocket maximums ($8,360 for Plan K and $4,180 for Plan L in 2027), which matters. They're less popular but can work for people on tight budgets who still want catastrophic protection.
 
 ## How Premiums Are Calculated (This Part Really Matters)
 
@@ -110,7 +110,7 @@ For free, unbiased one-on-one help, contact your State Health Insurance Assistan
 
 AARP's Medicare resource center at [aarp.org/health/medicare-insurance](https://www.aarp.org/health/medicare-insurance/) has updated guides that break down these tradeoffs clearly. Worth bookmarking alongside this.
 
-## Medigap Plan Comparison Table: 2026 Quick Reference
+## Medigap Plan Comparison Table: 2027 Quick Reference
 
 | Plan | Part A Deductible | Part B Coinsurance | Part B Deductible | SNF Coinsurance | Foreign Travel (80%) | Excess Charges | Best For |
 |------|------------------|--------------------|-------------------|-----------------|----------------------|----------------|----------|
@@ -126,6 +126,8 @@ The right Medigap plan depends on your health, budget, doctor relationships, and
 
 ## Sources & References
 
+- [Medicare.gov, Compare Medigap plan benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): 2027 high-deductible amount for Plan G, and out-of-pocket limits for Plans K and L
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, What's Medicare Supplement Insurance (Medigap)?](https://www.medicare.gov/health-drug-plans/medigap), Official overview of Medigap plans, standardization, and coverage
 - [Medicare.gov, Medicare costs at a glance](https://www.medicare.gov/basics/costs/medicare-costs), Confirms Part A deductibles and coinsurance amounts
 - [CMS.gov, Choosing a Medigap Policy guide](https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf), Official CMS guide detailing all 10 standardized plan letters

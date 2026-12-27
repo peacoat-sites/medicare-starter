@@ -23,7 +23,7 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 Most people think the Medicare late enrollment penalty is a one-time fee you pay and forget about. It's not. It follows you. Every single month, for the rest of your life, your premium gets higher than it would've been if you'd enrolled on time. Many people don't find this out until the surcharge already shows up in their bill, and by then it's permanent, not temporary. If you're here because you missed your enrollment window or you're not sure when it actually closes, this is the place to start.
 
@@ -31,7 +31,7 @@ Most people think the Medicare late enrollment penalty is a one-time fee you pay
 
 Medicare works on risk pooling. Healthy people pay in, sick people draw out, and everything balances. The late enrollment penalty exists to stop people from waiting until they're sick to sign up, which would break the whole system pretty fast.
 
-The penalty applies to three parts of Medicare: Part B (medical insurance), Part D (prescription drug coverage), and sometimes Part A (hospital insurance). Most people get Part A free, so that penalty's relatively rare. It applies only to people who must buy Part A (2026 premium: $311 a month with 30-39 quarters of work, $565 under 30 quarters). Part B and Part D penalties? Those catch people constantly.
+The penalty applies to three parts of Medicare: Part B (medical insurance), Part D (prescription drug coverage), and sometimes Part A (hospital insurance). Most people get Part A free, so that penalty's relatively rare. It applies only to people who must buy Part A (2027 premium: $328 a month with 30-39 quarters of work, $597 under 30 quarters). Part B and Part D penalties? Those catch people constantly.
 
 One detail that catches people off guard: the penalty isn't a flat dollar amount. It's a percentage-based surcharge that sticks with you permanently. That percentage gets applied to your base premium, which the federal government recalculates every single year. So your penalty doesn't just hang around, it actually grows in dollar terms over time as the base premium rises.
 
@@ -47,7 +47,7 @@ The Part B late enrollment penalty is 10% of the standard monthly premium for ev
 
 Your IEP is a 7-month window: the 3 months before your 65th birthday month, your birthday month itself, and the 3 months after. Miss that without a qualifying reason, and the clock starts.
 
-Let's make this concrete. Say you were eligible at 65 but didn't enroll until 67. That's roughly two 12-month periods of delay. Your permanent penalty would be 20% added to your monthly Part B premium, every month, forever. With the 2026 standard Part B premium of $202.90 per month, you'd pay an extra $40.58 every month on top. That's $486.96 per year. Over 20 years of retirement, you're looking at nearly $9,740 in additional costs for a decision made at 65, and more if the premium keeps rising.
+Let's make this concrete. Say you were eligible at 65 but didn't enroll until 67. That's roughly two 12-month periods of delay. Your permanent penalty would be 20% added to your monthly Part B premium, every month, forever. With the 2027 standard Part B premium of $209.40 per month, you'd pay an extra $41.88 every month on top. That's $502.56 per year. Over 20 years of retirement, you're looking at more than $10,000 in additional costs for a decision made at 65, and more if the premium keeps rising.
 
 Most people who delay Part B aren't being careless. They're still working, they have employer coverage, or a spouse has coverage through their job. Those situations can qualify for a [Special Enrollment Period (SEP)](/medicare-special-enrollment-period/) that lets you sign up later without any penalty. The key word is "can." The rules about what qualifies are specific, and assuming you're covered without checking can be one of the costliest mistakes to make.
 
@@ -115,6 +115,7 @@ Getting Medicare enrollment timing right is one of the most consequential financ
 
 ## Sources
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/)
 
 ---

@@ -23,7 +23,7 @@ faqs:
    a: "Yes, you can switch back to Original Medicare during the Annual Open Enrollment Period (October 15 to December 7) or during the Medicare Advantage Open Enrollment Period (January 1 to March 31). The complication is that if you want to add a Medigap supplement after leaving MA, insurers in Florida can generally require medical underwriting outside your initial enrollment period, meaning they can deny you or charge more based on health conditions. This is one of the biggest reasons to think carefully about the MA-vs.-Medigap decision from the start."
  - q: "How do I find out if I qualify for Extra Help with drug costs in Florida?"
    a: "Apply directly through the Social Security Administration, either online at ssa.gov, by calling 1-800-772-1213, or at your local SSA office. You can also apply for Medicare Savings Programs through Florida's Department of Children and Families. Your local SHINE counselor can help you figure out which programs you might qualify for and walk you through the paperwork."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T01:16:02Z
 ---
 
 Florida has more Medicare beneficiaries per capita than almost any other state in the country. That single fact shapes everything about how Medicare actually works here, and not always in the ways you'd expect.
@@ -70,7 +70,7 @@ One more thing on drugs: Florida has a large population managing multiple chroni
 
 Medigap plans are standardized by the federal government, meaning a Plan G in Florida covers exactly the same benefits as a Plan G in Vermont. What varies is the price, and Florida Medigap premiums tend to be higher than the national average. This is partly because insurers price based on local claim patterns, and Florida's older, sicker population means higher expected claims.
 
-Plan G is currently the most comprehensive Medigap option available to people who became eligible for Medicare on or after January 1, 2020. Plan F, which was even more comprehensive, can't be bought by those people, though anyone eligible before then can still buy it. Plan G covers everything Plan F covers except the Part B deductible, which is $283 in 2026. Beyond that deductible, your cost-sharing on Plan G is essentially zero. That predictability has real value, especially if you have significant health needs or want to budget with certainty.
+Plan G is currently the most comprehensive Medigap option available to people who became eligible for Medicare on or after January 1, 2020. Plan F, which was even more comprehensive, can't be bought by those people, though anyone eligible before then can still buy it. Plan G covers everything Plan F covers except the Part B deductible, which is $292 in 2027. Beyond that deductible, your cost-sharing on Plan G is essentially zero. That predictability has real value, especially if you have significant health needs or want to budget with certainty.
 
 The monthly premium for Plan G in Florida varies by age, gender, tobacco use, and insurer, so get quotes from several carriers for your own situation. Florida uses issue-age rating: your premium is based on your age when you buy the policy and doesn't go up just because you get older, though it can still rise with inflation and claims costs. That makes your age at purchase matter more here than in most states. Free counselors at [SHINE](https://www.floridashine.org/), Florida's SHIP program, can compare current rates with you.
 
@@ -90,7 +90,7 @@ If you're approaching 65 or helping a parent figure this out, Medicare.gov is th
 
 ## The Low-Income Help Programs Florida Doesn't Advertise Well Enough
 
-Florida has a meaningful population of Medicare beneficiaries who struggle with costs but don't know help is available. The federal [Extra Help program](/medicare-extra-help-program/) (also called the Low-Income Subsidy, or LIS) can dramatically reduce Part D drug costs, sometimes to $0 premiums and just a few dollars per prescription. Separately, Florida's Medicaid program offers Medicare Savings Programs (MSPs) that can pay your Part B premium (currently $202.90 per month in 2026) and sometimes more.
+Florida has a meaningful population of Medicare beneficiaries who struggle with costs but don't know help is available. The federal [Extra Help program](/medicare-extra-help-program/) (also called the Low-Income Subsidy, or LIS) can dramatically reduce Part D drug costs, sometimes to $0 premiums and just a few dollars per prescription. Separately, Florida's Medicaid program offers Medicare Savings Programs (MSPs) that can pay your Part B premium ($209.40 per month in 2027) and sometimes more.
 
 The income and asset thresholds for these programs are more generous than most people assume. A single person can often qualify for some level of MSP assistance even with modest savings. Yet application rates are frustratingly low, largely because people assume they won't qualify without checking.
 
@@ -119,6 +119,7 @@ It isn't. Review your coverage every year. Use the free counseling. And don't le
 
 This guide draws on official Medicare and independent health-policy references:
 
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare Interactive (Medicare Rights Center)](https://www.medicareinteractive.org/)
 - [National Council on Aging (NCOA)](https://www.ncoa.org/)
 - [Medicare.gov (official U.S. government site)](https://www.medicare.gov/)
