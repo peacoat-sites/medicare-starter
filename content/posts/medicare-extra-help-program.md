@@ -18,7 +18,7 @@ faqs:
  - q: "If I qualify mid-year, can I change my drug plan?"
    a: "Yes. Qualifying for Extra Help gives you a Special Enrollment Period (SEP) that lets you switch Part D plans. You don't have to wait for the annual enrollment window that runs October 15 to December 7."
  - q: "What happens to my Extra Help if my income goes up?"
-   a: "The SSA reviews your eligibility each year using IRS data. If your income rises above the limit, you'll receive a notice and your subsidy may be reduced or ended. You can provide updated information to the SSA if their data doesn't reflect your current situation accurately. And if your income later decreases again, you can reapply."
+   a: "The SSA reviews your eligibility each year using IRS data. If your income changes during the year, you keep Extra Help through December 31. If you no longer qualify for the next year, you'll get a notice in the mail. You can provide updated information to the SSA if their data doesn't reflect your current situation accurately. And if your income later decreases again, you can reapply."
  - q: "What are the extra Medicare programs that help with costs?"
    a: "The main ones are Extra Help (the Low Income Subsidy) for prescription drug costs, Medicare Savings Programs for Part A and Part B costs, and Medicaid. Some states also have State Pharmaceutical Assistance Programs that lower drug costs further. A SHIP counselor can help you find out which ones you qualify for."
  - q: "Can I use Extra Help together with other assistance programs?"
@@ -27,35 +27,36 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-12-27T00:56:46Z
+lastmod: 2026-12-27T19:30:00Z
 ---
-Many people on fixed incomes discover their prescription drug plan costs several hundred dollars a month, only to learn later that a program could have reduced those costs to almost nothing. It's common for people who qualify to be unaware the program exists or that they're eligible for it.
+**Extra Help is a Medicare program that pays most of your Part D drug costs if your income and savings are limited.** With it, [you pay in 2027](https://www.medicare.gov/basics/costs/help/drug-costs) no plan premium, no deductible, and no more than $5.80 for a generic or $14.40 for a brand-name drug. For 2026, the income limit is $23,940 a year for one person or $32,460 for a married couple.
 
-That program is called Extra Help. If you or someone you love is on Medicare, this might be the most important thing you read this year.
-
----
+You apply for free through Social Security, online or at 1-800-772-1213. Some people get it automatically and don't need to apply.
 
 ## What Is Extra Help, and Why Does It Exist?
 
-Extra Help is a federal program run by the Social Security Administration that helps people with Medicare pay for prescription drug costs. The official name is the Low Income Subsidy (LIS), and you'll see both names depending on who you're talking to. They mean the same thing.
+Extra Help is a Medicare program that helps people pay for prescription drugs. The Social Security Administration (SSA) takes the applications. The official name is the Low Income Subsidy (LIS), and you'll see both names depending on who you're talking to. They mean the same thing.
 
 [Medicare Part D](/medicare-part-d-donut-hole-2026/) is the prescription drug benefit. It comes with monthly premiums, annual deductibles, and copays each time you fill a prescription. Without Extra Help, those costs pile up fast, especially if you take multiple medications or specialty drugs. Extra Help was created specifically to make sure lower-income Medicare beneficiaries aren't forced to choose between groceries and prescriptions.
 
-Here's what most people don't realize: this program covers a lot. Qualifying beneficiaries can see their Part D costs reduced dramatically, including the monthly premium, the annual deductible, and the copays at the pharmacy. Depending on your income and assets, you may pay as little as a few dollars per prescription or nothing at all for certain generic drugs. The federal government caps these costs each year, and for 2027, copays for Extra Help recipients are capped at $5.80 for generic drugs and $14.40 for brand-name drugs (these figures update annually, so always verify current amounts at [Medicare.gov](https://www.medicare.gov/)).
+You also don't pay a Part D late enrollment penalty while you have Extra Help.
 
 ---
 
 ## Who Qualifies for Extra Help?
 
-Most people assume they won't qualify and stop reading. Please don't. The income and asset limits are more generous than you'd expect, and the program expanded in 2024 to bring in even more people.
+The SSA looks at two things: your income and your resources (what you have saved). These are [the 2026 limits](https://www.medicare.gov/basics/costs/help/drug-costs), the latest Medicare has published:
 
-The SSA looks at two things: your income and your resources (assets).
+| | Yearly income limit | Resource limit |
+|---|---|---|
+| Individual | $23,940 | $18,090 |
+| Married couple | $32,460 | $36,100 |
 
-For income, the general guideline is earning below 150% of the Federal Poverty Level. For 2026, the income limit is about $23,940 for a single person and $32,460 for a married couple (higher in Alaska and Hawaii). These thresholds shift yearly, so check ssa.gov or [Medicare.gov](https://www.medicare.gov/) for current numbers.
+The income limit is 150% of the federal poverty level, and it's higher in Alaska and Hawaii. Both limits can go up each year. If you're slightly over, apply anyway, because some income doesn't count.
 
-For resources, the SSA looks at bank accounts, stocks, and bonds. Your home, one car, personal belongings, and life insurance aren't counted. For 2026, the resource limit is $18,090 for an individual and $36,100 for a married couple (these include $1,500 per person for burial expenses).
+For resources, the SSA looks at bank accounts, stocks, and bonds. Your home, one car, personal belongings, and life insurance aren't counted. The resource limits above include $1,500 per person for burial expenses.
 
-Here's an important change: in 2024, the Centers for Medicare and Medicaid Services eliminated what used to be called "partial" Extra Help. Now there is only one tier: full Extra Help. People with income below 150% of the federal poverty level who meet the resource limit qualify for full benefits, so people who previously got partial benefits may now qualify for full benefits. If you received Extra Help before and were told you got a reduced amount, check your eligibility again.
+The rules changed in 2024, when "partial" Extra Help ended. Now there is only one tier: full Extra Help. People with income below 150% of the federal poverty level who meet the resource limit qualify for full benefits, so people who previously got partial benefits may now qualify for full benefits. If you received Extra Help before and were told you got a reduced amount, check your eligibility again.
 
 A few groups get automatic enrollment. If you're enrolled in Medicaid, receive Supplemental Security Income (SSI), or are in a Medicare Savings Program (MSP), you're automatically eligible for full Extra Help without a separate application.
 
@@ -98,17 +99,7 @@ The SSA sends you a letter with their decision. If you're approved, they'll noti
 | Annual deductible | Up to $700 | $0 |
 | Copay for generic drugs | Varies by plan | $5.80 or less |
 | Copay for brand-name drugs | Varies by plan | $14.40 or less |
-| Coverage gap ("donut hole") costs | You pay a percentage | Eliminated entirely |
-
-The details matter here.
-
-| Cost Category | Without Extra Help | With Full Extra Help (2027) |
-|---|---|---|
-| Monthly [Part D premium](/medicare-part-d-premium/) | You pay full premium | Covered up to benchmark amount |
-| Annual deductible | Up to $700 | $0 |
-| Copay for generic drugs | Varies by plan | $5.80 or less |
-| Copay for brand-name drugs | Varies by plan | $14.40 or less |
-| Coverage gap ("donut hole") costs | You pay a percentage | Eliminated entirely |
+| Yearly cap on drug costs | $2,400 | $0 per drug once your total drug costs reach $2,400 |
 
 The coverage gap, also called the "donut hole," used to be a major financial hit. It no longer exists for anyone: since 2025, Part D has an annual out-of-pocket cap, which is $2,400 in 2027. Extra Help keeps your costs well below that cap.
 
