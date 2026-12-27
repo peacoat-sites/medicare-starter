@@ -23,7 +23,7 @@ faqs:
    a: "Look at your Medicare card or any recent letter from Medicare or Social Security. If you have full Medicaid, SSI, or a Medicare Savings Program, you have automatic Extra Help. You can also call 1-800-MEDICARE (1-800-633-4227) and ask directly. It takes about five minutes."
  - q: "Does Extra Help coverage renew automatically?"
    a: "If you have automatic Extra Help (through Medicaid, SSI, or an MSP), it renews as long as you stay enrolled in those programs. If you applied directly through Social Security, you'll typically receive a review letter periodically, usually once a year, to confirm your situation hasn't changed significantly. Respond to those letters promptly. Missing one can interrupt your benefits."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 Most people who qualify for the Medicare Low Income Subsidy never apply. That's not exaggeration. Many eligible people aren't enrolled, which means they're throwing away real money every single month. Many eligible seniors end up paying $50, $80, or sometimes $140 a month for prescriptions they could get for almost nothing through this program, simply because they weren't aware it existed.
 
@@ -31,12 +31,12 @@ Most people who qualify for the Medicare Low Income Subsidy never apply. That's 
 
 | Benefit Type | Premium | Deductible | Generic Copay | Brand-Name Copay |
 | --- | --- | --- | --- | --- |
-| Full Extra Help | $0 | $0 | Up to $5.10 | Up to $12.65 |
-| Standard Part D (2026) | Varies | Varies | Varies | Varies |
+| Full Extra Help (2027) | $0 | $0 | Up to $5.80 | Up to $14.40 |
+| Standard Part D (2027) | Varies | Up to $700 | Varies | Varies |
 
 The Low Income Subsidy (LIS) is a federal program that helps people with Medicare pay for Part D prescription drug coverage. [Part D covers medications](/medicare-part-d-donut-hole-2026/), and it comes with premiums, deductibles, and copays that'll hurt on a fixed income. The LIS, sometimes called "Extra Help" (that's what Social Security calls it when you apply), covers most or all of those costs.
 
-Here's what most people miss: this isn't a small discount. Full Extra Help means $0 premiums for a benchmark Part D plan, a $0 deductible, and copays of no more than $5.10 for generic drugs and $12.65 for brand-name drugs in 2026. Those numbers adjust every year, but we're talking about near-complete elimination of your drug costs if you qualify for full benefits.
+Here's what most people miss: this isn't a small discount. Full Extra Help means $0 premiums for a benchmark Part D plan, a $0 deductible, and copays of no more than $5.80 for generic drugs and $14.40 for brand-name drugs in 2027. Those numbers adjust every year, but we're talking about near-complete elimination of your drug costs if you qualify for full benefits.
 
 Only one level of Extra Help exists right now. Since 2024, there is no partial tier. Extra Help is granted automatically if you have Medicaid, get Supplemental Security Income (SSI), or are enrolled in a Medicare Savings Program (MSP). If you're in one of those programs, you might already have Extra Help and not even know it. Other people with income below 150% of the federal poverty level who meet the resource limit also get full Extra Help by applying.
 
@@ -80,9 +80,9 @@ Medicare's Plan Finder tool at Medicare.gov lets you enter your Extra Help statu
 
 Extra Help and the Medicare Savings Programs (MSPs) are closely connected, and people often apply for one without knowing about the other.
 
-MSPs are state-run programs that cover Medicare's own costs: Part B premiums ($202.90 per month in 2026 for most people), deductibles, and sometimes copays. There are four MSP levels. Qualified Medicare Beneficiary (QMB) is the most comprehensive. If you qualify for an MSP, you automatically get full Extra Help too.
+MSPs are state-run programs that cover Medicare's own costs: Part B premiums ($209.40 per month in 2027 for most people), deductibles, and sometimes copays. There are four MSP levels. Qualified Medicare Beneficiary (QMB) is the most comprehensive. If you qualify for an MSP, you automatically get full Extra Help too.
 
-Apply for both at once through your state Medicaid office. Many states simplified the process so you only need one form. Given that the Part B premium alone is $202.90 a month, qualifying for QMB is worth thousands of dollars a year.
+Apply for both at once through your state Medicaid office. Many states simplified the process so you only need one form. Given that the Part B premium alone is $209.40 a month, qualifying for QMB is worth thousands of dollars a year.
 
 ---
 
@@ -96,6 +96,9 @@ Here's what matters most: the application is free, it doesn't hurt to try, and t
 
 ## Sources
 
+- [Medicare.gov, Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs): 2027 Extra Help copays, and the income and resource limits
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov](https://www.medicare.gov/)
 - [SHIP](https://www.shiphelp.org/)
 

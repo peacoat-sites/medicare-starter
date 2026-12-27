@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-12-22T15:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 ---
 Most people picking a Medicare plan in California treat it like choosing a cable package: flip through the options, pick something that sounds okay, and move on. That instinct costs them hundreds, sometimes thousands, of dollars a year.
 
@@ -68,7 +68,7 @@ In 2026, the Medicare Advantage market in California is dominated by a handful o
 
 **Alignment Health** and **Molina Healthcare** are worth knowing about if you're lower income and likely to qualify for dual-eligible (Medicare and Medicaid) programs or Extra Help for Part D. Their benefits packages for those populations can be significantly richer than what you'd get from the bigger names.
 
-**Aetna** and **UnitedHealthcare** (through their AARP-branded plans) are widely available across California counties. Both are solid mid-tier options, though it is worth looking closely at the out-of-pocket maximums before enrolling. In 2026, CMS set the maximum allowable out-of-pocket limit for MA plans at $9,250 for in-network care, but better plans come in well below that. Many plans set caps well below the legal maximum, which is a meaningful difference if you ever have a serious hospitalization.
+**Aetna** and **UnitedHealthcare** (through their AARP-branded plans) are widely available across California counties. Both are solid mid-tier options, though it is worth looking closely at the out-of-pocket maximums before enrolling. For 2027, CMS set the maximum allowable out-of-pocket limit for MA plans at $9,850 for in-network care, but better plans come in well below that. Many plans set caps well below the legal maximum, which is a meaningful difference if you ever have a serious hospitalization.
 
 Star ratings matter more than people realize. CMS uses them to determine bonus payments to insurers, and plans below 3 stars can lose those bonuses, which tends to erode benefits over time. Before enrolling in any Advantage plan, check its current star rating at Medicare.gov.
 
@@ -80,7 +80,7 @@ A lot of people assume that because so many Advantage plans advertise $0 premium
 
 The honest tradeoff: Original Medicare (Parts A and B) has no network restrictions. You can see any doctor in the country who accepts Medicare, no referrals needed. Add a Medigap policy, and you're covering most or all of the gaps in Original Medicare's cost sharing. Add a standalone Part D plan for drug coverage, and you have comprehensive, predictable coverage.
 
-The cost is real. A Plan G (the most popular Medigap option since Plan F became unavailable to people who became eligible for Medicare on or after January 1, 2020) runs somewhere in the range of $100 to $250+ per month for a California beneficiary in their late 60s, depending on age, gender, and which insurer you buy from. That's on top of your Part B premium (in 2026, the standard Part B premium is $202.90 per month). So yes, you're paying more upfront.
+The cost is real. A Plan G (the most popular Medigap option since Plan F became unavailable to people who became eligible for Medicare on or after January 1, 2020) runs somewhere in the range of $100 to $250+ per month for a California beneficiary in their late 60s, depending on age, gender, and which insurer you buy from. That's on top of your Part B premium (in 2027, the standard Part B premium is $209.40 per month). So yes, you're paying more upfront.
 
 But here's what the $0-premium Advantage plan brochure doesn't show you: cost sharing adds up fast when you're actually sick. Copays for specialist visits, hospital stays, chemotherapy, dialysis. People who have serious, ongoing health needs often find that the predictability of Medigap is worth every dollar.
 
@@ -94,7 +94,7 @@ California is also one of a small number of states that lets Medigap members cha
 
 Standalone Part D plans get almost no attention compared to Advantage plans, and that's a mistake, especially if you're on Original Medicare.
 
-The Part D landscape changed meaningfully thanks to provisions in the Inflation Reduction Act, which first took effect in 2025. In 2026, the annual out-of-pocket cap for prescription drug costs is $2,100 ($2,000 in 2025), rising to $2,400 in 2027. That's a big deal for anyone on expensive medications. Insulin costs are capped at $35 a month. And the "donut hole" (the coverage gap that used to leave people paying full price for drugs) is effectively gone.
+The Part D landscape changed meaningfully thanks to provisions in the Inflation Reduction Act, which first took effect in 2025. In 2027, the annual out-of-pocket cap for covered prescription drugs is $2,400, up from $2,100 in 2026 and $2,000 in 2025. That's a big deal for anyone on expensive medications. Insulin costs are capped at $35 a month. And the "donut hole" (the coverage gap that used to leave people paying full price for drugs) is effectively gone.
 
 Even with those improvements, plan choice matters. Formularies differ. Preferred pharmacy networks differ. If you use a 90-day mail-order pharmacy, check whether your plan gives you better pricing through Costco Pharmacy or CVS Caremark versus a local independent. The difference on a maintenance medication can be $40-$50 per month.
 
@@ -118,6 +118,9 @@ Choosing a Medicare plan in California is one of the more consequential financia
 
 ## Sources & References
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov, Find Medicare plans in your area](https://www.medicare.gov/plan-compare/), Official tool for comparing MA, Medigap, Part D plans
 - [CMS, Medicare & You 2025 Handbook](https://www.medicare.gov/publications/10050-medicare-and-you.pdf), Covers plan types, enrollment periods, coverage rules
 - [California Department of Insurance, Medicare Supplement Guide](https://www.insurance.ca.gov/01-consumers/110-health/60-Resources/), State-specific Medigap regulations and consumer resources

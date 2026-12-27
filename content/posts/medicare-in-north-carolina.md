@@ -1,7 +1,7 @@
 ---
 title: "Medicare in North Carolina: Coverage, Plans and Costs"
 date: 2026-07-25T15:15:12.898945+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 draft: false
 description: "Medicare in North Carolina works through Original Medicare, Medicare Advantage or Medigap plus Part D, and the best fit depends on county, doctors and drugs."
 image: "/img/heroes/6927554.jpg"
@@ -26,15 +26,15 @@ faqs:
     a: "SHIIP is North Carolina's version of SHIP, the state's free Medicare counseling service. Counselors are certified by the NC Department of Insurance and provide unbiased, one-on-one help comparing plans, understanding your rights, and enrolling in programs like Extra Help. You can reach them at 1-855-408-1212. There's no catch."
 ---
 
-**Medicare in North Carolina means choosing between Original Medicare with a Medigap supplement and a Medicare Advantage plan, and the right choice depends on your county, doctors and prescriptions.** The state has over 70 Advantage plans, but Charlotte and Raleigh often have 30 or more per county while rural eastern and mountain counties have fewer. Even $0 premium plans can reach a $9,250 in-network out-of-pocket maximum in 2026.
+**Medicare in North Carolina means choosing between Original Medicare with a Medigap supplement and a Medicare Advantage plan, and the right choice depends on your county, doctors and prescriptions.** The state has over 70 Advantage plans, but Charlotte and Raleigh often have 30 or more per county while rural eastern and mountain counties have fewer. Even $0 premium plans can reach a $9,850 in-network out-of-pocket maximum in 2027.
 
 The rest of this article covers what Original Medicare leaves out, Advantage networks, Medigap Plans G and N, Part D and Extra Help, rural North Carolina, and free help from SHIP counselors.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">North Carolina has over 70 Medicare Advantage plans available; the "right" one varies sharply by county.</li><li style="margin:5px 0">The $0-premium MA plans aren't free, out-of-pocket costs can reach $9,250 annually in-network.</li><li style="margin:5px 0">Extra Help, the federal Part D Low-Income Subsidy, can cut drug costs to low copays for qualifying low-income beneficiaries.</li><li style="margin:5px 0">Medigap Plan G is currently the most popular supplement in NC; Plan N costs less but has copays.</li><li style="margin:5px 0">SHIP NC counselors offer free, unbiased help, and they know the local provider networks cold.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">North Carolina has over 70 Medicare Advantage plans available; the "right" one varies sharply by county.</li><li style="margin:5px 0">The $0-premium MA plans aren't free, out-of-pocket costs can reach $9,850 annually in-network.</li><li style="margin:5px 0">Extra Help, the federal Part D Low-Income Subsidy, can cut drug costs to low copays for qualifying low-income beneficiaries.</li><li style="margin:5px 0">Medigap Plan G is currently the most popular supplement in NC; Plan N costs less but has copays.</li><li style="margin:5px 0">SHIP NC counselors offer free, unbiased help, and they know the local provider networks cold.</li></ul></div>
 
 ## What Medicare Actually Covers (and What It Doesn't)
 
-[Original Medicare](/medicare-advantage-vs-original-medicare/), Part A for hospital coverage, Part B for outpatient and doctor visits, is your federal baseline. Part A is premium-free for most people who worked at least 40 quarters. Part B costs $202.90 per month in 2026 for most beneficiaries, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount), which can push that premium as high as $689.90 a month.
+[Original Medicare](/medicare-advantage-vs-original-medicare/), Part A for hospital coverage, Part B for outpatient and doctor visits, is your federal baseline. Part A is premium-free for most people who worked at least 40 quarters. Part B costs $209.40 per month in 2027 for most beneficiaries, though higher earners pay more through what's called IRMAA (Income-Related Monthly Adjustment Amount), which can push that premium as high as $711.80 a month.
 
 What Original Medicare does NOT cover: routine dental, vision, hearing, and most long-term care. That gap is not a footnote. This gap often produces significant financial stress, especially for people who need dentures or hearing aids and assumed Medicare covered them.
 
@@ -46,7 +46,7 @@ Prescription drugs aren't covered by Parts A and B either. You need to add Part 
 
 Charlotte and Raleigh have the richest plan selection in the state, often 30 or more MA plans per county, many with $0 monthly premiums. Rural eastern NC and the mountain counties are a different story. Fewer plans, narrower networks, and less competition. Insurance carriers tend to offer more plans where enrollee density is higher.
 
-The $0 premium plans deserve a blunt word. They're not free. The premium is waived, but you still pay your Part B premium, and then you're subject to copays, coinsurance, and an annual out-of-pocket maximum that CMS caps at $9,250 in-network in 2026. Some plans have a higher cap for out-of-network care. A person with one major hospitalization could easily hit that maximum. Compare that to a Medigap supplement, where your costs are more predictable, and suddenly that $0 plan looks different.
+The $0 premium plans deserve a blunt word. They're not free. The premium is waived, but you still pay your Part B premium, and then you're subject to copays, coinsurance, and an annual out-of-pocket maximum that CMS caps at $9,850 in-network in 2027. Some plans have a higher cap for out-of-network care. A person with one major hospitalization could easily hit that maximum. Compare that to a Medigap supplement, where your costs are more predictable, and suddenly that $0 plan looks different.
 
 ![Rolling blue mountains with a lighthouse on a coast and a winding road](/img/heroes/z2-medicare-in-north-carolina.jpg)
 
@@ -56,13 +56,13 @@ MA plans also use networks. If your doctor isn't in the plan's network, you eith
 
 | Plan | Monthly Premium (avg. NC, age 65) | Covers Part A Deductible | Covers Part B Coinsurance | Foreign Travel Emergency | Part B Deductible |
 |---|---|---|---|---|---|
-| Plan G | $135 - $185 | Yes | Yes | Yes (80%) | No (you pay $283) |
-| Plan N | $100 - $145 | Yes | Yes (with copays) | Yes (80%) | No (you pay $283) |
+| Plan G | $135 - $185 | Yes | Yes | Yes (80%) | No (you pay $292) |
+| Plan N | $100 - $145 | Yes | Yes (with copays) | Yes (80%) | No (you pay $292) |
 | Plan K | $65 - $95 | 50% | 50% | No | No |
 | Plan A | $90 - $130 | No | Yes | No | No |
 | High-Deductible G | $45 - $75 | Yes (after deductible) | Yes (after deductible) | Yes (80%) | No |
 
-Medigap (also called Medicare Supplement Insurance) works alongside Original Medicare. You pay a monthly premium to a private insurer, and that insurer covers the cost-sharing gaps that Medicare leaves behind. Plan G is the most popular option in NC right now, and honestly, for most healthy 65-year-olds, it's a solid default. You pay your $283 Part B deductible once a year and then essentially have $0 cost-sharing for covered services after that.
+Medigap (also called Medicare Supplement Insurance) works alongside Original Medicare. You pay a monthly premium to a private insurer, and that insurer covers the cost-sharing gaps that Medicare leaves behind. Plan G is the most popular option in NC right now, and honestly, for most healthy 65-year-olds, it's a solid default. You pay your $292 Part B deductible once a year and then essentially have $0 cost-sharing for covered services after that.
 
 Plan N costs less per month but charges copays at the doctor's office (up to $20) and in the ER (up to $50 if not admitted). For someone who rarely sees specialists, Plan N can save $400 to $600 per year in premiums with minimal extra out-of-pocket. Defaulting to Plan G without doing that math is an easy mistake, especially for a very healthy person. Add up what you would pay in copays in a typical year, then compare that total to the premium gap between the two plans. If the premium savings are larger, Plan N wins. The right answer depends on how often you use care.
 
@@ -88,6 +88,8 @@ Telehealth access matters more in rural NC than almost anywhere else in the stat
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Medicare enrollment data, plan availability, and 2026 premium figures referenced throughout.
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare): Official tool for comparing Part D and Medicare Advantage plans by zip code and prescription list.
 - [NC SHIP (State Health Insurance Assistance Program)](https://www.shiphelp.org/): North Carolina's free Medicare counseling program; source for county-level plan network insights.

@@ -24,13 +24,14 @@ faqs:
     a: "Usually not. People with full Medicaid, QMB, SLMB or QI get it automatically. Medicare.gov doesn't list it as part of QDWI, so apply for it if that's your program."
   - q: "What happens if my income goes up?"
     a: "You may move from one program to another or lose eligibility. Report changes to your state promptly, and ask a SHIP counselor what coverage options you'd have next."
+lastmod: 2026-12-27T00:56:46Z
 ---
 
 Yes, you can have Medicare and Medicaid at the same time, and if you do, Medicaid often pays your Medicare premiums, deductibles, and copays. People in this situation are called "dual eligible." The details depend on your income, your assets, and your state, which is why two neighbors with similar finances can end up with different help.
 
 The part that trips people up is that "dual eligible" isn't one thing. It's a family of programs, each with its own income limits and its own level of help. Knowing which one you fit tells you what you're owed and what to ask for.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Dual eligible means enrolled in both Medicare and Medicaid; Medicaid can cover Medicare costs.</li><li style="margin:5px 0">Medicare Savings Programs can pay your Part B premium, which is $202.90 a month in 2026.</li><li style="margin:5px 0">Qualifying for Extra Help with drug costs is automatic if you have full Medicaid.</li><li style="margin:5px 0">Rules and limits vary by state, so apply through your state Medicaid office.</li><li style="margin:5px 0">People with Medicaid or Extra Help can make certain drug plan changes once a calendar month.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Dual eligible means enrolled in both Medicare and Medicaid; Medicaid can cover Medicare costs.</li><li style="margin:5px 0">Medicare Savings Programs can pay your Part B premium, which is $209.40 a month in 2027.</li><li style="margin:5px 0">Qualifying for Extra Help with drug costs is automatic if you have full Medicaid.</li><li style="margin:5px 0">Rules and limits vary by state, so apply through your state Medicaid office.</li><li style="margin:5px 0">People with Medicaid or Extra Help can make certain drug plan changes once a calendar month.</li></ul></div>
 
 ## Two kinds of dual eligible
 
@@ -49,17 +50,17 @@ Income and asset limits change every year and some states loosen or drop the ass
 
 ## Why the Part B premium matters
 
-In 2026 the standard Part B premium is $202.90 a month, and the Part B deductible is $283. That's real money on a fixed income. With an MSP, your state pays the premium, and the amount usually stops being taken out of your [Social Security](/medicare-and-social-security/) check.
+In 2027 the standard Part B premium is $209.40 a month, and the Part B deductible is $292. That's real money on a fixed income. With an MSP, your state pays the premium, and the amount usually stops being taken out of your [Social Security](/medicare-and-social-security/) check.
 
-**Example:** Suppose you qualify for SLMB and you'd otherwise pay the standard $202.90 monthly Part B premium. Over 12 months, that's $202.90 × 12 = $2,434.80 that the state covers instead of you. (This assumes you owe the standard premium and the benefit lasts the full year. Your own result depends on your state and your income.)
+**Example:** Suppose you qualify for SLMB and you'd otherwise pay the standard $209.40 monthly Part B premium. Over 12 months, that's $209.40 × 12 = $2,512.80 that the state covers instead of you. (This assumes you owe the standard premium and the benefit lasts the full year. Your own result depends on your state and your income.)
 
 QMB deserves special attention. If you have it, providers who accept Medicare generally aren't allowed to bill you for [Medicare cost sharing](/medicare-cost-sharing-explained/) at all. If you get a bill for a copay or deductible, don't just pay it. Tell the provider you have QMB, and call 1-800-MEDICARE if the billing continues.
 
 ## Extra Help comes along with it
 
-If you have [full Medicaid](https://www.medicare.gov/basics/costs/help/medicaid), QMB, SLMB or QI, you automatically get [Extra Help](/medicare-extra-help-by-state/), also called the Part D Low-Income Subsidy. It lowers your drug plan premium, your deductible, and your prescription copays. With QMB, SLMB or QI, you'll [pay no more than $12.65 in 2026](https://www.medicare.gov/basics/costs/help/medicare-savings-programs) for each drug your plan covers. Medicare.gov doesn't list Extra Help as part of QDWI, so apply for it separately if that's your program.
+If you have [full Medicaid](https://www.medicare.gov/basics/costs/help/medicaid), QMB, SLMB or QI, you automatically get [Extra Help](/medicare-extra-help-by-state/), also called the Part D Low-Income Subsidy. It lowers your drug plan premium, your deductible, and your prescription copays. With QMB, SLMB or QI, you'll [pay no more than $14.40 in 2027](https://www.medicare.gov/basics/costs/help/drug-costs) for each drug your plan covers. Medicare.gov doesn't list Extra Help as part of QDWI, so apply for it separately if that's your program.
 
-For everyone else in 2026, Part D has a $2,100 out-of-pocket cap and a deductible of up to $615. Extra Help lowers what you pay before you reach that cap.
+For everyone else in 2027, Part D has a $2,400 out-of-pocket cap and a deductible of up to $700. Extra Help lowers what you pay before you reach that cap.
 
 ## How to apply
 
@@ -93,6 +94,9 @@ You also don't have to wait for fall open enrollment to make some changes. With 
 
 ## Sources
 
+- [Medicare.gov, Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs): 2027 Extra Help copays, and the income and resource limits
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov, "Programs that help pay Medicare costs"](https://www.medicare.gov/basics/costs/help/medicare-savings-programs): Official description of QMB, SLMB, QI, and QDWI.
 - [Medicare.gov, "Medicaid"](https://www.medicare.gov/basics/costs/help/medicaid): Which program pays first, and how drug coverage works when you have both.
 - [Medicare.gov, "Special Enrollment Periods"](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods): When people with Medicaid or Extra Help can change plans.

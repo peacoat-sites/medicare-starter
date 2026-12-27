@@ -16,7 +16,7 @@ faqs:
  - q: "What's the single most important cost number to compare between Medicare plans?"
    a: "Your estimated total annual cost, not your monthly premium. Medicare's Plan Finder calculates this for you using your specific drugs and usage patterns. Add the out-of-pocket maximum to your annual premiums to see your worst-case scenario, and compare that figure across plans."
  - q: "Is a $0 premium Medicare Advantage plan ever actually free?"
-   a: "No. You still pay your Part B premium (in 2026, that's $202.90 per month for most people), plus copays, coinsurance, and potentially deductibles when you use care. The $0 refers only to the plan's additional monthly premium on top of Part B."
+   a: "No. You still pay your Part B premium (in 2027, that's $209.40 per month for most people), plus copays, coinsurance, and potentially deductibles when you use care. The $0 refers only to the plan's additional monthly premium on top of Part B."
  - q: "Can I switch Medicare plans if my costs turn out to be higher than expected?"
    a: "Yes, during certain windows. The Annual Enrollment Period (AEP) runs October 15 through December 7 each year and lets you switch plans effective January 1. There's also a Medicare Advantage Open Enrollment Period from January 1 through March 31 that allows one switch. Outside those windows, your options are more limited unless you qualify for a Special Enrollment Period."
  - q: "Do Medicare Advantage plans really cover dental and vision?"
@@ -25,10 +25,10 @@ faqs:
    a: "An independent broker who works with multiple carriers can be helpful, and their services are typically free to you (they're paid by commissions from the plans). The key word is 'independent.' A captive agent who sells only one company's plans can't give you a full comparison. For a truly unbiased perspective, pair a broker with a SHIP counselor consultation."
  - q: "What do I need on hand to compare Medicare plans?"
    a: "Have your ZIP code, a list of your medications with dosage and frequency, your preferred pharmacy, and the names of your doctors. These let the Medicare.gov Plan Finder estimate total yearly costs and let you check networks and formularies."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 ---
 
-**A Medicare plan comparison should rank plans by total estimated annual cost, not monthly premium, and the right choice depends on your health, medications, and doctors.** Original Medicare has no out-of-pocket maximum, while Medicare Advantage plans cap yearly spending (as high as $9,250 in-network in 2026). A $0-premium plan can cost more than a higher-premium plan in a bad year, though for a healthy person the reverse can be true.
+**A Medicare plan comparison should rank plans by total estimated annual cost, not monthly premium, and the right choice depends on your health, medications, and doctors.** Original Medicare has no out-of-pocket maximum, while Medicare Advantage plans cap yearly spending (as high as $9,850 in-network in 2027). A $0-premium plan can cost more than a higher-premium plan in a bad year, though for a healthy person the reverse can be true.
 
 The rest of the article covers the cost numbers to compare, how to use the Medicare.gov Plan Finder and model both a typical year and a bad year, and a worked example. It also covers easily forgotten costs such as networks and dental coverage, and where to get free help from SHIP counselors.
 
@@ -36,13 +36,13 @@ The rest of the article covers the cost numbers to compare, how to use the Medic
 
 Before you can compare anything, you need to understand what you're comparing. Medicare has four basic parts: Part A (hospital insurance), Part B (medical insurance), Part C (Medicare Advantage, which bundles A, B, and often D together), and Part D (prescription drug coverage). Most people face a choice between Original Medicare (Parts A and B, often paired with a Medigap supplement and a [Part D plan](/how-much-does-medicare-cost-per-month/)) and Medicare Advantage (Part C).
 
-Here's the cost structure fact that surprises many people: Original Medicare, on its own, has no [out-of-pocket maximum](/does-medicare-cover-100-percent/). None. A catastrophic illness could leave you facing very large bills in a bad year. Medicare Advantage plans, by contrast, are required to cap your annual out-of-pocket spending. In 2026, that cap can be as high as $9,250 for in-network services, but many plans set it lower.
+Here's the cost structure fact that surprises many people: Original Medicare, on its own, has no [out-of-pocket maximum](/does-medicare-cover-100-percent/). None. A catastrophic illness could leave you facing very large bills in a bad year. Medicare Advantage plans, by contrast, are required to cap your annual out-of-pocket spending. In 2027, that cap can be as high as $9,850 for in-network services, but many plans set it lower.
 
 The numbers you absolutely must compare across any plans you're considering:
 
 **Monthly premium.** Yes, this matters. But weight it against everything else.
 
-**Deductibles.** Part A has a per-benefit-period deductible (in 2026, that's $1,736). Part B has an annual deductible of $283. Medicare Advantage plans often have their own separate deductibles, and they vary wildly.
+**Deductibles.** Part A has a per-benefit-period deductible (in 2027, that's $1,776). Part B has an annual deductible of $292. Medicare Advantage plans often have their own separate deductibles, and they vary wildly.
 
 **Copays and coinsurance.** This is where the real money hides. A plan with a $0 premium might charge you a $45 specialist copay every visit. If you see four specialists a month, that's $2,160 a year in copays alone.
 
@@ -67,7 +67,7 @@ A simple way to compare, using only the steps above:
 1. **Pick the plan types to compare.** Original Medicare (often with a Medigap supplement and a Part D plan) versus Medicare Advantage.
 2. **Enter your details in the Plan Finder at Medicare.gov.** Add your ZIP code, each drug (name, dosage, frequency), and your pharmacy. Rank plans by the total estimated annual cost it shows.
 3. **Check the formulary.** Two plans with the same premium can price the same drug very differently.
-4. **Model a bad year.** Add each plan's out-of-pocket maximum to its annual premiums. Original Medicare alone has no cap, while Medicare Advantage plans cap in-network spending (as high as $9,250 in 2026).
+4. **Model a bad year.** Add each plan's out-of-pocket maximum to its annual premiums. Original Medicare alone has no cap, while Medicare Advantage plans cap in-network spending (as high as $9,850 in 2027).
 5. **Check the network.** Confirm your doctors and specialists are in-network before choosing a Medicare Advantage plan.
 6. **Review dental, vision, and hearing limits.** Read the fine print on what is actually covered.
 
@@ -79,9 +79,9 @@ For free, unbiased help, a SHIP counselor can walk through the same comparison u
 | --- | --- | --- |
 | Monthly Premium | $235 ($198 Medigap + $37 Part D) | $0 |
 | Annual Premium Cost | $2,820 | $0 |
-| Typical Year Out-of-Pocket (excluding premiums) | ~$283 (Part B deductible; Plan G covers most other costs) | Varies; heavy specialist use can push this toward the $7,900 max |
+| Typical Year Out-of-Pocket (excluding premiums) | ~$292 (Part B deductible; Plan G covers most other costs) | Varies; heavy specialist use can push this toward the $7,900 max |
 | Out-of-Pocket Maximum | N/A (Plan G covers costs) | $7,900 |
-| Worst-Case Annual Cost | ~$3,103 | ~$7,900 |
+| Worst-Case Annual Cost | ~$3,112 | ~$7,900 |
 
 This is the step most comparison articles gloss over, so the details here are specific.
 
@@ -91,7 +91,7 @@ One more step the Plan Finder won't fully handle: modeling a bad year.
 
 Look at the plan's out-of-pocket maximum and ask yourself: if I hit that number this year, what does my total annual cost look like? Add the out-of-pocket max to your annual premiums. That's your worst-case cost under that plan. Compare that number across your finalist plans. Sometimes a plan with a higher monthly premium is dramatically cheaper in a bad year because its out-of-pocket cap is $2,000 lower.
 
-For example, suppose someone who sees specialists often is comparing a $0-premium Medicare Advantage plan that has a $7,900 out-of-pocket maximum with Original Medicare plus a Plan G Medigap policy ($198/month) and a Part D plan ($37/month). The second option would cost $2,820 a year in premiums, or about $3,103 with the $283 Part B deductible, before drug costs. A bad year on the Advantage plan could reach $7,900. Someone who rarely needs care, however, might pay far less with the Advantage plan, as long as its network restrictions are acceptable.
+For example, suppose someone who sees specialists often is comparing a $0-premium Medicare Advantage plan that has a $7,900 out-of-pocket maximum with Original Medicare plus a Plan G Medigap policy ($198/month) and a Part D plan ($37/month). The second option would cost $2,820 a year in premiums, or about $3,112 with the $292 Part B deductible, before drug costs. A bad year on the Advantage plan could reach $7,900. Someone who rarely needs care, however, might pay far less with the Advantage plan, as long as its network restrictions are acceptable.
 
 The same plan types can lead to completely different right answers. This is why blanket advice is useless here.
 
@@ -127,6 +127,8 @@ The real cost of a Medicare plan isn't a number you'll see advertised anywhere. 
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov Plan Finder](https://www.medicare.gov/): Official federal tool for comparing Medicare Advantage and Part D plan costs by ZIP code, drug list, and pharmacy.
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): Directory of free, unbiased Medicare counseling services in every state.
 - [KFF: Medicare Research and Data](https://www.kff.org/topic/medicare/): Ongoing KFF research and analysis on Medicare, including Medicare Advantage and benefit design.

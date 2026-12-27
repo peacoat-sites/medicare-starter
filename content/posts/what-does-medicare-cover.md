@@ -23,7 +23,7 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 Your Medicare card shows up in the mail around your 65th birthday, and you're holding it thinking: "Okay, but what exactly does this cover?" It's a common question. People paid into Medicare their whole working lives and still don't know what they're actually entitled to. The honest answer is that Medicare covers quite a lot, but it also has gaps that catch people off guard. Here's what you need to know.
 
@@ -78,7 +78,7 @@ If you take multiple prescriptions, comparing Part D plans before open enrollmen
 | Provider choice | Any provider accepting Medicare nationwide | Usually a network of providers |
 | Referrals needed | Generally not required | Often required (HMO plans) |
 | Part D coverage | Standalone plan required | Often included |
-| Out-of-pocket maximum | None (Parts A & B alone) | Yes, capped annually ($9,250 in-network maximum in 2026) |
+| Out-of-pocket maximum | None (Parts A & B alone) | Yes, capped annually ($9,850 in-network maximum in 2027) |
 | Coverage outside network | Yes | Limited or none |
 
 Medicare Advantage plans, or Part C, are a different way to get Medicare benefits. Instead of Parts A and B from the federal government, you get them bundled through a private insurer.
@@ -119,6 +119,7 @@ Medicare is a powerful safety net. Once you understand how it works, you can mak
 
 ## Sources & References
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
 - [Medicare.gov, What Medicare Covers](https://www.medicare.gov/what-medicare-covers), Official overview of Part A, Part B, and covered services
 - [CMS.gov, Medicare Benefits](https://www.cms.gov/Medicare/Medicare), Federal agency source on Medicare program structure and coverage
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/), Confirms SHIP program for Medicare counseling assistance

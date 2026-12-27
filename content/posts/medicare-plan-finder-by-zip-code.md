@@ -23,7 +23,7 @@ faqs:
    a: "They're estimates based on standard pricing and your pharmacy selection, so treat them as a useful comparison tool rather than a guaranteed figure. Prices can vary based on your specific pharmacy's contract with the plan, manufacturer rebates, and whether you use mail order. The estimates are most useful when you're comparing plans side by side, not as a precise prediction of what you'll pay."
  - q: "When should I use the Plan Finder, and how often?"
    a: "At minimum, run a fresh comparison every October during the Annual Enrollment Period (October 15 to December 7). Plans change their premiums, drug formularies, and networks every year, and a plan that was the best fit for you two years ago may not be today. If you have a major change in medications or health needs during the year, it's worth checking your options again, though your ability to switch outside of AEP depends on whether you qualify for a Special Enrollment Period (SEP)."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 
 If you're sitting with a stack of Medicare mail feeling uncertain about a decision, you're not alone and you're not behind. This stuff is complicated, and the fact that you're looking it up means you're already doing the right thing.
@@ -66,7 +66,7 @@ The plan comparison page can feel overwhelming. Here's a simple way to cut throu
 
 First, filter by plan type. If you have a trusted specialist or a specific hospital you want to keep, HMO plans are riskier because they generally require referrals and won't cover out-of-network care except in emergencies. A PPO (Preferred Provider Organization) gives you more flexibility. Filter to PPO if that matters to you.
 
-Second, look at the out-of-pocket maximum. Under Medicare Advantage, federal rules cap how much you can pay out of pocket each year for covered services. In 2026, the in-network maximum can be as high as $9,250, and many plans set lower limits. The lower the cap, the more protection you have if something major happens. A plan with a $0 premium and an $8,000 out-of-pocket maximum is a gamble if you have significant health needs.
+Second, look at the out-of-pocket maximum. Under Medicare Advantage, federal rules cap how much you can pay out of pocket each year for covered services. In 2027, the in-network maximum can be as high as $9,850, and many plans set lower limits. The lower the cap, the more protection you have if something major happens. A plan with a $0 premium and an $8,000 out-of-pocket maximum is a gamble if you have significant health needs.
 
 Third, check the star rating, but don't worship it. Medicare rates MA and Part D plans on a one-to-five star scale covering things like customer service, accuracy of drug pricing information, and how well the plan manages chronic conditions. As of June 2026, CMS (the Centers for Medicare and Medicaid Services) has continued emphasizing star ratings as a quality indicator, but plans shift ratings year to year, and a plan that earned four stars last year might be sitting at three this year. Use it as a tiebreaker, not a deciding factor.
 
@@ -78,7 +78,7 @@ If you're keeping Original Medicare and adding a stand-alone Part D drug plan, t
 
 You can choose any stand-alone Part D plan regardless of where you got your Medigap coverage. They're completely separate. Your Medigap plan has nothing to do with which Part D plan you pick.
 
-When comparing Part D plans, watch for three numbers: the monthly premium, the annual deductible, and the drug tier your medications fall into. A plan with a $12-a-month premium might have a $615 deductible (the standard maximum deductible, which CMS adjusts each year) that applies before your drug benefits kick in. A plan with a $35 monthly premium might waive the deductible entirely. Do the math before you assume cheaper is better.
+When comparing Part D plans, watch for three numbers: the monthly premium, the annual deductible, and the drug tier your medications fall into. A plan with a $12-a-month premium might have a $700 deductible (the standard maximum deductible, which CMS adjusts each year) that applies before your drug benefits kick in. A plan with a $35 monthly premium might waive the deductible entirely. Do the math before you assume cheaper is better.
 
 For example, suppose someone takes two brand-name medications and is comparing a plan with a $14 monthly premium against one with a $31 monthly premium. The second plan would cost $204 more in premiums over a year, but if it had better pricing on one of those drugs and cut drug costs by more than $204, it would be the cheaper choice overall. The Plan Finder's drug cost comparison is designed to show that difference.
 
@@ -96,6 +96,8 @@ And finally: the tool is updated continuously, but if you're searching in the sp
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare): Official CMS tool for comparing Medicare Advantage and Part D plans by zip code
 - [AARP Medicare Resource Center](https://www.aarp.org/health/medicare-insurance/): Consumer guides on understanding Medicare plan types, Medigap, and enrollment periods
 - [KFF, Medicare Advantage Plan Availability Varies Widely by County for 2027](https://www.kff.org/medicare/medicare-advantage-plan-availability-varies-widely-by-county-for-2027/): KFF analysis of Medicare Advantage plan availability by county.

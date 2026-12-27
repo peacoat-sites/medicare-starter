@@ -16,14 +16,14 @@ faqs:
  - q: "Can I have more than one Part D plan at the same time?"
    a: "No. You can only be enrolled in one Part D plan at a time. If you join a new plan during Open Enrollment, the new plan automatically replaces your old one on January 1st."
  - q: "What happens if I don't sign up for Part D when I'm first eligible?"
-   a: "You'll face a late enrollment penalty. It's calculated as 1% of the national base beneficiary premium multiplied by every month you went without creditable drug coverage, and it gets added permanently to your premium for as long as you have Part D. The national base premium changes annually; in 2026 it's $38.99. It adds up. The only exception is if you had other creditable coverage, like through an employer or union plan."
+   a: "You'll face a late enrollment penalty. It's calculated as 1% of the national base beneficiary premium multiplied by every month you went without creditable drug coverage, and it gets added permanently to your premium for as long as you have Part D. The national base premium changes annually; in 2027 it's $41.33. It adds up. The only exception is if you had other creditable coverage, like through an employer or union plan."
  - q: "Do I need Part D if I'm on Medicare Advantage?"
    a: "Maybe not separately. Most Medicare Advantage plans (Part C) include built-in drug coverage that functions like Part D. Before enrolling in a standalone Part D plan, confirm whether your Medicare Advantage plan already includes drug coverage. If it does, enrolling separately in Part D could actually trigger a disenrollment from your Advantage plan."
  - q: "My drug isn't on the plan's formulary. What should I do?"
    a: "You have a few options. First, ask your doctor about a therapeutically equivalent alternative that is covered. Second, file a formulary exception request with the plan, supported by a letter from your doctor explaining medical necessity. Third, check whether another plan in your area covers your drug at a better tier before you lock in during Open Enrollment."
  - q: "Is a $0 premium Part D plan always a bad deal?"
    a: "Not always, but often. A $0 premium plan can work well if you take only generics that sit at Tier 1 or 2 on that plan's formulary, and if your preferred pharmacy is in-network. The danger is assuming a $0 premium means low costs overall. Run the numbers through the Medicare Plan Finder with your actual drugs before assuming it's a deal."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 
 Most people spend more time picking a Netflix subscription than they do choosing their Medicare Part D drug plan. This mistake can cost hundreds of dollars a year, sometimes over a thousand, and it's entirely avoidable.
@@ -45,16 +45,16 @@ What Part D doesn't cover: most over-the-counter medications, vitamins, and cosm
 | Component | Details |
 | --- | --- |
 | Monthly Premium | Amount you pay every month regardless of prescription fills |
-| Deductible | Amount you pay before coverage kicks in (up to $615 for standard Part D plans in 2026) |
+| Deductible | Amount you pay before coverage kicks in (up to $700 for standard Part D plans in 2027) |
 | Copays/Coinsurance | Per-prescription costs based on drug tier |
 | Pharmacy Network | In-network vs. out-of-network pharmacy costs |
-| Annual Out-of-Pocket Cap | $2,100 maximum in 2026 (the cap started at $2,000 in 2025 under the Inflation Reduction Act) |
+| Annual Out-of-Pocket Cap | $2,400 maximum in 2027 (the cap started at $2,000 in 2025 under the Inflation Reduction Act) |
 
 Most people look at the monthly premium and stop there. Don't.
 
-The true out-of-pocket cost of a Part D plan comes from four pieces working together: the premium (what you pay every month regardless of whether you fill a prescription), the deductible (what you pay before coverage kicks in, currently up to $615 for standard Part D plans in 2026), your copays or coinsurance on each prescription, and the pharmacy network (because getting your drug at an out-of-network pharmacy can blow up your costs fast).
+The true out-of-pocket cost of a Part D plan comes from four pieces working together: the premium (what you pay every month regardless of whether you fill a prescription), the deductible (what you pay before coverage kicks in, up to $700 for standard Part D plans in 2027), your copays or coinsurance on each prescription, and the pharmacy network (because getting your drug at an out-of-network pharmacy can blow up your costs fast).
 
-There's one more thing to understand this year: the [$2,000 out-of-pocket cap](/medicare-2000-out-of-pocket-cap-drugs/). Starting in 2025, the Inflation Reduction Act capped what Medicare Part D enrollees pay out-of-pocket annually, beginning at $2,000 that first year and rising to $2,100 in 2026. That's a significant protection, especially for people on expensive specialty drugs. If you're paying more than $2,100 in covered drug costs in a calendar year, something is wrong. Check your plan.
+There's one more thing to understand this year: the [$2,000 out-of-pocket cap](/medicare-2000-out-of-pocket-cap-drugs/). Starting in 2025, the Inflation Reduction Act capped what Medicare Part D enrollees pay out-of-pocket annually, beginning at $2,000 that first year and rising to $2,400 in 2027. That's a significant protection, especially for people on expensive specialty drugs. If you're paying more than $2,400 in covered drug costs in a calendar year, something is wrong. Check your plan.
 
 It's easy to fixate on a $12/month premium plan and end up paying $80 per refill because the drug sits at Tier 4. Say you take one brand-name drug each month. A plan with a $45 premium that covers it at Tier 2 for a $15 copay costs $60 a month in total, while the $12 premium plan costs $92. These figures are only an example, but the pattern is real: a low premium can hide a high drug cost. Do the math on your specific drugs, not on the sticker price.
 
@@ -88,7 +88,7 @@ That said, mail-order doesn't work well for medications you take short-term, any
 
 ## The Extra Help Program (Low Income Subsidy): Most People Who Qualify Don't Know They Do
 
-If your income is at or below roughly 150% of the federal poverty level, you may qualify for Extra Help, officially called the Low Income Subsidy (LIS). This is a federal program that dramatically reduces your Part D costs: lower or eliminated premiums, reduced deductibles, and very small copays (up to $5.10 for generics and $12.65 for brand-name drugs in 2026).
+If your income is at or below roughly 150% of the federal poverty level, you may qualify for Extra Help, officially called the Low Income Subsidy (LIS). This is a federal program that dramatically reduces your Part D costs: lower or eliminated premiums, reduced deductibles, and very small copays (up to $5.80 for generics and $14.40 for brand-name drugs in 2027).
 
 Millions of people qualify and haven't applied. The Social Security Administration handles applications at ssa.gov/extrahelp, and it takes about 30 minutes. This is one of those cases where the general advice is: if there's any chance of qualifying, just apply. The worst outcome is a denial letter.
 
@@ -112,6 +112,8 @@ The single most important thing you can do is run your own drugs through Medicar
 
 ## Sources and References
 
+- [Medicare.gov, Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs): 2027 Extra Help copays, and the income and resource limits
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 The prescription-drug details here draw on official and independent references:
 
 - [National Council on Aging (NCOA)](https://www.ncoa.org/)

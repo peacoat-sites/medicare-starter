@@ -23,7 +23,7 @@ faqs:
    a: "More than most people realize. Some states cover additional benefits, have higher income limits, or have eliminated the asset test entirely. The federal rules are a floor, not a ceiling. A SHIP counselor in your state will know exactly what your state offers beyond the federal minimum."
  - q: "If I qualify for QMB, can providers still send me to collections for Medicare cost-sharing?"
    a: "They shouldn't, and you have recourse if they do. QMB prohibits providers from billing you for Medicare cost-sharing. If you receive a bill or a collections notice for charges QMB should have covered, contact your State Medicaid office and file a complaint. You can also call 1-800-MEDICARE. Don't just pay it because the bill showed up."
-lastmod: 2026-12-22T15:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 ---
 
 Consider a woman who has paid her Medicare [Part B premium](/medicare-part-b-premium/) every month for two years, dutifully, right out of her Social Security check. What she didn't know was that she qualified for a program that would have covered that premium entirely. That's about $3,000 she paid out-of-pocket that she didn't have to. The program existed. She just didn't know to ask.
@@ -36,7 +36,7 @@ MSPs are state-administered programs funded jointly by states and the federal go
 
 The **Qualified Medicare Beneficiary (QMB)** program is the most comprehensive. It covers your Part A premium (if you have one), your Part B premium, and your deductibles, copays, and coinsurance across both parts. If you're enrolled in QMB, Medicare providers are actually prohibited by federal law from billing you for cost-sharing. Not just supposed to not bill you. Prohibited. Some people enrolled in QMB still receive bills from providers who aren't aware of or don't follow this rule. You can push back on those.
 
-The **Specified Low-Income Medicare Beneficiary (SLMB)** program does one thing: it pays your Part B premium. That's $202.90 a month in 2026, which adds up to more than $2,400 a year no longer deducted from your Social Security payment.
+The **Specified Low-Income Medicare Beneficiary (SLMB)** program does one thing: it pays your Part B premium. That's $209.40 a month in 2027, which adds up to more than $2,500 a year no longer deducted from your Social Security payment.
 
 **Qualifying Individual (QI)** does the same thing as SLMB, just at a slightly higher income level. The catch with QI is that it's funded through annual congressional appropriations, which means slots can run out. Apply early in the year if you think you might qualify here.
 
@@ -47,7 +47,7 @@ The fourth, **Qualified Disabled and Working Individuals (QDWI)**, is narrow. It
 | Program | Primary Benefit | Income Level | Best For |
 | --- | --- | --- | --- |
 | Qualified Medicare Beneficiary (QMB) | Covers Part A premium, Part B premium, deductibles, copays, coinsurance | Up to $1,350/month single, $1,824 married | Comprehensive cost-sharing coverage |
-| Specified Low-Income Medicare Beneficiary (SLMB) | Covers Part B premium (~$202.90/month) | Up to $1,616/month single, $2,184 married | Premium assistance only |
+| Specified Low-Income Medicare Beneficiary (SLMB) | Covers Part B premium (~$209.40/month) | Up to $1,616/month single, $2,184 married | Premium assistance only |
 | Qualifying Individual (QI) | Covers Part B premium | Up to $1,816/month single, $2,455 married | Premium assistance; funding subject to appropriations |
 | Qualified Disabled and Working Individuals (QDWI) | Covers Part A premium | Up to $5,405/month single, $7,299 married | Disabled individuals who lost Medicare due to work |
 
@@ -73,7 +73,7 @@ One underused resource here is your local [State Health Insurance Assistance Pro
 
 ## The Part D Connection (Extra Help)
 
-If you qualify for QMB, SLMB, or QI, you automatically qualify for Extra Help, which is Medicare's Low Income Subsidy (LIS) for Part D prescription drug costs, because people in a Medicare Savings Program get full Extra Help. Extra Help can reduce or eliminate your Part D premiums and lower your drug copays to a few dollars per prescription (in 2026, up to $5.10 for generics and $12.65 for brand-name drugs). The old coverage gap, sometimes called the donut hole, no longer exists, and Part D now has a $2,100 annual out-of-pocket cap in 2026.
+If you qualify for QMB, SLMB, or QI, you automatically qualify for Extra Help, which is Medicare's Low Income Subsidy (LIS) for Part D prescription drug costs, because people in a Medicare Savings Program get full Extra Help. Extra Help can reduce or eliminate your Part D premiums and lower your drug copays to a few dollars per prescription (in 2027, up to $5.80 for generics and $14.40 for brand-name drugs). The old coverage gap, sometimes called the donut hole, no longer exists, and Part D now has a $2,400 annual out-of-pocket cap in 2027.
 
 The value of Extra Help is substantial. How much you save depends on the medications you take. If you're enrolled in an MSP, Social Security is supposed to automatically enroll you in Extra Help. But confirm it happened. The automatic enrollment occasionally misses people, so a phone call to Social Security (1-800-772-1213) can verify your status.
 
@@ -103,6 +103,9 @@ The woman in that example, who spent two years paying a premium she didn't owe, 
 
 ## Sources
 
+- [Medicare.gov, Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs): 2027 Extra Help copays, and the income and resource limits
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov: Medicare Savings Programs, 2026 limits](https://www.medicare.gov/basics/costs/help/medicare-savings-programs)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)

@@ -23,7 +23,7 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 Many people who qualify for Extra Help with Medicare drug costs never apply.
 
@@ -35,7 +35,7 @@ If you're paying more for prescriptions than feels right, or if someone in your 
 
 Extra Help is a federal program run by the Social Security Administration (SSA) that helps people with Medicare pay for Part D prescription drug coverage. Part D covers medications. Without it, you're paying your plan's full premium, deductible, and copays out of pocket. With Extra Help, the federal government covers a significant portion of those costs.
 
-Here's what that actually means. In 2026, people who qualify for full Extra Help pay no more than $5.10 for generic drugs and $12.65 for brand-name drugs per prescription. No premium. No deductible. For someone taking four or five medications a month, that's hundreds of dollars in savings. For someone managing diabetes or heart disease, it can be far more.
+Here's what that actually means. In 2027, people who qualify for full Extra Help pay no more than $5.80 for generic drugs and $14.40 for brand-name drugs per prescription. No premium. No deductible. For someone taking four or five medications a month, that's hundreds of dollars in savings. For someone managing diabetes or heart disease, it can be far more.
 
 You might wonder if this is different from Medicaid. It is. Extra Help covers specifically Medicare Part D costs. Medicaid is separate. Some people qualify for both, and that overlap is actually one of the automatic pathways into Extra Help, which is explained below.
 
@@ -57,8 +57,8 @@ But here's what changes by state: whether your state has expanded the program, w
 | --- | --- | --- |
 | 2026 Income Limit (approx.) | $23,940 | $32,460 |
 | 2026 Resource Limit | $18,090 | $36,100 |
-| Generic Drug Copay (Full Extra Help) | $5.10 | $5.10 |
-| Brand-Name Drug Copay (Full Extra Help) | $12.65 | $12.65 |
+| Generic Drug Copay in 2027 (Full Extra Help) | $5.80 | $5.80 |
+| Brand-Name Drug Copay in 2027 (Full Extra Help) | $14.40 | $14.40 |
 
 The 2026 income limit for Extra Help is about $23,940 for a single person and $32,460 for a married couple. Resource limits are $18,090 for an individual and $36,100 for a couple, which include $1,500 per person for burial expenses. These numbers adjust each year, so always verify at ssa.gov or Medicare.gov before you apply.
 
@@ -98,6 +98,7 @@ Many eligible people leave help on the table, not because they don't need it, bu
 
 ## Sources
 
+- [Medicare.gov, Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs): 2027 Extra Help copays, and the income and resource limits
 - [AARP Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 - [plan comparison tool](https://www.medicare.gov/plan-compare/)

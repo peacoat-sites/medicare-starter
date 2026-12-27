@@ -23,7 +23,7 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 You just turned 65. Your kitchen table is buried under Medicare mailers. Every single one mentions "Medicare Advantage." Your neighbor loves hers. Your brother-in-law won't touch one. And you're wondering if Medicare Part C is some secret fourth option or just corporate jargon for something you already understand.
 
@@ -65,9 +65,9 @@ Most people do fine starting with an HMO if their current doctors are in-network
 
 ## Costs: What You'll Actually Pay
 
-This is where the real story emerges. Medicare Advantage plans often advertise $0 premiums, and some truly have no additional monthly cost beyond your Part B premium ($202.90 per month in 2026 for most people). But premium is just the opening act.
+This is where the real story emerges. Medicare Advantage plans often advertise $0 premiums, and some truly have no additional monthly cost beyond your Part B premium ($209.40 per month in 2027 for most people). But premium is just the opening act.
 
-Every Medicare Advantage plan has an out-of-pocket maximum, a yearly cap on what you can spend on covered services. Original Medicare has no such cap, which is why many people in Original Medicare also buy a [Medigap (Medicare Supplement) plan](/what-medicare-does-not-cover/) to cover those endless costs. In Medicare Advantage, the cap is required by law. In 2026, it can't exceed $9,250 for in-network services (or $13,900 combined in- and out-of-network), though most plans set it lower.
+Every Medicare Advantage plan has an out-of-pocket maximum, a yearly cap on what you can spend on covered services. Original Medicare has no such cap, which is why many people in Original Medicare also buy a [Medigap (Medicare Supplement) plan](/what-medicare-does-not-cover/) to cover those endless costs. In Medicare Advantage, the cap is required by law. In 2027, it can't exceed $9,850 for in-network services (or $14,800 combined in- and out-of-network), though most plans set it lower.
 
 Beyond the premium and cap come copays and coinsurance. Maybe $10 for a primary care visit, $40 for a specialist, a percentage of hospital costs. These shift wildly by plan and location.
 
@@ -98,7 +98,7 @@ You can enroll during specific windows only. Here's the timeline:
 | Who pays your claims | Federal government | Private insurer approved by Medicare |
 | Network restrictions | See any Medicare-approved provider nationwide | Usually limited to plan network |
 | Referrals required | No | Often yes (HMOs) |
-| Out-of-pocket maximum | None | Required by law (up to $9,250 in 2026) |
+| Out-of-pocket maximum | None | Required by law (up to $9,850 in 2027) |
 | Extra benefits (dental, vision, hearing) | Not covered | Often included |
 | Drug coverage | Not included (need separate Part D) | Usually included |
 | Monthly premium | Part B premium only | Part B premium plus plan premium (often $0) |
@@ -126,6 +126,8 @@ The choice between Medicare Advantage and Original Medicare is deeply personal. 
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov)
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)

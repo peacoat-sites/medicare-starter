@@ -1,7 +1,7 @@
 ---
 title: "Medicare Annual Notice of Change: What You Need to Know"
 date: 2026-11-22T21:51:46.177435+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 draft: false
 description: "Learn what Medicare's Annual Notice of Change means for your coverage, costs, and plan options. Key deadlines and next steps explained."
 image: "/img/heroes/8424515.jpg"
@@ -81,7 +81,7 @@ Here's a simple framework for comparing your current plan's changes against alte
 | Out-of-pocket maximum | The most you'll pay in a year for covered services | ANOC benefits section |
 | Supplemental benefits | Dental, vision, OTC allowances, fitness programs | ANOC benefits summary |
 
-Don't skip the out-of-pocket maximum column. Medicare Advantage plans are required to cap your annual in-network costs for covered medical services (the 2026 limit is $9,250, though many plans set lower limits); original Medicare has no such cap. If your plan's maximum is rising significantly, that's worth weighing.
+Don't skip the out-of-pocket maximum column. Medicare Advantage plans are required to cap your annual in-network costs for covered medical services (the 2027 limit is $9,850, though many plans set lower limits); original Medicare has no such cap. If your plan's maximum is rising significantly, that's worth weighing.
 
 ## If Your Plan Is Leaving Your Area or Being Discontinued
 
@@ -101,6 +101,7 @@ The other common mistake is waiting until November or early December to look at 
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare): Official CMS tool for comparing Medicare health and drug plans.
 - [Medicare & You Handbook](https://www.medicare.gov/medicare-and-you): Official annual CMS handbook on Medicare enrollment, plan types, and coverage.
 - [SHIP TA Center (shiphelp.org)](https://www.shiphelp.org/): Directory to find free Medicare counseling from local State Health Insurance Assistance Programs.

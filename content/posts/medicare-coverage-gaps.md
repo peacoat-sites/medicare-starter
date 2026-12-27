@@ -1,7 +1,7 @@
 ---
 title: "Medicare Coverage Gaps: Why 20% of Costs Fall on You"
 date: 2026-11-22T20:42:01.552946+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 draft: false
 description: "Learn how Medicare's coverage gaps work and what you'll pay out-of-pocket. Understand the 20% coinsurance and find ways to protect yourself."
 image: "/img/heroes/7477690.jpg"
@@ -21,7 +21,7 @@ faqs:
   - q: "What is a 'benefit period' and why does it matter?"
     a: "A benefit period is how Medicare measures your use of inpatient hospital and skilled nursing facility services. It starts on your first day of admission and ends after you've been out of a facility for 60 consecutive days. You can have more than one benefit period per year, and each one comes with its own Part A deductible. That's different from most insurance, where you pay one deductible per year and you're done."
   - q: "Is there any limit on what I can owe out-of-pocket with Original Medicare?"
-    a: "No, and that's one of the most consequential things to understand. Original Medicare Parts A and B have no annual out-of-pocket maximum. A Medigap plan or Medicare Advantage plan provides that protection. Medicare Advantage plans are required by law to have an annual out-of-pocket cap; Medigap plans like Plan G or Plan N can limit your exposure as well, depending on which plan you choose. Plan G covers everything Plan F covers except the Part B deductible, and Plan K and Plan L have out-of-pocket limits of $8,000 and $4,000 in 2026."
+    a: "No, and that's one of the most consequential things to understand. Original Medicare Parts A and B have no annual out-of-pocket maximum. A Medigap plan or Medicare Advantage plan provides that protection. Medicare Advantage plans are required by law to have an annual out-of-pocket cap; Medigap plans like Plan G or Plan N can limit your exposure as well, depending on which plan you choose. Plan G covers everything Plan F covers except the Part B deductible, and Plan K and Plan L have out-of-pocket limits of $8,360 and $4,180 in 2027."
   - q: "When is the best time to buy a Medigap plan?"
     a: "The six-month Medigap Open Enrollment Period that starts when you're 65 and enrolled in Part B is the best window, legally and financially. During that period, no insurer can refuse you or charge you more because of a pre-existing condition. Outside that window, in most states, you're subject to medical underwriting. There are some Special Enrollment Periods that offer similar protections, such as losing other coverage, but they're narrower. If you miss your initial enrollment window, talk to your State Health Insurance Assistance Program (SHIP) before assuming you can't get coverage."
 ---
@@ -36,7 +36,7 @@ Understanding where Original Medicare stops paying is not just academic. It's th
 
 Part A covers inpatient hospital stays, skilled nursing facility care, hospice, and some [home health](/medicare-home-health-care-cost/). The gaps are structured in a way that surprises almost everyone.
 
-First, the hospital deductible. Part A charges a deductible per *benefit period*, not per calendar year. A benefit period starts the day you're admitted to a hospital or skilled nursing facility and ends after you've been out of a hospital or skilled nursing facility for 60 consecutive days. If you're hospitalized twice in one year with less than 60 days between stays, those count as the same benefit period and you pay one deductible. But if you're hospitalized, recover at home for 61 days, and then go back, you owe a second deductible. For 2026, verify the current deductible amount at [Medicare.gov](https://www.medicare.gov/) since it adjusts each year. The structure matters more than the exact dollar amount: it's not like a car insurance deductible that resets January 1 and then you're done.
+First, the hospital deductible. Part A charges a deductible per *benefit period*, not per calendar year. A benefit period starts the day you're admitted to a hospital or skilled nursing facility and ends after you've been out of a hospital or skilled nursing facility for 60 consecutive days. If you're hospitalized twice in one year with less than 60 days between stays, those count as the same benefit period and you pay one deductible. But if you're hospitalized, recover at home for 61 days, and then go back, you owe a second deductible. The deductible is [$1,776 in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles), up from $1,736 in 2026, and it adjusts each year. The structure matters more than the exact dollar amount: it's not like a car insurance deductible that resets January 1 and then you're done.
 
 After the deductible, you pay nothing for hospital days 1-60. Days 61-90 cost you a daily coinsurance amount. After day 90, you tap into a one-time reserve of 60 "lifetime reserve days," each with a higher daily coinsurance. Use all 60 and exhaust your benefit period days? You're on the hook for all hospital costs. That scenario is rare, but it's not impossible for someone with a prolonged illness.
 
@@ -48,7 +48,7 @@ Part B covers doctor visits, outpatient procedures, durable medical equipment (t
 
 You pay the Part B deductible once per year, then 20% of Medicare-approved costs for most services. That 20% sounds manageable until you do the math on a major outpatient procedure or a cancer treatment plan. There's no annual cap on what that 20% can add up to under Original Medicare alone.
 
-**Example:** Consider someone who has a knee replacement done as an outpatient procedure. If Medicare's approved cost is $25,000, their 20% share is $5,000, plus the $283 Part B deductible. If you then need cardiac imaging later that year, you owe 20% of that too. With two or three significant medical events in a year, your Part B exposure can exceed $10,000 or more, all with no ceiling.
+**Example:** Consider someone who has a knee replacement done as an outpatient procedure. If Medicare's approved cost is $25,000, their 20% share is $5,000, plus the $292 Part B deductible. If you then need cardiac imaging later that year, you owe 20% of that too. With two or three significant medical events in a year, your Part B exposure can exceed $10,000 or more, all with no ceiling.
 
 Also worth knowing: if a provider doesn't accept Medicare assignment (meaning they don't agree to Medicare's approved rates), they can charge up to 15% above the Medicare-approved amount. That's called an "excess charge." Most providers do accept assignment, but not all, particularly some specialists and anesthesiologists.
 
@@ -73,7 +73,7 @@ Medicare Advantage (Part C) plans from private insurers frequently include denta
 
 Part D covers outpatient prescription drugs through standalone plans (if you have Original Medicare) or through Medicare Advantage plans that include drug coverage. The gap that people talk about most is the coverage gap, historically called the "donut hole."
 
-The good news: through legislation, the worst of the donut hole has been closed for most beneficiaries. As of 2026, there's a $2,100 annual out-of-pocket cap on covered Part D drugs. That's a meaningful change that limits your exposure for high-cost medications. What still catches people off guard is that the cap applies to covered drugs on your plan's formulary. If your drug isn't covered, you're paying full price, completely outside the cap structure.
+The good news: through legislation, the worst of the donut hole has been closed for most beneficiaries. As of 2027, there's a $2,400 annual out-of-pocket cap on covered Part D drugs. That's a meaningful change that limits your exposure for high-cost medications. What still catches people off guard is that the cap applies to covered drugs on your plan's formulary. If your drug isn't covered, you're paying full price, completely outside the cap structure.
 
 Drug costs also depend heavily on which tier your medication falls into on your plan's formulary, whether you use a preferred pharmacy, and whether you qualify for Extra Help (also called the Low Income Subsidy). If your income and assets are limited, Extra Help can dramatically reduce your premiums, deductibles, and copays for Part D. You apply through the Social Security Administration, not Medicare, which surprises a lot of people.
 
@@ -85,10 +85,14 @@ There are two main paths, and they don't mix.
 
 **Medicare Advantage (Part C):** These are all-in-one plans from private insurers approved by Medicare. They cover everything Parts A and B cover, usually include Part D drug coverage, and often add dental, vision, and hearing benefits. The trade-off is that you typically work within a network of providers, and prior authorization requirements can slow down care. You can't have both a Medigap plan and Medicare Advantage simultaneously. That's not a gray area.
 
-A common mistake is assuming Medicare Advantage is always cheaper. The monthly premium may be low, but your actual costs depend on your copays, coinsurance, network restrictions, and how often you use care, and in-network out-of-pocket costs can run as high as the $9,250 maximum in 2026. Someone with chronic conditions who sees multiple specialists may fare better with a Medigap plan despite the higher premium.
+A common mistake is assuming Medicare Advantage is always cheaper. The monthly premium may be low, but your actual costs depend on your copays, coinsurance, network restrictions, and how often you use care, and in-network out-of-pocket costs can run as high as the $9,850 maximum in 2027. Someone with chronic conditions who sees multiple specialists may fare better with a Medigap plan despite the higher premium.
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
+- [Medicare.gov, Compare Medigap plan benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): 2027 out-of-pocket limits for Plans K and L
 - [Medicare & You Handbook](https://www.medicare.gov/medicare-and-you): Official annual CMS handbook on Medicare coverage, available at Medicare.gov.
 - [Social Security Administration, Extra Help with Medicare Prescription Drug Plan Costs](https://www.ssa.gov/pubs/EN-05-10508.pdf): SSA publication 05-10508 on the Extra Help program and how to apply.
 - [AARP Medicare Resource Center](https://www.aarp.org/medicare/): Plain-language Medicare resources and information from AARP.

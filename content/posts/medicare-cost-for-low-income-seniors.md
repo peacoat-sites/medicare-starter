@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-12-22T15:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 ---
 Most people assume Medicare is either free or close to it once you hit 65. This assumption often costs seniors real money, sometimes thousands of dollars a year that they never had to spend.
 
@@ -44,11 +44,11 @@ Here's what almost nobody tells you upfront: if your income is low enough, you m
 
 Standard Medicare breaks down into several pieces, and none of them are free.
 
-Part A covers hospital stays and is free if you or your spouse paid Medicare taxes for at least 10 years (40 quarters). If you didn't meet that threshold, you'll pay up to $565 a month in 2026. Most people have no idea that's even possible.
+Part A covers hospital stays and is free if you or your spouse paid Medicare taxes for at least 10 years (40 quarters). If you didn't meet that threshold, you'll pay up to $597 a month in 2027. Most people have no idea that's even possible.
 
-Part B handles doctor visits and outpatient services. $202.90 a month in 2026 for the vast majority of enrollees. It comes straight out of your Social Security check automatically. Then there's a $283 annual deductible before Part B coverage actually starts.
+Part B handles doctor visits and outpatient services. $209.40 a month in 2027 for the vast majority of enrollees. It comes straight out of your Social Security check automatically. Then there's a $292 annual deductible before Part B coverage actually starts.
 
-The stuff nobody budgets for properly is Part D (prescription drugs). It's got its own premium, its own deductible that can hit $615 in 2026, plus copays on top of that, though a $2,100 annual out-of-pocket cap now limits your total spending. A [Medicare Supplement plan (Medigap)](/medicare-advantage-vs-medicare-supplement-total-cost/) to fill the gaps that Part A and B leave wide open runs $150 to $250 monthly depending on your age, where you live, and what your health history looks like.
+The stuff nobody budgets for properly is Part D (prescription drugs). It's got its own premium, its own deductible that can hit $700 in 2027, plus copays on top of that, though a $2,400 annual out-of-pocket cap now limits your total spending. A [Medicare Supplement plan (Medigap)](/medicare-advantage-vs-medicare-supplement-total-cost/) to fill the gaps that Part A and B leave wide open runs $150 to $250 monthly depending on your age, where you live, and what your health history looks like.
 
 All together? A senior with zero financial assistance could be paying $500 to $600 a month just on Medicare before they pick up a single prescription or see a specialist. On Social Security income of $1,500 to $1,800 a month, that's devastating.
 
@@ -80,7 +80,7 @@ To apply, contact your state Medicaid office. Find the number through Medicare.g
 
 Extra Help (also the Low-Income Subsidy) is separate from the Medicare Savings Programs. It targets Part D prescription costs specifically.
 
-Extra Help pays most or all of your Part D premium, wipes out your deductible, and slashes copays. At full benefit level in 2026, you cap out at $5.10 for generics and $12.65 for brand drugs per prescription. Not per month, and not for the entire year.
+Extra Help pays most or all of your Part D premium, wipes out your deductible, and slashes copays. At full benefit level in 2027, you cap out at $5.80 for generics and $14.40 for brand drugs per prescription. Not per month, and not for the entire year.
 
 The income limits are higher than you'd think, roughly $23,940 yearly for an individual or $32,460 for a married couple in 2026 (150% of federal poverty line). Social Security handles the application. Apply online at ssa.gov, call, or walk into your local Social Security office.
 
@@ -127,6 +127,9 @@ The programs work. The savings are real. The barriers to applying are smaller th
 
 ## Sources and References
 
+- [Medicare.gov, Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs): 2027 Extra Help copays, and the income and resource limits
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 The cost-assistance details here draw on official and nonprofit references:
 
 - [KFF (Kaiser Family Foundation): Medicare](https://www.kff.org/medicare/)

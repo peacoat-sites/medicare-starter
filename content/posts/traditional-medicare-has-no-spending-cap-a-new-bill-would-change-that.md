@@ -12,7 +12,7 @@ author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
 slug: "traditional-medicare-has-no-spending-cap-a-new-bill-would-change-that"
 affiliate_disclosure: true
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 Most coverage of the Medicare Cost Cap Act leads with the politics. Here's what matters more: if you're in traditional Medicare right now, there is no limit on what you can spend. None. A bad year, a hospitalization, a cancer diagnosis, and the bills just keep coming. That's the problem this bill is trying to fix.
 
@@ -31,7 +31,7 @@ On June 25, 2026, Sen. Lisa Blunt Rochester (D-DE), Finance Committee Ranking Me
 
 Every major form of health insurance in this country caps your annual exposure, except traditional Medicare.
 
-Medicare Advantage plans, the privatized alternative, cap in-network costs at $9,250 per year in 2026. Employer-sponsored plans have limits. ACA marketplace plans have limits. Traditional Medicare has been the odd one out since 1965, and for most of that history, beneficiaries either didn't know it, couldn't afford to fix it, or both.
+Medicare Advantage plans, the privatized alternative, cap in-network costs at $9,250 per year in 2026, rising to [$9,850 in 2027](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/). Employer-sponsored plans have limits. ACA marketplace plans have limits. Traditional Medicare has been the odd one out since 1965, and for most of that history, beneficiaries either didn't know it, couldn't afford to fix it, or both.
 
 The proposed $5,000 cap would actually be more generous than what Medicare Advantage offers. That's not a small detail. Critics of Medicare Advantage frequently point out that its $9,250 ceiling is high enough to cause serious financial hardship for a retiree on a fixed income. The Cost Cap Act's threshold is nearly half that number.
 
@@ -67,6 +67,7 @@ The Medicare Cost Cap Act is unlikely to become law this year. But it names a re
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
 - [KFF Health News / CBS News, Democrats To Propose Bill Capping Out-of-Pocket Medicare Costs](https://www.cbsnews.com/news/democrats-medicare-costs-out-of-pocket/) (June 25, 2026)
 - [MedCity News, New Bill Led by Democrats Aims to Cap Medicare Out-of-Pocket Costs](https://medcitynews.com/2026/06/new-bill-led-by-democrats-aims-to-cap-medicare-out-of-pocket-costs/) (June 27, 2026)
 - [The Current GA, New Legislation Targets Out-of-Pocket Costs for Traditional Medicare Enrollees](https://thecurrentga.org/2026/06/25/new-legislation-targets-out-of-pocket-costs-for-traditional-medicare-enrollees/) (June 25, 2026)

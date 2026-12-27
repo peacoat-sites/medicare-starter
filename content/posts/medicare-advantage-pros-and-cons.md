@@ -14,7 +14,7 @@ faqs:
  - q: "Do Medicare Advantage plans cover care outside the United States?"
    a: "Generally, no. Most plans cover emergency care only, and even that can be limited. If you travel internationally with any frequency, this is a significant limitation worth weighing seriously. Some Medigap plans, such as Plan G, include a foreign travel emergency benefit. You can compare options in our Medigap plans guide for 2026."
  - q: "Are $0 premium Medicare Advantage plans actually free?"
-   a: "No. You still pay your Medicare Part B premium, which in 2026 is $202.90 per month for most people. The $0 refers only to the additional premium the plan charges on top of that. You'll also have copays and cost-sharing when you actually use medical services."
+   a: "No. You still pay your Medicare Part B premium, which in 2027 is $209.40 per month for most people. The $0 refers only to the additional premium the plan charges on top of that. You'll also have copays and cost-sharing when you actually use medical services."
  - q: "What happens if I move to a different state while on Medicare Advantage?"
    a: "Your current Medicare Advantage plan likely won't cover you in your new state, since most plans are geographically specific. You'll have a Special Enrollment Period to choose a new plan in your new location. This is another reason why Original Medicare with Medigap is often a better fit for people who move or travel frequently."
  - q: "Is Medicare Advantage a good choice if I have a serious chronic condition?"
@@ -23,7 +23,7 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 You're turning 65 in three months. Your mailbox is stuffed with glossy Medicare Advantage brochures promising $0 premiums, dental coverage, and gym memberships. It sounds almost too good. And honestly, parts of it are.
 
@@ -51,7 +51,7 @@ Medicare Advantage plans offer real benefits that Original Medicare doesn't touc
 
 **Built-in drug coverage.** Most Medicare Advantage plans include Part D. One card, one plan, one set of rules. If you want to understand standalone drug coverage for comparison, our [Medicare Part D explained](/medicare-part-d-explained/) article breaks it down.
 
-**Out-of-pocket maximums.** Original Medicare has no spending cap. Medicare Advantage plans are legally required to have an annual maximum. In 2026, that cap is $9,250 for in-network services ($9,350 in 2025). Many plans set lower limits. Hit it, and the plan pays 100% for covered care for the rest of the year. That protection matters during a serious illness.
+**Out-of-pocket maximums.** Original Medicare has no spending cap. Medicare Advantage plans are legally required to have an annual maximum. In 2027, that cap is $9,850 for in-network services ($9,250 in 2026). Many plans set lower limits. Hit it, and the plan pays 100% for covered care for the rest of the year. That protection matters during a serious illness.
 
 **Care coordination.** Many HMOs assign you a primary care doctor who oversees your treatment. If you have multiple chronic conditions, having someone watching the full picture can actually improve your health outcomes.
 
@@ -122,6 +122,8 @@ Medicare Advantage works wonderfully for some people and creates real headaches 
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/)
 - [State Health Insurance Assistance Program](https://www.shiphelp.org/)
 

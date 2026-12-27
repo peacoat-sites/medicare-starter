@@ -1,7 +1,7 @@
 ---
 title: "Medicare in Arizona: Plans, Coverage, and Enrollment Help"
 date: 2026-08-13T15:08:42.174532+00:00
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 draft: false
 description: "Arizona Medicare plans include Original Medicare with Medigap, Advantage, and Part D. Options vary by county, from 43 plans in Maricopa to 5 in Graham."
 image: "/img/heroes/8376222.jpg"
@@ -51,7 +51,7 @@ Arizona residents can choose Original Medicare (Parts A and B) with a Medigap po
 **Plan types in Arizona**
 
 - **Original Medicare plus Medigap:** Any Medicare-accepting provider, no network limits. Plan G is the most popular choice for new enrollees, and Arizona premiums typically run between $90 and $200 a month depending on age, gender, tobacco use, and insurer.
-- **Medicare Advantage:** Usually limited to the plan's network, with a required out-of-pocket cap of up to $9,250 in-network in 2026. Many $0-premium plans are available, and some include dental, vision, hearing, and OTC allowances.
+- **Medicare Advantage:** Usually limited to the plan's network, with a required out-of-pocket cap of up to $9,850 in-network in 2027. Many $0-premium plans are available, and some include dental, vision, hearing, and OTC allowances.
 - **Part D:** Needed separately with Original Medicare. Costs vary by county and by the drugs a person takes.
 
 **Medicare Advantage plan counts by county (2026)**
@@ -72,14 +72,14 @@ The basic comparison is laid out below, because most articles either oversell Ad
 
 | Feature | Original Medicare (Parts A + B) | Medicare Advantage (Part C) |
 |---|---|---|
-| Monthly premium (2026) | $202.90/month for Part B (standard) | $0 to $100+/month, varies by plan |
+| Monthly premium (2027) | $209.40/month for Part B (standard) | $0 to $100+/month, varies by plan |
 | Network restrictions | See any Medicare-accepting provider | Usually limited to plan's network |
-| Out-of-pocket maximum | No annual cap (significant risk) | Required cap, up to $9,250 in-network in 2026; many plans set lower limits |
+| Out-of-pocket maximum | No annual cap (significant risk) | Required cap, up to $9,850 in-network in 2027; many plans set lower limits |
 | Prescription drug coverage | Requires separate Part D plan | Usually bundled in |
 | Extra benefits (dental, vision) | Not covered | Commonly included |
 | Best for | Those who travel or want any doctor | Those who stay local and want low premiums |
 
-Original Medicare has no out-of-pocket maximum, which is a significant financial risk. A single hospital stay carries a $1,736 Part A deductible in 2026, and skilled nursing days 21-100 cost $217 per day, so a long hospitalization and rehab can add up quickly. That's why anyone choosing Original Medicare in Arizona should pair it with a Medigap (Medicare Supplement) policy. Plan G is currently the most popular for new enrollees, covering almost everything except the Part B deductible ($283 in 2026). Monthly premiums for Plan G in Arizona typically run between $90 and $200 depending on age, gender, tobacco use, and the insurer.
+Original Medicare has no out-of-pocket maximum, which is a significant financial risk. A single hospital stay carries a $1,776 Part A deductible in 2027, and skilled nursing days 21-100 cost $222 per day, so a long hospitalization and rehab can add up quickly. That's why anyone choosing Original Medicare in Arizona should pair it with a Medigap (Medicare Supplement) policy. Plan G is currently the most popular for new enrollees, covering almost everything except the Part B deductible ($292 in 2027). Monthly premiums for Plan G in Arizona typically run between $90 and $200 depending on age, gender, tobacco use, and the insurer.
 
 Medigap premiums in Arizona appear to be fairly competitive compared to many other states, though no rigorous study is cited here, so treat that as a general impression rather than a established finding. Premiums vary by insurer, age, and zip code, so get quotes from several companies for the same plan letter before you decide.
 
@@ -111,6 +111,8 @@ SHIP counselors in high-volume areas like Phoenix tend to have deeper expertise 
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/): Official federal resource for plan comparison, Part D finder, and enrollment periods; current as of August 2026.
 - [Centers for Medicare & Medicaid Services (CMS) Medicare Plan Finder](https://www.medicare.gov/plan-compare/): County-level data on plan availability and premiums, 2026 plan year.
 - [Arizona Department of Insurance and Financial Institutions, SHIP Program](https://www.azinsurance.gov/): State-level counseling program information and contact details.

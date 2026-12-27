@@ -18,14 +18,14 @@ faqs:
  - q: "Can I change my Medicare plan outside of Open Enrollment?"
    a: "Generally, no. The main window is Open Enrollment from October 15 to December 7, with coverage starting January 1. However, if you have a qualifying Special Enrollment Period (SEP), such as moving to a new county, losing employer coverage, or qualifying for Medicaid, you can change outside that window. Your SHINE counselor can confirm whether you qualify."
  - q: "Is a $0 premium Medicare Advantage plan actually free?"
-   a: "Not exactly. You still pay your monthly Part B premium (currently $202.90 in 2026 for most people) even on a $0 premium Advantage plan. The $0 refers to the plan's additional monthly charge on top of Part B. You can still owe copays, coinsurance, and costs up to the plan's annual out-of-pocket maximum."
+   a: "Not exactly. You still pay your monthly Part B premium ($209.40 in 2027 for most people) even on a $0 premium Advantage plan. The $0 refers to the plan's additional monthly charge on top of Part B. You can still owe copays, coinsurance, and costs up to the plan's annual out-of-pocket maximum."
  - q: "Do Medicare Advantage plans in Florida cover dental care?"
    a: "Most do include some dental coverage, but it varies widely in what it actually covers. Basic plans may only cover exams and cleanings. Richer plans cover fillings, extractions, and sometimes dentures or implants up to an annual maximum, often $1,000-$2,500. Always confirm the specifics before assuming the coverage meets your needs."
  - q: "What is SHINE and how do I get free Medicare help in Florida?"
    a: "SHINE stands for Serving Health Insurance Needs of Elders, and it's Florida's free Medicare counseling program run through the state's Department of Elder Affairs. Counselors are trained, unbiased volunteers who don't sell anything. You can reach them at 1-800-963-5337 or find a local counselor through shiphelp.org. SHINE is a widely used resource for Medicare questions."
  - q: "What star rating should a Florida Medicare Advantage plan have?"
    a: "Aim for 3.5 stars or higher, and four stars and above is considered good. Check ratings for your specific county, because the same carrier can perform very differently in Tampa than in Pensacola."
-lastmod: 2026-12-22T16:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 ---
 
 Florida seniors have more [Medicare Advantage plan](/medicare-plan-finder-by-zip-code/) options than almost anyone else in the country. That sounds like good news. Mostly it is. A common mistake is choosing the wrong plan simply because the options are hard to tell apart, which can cost real money.
@@ -50,7 +50,7 @@ To narrow the list to one plan:
 
 1. Confirm every doctor you want to keep is in-network.
 2. Run all your medications through the Medicare Plan Finder at Medicare.gov and sort by estimated annual drug cost.
-3. Compare out-of-pocket maximums. The 2026 CMS limit is $9,250 for in-network costs.
+3. Compare out-of-pocket maximums. The 2027 CMS limit is $9,850 for in-network costs.
 4. Check star ratings at the county level, aiming for 3.5 stars or higher.
 
 In rural counties with only a few Advantage plans, Original Medicare plus a Medigap plan may be the better choice.
@@ -69,7 +69,7 @@ Before you can pick the "best plan," you need to make one foundational decision:
 
 Original Medicare is often called the safer choice, but the numbers for Florida complicate that. Whether it is safer depends on your health, your county, and whether you can afford a Medigap premium to cover its lack of an out-of-pocket cap.
 
-Here's the reality. Original Medicare covers roughly 80% of most Part B services after you meet your Part B deductible (currently $283 in 2026). That sounds fine until you do the math on a hospital stay. There's no out-of-pocket maximum with [Original Medicare alone](/medicare-in-florida/). None. A serious illness can cost you tens of thousands of dollars unless you pair it with a Medicare Supplement plan (also called Medigap). The most popular Medigap plans in Florida, Plan G and Plan N, run roughly $120-$200 per month in premiums depending on your age, gender, and county.
+Here's the reality. Original Medicare covers roughly 80% of most Part B services after you meet your Part B deductible ($292 in 2027). That sounds fine until you do the math on a hospital stay. There's no out-of-pocket maximum with [Original Medicare alone](/medicare-in-florida/). None. A serious illness can cost you tens of thousands of dollars unless you pair it with a Medicare Supplement plan (also called Medigap). The most popular Medigap plans in Florida, Plan G and Plan N, run roughly $120-$200 per month in premiums depending on your age, gender, and county.
 
 Medicare Advantage, by contrast, wraps Part A, Part B, and usually Part D (prescription drug coverage) into one plan, typically with a $0 monthly premium, and caps your annual out-of-pocket costs. The trade-off is a network. You're usually restricted to specific doctors and hospitals. In rural Florida, that network can be thin. In Miami-Dade or Hillsborough County, it's often robust enough that most seniors won't notice the limitation.
 
@@ -147,7 +147,7 @@ Start with your doctors. List every physician you want to keep. Check each plan'
 
 Then check your drugs. Pull out your medication list, doses and all, and run it through the Medicare Plan Finder at Medicare.gov. Sort by estimated annual drug cost. This step alone often eliminates half the options.
 
-Then look at out-of-pocket maximums. Every Medicare Advantage plan must cap your annual out-of-pocket costs. In 2026, the CMS-set limit is $9,250 for in-network costs (the combined in- and out-of-network limit for PPOs is higher, at $13,900). Some plans set their cap lower, which is better for you. If you have a serious health condition, a lower cap can save you thousands in a bad year.
+Then look at out-of-pocket maximums. Every Medicare Advantage plan must cap your annual out-of-pocket costs. In 2027, the CMS-set limit is $9,850 for in-network costs (the combined in- and out-of-network limit for PPOs is higher, at $14,800). Some plans set their cap lower, which is better for you. If you have a serious health condition, a lower cap can save you thousands in a bad year.
 
 Check the star rating. CMS rates every plan on a 1-to-5 star scale based on quality of care and customer service. Aim for 3.5 stars or higher. Four stars and above is good. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) in Florida, called SHINE (Serving Health Insurance Needs of Elders), offers free, unbiased counseling to help you compare options. Their number is 1-800-963-5337. Use them.
 
@@ -157,6 +157,8 @@ Finally, think about next year, not just today. Your health needs will change. A
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): Official CMS tool for comparing Medicare Advantage and Part D plans by zip code, with real-time formulary and cost data.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): 2026 Medicare Advantage and Part D landscape data, including enrollment figures and star rating methodology.
 - [SHINE Florida (SHIP)](https://www.shiphelp.org/): Florida's State Health Insurance Assistance Program, offering free Medicare counseling statewide.

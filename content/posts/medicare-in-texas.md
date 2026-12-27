@@ -23,7 +23,7 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-12-22T15:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 ---
 Most people assume Medicare is just... Medicare. Federal program, same rules everywhere, one-size-fits-all. That is true for Original Medicare, but the program plays out differently state by state once you look at the plans, prices, and assistance around it. Texas is one of the most interesting cases in the country, and not always in a good way.
 
@@ -33,7 +33,7 @@ The same few misunderstandings trip up many Texas seniors: assuming Medicare cov
 
 ## How Medicare Parts A and B Work Here (The Basics, Without the Boredom)
 
-Original Medicare, meaning Parts A and B, is federal. The coverage rules don't change whether you're in El Paso or Beaumont. Part A is your hospital insurance. Part B covers doctor visits, outpatient services, preventive care, and durable medical equipment. In 2026, the standard Part B premium is $202.90 per month, though that can be higher depending on your income.
+Original Medicare, meaning Parts A and B, is federal. The coverage rules don't change whether you're in El Paso or Beaumont. Part A is your hospital insurance. Part B covers doctor visits, outpatient services, preventive care, and durable medical equipment. In 2027, the standard Part B premium is $209.40 per month, though that can be higher depending on your income.
 
 What changes in Texas is everything that sits around Original Medicare: the supplemental plans, the Medicare Advantage options, the drug plans, and the [state-specific assistance programs](/medicare-savings-programs/). That's where Texas diverges, and that's where most of the confusion lives.
 
@@ -51,7 +51,7 @@ Texas Medicare Advantage plans vary significantly by county. A plan available in
 
 ## Medicare Supplement (Medigap) Plans in Texas
 
-If you stick with Original Medicare instead of going the Advantage route, you'll almost certainly want a Medigap plan to cover what Medicare doesn't: that Part A deductible ($1,736 in 2026), the 20% coinsurance on Part B services, and skilled nursing facility costs.
+If you stick with Original Medicare instead of going the Advantage route, you'll almost certainly want a Medigap plan to cover what Medicare doesn't: that Part A deductible ($1,776 in 2027), the 20% coinsurance on Part B services, and skilled nursing facility costs.
 
 Texas follows federal Medigap rules, meaning the same standardized plan letters exist here as everywhere else. Plan G is currently the most comprehensive plan available to new Medicare beneficiaries (Plan F was discontinued for people becoming eligible after January 1, 2020). Plan N is a popular lower-cost alternative with some copays.
 
@@ -63,15 +63,15 @@ Texas doesn't have a Medigap "birthday rule". Sixteen states let Medigap members
 
 | Plan Type | Coverage Type | Out-of-Pocket Maximum | Key Feature |
 | --- | --- | --- | --- |
-| Original Medicare (A & B) | Federal, standardized | None | Part B premium $202.90/month (2026); no OOP cap |
+| Original Medicare (A & B) | Federal, standardized | None | Part B premium $209.40/month (2027); no OOP cap |
 | Medicare Advantage (Part C) | Private insurance alternative | Varies by plan | Often $0 premium; includes Part D, dental, vision, hearing |
 | Medigap Plan G | Supplemental coverage | N/A | Most comprehensive for new beneficiaries; premiums vary by insurer |
 | Medigap Plan N | Supplemental coverage | N/A | Lower-cost alternative with some copays |
-| Part D (Standalone) | Prescription drug | $2,100 (2026) | Many plans available; premiums and formularies vary widely |
+| Part D (Standalone) | Prescription drug | $2,400 (2027) | Many plans available; premiums and formularies vary widely |
 
 Part D is where "set it and forget it" behavior is most common, and it costs people real money. Texas beneficiaries have a wide range of standalone Part D plans in most regions. Premiums vary widely, and the formularies (the list of covered drugs) are completely different across plans, so a plan that fit last year may not fit this year.
 
-In 2026, the Medicare Part D out-of-pocket cap is $2,100: once you hit $2,100 in out-of-pocket drug costs, you pay nothing for the rest of the year. The old "donut hole" structure is largely gone. That's a meaningful protection, especially for Texans on expensive specialty medications.
+In 2027, the Medicare Part D out-of-pocket cap is $2,400: once you hit $2,400 in out-of-pocket drug costs, you pay nothing for the rest of the year. The old "donut hole" structure is largely gone. That's a meaningful protection, especially for Texans on expensive specialty medications.
 
 Every year during Open Enrollment (October 15 through December 7), run your specific drug list through [medicare.gov/plan-compare](https://www.medicare.gov/plan-compare). Switching Part D plans during open enrollment can save real money, because formularies and prices change every year. The math changes every year because drug formularies change every year.
 
@@ -79,9 +79,9 @@ Every year during Open Enrollment (October 15 through December 7), run your spec
 
 This is an area where attention is warranted, because billions of dollars in assistance go unclaimed every year, and Texas seniors are leaving a lot of it on the table.
 
-If your income is modest, you may qualify for one of four Medicare Savings Programs (MSPs) in Texas. These are state-administered programs that help pay Medicare premiums, deductibles, and copays. The income limits aren't as low as you might think. A single person with low income may qualify for the Qualified Medicare Beneficiary (QMB) program, which covers your Part B premium and most cost-sharing. With the 2026 Part B premium at $202.90 a month, that is over $2,400 a year in premiums alone, and many people who qualify don't even know it exists.
+If your income is modest, you may qualify for one of four Medicare Savings Programs (MSPs) in Texas. These are state-administered programs that help pay Medicare premiums, deductibles, and copays. The income limits aren't as low as you might think. A single person with low income may qualify for the Qualified Medicare Beneficiary (QMB) program, which covers your Part B premium and most cost-sharing. With the 2027 Part B premium at $209.40 a month, that is over $2,500 a year in premiums alone, and many people who qualify don't even know it exists.
 
-There's also Extra Help (also called the Low Income Subsidy, or LIS), a federal program that dramatically reduces Part D drug costs. In 2026, Extra Help limits drug copays to $5.10 for generics and $12.65 for brand-name drugs, and the resource limits are $18,090 for a single person and $36,100 for a married couple. You apply through the Social Security Administration or through your state Medicaid office.
+There's also Extra Help (also called the Low Income Subsidy, or LIS), a federal program that dramatically reduces Part D drug costs. In 2027, Extra Help limits drug copays to $5.80 for generics and $14.40 for brand-name drugs. The latest published resource limits, for 2026, are $18,090 for a single person and $36,100 for a married couple. You apply through the Social Security Administration or through your state Medicaid office.
 
 Figuring out whether you qualify for these programs can be confusing. The best free resource in Texas is a SHIP counselor. SHIP stands for State Health Insurance Assistance Program, and [Texas's SHIP program (called HIICAP, or Health Information Counseling and Advocacy Program)](https://www.shiphelp.org/) offers free, unbiased counseling from trained volunteers who have no financial stake in what plan you choose. They can sit with you, review your specific drugs and doctors, and help you apply for assistance programs. They are strongly recommended for anyone navigating these choices.
 
@@ -99,6 +99,9 @@ Texas is a place where independence runs deep, and figuring out Medicare largely
 
 ## Sources & References
 
+- [Medicare.gov, Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs): 2027 Extra Help copays, and the income and resource limits
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov, What Medicare covers](https://www.medicare.gov/what-medicare-covers), Explains Parts A and B coverage details
 - [CMS, Medicare costs at a glance](https://www.medicare.gov/basics/costs/medicare-costs), 2024 Part B premium and cost information
 - [KFF, Status of Medicaid expansion decisions](https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions/), Documents Texas non-expansion status and coverage gap

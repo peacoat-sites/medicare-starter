@@ -12,7 +12,7 @@ author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
 slug: "what-the-2026-medicare-trustees-report-means-for-your-benefits"
 affiliate_disclosure: true
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 Picture this: you see that your Part B premium topped $200 a month for the first time ever, and think, "How did we get here?" You're not imagining things, and you're not alone in feeling the squeeze. On June 9, 2026, the Medicare Trustees released their annual financial report, and the numbers inside explain exactly what's happening, why your costs keep climbing, and what could be coming for your hospital coverage down the road. This year's report deserves your attention more than most.
 
@@ -34,11 +34,11 @@ The good news, if you want to call it that, is that Congress has stepped in befo
 | Part A (Hospital, skilled nursing, hospice) | Funded by payroll taxes | N/A | 2033 |
 | Medicare Advantage Overpayment Impact | Tens of billions annually | Structural pressure | Affects all beneficiaries |
 
-The standard Part B premium, which covers doctor visits, outpatient care, and medical equipment, hit $202.90 per month in 2026. That's the first time it has ever crossed the $200 mark. For someone on a fixed Social Security income, that's a meaningful line in the budget.
+The standard Part B premium, which covers doctor visits, outpatient care, and medical equipment, hit $202.90 per month in 2026. That's the first time it has ever crossed the $200 mark, and it rises again to [$209.40 in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles). For someone on a fixed Social Security income, that's a meaningful line in the budget.
 
 And the Trustees aren't projecting relief. They estimate Part B premiums will rise an average of 6.6% per year over the next decade. Run that math and your $202.90 monthly premium could be well over $380 by the mid-2030s.
 
-What most people don't realize is that there are programs designed to help lower-income Medicare enrollees with exactly this kind of cost. The [Medicare Savings Programs](/what-the-2026-medicare-trustees-report-means-for-beneficiaries/), run jointly by the federal government and states, can pay your Part B premium entirely if you qualify. A program called Extra Help can reduce Part D prescription drug costs significantly, with copays of up to $5.10 for generics and $12.65 for brand-name drugs in 2026. These programs are chronically underused. If your income is modest, please check your eligibility at Medicare.gov or call 1-800-MEDICARE before you assume you don't qualify.
+What most people don't realize is that there are programs designed to help lower-income Medicare enrollees with exactly this kind of cost. The [Medicare Savings Programs](/what-the-2026-medicare-trustees-report-means-for-beneficiaries/), run jointly by the federal government and states, can pay your Part B premium entirely if you qualify. A program called Extra Help can reduce Part D prescription drug costs significantly, with copays of up to [$5.80 for generics and $14.40 for brand-name drugs in 2027](https://www.medicare.gov/basics/costs/help/drug-costs). These programs are chronically underused. If your income is modest, please check your eligibility at Medicare.gov or call 1-800-MEDICARE before you assume you don't qualify.
 
 ## Medicare Advantage Costs Are Affecting Everyone
 
@@ -70,6 +70,9 @@ Many people lose money by staying on autopilot with their Medicare coverage year
 
 ## Sources
 
+- [Medicare.gov, Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs): 2027 Extra Help copays, and the income and resource limits
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Beyond Insolvency: The Bigger Picture of Medicare's 2026 Financial Outlook](https://medicare.chir.georgetown.edu/beyond-insolvency-the-bigger-picture-of-medicares-2026-financial-outlook/) (June 2026)
 - [What's in the 2026 Medicare Trustees Report?](https://bipartisanpolicy.org/article/whats-in-the-2026-medicare-trustees-report/) (June 2026)
 - [Medicare Trust Fund Still Faces Shortfall, 2026 Report Says](https://www.aarp.org/medicare/trust-fund-report-2026/) (June 2026)

@@ -1,7 +1,7 @@
 ---
 title: "Medicare in Ohio: Coverage Options and Enrollment Guide"
 date: 2026-07-18T15:09:18.506644+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 draft: false
 description: "Medicare in Ohio comes down to Original Medicare vs. Medicare Advantage, Part D plans, and state help like OSHIIP and Medicare Savings Programs."
 image: "/img/heroes/7969726.jpg"
@@ -32,7 +32,7 @@ Here's the key point to understand first: Medicare itself is a federal program, 
 
 Here is what matters most for people in Ohio.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Ohio has strong Medicare Advantage and Medigap plan availability statewide.</li><li style="margin:5px 0">Ohio's OSHIIP program offers free, unbiased Medicare counseling by phone, in person, and online.</li><li style="margin:5px 0">Ohio seniors may qualify for the Medicare Savings Program, which can eliminate Part B premiums entirely.</li><li style="margin:5px 0">Medicare Advantage plan availability varies by county in Ohio, urban counties like Franklin and Cuyahoga have far more options.</li><li style="margin:5px 0">The standard Part B premium is $202.90/month in 2026; Ohio-specific help programs can reduce or eliminate that cost.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Ohio has strong Medicare Advantage and Medigap plan availability statewide.</li><li style="margin:5px 0">Ohio's OSHIIP program offers free, unbiased Medicare counseling by phone, in person, and online.</li><li style="margin:5px 0">Ohio seniors may qualify for the Medicare Savings Program, which can eliminate Part B premiums entirely.</li><li style="margin:5px 0">Medicare Advantage plan availability varies by county in Ohio, urban counties like Franklin and Cuyahoga have far more options.</li><li style="margin:5px 0">The standard Part B premium is $209.40/month in 2027; Ohio-specific help programs can reduce or eliminate that cost.</li></ul></div>
 
 ## Original Medicare vs. Medicare Advantage in Ohio
 
@@ -44,19 +44,19 @@ Original Medicare, by contrast, works almost everywhere in the country. Any doct
 
 ## How the Parts Stack Up: A Cost Overview
 
-As of July 2026, here's a practical breakdown of what Medicare costs look like for most Ohioans. These are federal figures, but they are included together because seeing everything side by side is easier than hunting across multiple pages on Medicare.gov.
+Here's a practical breakdown of what Medicare costs most Ohioans in 2027. These are federal figures, but they are included together because seeing everything side by side is easier than hunting across multiple pages on Medicare.gov.
 
-| Coverage | What It Covers | 2026 Standard Cost |
+| Coverage | What It Covers | 2027 Standard Cost |
 |---|---|---|
 | Part A (Hospital) | Inpatient hospital, skilled nursing, hospice | $0 premium if you worked 40+ quarters |
-| Part B (Medical) | Doctor visits, outpatient care, preventive services | $202.90/month premium |
-| Part B Deductible | Applies before Part B pays | $283/year |
-| Part A Deductible | Per benefit period for hospital stays | $1,736 per benefit period |
+| Part B (Medical) | Doctor visits, outpatient care, preventive services | $209.40/month premium |
+| Part B Deductible | Applies before Part B pays | $292/year |
+| Part A Deductible | Per benefit period for hospital stays | $1,776 per benefit period |
 | Medicare Advantage (Part C) | Bundles A + B, often adds dental/vision/drug | Varies; $0-$150+/month in Ohio |
 | Part D (Drug Coverage) | Prescription drugs (standalone plan) | Varies; $10-$100+/month in Ohio |
 | Medigap (Supplement) | Covers gaps in Original Medicare | Typically $100-$300+/month in Ohio |
 
-One thing most people don't realize until it's too late: if you choose Original Medicare without a Medigap (Medicare Supplement) plan, there's no out-of-pocket maximum for Parts A and B. Without Medigap coverage, beneficiaries can face significant bills after a serious illness because Original Medicare doesn't cover everything. Medicare Advantage plans, by contrast, cap in-network costs at no more than $9,250 in 2026. Medigap Plan G is currently the most popular choice for new enrollees, though premiums vary widely by age and insurer.
+One thing most people don't realize until it's too late: if you choose Original Medicare without a Medigap (Medicare Supplement) plan, there's no out-of-pocket maximum for Parts A and B. Without Medigap coverage, beneficiaries can face significant bills after a serious illness because Original Medicare doesn't cover everything. Medicare Advantage plans, by contrast, cap in-network costs at no more than $9,850 in 2027. Medigap Plan G is currently the most popular choice for new enrollees, though premiums vary widely by age and insurer.
 
 ## Ohio's Best-Kept Secret: OSHIIP
 
@@ -68,11 +68,11 @@ Consider a hypothetical 71-year-old woman in Zanesville who wasn't sure if her P
 
 ## Ohio's Medicare Savings Programs
 
-In Ohio, if your income is below certain thresholds, you may qualify for one of four Medicare Savings Programs (MSPs). These are state-administered programs that can pay your Part B premium ($202.90/month), your Part A and Part B deductibles, or even your copays, depending on your income level.
+In Ohio, if your income is below certain thresholds, you may qualify for one of four Medicare Savings Programs (MSPs). These are state-administered programs that can pay your Part B premium ($209.40/month), your Part A and Part B deductibles, or even your copays, depending on your income level.
 
 The four programs are the Qualified Medicare Beneficiary (QMB), Specified Low-Income Medicare Beneficiary (SLMB), Qualifying Individual (QI), and Qualified Disabled and Working Individuals (QDWI) programs. The QMB program is the most comprehensive and can cover nearly all your [Medicare cost-sharing](/medicare-cost-sharing-explained/). Ohio Medicaid administers these, and you apply through your county Department of Job and Family Services.
 
-Consider a hypothetical retired factory worker in Youngstown, age 68, living on $1,340/month from Social Security, who applies for QMB through his local county office. Suppose Ohio Medicaid approves him. His Part B premium of $202.90/month would be eliminated entirely, and his provider copays would drop to near zero. Net effect: over $2,400/year back in his pocket.
+Consider a hypothetical retired factory worker in Youngstown, age 68, living on $1,340/month from Social Security, who applies for QMB through his local county office. Suppose Ohio Medicaid approves him. His Part B premium of $209.40/month would be eliminated entirely, and his provider copays would drop to near zero. Net effect: about $2,513 a year back in his pocket from the premium alone.
 
 If you think you might qualify, don't let the application process scare you off. The form is straightforward, and OSHIIP counselors can walk you through it step by step.
 
@@ -82,7 +82,7 @@ This is where people often make the most expensive mistakes. Most people pick a 
 
 Every fall, during the Annual Enrollment Period (October 15 to December 7), using the Plan Finder tool at [Medicare.gov](https://www.medicare.gov/plan-compare/) to re-shop Part D coverage is strongly encouraged. Enter your actual medications, dosages, and preferred pharmacy, and it will rank plans by your total estimated annual cost. Not just the premium. The total. That's the number that matters.
 
-In 2026, one important change: the out-of-pocket cap for Part D is set at $2,100 annually. That's a significant protection that wasn't there a few years ago, and Ohio seniors on expensive specialty medications should find real relief in it.
+In 2027, one important change: the out-of-pocket cap for Part D is set at $2,400 annually. That's a significant protection that wasn't there a few years ago, and Ohio seniors on expensive specialty medications should find real relief in it.
 
 One insider note: when you're comparing plans on the Medicare.gov tool, the pharmacy you list matters enormously. Some Part D plans have "preferred pharmacy" networks where your copay might be $3 at a Kroger pharmacy but $25 for the same drug at an independent pharmacy two blocks away. Worth knowing before you assume any plan is cheapest.
 
@@ -100,6 +100,9 @@ For example, suppose someone is turning 65, has COBRA coverage, and assumes it a
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
 - [Medicare.gov](https://www.medicare.gov/): Official federal Medicare resource for plan comparison, enrollment, and cost information.
 - [OSHIIP / SHIPHELP.org](https://www.shiphelp.org/): Ohio's State Health Insurance Assistance Program, free counseling for Ohio Medicare beneficiaries.
 - [Ohio Department of Medicaid](https://medicaid.ohio.gov/): Ohio Medicare Savings Program eligibility and application information.

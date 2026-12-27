@@ -23,7 +23,7 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 You're staring at a pile of Medicare mail. One promises "$0 premiums and free dental!" The other looks like boring government stuff. You have no idea which one is actually Medicare.
 
@@ -54,9 +54,9 @@ Neither is universally better. That's the honest answer, and anyone claiming oth
 
 The $0 premium on a Medicare Advantage plan sounds incredible until you see the full picture.
 
-**Original Medicare** means a monthly Part B premium (the 2025 amount varies, check [Medicare.gov](https://www.medicare.gov/) for current figures). Part A has no premium if you or your spouse paid Medicare taxes for at least 40 quarters (10 years); otherwise it costs $311 or $565 a month in 2026, depending on work history. But you're exposed to serious cost-sharing: Part A deductible per hospital benefit period, a Part B deductible, and then 20% coinsurance for most Part B services. The killer: no out-of-pocket maximum. A major illness can wipe you out financially without a supplement.
+**Original Medicare** means a monthly Part B premium ([$209.40 for most people in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)). Part A has no premium if you or your spouse paid Medicare taxes for at least 40 quarters (10 years); otherwise it costs $328 or $597 a month in 2027, depending on work history. But you're exposed to serious cost-sharing: a $1,776 Part A deductible per hospital benefit period, a $292 Part B deductible, and then 20% coinsurance for most Part B services. The killer: no out-of-pocket maximum. A major illness can wipe you out financially without a supplement.
 
-**Medicare Advantage** usually charges a low or $0 monthly premium on top of your Part B premium (which you still pay). These plans use networks, copays, and out-of-pocket maximums. By law, every Advantage plan caps your annual in-network out-of-pocket costs. The legal maximum is $9,250 in 2026, and many plans set a lower limit, but at least there's a ceiling. Original Medicare has no such limit on its own.
+**Medicare Advantage** usually charges a low or $0 monthly premium on top of your Part B premium (which you still pay). These plans use networks, copays, and out-of-pocket maximums. By law, every Advantage plan caps your annual in-network out-of-pocket costs. The legal maximum is $9,850 in 2027, and many plans set a lower limit, but at least there's a ceiling. Original Medicare has no such limit on its own.
 
 A common mistake is picking a plan based purely on the $0 premium, only to have a claim denied because a specialist isn't in-network. The sticker price never tells the whole story.
 
@@ -114,6 +114,8 @@ The choice between Original Medicare and Medicare Advantage is personal. There's
 
 ## Sources & References
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [CMS, Medicare Program Overview](https://www.cms.gov/Medicare/Medicare-General-Information/MedicareGenInfo), supports explanation of Original Medicare Parts A and B
 - [Medicare.gov, What's Medicare](https://www.medicare.gov/what-medicare-covers), official resource on Medicare coverage basics
 

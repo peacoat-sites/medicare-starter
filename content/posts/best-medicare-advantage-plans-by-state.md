@@ -12,7 +12,7 @@ faqs:
  - q: "Can I switch Medicare Advantage plans if I'm unhappy?"
    a: "Yes, but timing matters. The main window for switching is the Annual Enrollment Period, which runs from October 15 to December 7 each year. There's also an open enrollment period specifically for Medicare Advantage, running January 1 to March 31, during which you can switch to a different Advantage plan or return to Original Medicare. If a 5-star plan is available in your area, you have a special right to switch into it once per year, outside the normal enrollment windows."
  - q: "Are $0 premium Medicare Advantage plans too good to be true?"
-   a: "Not necessarily. A $0 premium means the insurer is absorbing the cost using the federal payment they receive per enrollee. These plans are real and often comprehensive, especially in competitive markets. The catch is that you still pay your Part B premium (around $202.90 per month in 2026), and your costs inside the plan through copays and coinsurance can add up quickly if you use a lot of services. Always look at total estimated annual cost, not just the monthly premium."
+   a: "Not necessarily. A $0 premium means the insurer is absorbing the cost using the federal payment they receive per enrollee. These plans are real and often comprehensive, especially in competitive markets. The catch is that you still pay your Part B premium (around $209.40 per month in 2027), and your costs inside the plan through copays and coinsurance can add up quickly if you use a lot of services. Always look at total estimated annual cost, not just the monthly premium."
  - q: "What happens if I move to a different state?"
    a: "Your current Medicare Advantage plan likely won't cover you in your new location, except for emergencies. Moving triggers a Special Enrollment Period that lets you choose a new plan in your new area. You'll want to start researching plans in your destination state before you move, using Medicare.gov's plan finder tool for your new ZIP code."
  - q: "Does Medicare Advantage cover me when I travel?"
@@ -23,7 +23,7 @@ author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 You spent decades paying into Medicare, and now that you're finally eligible, you're staring at a list of plan names that might as well be in another language. Sound familiar? Here's a surprising truth: there is no single "best" Medicare Advantage plan in America. The best plan for your neighbor in Phoenix might be exactly wrong for you, even if you live on the same street. What makes one plan exceptional is how well it fits *your* doctors, *your* prescriptions, and *your* ZIP code. That's the thing Medicare Advantage, also called Medicare Part C, gets right and wrong at the same time: it's deeply local, deeply personal, and deeply confusing until you know how to look at it.
 
@@ -99,7 +99,7 @@ Show only 4-star and 5-star plans. This narrows your list and removes plans with
 
 **Step 5: Compare the out-of-pocket maximum.**
 
-Every Medicare Advantage plan caps your annual out-of-pocket costs for Part A and Part B services. In 2026, that cap runs as high as $9,250 for in-network care. Some plans are much lower. If you use medical services frequently or have ongoing health conditions, a lower cap protects you far more than a $0 premium does.
+Every Medicare Advantage plan caps your annual out-of-pocket costs for Part A and Part B services. In 2027, that cap runs as high as $9,850 for in-network care. Some plans are much lower. If you use medical services frequently or have ongoing health conditions, a lower cap protects you far more than a $0 premium does.
 
 **Step 6: Check the extras, but don't let them dominate.**
 
@@ -139,6 +139,8 @@ Choosing a Medicare Advantage plan is one of the most personal financial decisio
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/)
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 

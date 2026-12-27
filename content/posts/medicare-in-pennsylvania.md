@@ -1,7 +1,7 @@
 ---
 title: "Medicare in Pennsylvania: Your Complete Coverage Guide"
 date: 2026-07-24T15:39:29.426176+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 draft: false
 description: "Medicare in Pennsylvania includes state help like PACE and PACENET, free APPRISE counseling, and Medicare Savings Programs that can cover your premium."
 image: "/img/heroes/4173244.jpg"
@@ -26,7 +26,7 @@ faqs:
     a: "If you're enrolled in the QMB (Qualified Medicare Beneficiary) program, providers cannot legally bill you for Medicare cost-sharing. If you receive such a bill, don't pay it without first calling 1-800-MEDICARE (1-800-633-4227). The billing is a violation of program rules, and Medicare can intervene on your behalf."
 ---
 
-Many people in Pennsylvania leave money on the table because they don't know the state has its own Medicare assistance programs. For example, someone on a fixed income paying the $202.90 monthly Part B premium might qualify for a program that would cover every penny of it, but without knowing to ask, they'd never find out.
+Many people in Pennsylvania leave money on the table because they don't know the state has its own Medicare assistance programs. For example, someone on a fixed income paying the $209.40 monthly Part B premium might qualify for a program that would cover every penny of it, but without knowing to ask, they'd never find out.
 
 That's the thing about Medicare in Pennsylvania. The federal rules apply to everyone, yes. But Pennsylvania layers on programs, resources, and protections that many states simply don't offer, and if you don't know they exist, you won't use them. Here is what actually matters in Pennsylvania.
 
@@ -34,7 +34,7 @@ That's the thing about Medicare in Pennsylvania. The federal rules apply to ever
 
 ## What You're Actually Dealing With: The Federal Baseline
 
-Medicare has four parts: Part A covers hospital stays (most people don't pay a premium for it), Part B covers outpatient care and costs most people $202.90 per month in 2026, Part C is [Medicare Advantage](/medicare-advantage-vs-medicare-supplement-total-cost/) (private plans that bundle A and B together, often with extras), and Part D covers prescription drugs.
+Medicare has four parts: Part A covers hospital stays (most people don't pay a premium for it), Part B covers outpatient care and costs most people $209.40 per month in 2027, Part C is [Medicare Advantage](/medicare-advantage-vs-medicare-supplement-total-cost/) (private plans that bundle A and B together, often with extras), and Part D covers prescription drugs.
 
 The Centers for Medicare & Medicaid Services (https://www.cms.gov/) sets the ground rules for all of it. States can't override those rules, but Pennsylvania uses its own programs to fill gaps. Think of the federal program as the frame and Pennsylvania's programs as insulation and weatherproofing.
 
@@ -78,9 +78,9 @@ This is a genuine choice with real tradeoffs, not a simple answer. Original Medi
 
 | Feature | Original Medicare + Medigap | Medicare Advantage |
 |---|---|---|
-| Monthly premium (rough range in PA) | $202.90 Part B + $80-$250 Medigap | $202.90 Part B + $0-$80 plan premium |
+| Monthly premium (rough range in PA) | $209.40 Part B + $80-$250 Medigap | $209.40 Part B + $0-$80 plan premium |
 | Provider access | Any provider accepting Medicare | Network-based (HMO or PPO) |
-| Out-of-pocket maximum | Varies by Medigap plan (Plans K and L cap at $8,000 and $4,000 in 2026) | Set by plan (up to $9,250 in-network, 2026) |
+| Out-of-pocket maximum | Varies by Medigap plan (Plans K and L cap at $8,360 and $4,180 in 2027) | Set by plan (up to $9,850 in-network, 2027) |
 | Dental/vision/hearing coverage | Separate policy needed | Often included |
 | Prescription drug coverage | Need separate Part D plan | Usually included |
 | Works well if you... | Travel frequently, see specialists, want predictability | Stay local, prefer one-card simplicity, are generally healthy |
@@ -117,6 +117,9 @@ Miss your window without a qualifying exception, and you'll pay a penalty on you
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
+- [Medicare.gov, Compare Medigap plan benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): 2027 out-of-pocket limits for Plans K and L
 - [Pennsylvania Department of Aging, PACE/PACENET program](https://www.aging.pa.gov): Official program rules, income limits, and enrollment for Pennsylvania's pharmaceutical assistance programs.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Federal Medicare program rules, Part B premiums, and Medicare Savings Program guidelines for 2026.
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): Official CMS tool for comparing all Medicare Advantage and Part D plans by ZIP code in Pennsylvania.

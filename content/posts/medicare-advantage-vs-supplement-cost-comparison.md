@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2026-12-27T00:56:46Z
 ---
 You're sitting at your kitchen table with two folders. One has a $0-premium Medicare Advantage plan and a brochure promising dental and vision. The other is a Medigap application with a premium that made you wince. Your neighbor loves her Advantage plan. Your brother-in-law swears by supplements. You have no idea who's right.
 
@@ -47,7 +47,7 @@ Here's what catches most people: that $0-premium Medicare Advantage plan isn't a
 
 The monthly premium might be low or nonexistent (beyond your Part B premium, which you're paying anyway). But every time you use the plan, you pay. A specialist visit runs $40 to $75. Outpatient surgery means 20% coinsurance. Hospital stays have daily copays for the first several days. When you're healthy, these feel manageable. During a serious illness, hospitalization, or when you're bouncing between multiple specialists, they pile up fast.
 
-The number that actually matters is the **[annual out-of-pocket maximum](/medicare-advantage-out-of-pocket-maximum/)**, the ceiling on what you'll spend on covered services in a year. Plans set annual out-of-pocket maximums that can run as high as $9,250 for in-network care in 2026, and many plans set lower limits. Hitting that ceiling in a bad health year means significant costs.
+The number that actually matters is the **[annual out-of-pocket maximum](/medicare-advantage-out-of-pocket-maximum/)**, the ceiling on what you'll spend on covered services in a year. Plans set annual out-of-pocket maximums that can run as high as $9,850 for in-network care in 2027, and many plans set lower limits. Hitting that ceiling in a bad health year means significant costs.
 
 Medigap flips this around. You pay more every month, whether you use healthcare or not. The payoff? Once you've paid the premium, per-use costs mostly vanish, depending on which plan letter you choose. Medigap Plan G covers almost everything Medicare doesn't (after you hit the Part B deductible once yearly). Plan N covers quite a bit but leaves modest copays for office visits and ER trips.
 
@@ -115,6 +115,7 @@ This choice between Medicare Advantage and Medigap might be one of the biggest f
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 - [AARP's Medicare resource center](https://www.aarp.org/health/medicare-insurance/)
 

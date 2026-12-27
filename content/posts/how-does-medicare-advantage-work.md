@@ -25,7 +25,7 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-27T00:56:46Z
 ---
 **Medicare Advantage (Part C) is a way to get your Medicare benefits through a private insurance plan approved by Medicare, rather than having the federal government pay your doctors and hospitals directly.** The plan must cover everything Original Medicare covers, often adds extras such as dental, vision and drug coverage, and caps your yearly out-of-pocket costs. You still pay your Part B premium, and networks, extra benefits and costs vary by plan.
 
@@ -38,10 +38,10 @@ Medicare Advantage works by replacing the way Original Medicare delivers your be
 In practice, the process looks like this:
 
 1. **Enroll during a valid window.** This is usually your Initial Enrollment Period, the Annual Enrollment Period (October 15 to December 7), or a Special Enrollment Period.
-2. **Pay your premiums.** You pay the Part B premium ($202.90 standard in 2026), plus any plan premium, which is often $0. Medicare pays the insurer for each enrollee, which is how low or no-premium plans are possible.
+2. **Pay your premiums.** You pay the Part B premium ($209.40 standard in 2027), plus any plan premium, which is often $0. Medicare pays the insurer for each enrollee, which is how low or no-premium plans are possible.
 3. **Use the plan's network.** HMO plans generally require in-network providers and referrals to see specialists. PPO plans allow out-of-network care, usually at a higher cost.
 4. **Share costs when you get care.** You pay copayments, coinsurance, or deductibles, depending on the plan.
-5. **Reach your yearly cap.** Every plan has a maximum out-of-pocket limit. For 2026, the federal maximum is $9,250 in-network and $13,900 combined in-network and out-of-network, and many plans set lower limits. After you hit it, the plan covers 100% of covered costs for the rest of the year.
+5. **Reach your yearly cap.** Every plan has a maximum out-of-pocket limit. For 2027, the federal maximum is $9,850 in-network and $14,800 combined in-network and out-of-network, and many plans set lower limits. After you hit it, the plan covers 100% of covered costs for the rest of the year.
 
 Many plans also add extras such as dental, vision, hearing, and drug coverage (MA-PD). Benefits, networks, and costs vary by plan, so compare details before enrolling.
 
@@ -89,9 +89,9 @@ But read the fine print. Dental coverage on many plans has low annual limits, an
 
 | Aspect | Medicare Advantage | Original Medicare |
 | --- | --- | --- |
-| Monthly Part B Premium | $202.90 (2026 standard) | $202.90 (2026 standard) |
+| Monthly Part B Premium | $209.40 (2027 standard) | $209.40 (2027 standard) |
 | Plan Premium | Often $0, sometimes additional | N/A |
-| Out-of-Pocket Maximum | Capped at $9,250 in-network/$13,900 combined (2026 federal max, many plans set lower limits) | No annual cap |
+| Out-of-Pocket Maximum | Capped at $9,850 in-network/$14,800 combined (2027 federal max, many plans set lower limits) | No annual cap |
 | Dental Coverage | Often included | Minimal/not covered |
 | Vision Coverage | Often included | Very limited |
 | Prescription Drug (Part D) | Many plans include (MA-PD) | Separate enrollment required |
@@ -100,7 +100,7 @@ But read the fine print. Dental coverage on many plans has low annual limits, an
 
 This is where people get lost, so let's be direct.
 
-You pay your monthly Medicare Part B premium no matter which plan you choose. In 2026, the standard Part B premium is $202.90 per month, though higher earners pay more through IRMAA (Income-Related Monthly Adjustment Amount).
+You pay your monthly Medicare Part B premium no matter which plan you choose. In 2027, the standard Part B premium is $209.40 per month, though higher earners pay more through IRMAA (Income-Related Monthly Adjustment Amount).
 
 Your Medicare Advantage plan itself may charge an additional monthly premium, or it may charge $0. Some plans have no premium beyond Part B. Medicare pays the insurer for each enrollee, which is how they offer low or no-premium options.
 
@@ -110,7 +110,7 @@ Beyond premiums, there's cost-sharing:
 - **Coinsurance:** A percentage of the cost
 - **Deductibles:** Some plans have them for medical or drug coverage
 
-The number that matters most is the **maximum out-of-pocket (MOOP)** limit. For 2026, Medicare caps in-network MOOP at $9,250 and combined in-network and out-of-network at $13,900. Your specific plan might set its MOOP lower than the federal max, and that's a major factor when comparing.
+The number that matters most is the **maximum out-of-pocket (MOOP)** limit. For 2027, Medicare caps in-network MOOP at $9,850 and combined in-network and out-of-network at $14,800. Your specific plan might set its MOOP lower than the federal max, and that's a major factor when comparing.
 
 Here's a quick comparison:
 
@@ -161,6 +161,8 @@ Medicare Advantage works well for plenty of people, especially those who want pr
 
 ## Sources
 
+- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
+- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/)
 - [aarp.org](https://www.aarp.org/health/medicare-insurance/)
 
