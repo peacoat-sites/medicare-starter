@@ -1,5 +1,5 @@
 ---
-title: "Plan G vs Plan N: Which Medigap Covers More"
+title: "Plan G vs Plan N: Which Medigap Covers More?"
 date: 2026-06-08T17:28:31.494340+00:00
 draft: false
 description: "Compare Medigap Plan G and Plan N costs, coverage, and out-of-pocket expenses to find the best Medicare supplement for your needs and budget."

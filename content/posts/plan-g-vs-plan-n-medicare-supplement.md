@@ -1,5 +1,5 @@
 ---
-title: "Plan G vs Plan N: Which Medicare Supplement Costs Less"
+title: "Plan G vs Plan N: Which Medicare Supplement Costs Less?"
 date: 2026-05-23T10:43:05.519256+00:00
 draft: false
 description: "Compare Medicare Supplement Plan G vs Plan N costs, coverage, and benefits to find the best fit for your healthcare needs and budget."

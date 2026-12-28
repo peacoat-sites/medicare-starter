@@ -15,11 +15,11 @@ slug: "early-retirees-face-a-costly-aca-gap-before-medicare"
 affiliate_disclosure: true
 ---
 
-If you're planning to stop working before 65, the bill for the years in between just got heavier. The enhanced ACA (Affordable Care Act) subsidies that held down marketplace premiums expired after 2025, and benchmark silver premiums rose 26% from 2025 to 2026, according to KFF figures reported by Yahoo Finance. Another increase of about 13% is expected in 2027. Medicare doesn't start until 65 for most people, so early retirees have to bridge that gap on their own.
+If you're planning to stop working before 65, the bill for the years in between just got heavier. The enhanced ACA (Affordable Care Act) subsidies that held down marketplace premiums expired after 2025, and benchmark silver premiums rose 26% from 2025 to 2026. They are going up [another 13% on average for 2027, according to KFF](https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/). Medicare doesn't start until 65 for most people, so early retirees have to bridge that gap on their own.
 
 This isn't cause for panic. It is cause for careful planning, because the main lever you control is your income, and that lever works in two directions.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Benchmark silver ACA premiums rose 26% in 2026, with about 13% more expected in 2027.</li><li style="margin:5px 0">For 2027, a two-person household loses all subsidy above $86,560 (400% of poverty level).</li><li style="margin:5px 0">COBRA can cost up to 102% of the premium and lasts up to 18 months.</li><li style="margin:5px 0">Medicare IRMAA surcharges begin above $224,000 in joint income in 2027, using tax returns from two years earlier.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Benchmark silver ACA premiums rose 26% in 2026 and are up another 13% on average for 2027.</li><li style="margin:5px 0">For 2027, a two-person household loses all subsidy above $86,560 (400% of poverty level).</li><li style="margin:5px 0">COBRA can cost up to 102% of the premium and lasts up to 18 months.</li><li style="margin:5px 0">Medicare IRMAA surcharges begin above $224,000 in joint income in 2027, using tax returns from two years earlier.</li></ul></div>
 
 ## Why the pre-Medicare gap costs more now
 
@@ -31,7 +31,7 @@ The cost of sitting right at that line is real. Above the line, the full unsubsi
 
 ## COBRA versus the marketplace
 
-COBRA feels familiar, since you keep the same plan. But you pay the whole premium plus an administrative fee, up to 102% of the applicable premium, and it lasts only up to 18 months. For someone retiring at 62 or 63, that may [not cover](/what-medicare-does-not-cover/) the whole gap.
+COBRA feels familiar, since you keep the same plan. But you pay the whole premium plus an administrative fee, up to 102% of the applicable premium, and it lasts only up to 18 months. For someone retiring at 62 or 63, that may not cover the whole gap.
 
 | Option | Key cost feature | Time limit |
 | --- | --- | --- |
@@ -81,6 +81,7 @@ Retiring early now comes with a higher health coverage price tag, and the rules 
 
 ## Sources
 
+- [9 Things to Watch for the 2027 ACA Open Enrollment Period](https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/) (KFF)
 - [What Health Care Costs Before Medicare Kicks In, and Why It Wrecks So Many Early Retirement Plans](https://finance.yahoo.com/healthcare/articles/health-care-costs-medicare-kicks-175530216.html) (Sun, 27 Dec 2026)
 
 ---
