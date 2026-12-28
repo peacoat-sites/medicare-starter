@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Replace a discontinued plan",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "5": "Enrolling in a new plan automatically ends the old one, so don't enroll in two.",
+   "4": "And don't assume your doctors move with you."
+  }
+ }
+}
