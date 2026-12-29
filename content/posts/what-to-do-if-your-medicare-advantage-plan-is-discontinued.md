@@ -1,5 +1,5 @@
 ---
-title: "Medicare Advantage Plan Discontinued: Your Next Steps"
+title: "What to Do If Your Medicare Advantage Plan Is Discontinued"
 date: 2026-12-28T23:51:53.991622+00:00
 draft: false
 description: "Learn what happens when your Medicare Advantage plan ends and how to find new coverage before your deadline."
@@ -17,7 +17,7 @@ faqs:
   - q: "What happens if I do nothing when my plan ends?"
     a: "You'll generally be placed in Original Medicare without drug coverage. You may owe a late penalty later if you go without Part D."
   - q: "Can I be denied a Medigap policy after my plan ends?"
-    a: "Usually not during your guaranteed-issue window, roughly 63 days from coverage ending. Outside it, insurers in most states can underwrite."
+    a: "Not if you go back to Original Medicare and apply in your guaranteed-issue window, which runs from 60 days before your plan coverage ends to 63 days after. Outside it, insurers in most states can turn you down for health reasons."
   - q: "Will my doctors still be covered under a new plan?"
     a: "Not automatically. Each plan has its own network, so confirm with each office before enrolling."
   - q: "Is the replacement plan my insurer suggests the best choice?"
@@ -42,7 +42,7 @@ If your plan is leaving in the middle of the year, which happens less often, the
 
 ## Your timeline
 
-Two windows matter. The first is the regular Annual Enrollment Period (AEP), October 15 to December 7. Choices made then start January 1. The second is a special enrollment period (SEP) created by your plan ending. It begins December 8 of the year before termination and runs through the last day of February after the plan ends. Per [Medicare.gov](https://www.medicare.gov/), you can use it to join a new MA plan, a standalone drug plan, or return to Original Medicare.
+Two windows matter. The first is the regular Annual Enrollment Period (AEP), October 15 to December 7. Choices made then start January 1. The second is a special enrollment period (SEP) created by your plan ending. It begins December 8 of the year before termination and runs through the last day of February after the plan ends. Per [Medicare's list of special enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods), you can use it to join a new MA plan, a standalone drug plan, or return to Original Medicare.
 
 If you're reading this after December 7, the AEP has closed. If your plan ends December 31, you're in the SEP, and you have through the end of February of the following year. Coverage under a new plan chosen in the SEP generally starts the first of the month after you enroll, so waiting past December can mean a gap in January if you haven't chosen something. Choosing before December 31 keeps that gap away in most cases, so don't coast.
 
@@ -56,7 +56,7 @@ Not sure about your own dates? The [Enrollment Dates tool](/medicare-enrollment-
 | Original Medicare plus Part D and Medigap | Enroll in a standalone drug plan; apply for a Medigap policy | Higher monthly premiums, fewer network limits |
 | Original Medicare only | Do nothing, or choose it deliberately | No drug coverage and no cap on your Part B share |
 
-For comparison, Medicare Advantage plans in 2027 can set in-network out-of-pocket limits no higher than $9,850, per KFF's analysis. Original Medicare has no such cap, which is why people who leave Advantage often add a Medigap policy. Combined in- and out-of-network, the limit is $14,800.
+For comparison, Medicare Advantage plans in 2027 can set in-network out-of-pocket limits no higher than $9,850, or $14,800 for in-network and out-of-network care combined, per [KFF's analysis](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/). Original Medicare has no such cap, which is why people who leave Advantage often add a Medigap policy.
 
 ## Staying in Advantage
 
@@ -67,19 +67,21 @@ If you're happy with the Advantage model, shop on the Medicare Plan Finder at Me
 - What's the in-network out-of-pocket maximum?
 - Does the plan need referrals or prior authorization for things you use often?
 
-The [Plan Quiz](/medicare-plan-quiz/) can help if you're unsure whether Advantage still fits, and the [2027 Plans by State](/medicare-advantage-plans-by-state/) page shows how much choice your state has. Our site may earn a commission if you buy through some partner links, but that never changes what the plan finder shows you.
+The [Plan Quiz](/medicare-plan-quiz/) can help if you're unsure whether Advantage still fits, and the [2027 Plans by State](/medicare-advantage-plans-by-state/) page shows how much choice your state has.
 
 ## Going back to Original Medicare
 
 This path has a hidden cost trap, so it gets the most attention here.
 
-When your plan terminates, you generally get a guaranteed-issue right for Medigap (Medicare Supplement Insurance). Insurers must sell you certain [Medigap plans](/best-medigap-plans/) (A, B, C, F, K, and L in most cases, depending on the situation) regardless of health history. The right typically lasts 63 days from when your coverage ends. Outside that window, in most states, an insurer can use medical underwriting and decline you or charge more.
+When your plan terminates, you generally get a guaranteed-issue right for Medigap (Medicare Supplement Insurance). It applies only if you return to Original Medicare, not if you join another Advantage plan. Insurers must then sell you certain [Medigap plans](/best-medigap-plans/) regardless of health history. [Medicare's Medigap guide](https://www.medicare.gov/publications/02110-medigap-guide-health-insurance.pdf) lists Plans A, B, C, D, F and G. Plans C and F are closed to people who became new to Medicare on or after January 1, 2020, who get Plan D or G instead.
+
+You can apply as early as 60 days before your coverage ends, and [no later than 63 days after](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For a plan that ends December 31, that last day is March 4. Outside that window, in most states, an insurer can use medical underwriting and decline you or charge more. Keep the plan's letter, because the Medigap insurer may ask for it as proof.
 
 That makes timing the central issue. If you have chronic conditions and want a Medigap Plan G, use the guaranteed window. Skipping it can close the door.
 
-You'll also need Part D. If you go without creditable drug coverage for 63 days or more, a late-enrollment penalty may apply, and it lasts as long as you have Part D. Don't skip it just because you take few drugs today.
+You'll also need Part D. If you go without creditable drug coverage for 63 days or more, [Medicare adds 1% for each month you went without](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties), and the penalty generally lasts as long as you have Part D. Don't skip it just because you take few drugs today.
 
-**Example:** Suppose your plan ends December 31, and you take a monthly generic medication. Say you enroll in nothing until April. You'd have drug-free months (January through March) and likely owe a late penalty, plus lose the SEP, which ended in February. In this example the delay is about three months, and the penalty is calculated by Medicare per uncovered month, so check the current figure at Medicare.gov.
+**Example:** Suppose your plan ends December 31 and you do nothing until April. The special enrollment period closed at the end of February, so in most cases you can't join a drug plan until the fall Open Enrollment Period, October 15 to December 7, with coverage starting the next January 1. That's 12 months without drug coverage and a penalty of about 12% on top of your drug plan premium. People who get Extra Help have other chances to enroll and don't pay the penalty.
 
 ## Who should be careful
 
@@ -102,8 +104,9 @@ What can go wrong: enrolling in a new plan automatically ends the old one, so do
 
 ## Sources
 
-- [Medicare.gov, Medicare Plan Finder and "Changing plans"](https://www.medicare.gov/): official plan comparison and enrollment rules.
-- [Centers for Medicare & Medicaid Services](https://www.cms.gov/): publisher of the annual Medicare coverage and cost rules.
+- [Medicare.gov, Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods): the December 8 to end of February window when a plan isn't renewed.
+- [Medicare.gov, Choosing a Medigap Policy](https://www.medicare.gov/publications/02110-medigap-guide-health-insurance.pdf): guaranteed issue rights and which plans must be sold to you.
+- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): how the Part D penalty adds up.
 - [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): out-of-pocket limits for 2027 plans.
 - [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/): free local Medicare counseling.
 
