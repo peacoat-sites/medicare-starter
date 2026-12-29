@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "File Form SSA-44",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "4": "What can go wrong: a missing event date, an estimate with no backup, or a document that doesn't clearly show the change. Any of these can stall your request."
+  }
+ }
+}
