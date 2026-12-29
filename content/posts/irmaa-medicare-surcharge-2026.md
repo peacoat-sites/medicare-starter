@@ -104,7 +104,7 @@ If your income has dropped since the year Social Security used, you can ask it t
 - Loss or reduction of a pension
 - An employer settlement payment
 
-File Form SSA-44 with Social Security, attach proof of the event (a retirement letter, final pay stubs, a death certificate) and give an estimate of your current-year income. Social Security checks that estimate against your actual return later, so a low guess can lead to a bill afterward.
+File Form SSA-44 with Social Security, attach proof of the event (a retirement letter, final pay stubs, a death certificate) and give an estimate of your current-year income. Social Security checks that estimate against your actual return later, so a low guess can lead to a bill afterward. Our [step-by-step SSA-44 guide](/how-to-appeal-irmaa-with-form-ssa-44/) covers the deadlines and what proof to send.
 
 A separate route covers bad data. If the tax information was wrong, or you filed an amended return that lowers your income, contact Social Security and ask for a new initial determination with the corrected documents. Call 1-800-772-1213 or visit a local office for either route.
 
