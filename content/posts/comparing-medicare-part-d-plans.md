@@ -1,153 +1,160 @@
 ---
-title: "How to Find Your Best Medicare Part D Plan"
+title: "Best Medicare Part D Plans for 2027: Costs Compared"
 date: 2026-05-28T13:53:47.526954+00:00
 draft: false
-description: "Compare Medicare Part D plans side by side to find the best prescription drug coverage for your needs."
+description: "Compare 2027 Medicare Part D plans by premium and yearly cost, see how many your state has, and find out who can still switch after December 7."
 image: "/img/heroes/15525816.jpg"
 categories: ["Part D Drug Coverage"]
 tags: ["part d", "prescription drugs", "premiums"]
 slug: "comparing-medicare-part-d-plans"
 affiliate_disclosure: true
 faqs:
- - q: "Can I switch my Part D plan at any time?"
-   a: "Generally, no. The main window for switching standalone Part D plans is Medicare Open Enrollment, which runs October 15 through December 7 each year. Changes take effect January 1. If you have a Medicare Advantage plan with drug coverage, the same window applies, plus there is a Medicare Advantage Open Enrollment Period from January 1 through March 31 where you can switch back to Original Medicare and add a standalone Part D plan."
- - q: "What if my doctor prescribes a drug that's not on my plan's formulary?"
-   a: "You have options. Your doctor can request a coverage exception or prior authorization on your behalf, arguing the drug is medically necessary. You can also appeal a coverage denial. If you're in a plan that truly won't cover your medication and the exception process fails, a Special Enrollment Period may apply in some circumstances. In the meantime, you can pay out of pocket or use a discount card like GoodRx, though amounts paid through discount cards don't count toward your Part D out-of-pocket spending."
- - q: "Does my Medicare supplement (Medigap) plan cover prescriptions?"
-   a: "No, and this is a common misconception. Medigap policies sold after January 1, 2006 do not cover prescription drugs. If you have Original Medicare with a Medigap supplement, you need a separate standalone Part D plan for drug coverage. If you have Medicare Advantage, drug coverage is typically included in the plan."
- - q: "How does the $2,000 out-of-pocket cap work starting in 2025?"
-   a: "This is one of the most significant recent changes to Part D, coming out of the Inflation Reduction Act. Starting in 2025, there was a hard cap of $2,000 on what you pay out of pocket for covered Part D drugs in a calendar year, and that cap rose to $2,100 in 2026 and is $2,400 in 2027. Once you hit the cap, your covered drugs cost you nothing for the rest of the year. This eliminates the old 'donut hole' coverage gap. It's a major change for people on expensive specialty medications."
- - q: "Is a plan with a 5-star rating always the best choice?"
-   a: "Not necessarily. Star ratings reflect customer service quality, safety measures, and member experience. They don't directly reflect whether a plan's formulary is right for your specific drugs or whether the network includes your pharmacy. A 4-star plan that covers all your medications at a pharmacy two blocks from your house may serve you better than a 5-star plan where your main medication sits on tier 4. Use star ratings as a quality filter, not as the final answer."
+  - q: "What is the best Medicare Part D plan for 2027?"
+    a: "No single plan is best for everyone. The best one covers all your drugs at the lowest total for the year, counting premium, deductible and copays. Wellcare Value Script has the lowest average premium of the nationwide plans, about $6.50 a month, but check that it covers your drugs before you choose it."
+  - q: "Can I still change my Part D plan for 2027?"
+    a: "Open Enrollment ended December 7, 2026. After that you need a special reason, such as moving, losing other drug coverage, getting Extra Help or Medicaid, or having a plan that Medicare didn't renew. People in a Medicare Advantage plan can also make one change between January 1 and March 31."
+  - q: "How much is the Part D deductible in 2027?"
+    a: "It can't be more than $700 in 2027, up from $615 in 2026. Some plans charge less or have no deductible."
+  - q: "What is the most I can pay for drugs in 2027?"
+    a: "For drugs your plan covers, $2,400 for the year. After that you pay nothing for covered drugs until December 31. Premiums and drugs your plan doesn't cover are on top of that."
+  - q: "Does Medigap cover prescriptions?"
+    a: "Medigap plans sold today don't cover prescription drugs. If you have Original Medicare and Medigap, you need a separate Part D plan for drug coverage."
 author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-12-27T01:16:02Z
----
-Most people spend more time choosing a Netflix subscription than comparing Medicare Part D plans. Picture someone who pays far more per month than necessary for her prescriptions because she simply re-enrolled in the same plan she'd had for three years without checking whether it still made sense. That kind of gap isn't because one plan is a scam and the other is a steal. It happens because drug formularies change, premiums shift, and what worked perfectly last October may be quietly working against you by January. If you have Medicare and you take even one prescription medication, understanding how Part D comparisons actually work might change what you do this fall.
-
-<div class="value-module">
- <div class="vm-head">Annual Cost Comparison Worksheet</div>
- <div class="vm-body">
- <p class="vm-intro">Use this template to compare your true yearly costs across plans, because the premium is only one part of what you will actually pay.</p>
- <table><caption>Part D Plan Cost Comparison (Fill in for each plan you're considering)</caption><thead><tr><th>Cost Component</th><th>Plan A</th><th>Plan B</th><th>Plan C</th><th>Why It Matters</th></tr></thead><tbody><tr><td>Monthly Premium × 12</td><td>$____</td><td>$____</td><td>$____</td><td>Higher premium often means lower copays, don't optimize for this alone</td></tr><tr><td>Annual Deductible</td><td>$____</td><td>$____</td><td>$____</td><td>2027 standard max is $700; some plans offer $0</td></tr><tr><td>Drug 1: _______ (tier + copay × fills/year)</td><td>$____</td><td>$____</td><td>$____</td><td>Check if your drug is even on the formulary</td></tr><tr><td>Drug 2: _______ (tier + copay × fills/year)</td><td>$____</td><td>$____</td><td>$____</td><td>Tier placement varies widely between plans</td></tr><tr><td>Drug 3: _______ (tier + copay × fills/year)</td><td>$____</td><td>$____</td><td>$____</td><td>Brand vs. generic tier can mean $50+ difference per fill</td></tr><tr><td>Preferred Pharmacy Savings</td><td>-$____</td><td>-$____</td><td>-$____</td><td>Using preferred pharmacy can cut copays 20-50%</td></tr><tr><td>Mail-Order 90-Day Option</td><td>Yes / No</td><td>Yes / No</td><td>Yes / No</td><td>Often saves 10-25% vs. 3 monthly fills</td></tr><tr><td><strong>Estimated Annual Total</strong></td><td><strong>$____</strong></td><td><strong>$____</strong></td><td><strong>$____</strong></td><td>Compare this number, not just premium</td></tr></tbody></table>
- <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
- </div>
-</div>
-
-## What Part D Actually Is (And What It Isn't)
-
-Medicare Part D is the prescription drug coverage piece of Medicare. It's offered through private insurance companies that are approved and regulated by the Centers for Medicare & Medicaid Services, which means the federal government sets minimum standards but the private insurers design the actual plans. That distinction matters more than most people realize.
-
-Because private companies run these plans, there's no single "standard" Part D experience. Two people living on the same street, enrolled in plans from the same insurance company, might have wildly different out-of-pocket costs depending on which plan they picked, which drugs they take, and which pharmacies they use.
-
-Part D coverage comes in two forms. You can get it as a standalone Prescription Drug Plan (called a PDP), which layers on top of Original Medicare (Parts A and B). Or you can get it bundled inside a [Medicare Advantage plan](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) (often called an MA-PD), which replaces Original Medicare altogether. Both cover prescription drugs, but the rest of your coverage looks very different depending on which path you choose. This article focuses on the comparison process itself, which applies to both.
-
-Many people compare only the monthly premium. That's one of the least useful numbers to focus on in isolation, because it says nothing about your deductible, your drug tiers, or your pharmacy costs.
-
-## The Five Numbers That Actually Matter When Comparing Plans
-
-There are five cost components that interact with each other, and you've got to look at all of them together to understand what a plan will actually cost you.
-
-**1. Monthly premium.** This is what you pay every month regardless of whether you fill any prescriptions. It can range from near-zero to well over $100 depending on your area and the plan.
-
-**2. Annual deductible.** Many plans charge a deductible, meaning you pay the full negotiated cost of your drugs until you've spent a certain amount out of pocket. In 2027, the maximum deductible set by Medicare is $700. Some plans waive it entirely, or waive it for certain drug tiers. If you take a brand-name medication regularly, this number hits hard in January.
-
-**3. Copays and coinsurance by tier.** Every Part D plan organizes drugs into tiers, typically four or five. Tier 1 is usually preferred generics, tier 2 is non-preferred generics, tier 3 is preferred brand-name drugs, and so on up to specialty medications, which can carry coinsurance (a percentage of the drug's cost) rather than a flat copay. The plan that looks cheapest on paper may place your specific drug on tier 4 instead of tier 2, and that changes everything.
-
-**4. The formulary.** This is the list of drugs the plan actually covers. Not every plan covers every drug. Even if a plan covers your medication, it may require [prior authorization, step therapy](/how-to-choose-medicare-part-d-plan/) (meaning you have to try a cheaper drug first), or quantity limits. Some people enroll in a plan only to discover their doctor's preferred drug isn't on the formulary at all.
-
-**5. Pharmacy network.** Most plans have preferred pharmacies where your copays are lower. If your plan's preferred pharmacy isn't near you, or if you use a mail-order service you prefer, your effective cost changes. Some plans offer $0 copays at preferred pharmacies for generic drugs. Others charge the same whether you use preferred or non-preferred pharmacies, which might actually be better if flexibility matters to you.
-
-## How to Use Medicare's Plan Finder Tool (Step by Step)
-
-The most powerful free tool available to you is the Medicare Plan Finder at [Medicare.gov](https://www.medicare.gov/). Using it properly matters, because most people only scratch the surface.
-
-**Step 1: Gather your drug list before you start.** Write down the exact name, dosage, and how many pills or doses you take per month for every prescription you take. Include maintenance medications you might take for granted, like blood pressure or cholesterol drugs.
-
-**Step 2: Go to Medicare.gov and click "Find health & drug plans."** You can search as a guest, but if you log in with your Medicare number, the tool pre-populates some information.
-
-**Step 3: Enter your ZIP code and choose your coverage type.** Select "Drug plan (Part D)" if you want a standalone plan, or "Medicare Advantage" if you want drug coverage bundled.
-
-**Step 4: Enter every drug from your list.** The tool searches its database. Pay attention to whether your exact dosage and form (tablet vs. capsule, brand vs. generic) is covered under each plan.
-
-**Step 5: Sort by "Lowest drug + premium cost," not just lowest premium.** This is the most important step most people skip. The tool calculates your estimated annual drug costs plus your premium total based on your specific medications. That number is far more useful than the premium alone.
-
-**Step 6: Check preferred pharmacies.** Once you've narrowed to two or three plans, click into each one and verify whether your preferred pharmacy is in-network and whether it's a "preferred" pharmacy for lower copays.
-
-**Step 7: Check the star ratings.** Medicare rates every Part D plan on a 1 to 5 star scale based on customer service, drug safety programs, member complaints, and more. A plan with 3 stars or below deserves extra scrutiny.
-
-**Step 8: Run this comparison every single year during Open Enrollment (October 15 through December 7).** Plans change their formularies and cost structures annually. Your situation changes too.
-
-## The Extra Help Program: A Critical Factor That Often Gets Overlooked
-
-Extra Help is easy to overlook, and many people who are eligible never enroll. If your income and resources fall below certain thresholds, you may qualify for Extra Help, also called the Low Income Subsidy (LIS). This federal program, administered through the Social Security Administration, can dramatically reduce or eliminate your Part D premiums, deductible, and copays.
-
-Many people who qualify for Extra Help never apply because they don't know it exists or assume they won't qualify. The income limits are higher than most people expect. In 2026, a single person can have income up to about $23,940 and still qualify for Extra Help, and since 2024 there is no partial tier: people under 150% of the federal poverty level who meet the resource limit ($18,090 for a single person) get full Extra Help.
-
-If you receive Medicaid, Supplemental Security Income (SSI), or help from a Medicare Savings Program, you're likely automatically enrolled. Everyone else should check eligibility at SSA.gov or by calling Social Security at 1-800-772-1213.
-
-Why does this matter for plan comparison? Because if you qualify for Extra Help, your cost calculation changes completely. Certain plans become benchmark plans that people with Extra Help can enroll in with $0 premium. The comparison process is different, and picking the wrong plan could mean paying costs you didn't need to pay.
-
-## Common Mistakes People Make When Comparing Plans
-
-These are the patterns that come up over and over, and they cost people real money.
-
-**Comparing premiums without checking the formulary.** A $12 monthly premium sounds wonderful until your $300-per-month brand-name medication isn't covered, or sits on tier 5 with 33% coinsurance. Suddenly that "cheap" plan costs you thousands more annually.
-
-**Ignoring the deductible timing.** If you take an expensive drug, you may blow through a $700 deductible in January before any plan discounts kick in. A plan with a slightly higher premium but no deductible can come out ahead by February.
-
-**Forgetting about specialty drugs.** If you're on a specialty medication, this is the single most important factor to scrutinize. Tier 5 specialty drugs often carry coinsurance rather than flat copays, which means your out-of-pocket cost scales with the list price of the drug. On a $10,000-per-month specialty drug, a 33% coinsurance has a very different impact than a $100 copay.
-
-**Not considering the Part D late enrollment penalty.** If you go without creditable prescription drug coverage for 63 or more consecutive days after you're first eligible for Medicare, you'll pay a permanent late enrollment penalty added to your premium for as long as you have Part D. The penalty is 1% of the national base beneficiary premium ($41.33 in 2027) for each full uncovered month, a simple multiplication that does not compound. Getting in early matters, even if you currently take no medications.
-
-**Assuming your plan from last year is still the best option.** This point cannot be stressed enough. Auto-renewal is not the same as re-enrollment with your eyes open. Plans notify you of changes every fall through an Annual Notice of Change (ANOC) document. Most people never read it.
-
+lastmod: 2026-12-30T17:02:13Z
 ---
 
-The annual Open Enrollment window closes December 7, which means most people are either in the middle of this decision right now or wishing they'd paid more attention last fall. One thing deserves all your focus: run your actual drug list through the Medicare Plan Finder before you make any decision. The plan that saves your neighbor $80 a month might cost you $200 more. The comparison only works when it's built around your specific prescriptions, your pharmacy, and your circumstances. If you want help beyond the tool, a State Health Insurance Assistance Program (SHIP) counselor offers free, unbiased guidance in every state. Find yours at Medicare.gov or call 1-800-MEDICARE (1-800-633-4227).
+**The best Medicare Part D plan is the one that covers every drug you take at the lowest total cost for the year.** For 2027, the lowest average premium among nationwide plans is [Wellcare Value Script, at about $6.50 a month](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/). The highest is AARP Medicare Rx Preferred, at $204.50. The tables below compare them and show how many plans your state has.
+
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Covered drugs can't cost you more than $2,400 in 2027, whichever plan you pick.</li><li style="margin:5px 0">No stand-alone drug plan has a $0 premium in 2027, unless you get Extra Help.</li><li style="margin:5px 0">Check that your drugs are on the plan's list first, then compare the yearly total.</li><li style="margin:5px 0">Open Enrollment is over, but some people can still switch. See who qualifies below.</li></ul></div>
+
+## 2027 Part D plans compared
+
+Eight stand-alone drug plans are sold in every region of the country in 2027. KFF, a health policy research group, [published average premiums for these six](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/). The last two columns are our own arithmetic.
+
+| Plan | Average a month | Premiums for the year | Most you'd pay in total |
+|---|---|---|---|
+| Wellcare Value Script | $6.50 | $78 | $2,478 |
+| Wellcare Classic | $10.90 | $131 | $2,531 |
+| Humana Basic Rx | About $16 | $192 | $2,592 |
+| AARP Medicare Rx Saver (UnitedHealthcare) | About $98 | $1,176 | $3,576 |
+| Humana Premier Rx | $137.40 | $1,649 | $4,049 |
+| AARP Medicare Rx Preferred (UnitedHealthcare) | $204.50 | $2,454 | $4,854 |
+
+The last column is a year of premiums plus the $2,400 limit on covered drugs. It leaves out any late penalty, income surcharge, and drugs the plan doesn't cover.
+
+Look at the first and last rows. A year of premiums for the most expensive plan costs $2,454. That's nearly the same as the worst possible year on the cheapest plan, $2,478. So **a high premium is hard to justify if a low-cost plan covers all your drugs.** Pay more only when the cheaper plans leave out a drug you need, or when the Plan Finder shows a lower yearly total for your own list.
+
+Premiums also change a lot by location. The same Humana Basic Rx plan costs [$6.30 a month in one region and $169.60 in another](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/). AARP Medicare Rx Saver runs from $10.30 to $235.30.
+
+## How many plans does your state have?
+
+Most states have eight or nine stand-alone plans in 2027. These counts come from [Medicare's 2027 state fact sheets](https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf).
+
+| Stand-alone plans | States |
+|---|---|
+| 12 | Kansas |
+| 11 | Alabama, Arkansas, Florida, Michigan, New Jersey, North Carolina, Tennessee |
+| 10 | California, Connecticut, Illinois, Massachusetts, New Mexico, Rhode Island, Texas, Vermont |
+| 9 | Alaska, Arizona, Delaware, Georgia, Iowa, Maryland, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New York, North Dakota, Ohio, Oklahoma, South Dakota, Virginia, Wyoming and the District of Columbia |
+| 8 | Colorado, Hawaii, Idaho, Indiana, Kentucky, Louisiana, Maine, New Hampshire, Oregon, Pennsylvania, South Carolina, Utah, Washington, West Virginia, Wisconsin |
+
+The lowest premium is $5.30 a month almost everywhere. The exceptions are Hawaii ($10.30), Connecticut, Massachusetts, Rhode Island and Vermont ($13.30), and New York ($37.30).
+
+## The cheapest premium isn't always the cheapest plan
+
+Two things can make a low-premium plan cost more.
+
+**Copays on everyday generics.** Both Wellcare plans now charge [$20 for generics](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/), while other widely sold plans charge $0 to $5 for the ones they list as preferred. Three generics filled every month at up to $20 each can come to $720 a year, against about $78 in premiums for Value Script. A plan with a higher premium and lower copays could cost you less.
+
+**The deductible.** It can be [as much as $700 in 2027](https://www.medicare.gov/health-drug-plans/part-d/basics/costs). If your plan has one, you pay the full plan price until you reach it, so the first months of the year cost the most.
+
+After the deductible, this is what people in stand-alone plans [typically pay](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/):
+
+| Type of drug | Typical share you pay in 2027 |
+|---|---|
+| Preferred generics | $4 |
+| Other generics | $20 |
+| Preferred brands | 25% of the price |
+| Non-preferred drugs | 35% of the price |
+| Specialty drugs | 25% of the price |
+
+Once you've spent $2,400 on covered drugs, you [pay nothing more for them](https://www.medicare.gov/health-drug-plans/part-d/basics/costs) until the end of the year. Our guide to the [yearly drug cost limit](/medicare-2000-out-of-pocket-cap-drugs/) explains what counts.
+
+## How to compare plans for your own drugs
+
+Medicare's free [Plan Finder](https://www.medicare.gov/plan-compare/) does the arithmetic for you. Have your drug bottles next to you when you start.
+
+1. Enter your ZIP code and choose a Medicare drug plan (Part D).
+2. Add every drug with its exact name, dose and how often you refill it.
+3. Add the pharmacies you'd really use. Prices can differ between them on the same plan.
+4. Sort by the lowest yearly drug and premium cost, not by premium.
+5. Open the top three plans and check that every drug is covered.
+6. Look for limits on each drug: [prior authorization, step therapy or quantity limits](https://www.medicare.gov/health-drug-plans/part-d/what-plans-cover/plan-rules). Prior authorization means the plan must approve the drug first. Step therapy means trying a cheaper drug first.
+
+Write the results down so you can see the plans side by side:
+
+| Cost for the year | Plan A | Plan B | Plan C |
+|---|---|---|---|
+| Premium x 12 | | | |
+| Drug costs from Plan Finder | | | |
+| **Total for the year** | | | |
+| All my drugs covered? | | | |
+| Any limits on my drugs? | | | |
+
+If you'd like a person to go through it with you, your State Health Insurance Assistance Program (SHIP) gives free help and doesn't sell plans. Call 1-800-MEDICARE (1-800-633-4227) for the number in your state.
+
+## Do star ratings matter?
+
+Use them to choose between two plans with similar totals. Medicare rates drug plans from 1 to 5 stars for service and drug safety. For 2027, [no stand-alone drug plan earned 5 stars](https://www.cms.gov/files/document/2027-star-ratings-fact-sheet.pdf). Eleven plan contracts, about 27%, earned 4 or more, and about half of all members are in plans rated 3.
+
+A good rating doesn't tell you whether the plan covers your drugs, so check that first.
+
+## Can you still switch plans for 2027?
+
+Open Enrollment ended December 7, 2026. You may still be able to change if one of these fits:
+
+| Your situation | When you can change |
+|---|---|
+| Medicare didn't renew your plan for 2027 | [December 8 to the last day of February](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods) |
+| You're in a Medicare Advantage plan | [One change, January 1 to March 31](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan) |
+| You have Medicaid or get Extra Help | [Once a month](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods) |
+| You moved out of your plan's area | [Up to 2 full months after the move](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods) |
+| You lost other drug coverage that was as good as Medicare's | [Up to 2 full months after it ends, or after you're told](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods) |
+
+The first row matters this winter. Two widely sold plans pulled out of parts of the country: [HealthSpring Extra Rx left 22 regions and SilverScript Choice left 13](https://www.kff.org/medicare/many-medicare-part-d-stand-alone-drug-plan-enrollees-will-see-modest-premium-increases-for-2027-but-others-could-pay-much-more-if-they-dont-switch-plans/). If you had one of them, read the letter your plan sent. It says whether you were moved to another plan or need to choose one.
+
+Did you start a new plan in January and find a drug isn't covered? You [may be able to get a one-time 30-day supply](https://www.medicare.gov/health-drug-plans/part-d/what-plans-cover/plan-rules) while you and your doctor ask for an exception or change drugs. Here's [what to do when a plan drops your drug](/medicare-drug-formulary-change/).
+
+If you have no drug coverage and wait, you may owe a [late enrollment penalty](/medicare-part-d-late-enrollment-penalty/) for as long as you have Part D. It adds 1% of $41.33 for each month you went without in 2027, [rounded to the nearest $.10](https://www.medicare.gov/health-drug-plans/part-d/basics/costs).
+
+## If money is tight, check Extra Help first
+
+Extra Help changes the whole comparison. In 2027 it means [no premium, no deductible, and no more than $5.80 for a generic or $14.40 for a brand-name drug](https://www.medicare.gov/basics/costs/help/drug-costs). The premium is $0 only on certain plans, so ask which ones qualify in your area.
+
+The latest limits Medicare lists are for 2026: income up to $23,940 for one person or $32,460 for a couple, and savings and other resources up to $18,090 or $36,100. You can apply at any time. Our [Extra Help guide](/medicare-extra-help-program/) walks through the form.
+
+## Stand-alone plan or Medicare Advantage?
+
+These tables cover stand-alone plans, which go with Original Medicare. Most Medicare Advantage plans include drug coverage, and the drug part averages [about $9 a month against $51 for stand-alone plans](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/), if everyone stays in their current plan. That lower price comes with that plan's doctors and rules for all your care, so don't switch for the drug premium alone. Compare the [pros and cons of Medicare Advantage](/medicare-advantage-pros-and-cons/) first.
+
+## Sources
+
+- [Medicare Part D Premiums and Cost Sharing in 2027](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/), KFF
+- [Many Part D Enrollees Will See Modest Premium Increases for 2027](https://www.kff.org/medicare/many-medicare-part-d-stand-alone-drug-plan-enrollees-will-see-modest-premium-increases-for-2027-but-others-could-pay-much-more-if-they-dont-switch-plans/), KFF
+- [2027 Medicare Advantage and Part D state fact sheets](https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf), Centers for Medicare & Medicaid Services
+- [2027 Star Ratings fact sheet](https://www.cms.gov/files/document/2027-star-ratings-fact-sheet.pdf), Centers for Medicare & Medicaid Services
+- [How much does Medicare drug coverage cost?](https://www.medicare.gov/health-drug-plans/part-d/basics/costs), Medicare.gov
+- [Drug plan rules](https://www.medicare.gov/health-drug-plans/part-d/what-plans-cover/plan-rules), Medicare.gov
+- [Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods), Medicare.gov
+- [Joining a plan](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan), Medicare.gov
+- [Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs), Medicare.gov
 
 ---
 
 *This article is for informational purposes only. Medicare rules change annually. Always verify current plan details at Medicare.gov or by calling 1-800-MEDICARE (1-800-633-4227). This site does not sell insurance or recommend specific plans.*
-
----
-
-## Sources & References
-
-- [Medicare.gov, Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs): 2027 drug plan deductible limit and out-of-pocket cap
-- [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
-- [Medicare.gov, Plan Finder Tool](https://www.medicare.gov/plan-compare/), Official tool for comparing Part D plans by drug costs
-- [Medicare.gov, Part D Costs](https://www.medicare.gov/drug-coverage-part-d/costs-for-medicare-drug-coverage), Details premiums, deductibles, and cost-sharing structure
-
----
-
-### Still have questions?
-
-**Q: Can I switch Part D plans outside the Open Enrollment period?**
-
-Only in specific circumstances. You can switch if you have a qualifying life event (like losing employer coverage), gain eligibility for Extra Help, or move to a new state. Otherwise, you're locked into your plan until the next Annual Enrollment Period, which runs October 15 through December 7. Current Medicare Advantage members also get one switch between January 1 and March 31.
-
-**Q: What's the difference between a PDP and an MA-PD?**
-
-A PDP (Prescription Drug Plan) is standalone coverage that works with Original Medicare. An MA-PD (Medicare Advantage with Drug Coverage) bundles prescription drug coverage into a single plan that replaces Original Medicare. MA-PD plans often have lower premiums but may have different pharmacy networks and prior authorization requirements.
-
-**Q: Should I pick the plan with the lowest premium?**
-
-No. A low premium often means higher copays and a more restricted formulary. Focus on the total estimated annual cost, which the Medicare Plan Finder calculates for you based on your specific drugs.
-
-**Q: What if my medication isn't on a plan's formulary?**
-
-You can appeal to the insurance company and ask for an exception, or your doctor can request a formulary exception on your behalf. Some exceptions are granted, but it's not guaranteed. Always verify your drugs are covered before enrolling.
-
-**Q: Do I have to use a preferred pharmacy?**
-
-No, but you'll pay more if you don't. Using a preferred pharmacy can cut your copays by 20-50% compared to non-preferred pharmacies.
-
-**Q: What happens if I miss the Open Enrollment deadline?**
-
-You'll be locked out of Part D until the next enrollment period, unless you qualify for a special enrollment period. Missing the deadline can also trigger a permanent late enrollment penalty on your premiums.
 
 ---
 

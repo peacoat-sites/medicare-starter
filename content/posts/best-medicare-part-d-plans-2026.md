@@ -35,7 +35,7 @@ The rest of this article explains what Part D is, the 2027 changes including the
 
 There is no single best Medicare Part D plan for everyone. The best plan is the one that covers your specific drugs at the lowest total yearly cost, and because plans are regional, the answer depends on your medications, your pharmacy and where you live.
 
-Instead of looking for a ranked list, judge any plan on these points:
+For real premiums and plan counts by state, see our [2027 Part D plan comparison](/comparing-medicare-part-d-plans/). To judge any plan, look at these points:
 
 - **Estimated annual total cost.** Sort by this number in Medicare's Plan Finder, not by premium. A $12 premium plan can estimate $1,400 a year while a $45 premium plan estimates $600 for the same drugs.
 - **Your drugs' formulary tiers.** The same drug may be Tier 2 in one plan and Tier 4 in another.
