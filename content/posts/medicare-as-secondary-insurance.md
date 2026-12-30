@@ -1,8 +1,8 @@
 ---
-title: "When Medicare Becomes Your Second Insurance Plan"
+title: "Medicare as Secondary Insurance: Who Pays First and How Much"
 date: 2026-06-24T16:33:40.208064+00:00
 draft: false
-description: "Medicare can be secondary insurance and pays after your other insurer. See the basic rules, how claims are processed, and the working past 65 decision."
+description: "When Medicare is secondary, your other plan pays first and Medicare may cover part of what's left. See who pays first in each situation, with a worked example."
 image: "/img/heroes/32642485.jpg"
 categories: ["Special Situations"]
 tags: ["employer coverage", "eligibility", "claims and appeals"]
@@ -13,105 +13,102 @@ author_bio: "Dorothy Chen has a professional background in benefits and writes a
 slug: "medicare-as-secondary-insurance"
 affiliate_disclosure: true
 faqs:
- - q: "Does Medicare automatically know when it's supposed to be secondary?"
-   a: "Not always. Medicare relies on coordination of benefits reporting, but errors happen. You should always inform your providers of your insurance order, and if you notice Medicare paying claims it should be paying second (or vice versa), contact the Medicare Coordination of Benefits Contractor at 1-800-999-1118."
- - q: "Can I have Medicare as secondary without any other primary insurance?"
-   a: "No. Medicare can only be secondary when there's a legitimate primary payer that legally applies to the same claim. You can't elect to have Medicare be secondary as a cost-saving strategy if no other insurer has the legal obligation to pay first."
- - q: "Will my provider bill both insurers automatically?"
-   a: "Usually yes, but don't assume it. Confirm with every new provider or facility that they're billing the correct primary insurer first and that they'll submit the remainder to Medicare. Getting this wrong at the front end creates months of corrected-claim frustration."
- - q: "What happens if Medicare pays a claim it should have paid as secondary?"
-   a: "Medicare may pursue the primary payer to recover what it paid. This is called a conditional payment. Medicare is allowed to pay conditionally (as a courtesy) when the primary payer hasn't paid yet, but it will seek reimbursement once the primary pays. This comes up most often in workers' comp and liability situations."
- - q: "If my employer plan is primary, do I still need Medicare Part D for prescriptions?"
-   a: "It depends on whether your employer plan's drug coverage is 'creditable,' meaning it's at least as good as Medicare's standard Part D coverage. If it is, you can delay Part D enrollment without penalty. Your employer is required to notify you annually whether their drug coverage is creditable. Keep that letter. You'll need it when you eventually enroll in Part D."
-lastmod: 2026-12-27T01:16:02Z
+  - q: "Does Medicare automatically know it's supposed to pay second?"
+    a: "Not always. Tell your doctors and other providers about every plan you have so they bill in the right order. If your coverage changes or a claim was paid in the wrong order, call the Benefits Coordination & Recovery Center at 1-855-798-2627."
+  - q: "Will Medicare pay my employer plan's deductible?"
+    a: "It can. When a primary plan applies a cost to your deductible, your provider can send the rest of the bill to Medicare for services Medicare covers. How much Medicare pays depends on its own approved amount, and you still owe the Part B deductible if you haven't met it."
+  - q: "Can I have Medicare as secondary without other insurance?"
+    a: "No. Medicare is only secondary when another plan or insurer is legally responsible for paying first. If Medicare is your only coverage, it's primary."
+  - q: "Is Medicare primary or secondary to COBRA?"
+    a: "If you have Medicare because you're 65 or older, Medicare pays first and COBRA pays second. COBRA may pay only a small part of your bills if you're eligible for Medicare but haven't signed up."
+  - q: "Do I need Part D if my employer plan is primary?"
+    a: "Not if your employer's drug coverage is creditable, meaning it's as good as Medicare's. Your plan has to tell you each year. Keep that notice, because you may need it to avoid a Part D penalty later. Check with your benefits office before adding Part D, since joining a Medicare drug plan can end your employer coverage."
+lastmod: 2026-12-30T14:59:58Z
 ---
 
-Most people think of Medicare as the thing that kicks in first and pays the most. That assumption is wrong often enough to cost real money, and it catches people completely off guard when a medical bill arrives looking much larger than expected.
+Medicare is secondary when another insurer is legally responsible for paying your bill first. That usually means one of three things: you or your spouse still work and have a health plan through an employer with 20 or more employees, you're under 65 with a disability and covered by an employer with 100 or more, or your care is covered by workers' compensation, no-fault or liability insurance.
 
-Medicare as secondary insurance means Medicare pays second, after another insurer has already processed the claim. Sounds simple. It isn't. The rules around who pays first, when Medicare steps back, and what happens to your remaining balance are detailed enough that even experienced billing departments get them wrong. Many seniors don't learn the coordination-of-benefits rules until after retirement, which can leave them with costs they didn't expect.
+The other plan pays up to its limits. Medicare then looks at what's left and [pays only if there are costs the first plan didn't cover](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first).
 
-Let's fix that.
+## Who pays first in each situation
 
----
+| Your situation | Pays first | Pays second |
+|---|---|---|
+| 65 or older, plan from a current job (yours or your spouse's), 20 or more employees | Employer plan | Medicare |
+| 65 or older, plan from a current job, fewer than 20 employees | Medicare | Employer plan |
+| Under 65 with a disability, plan from a current job, 100 or more employees | Employer plan | Medicare |
+| Under 65 with a disability, fewer than 100 employees | Medicare | Employer plan |
+| Retiree coverage from a former job | Medicare | Retiree plan |
+| COBRA, 65 or older | Medicare | COBRA |
+| End-stage renal disease with a group plan, first 30 months | Group plan | Medicare |
+| End-stage renal disease, after 30 months | Medicare | Group plan |
+| Work injury | Workers' compensation | Medicare, for unrelated care only |
+| Car or other accident | No-fault or liability insurance | Medicare |
 
-## When Medicare Is Secondary: The Basic Rules
+Smaller employers sometimes join a multi-employer plan. If at least one company in that plan has 20 or more employees (100 or more for disability), the employer plan can still go first. Your benefits office can tell you which rule applies.
 
-| Situation | Medicare Status | Primary Payer | Notes |
-| --- | --- | --- | --- |
-| Age 65+, working, employer plan (20+ employees) | Secondary | Employer plan | Medicare pays second |
-| Age 65+, working, employer plan (fewer than 20 employees) | Primary | Medicare | Medicare pays first |
-| End-Stage Renal Disease (ESRD), first 30 months | Secondary | Group health plan | After 30 months, Medicare becomes primary |
-| ESRD, after 30 months | Primary | Medicare | Coordination period ends |
-| Covered by workers' comp, liability, or no-fault auto insurance | Secondary | Workers' comp/liability/auto insurance | Always pays before Medicare |
-| Under 65, disabled, employer plan (100+ employees) | Secondary | Employer plan | Medicare pays second |
+## How much Medicare pays when it's secondary
 
-The formal term is "coordination of benefits," which is Medicare's way of deciding who pays first (the "primary" payer) and who pays second (the "secondary" payer). Medicare secondary payer rules, often abbreviated as MSP, have been federal law since 1980, when Congress decided other insurers should bear costs before Medicare when those other insurers legitimately cover the same care.
+Two plans don't add up to double coverage. For doctor visits and other services on Medicare's fee schedule, [federal rules](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-411/subpart-B/section-411.33) have Medicare pay the lowest of three amounts:
 
-Here's where Medicare is typically secondary:
+1. The provider's charge minus what the first plan paid.
+2. What Medicare would have paid if it were your only insurance.
+3. The higher of Medicare's approved amount or the first plan's allowed amount, minus what the first plan paid.
 
-You're 65 or older, still working, and covered by an employer group health plan from a company with 20 or more employees. In this case, your employer plan pays first. Medicare pays second. If your employer has fewer than 20 employees, the order flips: Medicare is primary.
+Here is the example the rule itself uses, for someone who has already met the Part B deductible:
 
-You have End-Stage Renal Disease (ESRD), which is permanent kidney failure requiring dialysis or a transplant. For the first 30 months after you become eligible for Medicare based on ESRD, a group health plan pays first. Medicare is secondary during that coordination period. After 30 months, Medicare becomes primary.
+| Step | Amount |
+|---|---|
+| Doctor charges | $175 |
+| Employer plan allows | $150 |
+| Employer plan pays 80% | $120 |
+| Medicare's fee schedule amount | $125 |
+| Test 1: $175 minus $120 | $55 |
+| Test 2: 80% of $125 | $100 |
+| Test 3: $150 minus $120 | $30 |
+| **Medicare pays the lowest** | **$30** |
 
-You're covered by workers' compensation, liability insurance, or no-fault auto insurance. These pay before Medicare when the injury or illness falls under their coverage. Always.
+In that case the two payments add up to $150, the full amount the employer plan allowed.
 
-You're under 65, disabled, and covered by a large employer group health plan (one with 100 or more employees). Your employer plan is primary; Medicare is secondary.
+Medicare can also pay nothing. If your first plan already paid as much as its own allowed amount and Medicare's, there's nothing left for Medicare to cover.
 
-The size thresholds matter more than most people realize. A lot of people assume their employer plan and Medicare will share costs evenly. They don't. One pays, then the other considers what's left, and the order is determined by statute, not by which plan you'd prefer to bill first.
+One trap: if your employer plan is an HMO or PPO and you go outside its network, [it's possible that neither plan will pay](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first). Check the network first.
 
----
+## Do you need Part B if Medicare would only be secondary?
 
-## The Real-World Mechanics: What Actually Happens to Your Claim
+**Employer with 20 or more employees:** you can usually wait. While you or your spouse are working and covered by that plan, you can [delay Part B without a penalty](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/working-past-65). You then have 8 months to sign up, starting when the job or the coverage ends, whichever comes first. Choosing COBRA doesn't extend the 8 months.
 
-Here's how it works in practice. When you receive a covered service, the provider submits the claim to the primary payer first. That insurer processes the claim and pays its share. The remaining balance, which might include deductibles, coinsurance, or amounts above the primary plan's limits, then gets sent to Medicare.
+Paying [$209.40 a month in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles) for secondary Part B can still make sense if your employer plan has a high deductible or you expect a lot of care. Add up what the plan left you owing last year and compare it with $2,512.80, a full year of standard premiums. If you owed far less than that, waiting is probably cheaper.
 
-Medicare looks at two things: what the primary paid, and what Medicare would have paid as primary. Medicare's secondary payment is generally the lesser of (a) what Medicare would have paid as primary minus what the primary already paid, or (b) the remaining balance on the claim after the primary paid.
+**Employer with fewer than 20 employees:** sign up for both Part A and Part B when you turn 65. Medicare is supposed to pay first, and [your job-based plan might not cover the costs](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/working-past-65) if you skip it.
 
-If that sounds like Medicare might sometimes pay nothing as secondary, you're right. If the primary plan pays more than Medicare would have paid on its own, Medicare may owe $0. That surprises people. They assumed two insurance plans meant double coverage. Often it means you've paid for coverage that produces no additional benefit because the primary plan already exceeded what Medicare would have contributed.
+**Retiree coverage or COBRA:** sign up at 65. Neither one counts as coverage from a current job, so waiting can lead to a permanent [Part B penalty](/medicare-part-b-late-enrollment-penalty/). Many retiree plans also expect you to have both parts before they pay.
 
-That said, when both plans are working correctly together, gaps do shrink. If your employer plan has a $2,000 deductible and your care costs $4,000, the primary plan might cover $2,500 after its deductible, leaving $1,500. Medicare then steps in as secondary and may cover a portion of that $1,500, potentially leaving you with very little out of pocket. The math varies by situation. Don't count on a specific outcome without checking your specific plans.
+Part A is free for most people, so many sign up at 65 even while working. The exception is anyone still putting money into a health savings account, because Medicare enrollment ends your right to contribute. See [how HSAs and Medicare work together](/medicare-and-health-savings-account-hsa/) before you apply.
 
-One practical thing worth knowing: providers are generally required to bill Medicare even when Medicare is secondary. If your doctor refuses to bill Medicare as secondary, file a complaint. Medicare.gov has a detailed coordination of benefits contact page, and you can also call 1-800-MEDICARE.
+## How to keep claims from going wrong
 
----
+- **Say it at the front desk.** "My employer plan is primary and Medicare is secondary," then hand over both cards.
+- **Update Medicare when something changes.** Starting a job, retiring or losing a plan can flip the order. Call the Benefits Coordination & Recovery Center at 1-855-798-2627.
+- **Don't pay a large balance right away.** Ask whether the bill was sent to both plans. If the first plan left a balance, your provider should send it to Medicare for secondary payment.
+- **Watch accident claims.** If the insurer is slow, Medicare may make a conditional payment so your doctor gets paid. It will want that money back from your settlement.
 
-## The Working Past 65 Decision: Get This Right
+If you're stuck, your [State Health Insurance Assistance Program](https://www.shiphelp.org/) gives free one-on-one help and doesn't sell insurance.
 
-This is the decision people most often get wrong, because the cost of a mistake does not show up until years later.
+## Retiree plans, TRICARE and Medicaid
 
-You're turning 65, you're still working, you have good employer coverage, and someone tells you that you should sign up for Medicare Part B (outpatient coverage, with a monthly premium of $209.40 for most enrollees in 2027, though it varies by income). You wonder: if my employer plan covers most things, why pay the Part B premium at all?
+Once you stop working, Medicare moves to first place and a retiree plan fills in behind it, much like a Medigap policy. Ask your plan what happens if you join a Medicare Advantage or drug plan on your own, because that can end your retiree benefits.
 
-Here's the honest answer. If your employer has 20 or more employees, your group plan is primary and Medicare would only be secondary. Depending on how good your employer coverage is, adding Medicare as secondary might add meaningful protection, or it might add almost nothing. The Part B premium is real money every month. Run the math against your actual expected healthcare usage.
+[TRICARE for Life](/medicare-and-tricare/) and Medicaid also generally pay after Medicare for care Medicare covers.
 
-But, and this matters a lot: if you don't enroll in Part B when you're first eligible, you'll face a late enrollment penalty when you eventually do sign up. That penalty is 10% added to your Part B premium for every 12-month period you were eligible but didn't enroll, and it's permanent. So the decision isn't just "do I need it now?" It's "when will I retire, and what's the cost of waiting?" The [special enrollment period](/medicare-and-cobra/) that lets you sign up without penalty after leaving employer coverage has a deadline: 8 months from the end of the month your employment ends or the month your employer coverage ends, whichever comes first. Miss it and you're paying a penalty for the rest of your life.
+If you're still deciding when to enroll, start with [whether you need Medicare while you're working](/do-i-need-medicare-if-im-still-working/).
 
-The general guidance is: if you're within a year or two of retirement, go ahead and enroll. If you're 63 and planning to work until 70, talk to a State Health Insurance Assistance Program (SHIP) counselor, a free service offered in every state, before you decide.
+## Sources
 
----
-
-## A Few Things That Can Go Sideways
-
-The biggest practical problem with Medicare as secondary is claims that fall through the cracks. Some providers don't know the correct billing order, or their systems default to billing Medicare first. If Medicare gets billed first when it should be secondary, the claim gets denied or paid incorrectly, and untangling that takes real effort.
-
-Keep good records. Know which insurance is primary before you ever walk into a provider's office, and tell the front desk clearly. "Medicare is my secondary insurance. My primary is [Plan Name], here's the card." It's a 10-second statement that prevents months of billing headaches.
-
-There's also a trap with Medicare Advantage plans (Part C, where a private insurer delivers your Medicare benefits). If Medicare Advantage is your only Medicare coverage, the Advantage plan is what pays, but the same secondary/primary coordination rules still apply if you also have employer coverage. People sometimes assume that having a Medicare Advantage plan changes the rules. It doesn't.
-
-AARP's Medicare resource center has a solid overview of coordination of benefits if you want to cross-reference any of this, and it's updated more regularly than most third-party sources.
-
----
-
-## Retiree Coverage: A Different Animal
-
-Retiree health benefits from a former employer work differently from active-employer coverage. Retiree plans are almost always secondary to Medicare. The moment you retire and are Medicare-eligible, Medicare is primary, and your retiree plan fills in gaps.
-
-This is usually a good setup. Many retiree plans function like a Medigap supplement, covering Medicare's deductibles and coinsurance. But you need to make sure you're enrolled in both Medicare Part A (hospital coverage) and Part B to get the full benefit of your retiree plan. Some retiree plans require proof of Part B enrollment. Drop Part B to save on premiums, and you might find your retiree coverage becomes worthless or drops you entirely.
-
-Union retiree plans, federal employee retiree plans (FEHB), and state employee plans each have their own quirks. Federal retirees under FEHB have particularly good options because FEHB plans wrap around Medicare very cleanly. If you're a federal retiree, this is worth looking into carefully.
-
----
-
-The coordination of benefits rules exist because Congress didn't want Medicare picking up tabs that other insurers were already responsible for. Reasonable in theory. Complicated in practice. Knowing where Medicare sits in your specific payment order, and staying ahead of the billing paperwork, makes the difference between a smoothly processed claim and a months-long billing mess. When in doubt, your State SHIP program offers free one-on-one counseling, and Medicare.gov's plan comparison and benefits tools can help you see how your coverage layers together before you ever need to use it.
+- [Medicare.gov: Who pays first?](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)
+- [Medicare.gov: Working past 65](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/working-past-65)
+- [Code of Federal Regulations, 42 CFR 411.33: Amount of Medicare secondary payment](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-411/subpart-B/section-411.33)
+- [CMS: 2027 Medicare Parts A and B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)
 
 ---
 
@@ -125,12 +122,3 @@ The coordination of benefits rules exist because Congress didn't want Medicare p
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.
-
-## Sources and References
-
-This guide draws on official Medicare and independent health-policy references:
-
-- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
-- [National Council on Aging (NCOA)](https://www.ncoa.org/)
-- [Medicare.gov (official U.S. government site)](https://www.medicare.gov/)
-- [Centers for Medicare and Medicaid Services (CMS)](https://www.cms.gov/)

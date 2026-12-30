@@ -1,9 +1,9 @@
 ---
 title: "Why Medicare Premiums Increase Every Year"
 date: 2026-08-10T15:11:05.878933+00:00
-lastmod: 2026-12-27T01:16:02Z
+lastmod: 2026-12-30T14:59:58Z
 draft: false
-description: "Medicare premiums rise when CMS projects higher program costs, and IRMAA adds surcharges for higher earners based on income from two years ago. Here's how it works."
+description: "Why did my Medicare premium go up? Part B rose to $209.40 in 2027 for everyone, and higher earners pay IRMAA on top. See which applies to you and what to do."
 image: "/img/heroes/8123820.jpg"
 categories: ["Medicare Costs"]
 tags: ["premiums", "irmaa", "policy changes"]
@@ -26,25 +26,40 @@ faqs:
     a: "It can, and it happens more often than people expect. Medicare Advantage plan premiums are set by private insurers and can change every year during open enrollment. Your current plan is required to notify you of changes before October 15, giving you the window to switch if the new terms don't work for you. Don't ignore that Annual Notice of Change letter when it arrives in September."
 ---
 
-Medicare premiums go up mainly because CMS sets the Part B premium each fall based on projected program costs, and because higher earners pay an income-based surcharge called IRMAA that looks at tax returns from two years earlier. Most people open their Medicare bill in January, see a bigger number than last year, and assume somebody made a mistake. They didn't. The increase was baked in months before you ever saw it, and the reasons behind it are more predictable than you'd think once someone actually explains them.
+If your Medicare premium went up in January, there are four likely reasons:
 
-The standard explanations are technically accurate and practically useless. "Healthcare costs rise" tells you nothing. So let's do better than that.
+1. **The standard Part B premium rose for everyone.** It went from $202.90 a month in 2026 to [$209.40 in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles), an increase of $6.50.
+2. **You're paying an income surcharge called IRMAA.** It's based on your tax return from two years ago. If your premium jumped by $80 or more, this is probably why.
+3. **Your drug plan or Medicare Advantage plan raised its own premium.** Private plans can change their price every January.
+4. **You're paying a late enrollment penalty.** It's a percentage of the premium, so it grows when the premium does.
 
-Medicare premiums go up for several distinct reasons, and they don't all apply to every person equally. Some increases are universal. Some land only on higher earners. A few are avoidable with the right planning. The [difference between](/medicare-vs-medicaid-difference/) understanding this and not understanding it can be several hundred dollars a year.
+The first one can't be appealed. The second often can, if you retired or had another major life change. Your notice from Social Security shows which amounts you're being charged.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Part B premiums are set annually by CMS and tend to increase most years, often tied to projected healthcare spending.</li><li style="margin:5px 0">Higher-income beneficiaries pay IRMAA surcharges on top of base premiums, up to $711.80/month for Part B in 2027 for top earners.</li><li style="margin:5px 0">A two-year income lookback means a good year financially can raise your Medicare bill today.</li><li style="margin:5px 0">Part D (prescription drug) premiums vary by plan and also carry income surcharges for higher earners.</li><li style="margin:5px 0">You can appeal an IRMAA increase if your income dropped due to a qualifying life event.</li></ul></div>
 
 ## The Mechanics Behind the Annual Increase
 
-[Medicare Part](/medicare-part-c-explained/) B covers outpatient care, doctor visits, and most preventive services. Its standard monthly premium is set each fall by the Centers for Medicare & Medicaid Services (CMS) for the following year, based on projected costs across the entire Medicare program.
+Medicare Part B covers outpatient care, doctor visits, and most preventive services. Its standard monthly premium is set each fall by the Centers for Medicare & Medicaid Services (CMS) for the following year, based on projected costs across the entire Medicare program.
 
 The formula is anchored in law: Part B is designed so that premiums cover roughly 25% of program costs, with general federal revenue covering the rest. When projected spending goes up, your premium follows. CMS looks at things like new drug approvals, physician fee schedule changes, and [hospital outpatient costs](/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/). If an expensive new treatment becomes widely used, it affects what everyone pays.
 
-What the brochures don't tell you: a single high-cost drug or a CMS actuarial projection that turns out to be too conservative can swing the following year's premium substantially. The Part B premium jumped sharply between 2021 and 2022, in part because CMS had built in contingency costs for Aduhelm, an Alzheimer's drug with a then-staggering list price. When utilization came in much lower than projected, CMS actually rolled back some of that increase the next year. The system is reactive in a way that most people never realize.
+A single high-cost drug or a CMS actuarial projection that turns out to be too conservative can swing the following year's premium substantially. The Part B premium jumped sharply between 2021 and 2022, in part because CMS had built in contingency costs for Aduhelm, an Alzheimer's drug with a then-staggering list price. When utilization came in much lower than projected, CMS actually rolled back some of that increase the next year. The system is reactive in a way that most people never realize.
 
-The standard Part B premium was $202.90 per month in 2026 and is $209.40 in 2027. That's a concrete number to anchor your planning.
+Here is how the standard premium has moved:
 
-## IRMAA: The Increase Most Articles Underexplain
+| Year | Standard Part B premium | Change |
+|---|---|---|
+| 2021 | $148.50 | |
+| 2022 | $170.10 | up $21.60 |
+| 2023 | $164.90 | down $5.20 |
+| 2024 | $174.70 | up $9.80 |
+| 2025 | $185.00 | up $10.30 |
+| 2026 | $202.90 | up $17.90 |
+| 2027 | $209.40 | up $6.50 |
+
+You can see deductibles and earlier years on our [Medicare costs by year](/medicare-costs-by-year/) page.
+
+## IRMAA: The Surcharge for Higher Earners
 
 Income-Related Monthly Adjustment Amounts (IRMAA, pronounced "er-MAH") are premium surcharges added on top of your base Part B and Part D premiums if your income exceeds certain thresholds. IRMAA catches many seniors by surprise, particularly those unaware that Medicare examines income from two years prior.
 
@@ -75,11 +90,11 @@ The jump from the base tier to the first IRMAA tier is $83.70 per month in Part 
 
 This is the part most people miss entirely because it's buried in CMS documentation and your Medicare Summary Notice certainly doesn't highlight it.
 
-If you receive an IRMAA determination and your income has dropped significantly since the year CMS is looking at, you can file Form SSA-44 to request a review based on a qualifying life event. The list includes: marriage, divorce, death of a spouse, work stoppage or reduction, loss of income-producing property, and a few others. "My income is just lower now" by itself isn't a qualifying life event. But if you retired in 2026 and your income dropped because you stopped working, that qualifies.
+If you receive an IRMAA determination and your income has dropped significantly since the year CMS is looking at, you can file Form SSA-44 to request a review based on a qualifying life event. [The list](https://www.law.cornell.edu/cfr/text/20/418.1205) includes marriage, divorce, death of a spouse, stopping work or cutting your hours, losing a pension, and losing income-producing property through something you didn't choose, such as a disaster or fraud. Selling a property or taking a large IRA withdrawal isn't on it. "My income is just lower now" by itself isn't a qualifying life event. But if you retired in 2026 and your income dropped because you stopped working, that qualifies.
 
-The process: Download Form SSA-44 from SSA.gov (the Social Security Administration's website), gather documentation of the life event and your current income, and submit it to your local Social Security office. Processing times typically range from four to eight weeks. When it works, the adjustment applies retroactively to January of the current year, which means a refund if you've been overpaying.
+The process: Download Form SSA-44 from SSA.gov (the Social Security Administration's website), gather documentation of the life event and your current income, and submit it to your local Social Security office. Keep paying your premium while you wait. If Social Security approves the change, ask how it will return anything you overpaid. Our guide to [Form SSA-44](/how-to-appeal-irmaa-with-form-ssa-44/) goes through it line by line.
 
-Scenario: Consider a retired teacher, age 67, who sold an investment property in 2025 for a $180,000 gain → income pushed into a higher IRMAA tier → files SSA-44 in February 2027 documenting retirement in 2026 with pension income of $38,000 → if approved, the IRMAA surcharge is removed retroactively and the overpaid premiums are refunded.
+**Example:** Someone single earned $150,000 in 2025 and retired in 2026. Their 2027 income will be about $60,000. Based on the 2025 return, they'd pay $418.80 a month for Part B. Stopping work is a qualifying event, so they file SSA-44 with proof of the retirement date and an estimate of their new income. If it's approved, their premium drops to $209.40, saving $2,512.80 over the year.
 
 That outcome isn't guaranteed. The SSA has to agree that your situation qualifies. But it's absolutely worth filing if you have a legitimate event.
 
@@ -93,20 +108,18 @@ Medicare Advantage (Part C) plans work differently: the base Part B premium stil
 
 ## The Hold-Harmless Rule (and Who It Doesn't Protect)
 
-There's a provision called "hold harmless" that prevents Part B premiums from rising faster than your Social Security cost-of-living adjustment (COLA) in a given year. Sounds protective. It mostly is, with a catch: it only applies to people who have their Part B premium deducted directly from their Social Security benefit. If you're paying your premium another way, or if you're new to Medicare, you're not protected by it.
+There's a provision called "hold harmless" that prevents Part B premiums from rising faster than your Social Security cost-of-living adjustment (COLA) in a given year. Sounds protective. It mostly is, with a catch: it only applies to people who have their Part B premium deducted directly from their Social Security benefit. If you pay your premium another way, you're new to Medicare, or you pay an IRMAA surcharge, [it doesn't protect you](https://www.law.cornell.edu/uscode/text/42/1395r).
 
-Also: if the COLA is large (as it was in 2022, when it hit 5.9%), the hold-harmless rule matters less because premiums can rise freely without exceeding the Social Security increase. The rule provides a real floor only in low-COLA years.
-
-Scenario: Consider two neighbors, both on Medicare. One receives Social Security; Part B deducted automatically → protected by hold-harmless in a low-COLA year, premium increase capped → premium rises by less than the full amount. The other is 66, pays Part B directly because she deferred Social Security → no protection → premium rises the full amount → pays more than her neighbor for identical coverage.
-
-Same Medicare. Different rules. That asymmetry bothers people when they discover it, and reasonably so.
+It rarely matters when the Social Security raise is a good size. For 2027 the raise is [3.6%, or about $75 a month](https://www.newsnationnow.com/business/your-money/social-security-medicare-premium/) on the average retired worker's benefit, far more than the $6.50 premium increase. Only people with very small checks would need the protection this year.
 
 ## Sources
 
 - [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [CMS Medicare Costs](https://www.medicare.gov/basics/costs/medicare-costs): Official premium, deductible, and coinsurance amounts from Medicare.gov.
 - [Social Security Administration, Form SSA-44](https://www.ssa.gov/forms/ssa-44.pdf): The official form for requesting IRMAA reconsideration based on a life-changing event.
-- [CMS IRMAA Determination](https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/Ratebooks-and-Supporting-Data): CMS documentation on income-related premium adjustments.
+- [Code of Federal Regulations, 20 CFR 418.1205](https://www.law.cornell.edu/cfr/text/20/418.1205): life-changing events that count for an IRMAA appeal
+- [42 U.S. Code 1395r](https://www.law.cornell.edu/uscode/text/42/1395r): how the Part B premium is set and the hold-harmless rule
+- [NewsNation: 2027 Social Security raise after the Part B increase](https://www.newsnationnow.com/business/your-money/social-security-medicare-premium/)
 - [SHIP National Technical Assistance Center](https://www.shiphelp.org/): Free Medicare counseling resources by state.
 
 ---

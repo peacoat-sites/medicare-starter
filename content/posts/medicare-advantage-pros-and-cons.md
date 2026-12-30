@@ -1,131 +1,132 @@
 ---
-title: "Medicare Advantage Plans: Trade-Offs Worth Knowing"
+title: "Medicare Advantage Pros and Cons: What You Gain and Give Up"
 date: 2026-05-23T17:25:16.269803+00:00
 draft: false
-description: "Medicare Advantage offers an alternative to Original Medicare with potential cost savings and extra benefits, but may include network restrictions."
+description: "Medicare Advantage pros and cons side by side: low premiums, a yearly cost limit and extras, against networks, prior approval and the risk of losing Medigap."
 image: "/img/heroes/7821684.jpg"
 categories: ["Medicare Advantage"]
 tags: ["medicare advantage", "plan networks", "out-of-pocket costs"]
 slug: "medicare-advantage-pros-and-cons"
 affiliate_disclosure: true
 faqs:
- - q: "Can I switch from Medicare Advantage back to Original Medicare?"
-   a: "Yes, you can switch during Medicare's Annual Enrollment Period, which runs from October 15 to December 7 each year, or during the Medicare Advantage Open Enrollment Period from January 1 to March 31. The catch: if you want to add a Medigap plan after leaving Medicare Advantage, you may have to go through medical underwriting in most states, meaning you could be charged more or denied coverage based on your health history. Switching works most smoothly when you do it early."
- - q: "Do Medicare Advantage plans cover care outside the United States?"
-   a: "Generally, no. Most plans cover emergency care only, and even that can be limited. If you travel internationally with any frequency, this is a significant limitation worth weighing seriously. Some Medigap plans, such as Plan G, include a foreign travel emergency benefit. You can compare options in our Medigap plans guide for 2026."
- - q: "Are $0 premium Medicare Advantage plans actually free?"
-   a: "No. You still pay your Medicare Part B premium, which in 2027 is $209.40 per month for most people. The $0 refers only to the additional premium the plan charges on top of that. You'll also have copays and cost-sharing when you actually use medical services."
- - q: "What happens if I move to a different state while on Medicare Advantage?"
-   a: "Your current Medicare Advantage plan likely won't cover you in your new state, since most plans are geographically specific. You'll have a Special Enrollment Period to choose a new plan in your new location. This is another reason why Original Medicare with Medigap is often a better fit for people who move or travel frequently."
- - q: "Is Medicare Advantage a good choice if I have a serious chronic condition?"
-   a: "It can be, but you need to do your homework carefully. Some Medicare Advantage plans specialize in chronic care and offer excellent care coordination benefits. Others may create barriers through prior authorization requirements or narrow specialist networks. For complex conditions, many counselors suggest modeling out your expected annual costs under both options before deciding. The best Medicare Advantage plans for 2026 vary significantly by region and health need."
+  - q: "What is the biggest disadvantage of Medicare Advantage?"
+    a: "For many people it's the network and approval rules. Most plans limit which doctors you can use, and 99% of enrollees need the plan's approval before some services. The second is leaving: in most states, you may not be able to buy a Medigap policy later if you have health problems."
+  - q: "Can I switch from Medicare Advantage back to Original Medicare?"
+    a: "Yes. You can switch from October 15 to December 7, with coverage starting January 1, or from January 1 to March 31, with coverage starting the next month. The hard part is Medigap. Outside certain protected situations, an insurer in most states can turn you down for your health."
+  - q: "Are $0 premium Medicare Advantage plans actually free?"
+    a: "No. You still pay the Part B premium, which is $209.40 a month for most people in 2027, plus copays when you use care. The $0 is only the plan's own extra premium."
+  - q: "What happens if I move to a different state while on Medicare Advantage?"
+    a: "If you leave your plan's service area, you get a Special Enrollment Period to pick a new plan or return to Original Medicare. It lasts 2 full months after the month you move. Moving out of the area also usually gives you a protected right to buy certain Medigap policies."
+  - q: "Is Medicare Advantage a good choice if I have a serious chronic condition?"
+    a: "It depends on whether your specialists are in the network and how the plan handles approvals. Special Needs Plans are built for some conditions, mainly diabetes and heart disease. Compare the plan's yearly cost limit with what Original Medicare plus Medigap would cost you before you decide."
 author: "Frank Thompson"
 author_slug: "frank-thompson"
 author_title: "Retirement Researcher"
 author_bio: "Frank Thompson is a retirement planning researcher who focuses on the intersection of Medicare, Social Security, and retirement income. He has spent years studying how healthcare costs in retirement interact with withdrawal strategies and benefit timing. At Medicare Starter, he covers the financial planning side of Medicare, including how Medicare decisions affect Social Security benefits."
-lastmod: 2026-12-27T00:56:46Z
----
-You're turning 65 in three months. Your mailbox is stuffed with glossy Medicare Advantage brochures promising $0 premiums, dental coverage, and gym memberships. It sounds almost too good. And honestly, parts of it are.
-
-More than half of all Medicare beneficiaries now choose Medicare Advantage, according to the [Centers for Medicare & Medicaid Services](https://www.cms.gov/). That's a dramatic swing from a decade ago. But popularity doesn't mean it's right for you. Let's break down what actually works and what catches people off guard.
-
+lastmod: 2026-12-30T14:59:58Z
 ---
 
-## What Medicare Advantage Actually Is (And Isn't)
+Medicare Advantage gives you a low monthly premium, a yearly limit on what you pay, and extras like dental and vision. In exchange you accept a network of doctors, a plan that must approve some of your care first, and benefits that can change every January.
 
-Medicare Advantage is a private insurance company delivering your Medicare benefits instead of the federal government doing it directly. You still enroll in Parts A and B, still pay that Part B premium. The private insurer (Humana, Aetna, UnitedHealthcare, whoever) gets a fixed monthly payment from Medicare to cover your care. In return, they must cover everything Original Medicare covers, and most bundle in Part D (prescription drugs) too.
+It's the more common choice now: [55% of eligible people](https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/) were in a Medicare Advantage plan in 2026. That doesn't make it right for you.
 
-You're not getting something separate from Medicare. You're getting Medicare through a different delivery system, with its own rules, network, and cost structure.
+## Pros and cons at a glance
 
-For the full breakdown on how all the pieces connect, check out our guide on [how Medicare works](/how-does-medicare-work/).
+| Pros | Cons |
+|---|---|
+| Often no premium beyond Part B | Copays each time you use care |
+| A yearly limit on what you pay | The limit can still be thousands of dollars |
+| Dental, vision and hearing extras | Extras have dollar limits and are being cut back |
+| Drug coverage usually included | You usually can't pair it with a separate drug plan |
+| One card and one company | A network of doctors, often a local one |
+| Accepts you whatever your health | Approval needed before some care |
+| You can change plans every year | Going back to Medigap later can be hard |
 
----
+## The pros, with real numbers
 
-## The Genuine Advantages Worth Getting Excited About
+**Low premiums.** In 2027, [68% of Medicare Advantage plans with drug coverage](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/) charge nothing beyond the Part B premium, which is [$209.40 a month](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles) for most people.
 
-Medicare Advantage plans offer real benefits that Original Medicare doesn't touch.
+**A limit on your costs.** Original Medicare has no yearly cap. Medicare Advantage plans must have one. For 2027 it can't be more than [$9,850 for in-network care](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/), and the average is $5,811. Drug costs are counted separately.
 
-**Lower or zero monthly premiums.** Many plans charge $0 beyond your Part B premium. For someone on a fixed income, that saves hundreds of dollars a month compared to pairing Original Medicare with a Medigap policy.
+**Extra benefits.** At least 96% of individual plans offer some dental, vision and hearing coverage in 2027. "Some" matters: check the dollar limit before you count on it.
 
-**Extra benefits Original Medicare won't cover.** No routine dental. No eyeglasses. No hearing aids. No fitness memberships. Medicare Advantage often includes all of these. The specifics vary wildly by plan, so read the fine print on what your dental actually covers. Crowns and implants? Maybe not.
+**No health questions.** A plan can't turn you down for a medical condition when you sign up during an enrollment period.
 
-**Built-in drug coverage.** Most Medicare Advantage plans include Part D. One card, one plan, one set of rules. If you want to understand standalone drug coverage for comparison, our [Medicare Part D explained](/medicare-part-d-explained/) article breaks it down.
+## The cons, with real numbers
 
-**Out-of-pocket maximums.** Original Medicare has no spending cap. Medicare Advantage plans are legally required to have an annual maximum. In 2027, that cap is $9,850 for in-network services ($9,250 in 2026). Many plans set lower limits. Hit it, and the plan pays 100% for covered care for the rest of the year. That protection matters during a serious illness.
+**Networks.** HMO plans [generally don't cover out-of-network care](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/) except emergencies. PPO plans do, but you usually pay more. If you spend part of the year in another state, this can rule a plan out. See [HMO vs. PPO plans](/medicare-advantage-hmo-vs-ppo/).
 
-**Care coordination.** Many HMOs assign you a primary care doctor who oversees your treatment. If you have multiple chronic conditions, having someone watching the full picture can actually improve your health outcomes.
+**Prior authorization.** Nearly everyone in Medicare Advantage ([99%](https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/)) is in a plan that must approve some services first, most often costly ones like hospital stays, nursing facility care and chemotherapy. In 2024:
 
----
+- Plans denied 4.1 million requests, or 7.7% of the total.
+- Only 11.5% of those denials were appealed.
+- When people did appeal, 80.7% of denials were partly or fully reversed.
 
-## The Disadvantages You Need to Take Seriously
+So if a plan says no, appeal. Most appeals win at least part of what was asked for.
 
-This is the point where it helps to actually stop and think, because these problems surprise people every single year.
+**Shrinking extras.** From 2026 to 2027, the share of individual plans with an [over-the-counter allowance](/medicare-advantage-otc-benefits/) fell from 66% to 58%, and those with a meal benefit from 57% to 45%.
 
-**Network restrictions bite hard.** Most plans are [HMOs or PPOs](/medicare-advantage-hmo-vs-ppo/). HMOs lock you into a specific network and usually require specialist referrals. PPOs give flexibility but cost more out of network. If your longtime cardiologist isn't in the plan, you either switch doctors or pay significantly more. That's brutal when you're managing serious illness.
+**Higher limits.** KFF estimates that [67% of enrollees](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/) will have a higher yearly cost limit in 2027 if they stay in the same plan.
 
-**Prior authorization delays treatment.** Insurers can require approval before procedures, tests, or medications. Denials happen. Appeals take time and energy you may not have when you're sick. Before you enroll, check the plan's Evidence of Coverage to see which services need prior authorization, and ask your doctors' offices how often they have to seek approval from that plan. If a request is denied, you have the right to appeal, so ask for the denial in writing and note the deadline for filing.
+**It can be hard to leave.** You can return to Original Medicare, but it has no cost cap, so most people want Medigap with it. After your [first 6 months with Part B](/medigap-open-enrollment-period/), insurers in most states can refuse you over your health. KFF estimates that [74% of Medicare Advantage enrollees](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/) have a condition that could lead to a denial.
 
-**Geographic limits are real problems.** Travel frequently? Split time between states? A network plan creates constant headaches. Coverage outside the service area is typically emergency-only. Original Medicare covers you anywhere a participating provider operates.
+## How it compares with Original Medicare plus Medigap
 
-**Your actual costs can surprise you.** Sure, the premium is $0. But copays, coinsurance, and deductibles inside the plan stack up fast if you use healthcare regularly. Someone with a $0 premium who has a hip replacement, a hospital stay, and specialist visits in one year could spend far more than someone in the right Medigap plan.
-
-**Benefits change every single year.** Premiums shift. Drug formularies change. Networks shrink. Extra benefits disappear. What worked beautifully in 2025 might be completely different in 2026. You absolutely must review your plan during Open Enrollment, October 15 through December 7.
-
----
-
-## Medicare Advantage vs. Original Medicare with a Supplement: A Side-by-Side Look
-
-The most useful comparison is Medicare Advantage against the alternative: Original Medicare plus Medigap. Our detailed breakdown at [Medicare Advantage vs. Original Medicare](/medicare-advantage-vs-original-medicare/) goes much deeper.
-
-| Feature | Medicare Advantage | Original Medicare + Medigap |
+| | Medicare Advantage | Original Medicare with Medigap Plan G and Part D |
 |---|---|---|
-| Monthly premium | Often $0 (plus Part B) | Part B premium plus Medigap premium |
-| Network restrictions | Usually yes (HMO/PPO) | No (any Medicare-participating provider) |
-| Referrals required | Often yes (HMO) | No |
-| Annual out-of-pocket max | Yes (required by law) | Depends on Medigap plan |
-| Dental/vision/hearing | Often included | Not included |
-| Drug coverage | Usually bundled | Separate Part D plan needed |
-| Plan stability year-to-year | Can change annually | More stable |
-| Best for | Generally healthy, budget-focused | Frequent healthcare users, travelers |
+| Typical premium on top of Part B | Often $0 | About $230 a month |
+| Covered care you pay for | Copays up to the plan's limit, $5,811 on average | The Part B deductible, $292, then little or nothing |
+| Doctors | The plan's network | Any provider that takes Medicare |
+| Approval before care | Common | Rare |
+| Dental, vision, hearing | Usually some | Not included |
+| Best fit | You're comfortable with the network and want low monthly costs | You want wide choice and steady costs, or travel often |
 
-This is a starting point. The actual right choice depends on your health status, your doctors, your medications, and where you live.
+The $230 adds [$194 for Plan G, the 2025 average](https://www.kff.org/medicare/key-facts-about-medigap-enrollment-and-premiums-for-medicare-beneficiaries/), and [$36 for a stand-alone drug plan in 2027](https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027). Your own quote may be quite different.
 
-If Medigap costs concern you, our article on [how much Medigap costs](/how-much-does-medigap-cost/) explains what drives premiums and how to shop smart.
+That's about $2,760 a year whether or not you see a doctor. In a healthy year, a $0 plan usually costs less. In a year with a long hospital stay or cancer treatment, Medigap can cost less, because Medicare Advantage copays can climb to the plan's limit. For more, see [Medicare Advantage vs. Original Medicare](/medicare-advantage-vs-original-medicare/).
 
----
+## Who it tends to suit
 
-## A Step-by-Step Process for Evaluating a Medicare Advantage Plan
+It may be a good fit if:
 
-Don't pick based on the fanciest brochure. Here's the real way to evaluate whether a plan works for you.
+- Your doctors and hospital are in the network
+- You live in one place most of the year
+- A Medigap premium would strain your budget
+- You could handle the plan's yearly cost limit in a bad year
 
-**Step 1: List your doctors and specialists.** Write them all down. Before looking at any other feature, check if they're in-network. Use the plan's provider directory, then call their offices to confirm. Directories get outdated.
+Think twice if:
 
-**Step 2: Check your medications.** Take your prescription list and run each drug through the formulary. Which tier is each one on? That determines your copay. A plan with a great premium but expensive drugs might cost you more overall.
+- You see specialists at a hospital that's out of network
+- You travel for months at a time
+- You have a condition that needs frequent scans, infusions or rehab
+- You're new to Part B now and can get Medigap with no health questions
 
-**Step 3: Read the Summary of Benefits.** Every plan provides this. It shows exactly what you'll pay for a hospital stay, specialist visit, outpatient surgery. Read it completely.
+## Check these before you sign up
 
-**Step 4: Be honest about your health.** Feeling great? Low premium and extras make sense. Complex medical needs? Medigap's cost predictability probably serves you better. Don't fudge this part.
+1. **Your doctors.** Look them up in the plan's directory, then call the office. Directories go out of date.
+2. **Your drugs.** Enter them in the plan finder at [Medicare.gov](https://www.medicare.gov/plan-compare) and compare the full yearly cost, not only the premium.
+3. **The yearly cost limit.** Find both the in-network and out-of-network numbers.
+4. **Hospital, rehab and cancer drug copays.** These drive the bill in a bad year.
+5. **The approval list.** The Evidence of Coverage says which services need it.
 
-**Step 5: Check the star rating.** Medicare rates plans 1 to 5 stars based on quality and member satisfaction. Find ratings at Medicare.gov. Aim for 4 stars or higher.
+Your [State Health Insurance Assistance Program](https://www.shiphelp.org/) will go through this with you for free and doesn't sell plans.
 
-**Step 6: Call a SHIP counselor.** The [State Health Insurance Assistance Program](https://www.shiphelp.org/) offers free, unbiased guidance in every state. Trained volunteers with zero financial interest in your choice. Bring your doctor list, your medication list, and the Summary of Benefits for any plan you're considering, and ask the counselor to help you compare it against Original Medicare with a Medigap policy.
+## If you already have a plan and don't like it
 
----
+From January 1 to March 31 you can [make one change](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan): move to a different Medicare Advantage plan, or go back to Original Medicare and add a drug plan. If you joined Medicare Advantage when you were first eligible at 65 and it's been less than a year, you also have a protected right to buy Medigap. Our guide to [switching back to Original Medicare](/can-i-switch-from-medicare-advantage-back-to-original-medicare/) covers the order to do it in.
 
-Medicare Advantage works wonderfully for some people and creates real headaches for others. A glowing review of a $0 premium dental plan might be completely accurate for the reviewer and totally wrong for you. Check your doctors. Run your medications through the formulary. Read the Summary of Benefits. If you're still uncertain, call a SHIP counselor or independent broker. This affects your healthcare and finances for years. You deserve to decide with clear eyes and solid information.
+## Sources
+
+- [KFF: Medicare Advantage in 2027](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): premiums, cost limits and extra benefits
+- [KFF: Medicare Advantage enrollment in 2026](https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/)
+- [KFF: Prior authorization in Medicare Advantage, 2024](https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/)
+- [KFF: Medigap guaranteed issue rules](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/) and [Medigap premiums](https://www.kff.org/medicare/key-facts-about-medigap-enrollment-and-premiums-for-medicare-beneficiaries/)
+- [Medicare.gov: Joining a plan](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
+- [CMS: 2027 Medicare Parts A and B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)
 
 ---
 
 *This article is for informational purposes only. Medicare rules change annually. Always verify current plan details at Medicare.gov or by calling 1-800-MEDICARE (1-800-633-4227). This site does not sell insurance or recommend specific plans.*
-
----
-
-## Sources
-
-- [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
-- [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
-- [Centers for Medicare & Medicaid Services](https://www.cms.gov/)
-- [State Health Insurance Assistance Program](https://www.shiphelp.org/)
 
 ---
 

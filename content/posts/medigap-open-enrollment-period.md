@@ -1,129 +1,110 @@
 ---
-title: "When You Can Switch Your Medigap Plan"
+title: "Medigap Open Enrollment Period: When It Starts and Ends"
 date: 2026-05-24T07:39:21.145354+00:00
 draft: false
-description: "Learn when your Medigap open enrollment window opens, how long it lasts, and which plans you can choose from while it is open."
+description: "Your Medigap open enrollment period lasts 6 months from the first month you're 65 or older with Part B. See your exact dates and what to do if you missed it."
 image: "/img/heroes/5478468.jpg"
 categories: ["Medigap Plans"]
 tags: ["medigap", "switching plans", "open enrollment"]
 slug: "medigap-open-enrollment-period"
 affiliate_disclosure: true
 faqs:
- - q: "Can I buy a Medigap policy before my OEP starts?"
-   a: "In some cases, yes. Some states allow you to purchase a Medigap plan during the three months before your Part B coverage begins. This lets coverage start on the same day your Part B kicks in, so there's no gap. Availability varies by state, so confirm with your state's insurance department or check Medicare.gov."
- - q: "What if I missed my Medigap Open Enrollment Period?"
-   a: "You can still apply for a Medigap plan after your OEP ends, but you won't have guaranteed issue rights in most states. Insurers can review your health history and may decline you, charge higher premiums, or exclude certain conditions. A few states (Connecticut, Massachusetts, Maine, New York, and others) have year-round guaranteed issue rules. Check whether your state offers additional protections."
- - q: "Does the Medigap OEP apply to Medicare Advantage plans too?"
-   a: "No. The Medigap OEP is specifically for Medicare Supplement Insurance policies. Medicare Advantage plans have their own enrollment windows. Medigap and Medicare Advantage are separate paths; you can't have both active at the same time in any meaningful way."
- - q: "Can an insurer charge me more because I smoke or have a pre-existing condition during my OEP?"
-   a: "During your Medigap OEP, insurers cannot deny you coverage or charge more because of pre-existing conditions. However, some states allow tobacco surcharges, where smokers pay a higher premium. That's legal even during the open enrollment window. Ask any insurer you're considering whether they apply tobacco rating."
- - q: "How much does Medigap cost, and is it worth it?"
-   a: "Premiums vary widely based on your location, the plan letter you choose, the insurer's pricing method, and your age. There's no single 'typical' cost that applies universally. For people who use medical services regularly or have chronic conditions, a Medigap plan frequently pays for itself. The how much does Medigap cost guide on this site walks through the factors that influence pricing so you can build a realistic estimate for your situation."
+  - q: "Does Medigap have an open enrollment period every year?"
+    a: "No. Your Medigap open enrollment period happens once and lasts 6 months. The yearly Medicare open enrollment from October 15 to December 7 is for Medicare Advantage and Part D drug plans. It doesn't give you a right to buy or switch a Medigap policy, although some states have yearly Medigap windows of their own."
+  - q: "Can I change Medicare Supplement plans during fall open enrollment?"
+    a: "You can apply to change at any time of year, but fall open enrollment gives you no special protection. Outside your 6-month window, an insurer in most states can ask health questions, charge more or turn you down, unless you have a guaranteed issue right or live in a state with extra rules."
+  - q: "What if I missed my Medigap open enrollment period?"
+    a: "You can still apply, but in most states the insurer can use your health history to refuse you or charge more. First check whether you have a guaranteed issue right, then check your state's rules. Connecticut and New York require insurers to accept applicants year-round."
+  - q: "Can a Medigap insurer make me wait for coverage of a health problem I already have?"
+    a: "Yes, for up to 6 months, even during open enrollment. The insurer has to shorten or skip that wait if you had other creditable coverage before you applied, as long as you had no long gap."
+  - q: "Can I buy Medigap if I have a Medicare Advantage plan?"
+    a: "Medigap only works with Original Medicare. You'd need to leave your Medicare Advantage plan, and unless you're in a trial period or live in a state with extra protections, the Medigap insurer can review your health first. Get an approval in writing before you drop your plan."
 author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
----
-Your 65th birthday's coming. You've enrolled in Medicare Part B (doctor visits, outpatient care), and your neighbor just told you she got denied for a Medigap policy because of her diabetes. *Could that happen to you?* 
-
-Timing is everything. There's a specific six-month window when insurance companies legally can't turn you away or charge you extra because of your health. Miss it, and you're paying higher premiums for years or getting rejected outright. That window is your Medigap Open Enrollment Period, and it might be the most important financial decision you make this decade.
-
+lastmod: 2026-12-30T14:59:58Z
 ---
 
-## What the Medigap Open Enrollment Period Actually Is
+Your Medigap open enrollment period lasts 6 months. It [starts the first month you have Medicare Part B and are 65 or older](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy). During those months an insurance company can't turn you down or charge you more because of your health, and you can buy any Medigap policy it sells.
 
-Medigap (Medicare Supplement Insurance) is private insurance filling the gaps that Original Medicare leaves behind: copayments, coinsurance, deductibles. If you want the full picture of how Original Medicare works before adding a supplement, [how Medicare works](/how-does-medicare-work/) is a solid place to start.
+It happens once. It doesn't come back every fall like Medicare's yearly open enrollment.
 
-The Medigap Open Enrollment Period runs six months, starting automatically on the first day of the month you turn 65 and enroll in Part B. No paperwork. No application. It just begins.
+## Find your exact dates
 
-During these six months, federal law gives you guaranteed issue rights. Any insurance company selling Medigap in your state must:
+The clock follows your Part B start date, not the day you apply and not always your birthday.
 
-- Sell you any plan they offer
-- Charge you the same premium as a healthy person your age
-- Cover pre-existing conditions without waiting (with rare exceptions)
-
-After those six months end, guaranteed issue protection vanishes. Insurers pull your medical history. They can charge you more, offer you a stripped-down plan, or deny you entirely. That's the law in most states.
-
----
-
-## How to Calculate Your Exact Window
-
-People mess this up more often than you'd think, and it costs them. Your OEP is tied to your Part B enrollment date, not your birthday.
-
-Say your 65th birthday is June 15. You enroll in Part B, and coverage starts June 1, the first day of your birthday month. Your Medigap OEP runs June 1 through November 30. Submit an application December 1? You've missed it.
-
-A few wrinkles complicate things:
-
-**You delayed Part B.** If your employer covers you, you might've legally waited to enroll in Part B. Smart move in some cases. The catch: your Medigap OEP clock doesn't start until you actually enroll. If you retire at 68 and enroll then, your six-month window starts at that point.
-
-**You turned 65 but Part B started later.** Enrollment and coverage aren't always the same month. Your OEP starts when coverage begins, not when you applied.
-
-**You're under 65 with Medicare.** If you have Medicare due to disability or ESRD, most states don't require insurers to offer guaranteed issue. Some do. Check your state's rules directly at [Medicare.gov](https://www.medicare.gov/).
-
----
-
-## Why This Window Matters More Than People Realize
-
-Plenty of people put it off. They feel fine. They don't think they need a supplement yet. They get busy. Then they get sick, try to buy a Medigap policy, and get turned down or quoted a price they can't afford. Don't wait for a diagnosis to find out what you'd be offered. Put your window's closing date on your calendar now, and plan to apply well before it ends.
-
-Original Medicare has real gaps. Part A has a deductible per benefit period (not per year) with no out-of-pocket cap. Part B covers 80% of approved charges; you pay the other 20%, forever, no annual limit. A serious diagnosis or surgery can generate thousands of dollars in that 20%.
-
-Here's what matters: [Medigap plans are standardized](/best-medigap-plans/) by the federal government. Plan G from Company A covers exactly what Plan G from Company B covers. Price is the only difference. During your OEP, you can pick the cheapest plan from a rock-solid insurer because no one can reject you. After your OEP, your health history decides what you get.
-
-For a full breakdown of how different Medigap plans compare, [Medicare supplement plan comparison](/medigap-plan-comparison/) covers it clearly.
-
----
-
-## How to Choose a Plan During Your Open Enrollment Period
-
-You've got six months. Use the first few weeks to do this right.
-
-**Step 1: Understand what Original Medicare covers and what it doesn't.**
-Know the gaps before you pick a supplement. Review your [Medicare Part A](/medicare-part-a-explained/) and [Medicare Part B](/medicare-part-b-explained/) coverage in detail.
-
-**Step 2: Narrow down to the most popular plans.**
-Plan G and Plan N dominate right now for new enrollees, since Plan F (which covered the Part B deductible) isn't available anymore to anyone who became Medicare-eligible after January 1, 2020. Plan G covers almost everything except the annual Part B deductible. Plan N covers most costs but charges copays for doctor and ER visits. Read deeper comparisons at [Medigap Plan G explained](/medicare-supplement-plan-g-explained/) and [Medigap Plan N explained](/medicare-supplement-plan-n-explained/).
-
-**Step 3: Get quotes from multiple insurers.**
-Identical benefits for a given plan letter means price shopping actually works. AARP's [aarp.org](https://www.aarp.org/health/medicare-insurance/) has comparison tools for your area.
-
-**Step 4: Check how each insurer prices their plans.**
-
-This matters way more than people know. [Medigap insurers use three approaches](/how-much-does-medigap-cost/):
-
-| Pricing Method | How It Works | Long-Term Cost |
+| Your situation | Window opens | Window closes |
 |---|---|---|
-| Community-rated | Same price for everyone regardless of age | Often lower over time for older enrollees |
-| Issue-age-rated | Price based on your age when you buy | Stays fairly stable |
-| Attained-age-rated | Price increases as you age | Can spike in your 70s and 80s |
+| Part B starts June 1, the month you turn 65 | June 1 | November 30 |
+| You worked past 65 and Part B starts March 1 | March 1 | August 31 |
+| Part B starts January 1, 2027, at age 65 or older | January 1, 2027 | June 30, 2027 |
+| You already had Medicare before 65 because of a disability | The month you turn 65 | 6 months later |
 
-Attained-age plans look cheap at 65 but climb sharply. Ask every insurer which method they use.
+If you delay Part B because you have coverage through a job, your Medigap window waits too. It opens when Part B starts, even at 68 or 70.
 
-**Step 5: Apply before the window closes.**
-Don't wait until month five. Submit your application with at least a few weeks left. Life happens.
+Aim to apply in the first month or two. Policies [generally start the first of the month after you apply](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy).
+
+## What the window protects, and what it doesn't
+
+During open enrollment an insurer can't:
+
+- Refuse to sell you any Medigap policy it offers
+- Charge you more because of a health problem
+- Use your medical history to decide
+
+It can still charge different prices based on things like your [age, sex, where you live and whether you smoke](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/), depending on your state. It can also [make you wait up to 6 months](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/) before it covers a condition you already have, if you didn't have at least 6 months of earlier creditable coverage. Coming straight off an employer plan usually solves that, so keep proof of your old coverage.
+
+## If you missed it
+
+Work through these in order.
+
+**1. Check for a guaranteed issue right.** Certain events give you a new chance to buy with no health questions. You generally have [63 days to apply](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies) after your coverage ends. Common ones:
+
+- Your Medicare Advantage plan leaves your area, or you move out of its area
+- You joined a Medicare Advantage plan when you were first eligible at 65 and want out within the first year
+- You dropped a Medigap policy to try Medicare Advantage for the first time and want to go back within a year
+- Your employer ends your retiree coverage completely
+- Your Medigap company goes bankrupt
+
+Keep the letters that show why your coverage ended. The insurer will ask for them.
+
+**2. Check your state.** [KFF counts eight states](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/) with much broader protections. Connecticut and New York require insurers to accept you year-round, and in Massachusetts all of them do. Maine has one month a year, for Plan A at least. Delaware, Illinois, Minnesota and Rhode Island have narrower yearly windows. Other states let you switch around your birthday if you already have Medigap. Our [state-by-state Medigap rules](/medigap-rules-by-state/) lists them.
+
+**3. Apply anyway.** An insurer may still accept you, and companies weigh health conditions differently, so ask more than one. Don't cancel the coverage you have until a new policy is approved.
+
+This matters most for people in Medicare Advantage. KFF estimates that [74% of Medicare Advantage enrollees](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/) have a health condition that could get them turned down for Medigap.
+
+## Switching Medigap plans later
+
+In most cases you [don't have a federal right to switch](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies) from one Medigap policy to another once your 6 months are up. The fall open enrollment doesn't change that.
+
+Inside your 6 months you can still change your mind. You get a 30-day free look at the new policy, and you'll pay both premiums for the month they overlap. Keep the first policy until you're sure. After that, see [how switching Medigap plans works](/switching-medicare-supplement-plans/).
+
+## Under 65 with a disability
+
+Federal law doesn't make insurers sell Medigap to people under 65. State law often does: [38 states](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/) require at least one kind of policy to be offered when you first get Medicare. You also get the full federal 6-month window when you turn 65, which is a good time to shop again.
+
+## How to use the 6 months
+
+1. **Pick the plan letter first.** Policies with the same letter have [the same basic benefits](https://www.medicare.gov/health-drug-plans/medigap/basics) from every company. Most new buyers compare [Plan G and Plan N](/plan-g-vs-plan-n-medicare-supplement/). Plan F isn't sold to people who became eligible for Medicare in 2020 or later.
+2. **Then compare price.** Price is the only real difference between two policies with the same letter. Plan G [averaged $194 a month in 2025](https://www.kff.org/medicare/key-facts-about-medigap-enrollment-and-premiums-for-medicare-beneficiaries/), and quotes vary a lot by state and company.
+3. **Ask how the price rises.** Some policies go up as you age, others don't. Our guide to [what Medigap costs](/how-much-does-medigap-cost/) explains the three methods.
+4. **Add drug coverage separately.** Medigap doesn't include it, and Part D has its own deadline and penalty.
+
+Massachusetts, Minnesota and Wisconsin use their own plan types instead of letters.
+
+Your [State Health Insurance Assistance Program](https://www.shiphelp.org/) can check your dates and your state's rules with you for free.
+
+## Sources
+
+- [Medicare.gov: Get ready to buy Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)
+- [Medicare.gov: Can I change my Medigap policy?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)
+- [Medicare.gov: Medigap basics](https://www.medicare.gov/health-drug-plans/medigap/basics)
+- [KFF: Medigap guaranteed issue rules, federal and state](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/)
+- [KFF: Medigap enrollment and premiums](https://www.kff.org/medicare/key-facts-about-medigap-enrollment-and-premiums-for-medicare-beneficiaries/)
 
 ---
-
-## Situations That Give You Additional Guaranteed Issue Rights
-
-Your OEP isn't your only shot at guaranteed issue protection. Certain events later trigger what's called a Special Enrollment Period, with guaranteed issue rights:
-
-- Your Medicare Advantage plan leaves your area or you move
-- You joined a Medicare Advantage plan when you first became eligible and want to switch to Original Medicare within the first year (trial right)
-- Your employer coverage ends
-- Your Medigap insurer goes bankrupt or loses its license
-
-These are real safety nets. But they're narrowly defined. You typically have 63 days from the event (or from when your coverage ends) to apply with guaranteed issue. If you're wondering whether Medicare Advantage might be better than a supplement, [Medigap vs. Medicare Advantage](/medigap-vs-medicare-advantage/) breaks down the honest trade-offs.
-
----
-
-Your Medigap Open Enrollment Period is a one-time gift, and it costs you nothing but the effort to use it. Do the research. Compare plans carefully. Don't let the deadline slip by. A licensed Medicare counselor or your State Health Insurance Assistance Program (SHIP) can give free personalized help if you're unsure. Visit Medicare.gov or call 1-800-MEDICARE to find your local SHIP. The right choice inside that six-month window protects your health and your bank account for decades.
-
-## Sources & References
-
-- [Medicare.gov, What's Medigap?](https://www.medicare.gov/health-drug-plans/medigap), Covers Medigap basics and how it works with Original Medicare
-- [CMS, Choosing a Medigap Policy guide](https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf), Official guide detailing enrollment periods and protections
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*
 

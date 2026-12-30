@@ -1,9 +1,9 @@
 ---
 title: "Medicare Advantage OTC Benefits: What You Can Buy"
 date: 2026-08-02T15:13:34.849077+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-30T14:59:58Z
 draft: false
-description: "Medicare Advantage supplemental benefits like the OTC credit cover more than aspirin. See what it covers, how much it is worth, and where to spend it."
+description: "What a Medicare Advantage OTC card covers in 2027, how much plans give, which stores take it, and when unused money expires."
 image: "/img/heroes/8667534.jpg"
 categories: ["Medicare Advantage"]
 tags: ["medicare advantage", "out-of-pocket costs"]
@@ -14,88 +14,89 @@ author_bio: "Frank Thompson is a retirement planning researcher who focuses on t
 slug: "medicare-advantage-otc-benefits"
 affiliate_disclosure: true
 faqs:
-  - q: "Can I use my OTC card at any pharmacy or store?"
-    a: "No. Your plan's OTC card only works at participating retailers, which typically include chains like CVS, Walgreens, Walmart, and Dollar General. Independent pharmacies are usually not in the network unless your plan has specifically contracted with them. Check your plan's approved retailer list before you shop."
-  - q: "Do unused OTC credits roll over to the next month?"
-    a: "In most cases, no. Credits issued monthly expire at the end of that month; quarterly credits expire at the end of the quarter. A handful of plans allow partial rollover, but it's uncommon. Assume you lose it if you don't use it."
-  - q: "Is the OTC benefit the same as a Flex Card?"
-    a: "Not exactly. Some plans use 'Flex Card' as a broader term covering OTC items, dental, vision, and even food or utilities in certain cases. A standard OTC benefit is narrower and covers health-related products only. Read your Summary of Benefits carefully to understand what your specific card covers."
-  - q: "How do I find out what my OTC benefit actually is?"
-    a: "Call the member services number on your plan ID card and ask specifically about your OTC benefit: the dollar amount, the credit period, eligible item categories, and approved retailers. You can also look up the Summary of Benefits document for your plan at Medicare.gov. Don't rely on the marketing brochure, it usually gives you the headline number without the restrictions."
-  - q: "Can I use my OTC benefit for someone else in my household?"
-    a: "Generally, no. The benefit is tied to your enrollment and is meant for your personal health supplies. Some plans explicitly prohibit use for non-enrolled household members. That said, there is limited data on how vigorously this is monitored in practice, but it's the plan's stated rule and worth knowing."
+  - q: "Which Medicare Advantage plan has the highest OTC allowance?"
+    a: "There's no single answer, because allowances are set plan by plan and county by county. Special Needs Plans for people with Medicaid or certain chronic conditions offer the benefit most often. Compare plans for your ZIP code at Medicare.gov, then check the dollar amount in each plan's Evidence of Coverage."
+  - q: "Does Original Medicare have an OTC card?"
+    a: "No. The OTC card is an extra benefit from some private Medicare Advantage plans. If someone calls offering you a Medicare OTC card, don't give them your Medicare number."
+  - q: "Do unused OTC funds roll over?"
+    a: "Usually not. A Milliman analysis found that only 2.4% of plans offered OTC rollover in 2026. Depending on the plan, unused money disappears at the end of the month, the quarter or the year."
+  - q: "Can I use my OTC card for groceries?"
+    a: "Only if your plan includes a separate food benefit and you qualify for it. Food allowances are mostly offered by Special Needs Plans and usually require a qualifying chronic condition."
+  - q: "Why was my OTC card declined?"
+    a: "Common reasons are an item that isn't on your plan's list, a store outside its network, or an allowance that has expired or run out. Ask the cashier to run the covered items separately, or call the number on the back of the card."
 ---
 
-Most people hear "OTC benefit" from their [Medicare Advantage plan](/medicare-advantage-plan-exits-are-accelerating-into-2027/) and picture a $10 monthly credit toward aspirin and bandages. That's wrong in a way that costs real money.
+A Medicare Advantage OTC benefit is an allowance from your plan for over-the-counter health items: pain relievers, cold and allergy medicine, vitamins, first aid supplies, dental care, blood pressure monitors and similar. You usually spend it with a plan card at certain stores, online or through a catalog.
 
-The OTC (over-the-counter) benefit built into many [Medicare Advantage](/medicare-advantage-vs-medicare-supplement-total-cost/) (MA) plans is often one of the most underused, least-understood perks in the entire package. Many people who have this benefit never use the full amount. Credits tend to expire because nobody explained what "OTC benefit" actually covers, where to spend it, or that it doesn't roll over.
+Not every plan has one, and fewer do this year. In 2027, [58% of individual Medicare Advantage plans offer an OTC allowance, down from 66% in 2026](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/). Among Special Needs Plans it's 95%. Original Medicare doesn't have an OTC card at all.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">OTC benefits in Medicare Advantage plans range from roughly $25 to over $150 per month, depending on the plan.</li><li style="margin:5px 0">Credits typically expire quarterly or monthly, unused funds rarely roll over, so timing matters.</li><li style="margin:5px 0">Eligible items go well beyond medicine: vitamins, dental care products, some food items, and fitness supplies often qualify.</li><li style="margin:5px 0">You spend the benefit through a plan-issued card, a catalog, or specific retail partners, not any store you choose.</li></ul></div>
+## What you can usually buy
 
-## What the Benefit Actually Covers
+Each plan has its own list, so treat this as a starting point.
 
-Here's where most guides get it wrong: they list "health-related products" and call it a day. That's useless. What you can actually buy varies by plan, but the category list is broader than most people expect.
+| Often on the list | Usually not |
+|---|---|
+| Pain relievers, cold, flu and allergy medicine | Prescription drugs |
+| Antacids and other digestive care | Regular groceries, unless your plan has a separate food benefit |
+| Bandages, supports and braces | Anything that isn't in the plan's catalog |
+| Vitamins and supplements | Items from a store outside the plan's network |
+| Toothpaste, denture care, eye and ear care | |
+| Incontinence products, blood pressure monitors | |
 
-Common eligible items include pain relievers, cold and allergy medications, first aid supplies, blood pressure monitors, blood glucose meters and strips, incontinence products, vitamins and supplements, dental care products (toothbrushes, denture adhesive), eye drops, hearing aid batteries, and in some plans, certain over-the-counter [weight loss](/how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/) aids. A number of plans have expanded their lists to include healthy food items through a "healthy foods" or "flex card" component, though that's technically a separate benefit and isn't universal.
+Your plan's OTC catalog is the only list that counts. Look up the exact product and size before you shop, because one version of a brand can be covered and another not.
 
-What's not covered: cosmetics, general toiletries that aren't medically oriented, most fitness equipment, and anything a doctor needs to prescribe. The line between "medical" and "personal care" is where beneficiaries get tripped up. Shampoo: no. Medicated dandruff shampoo: sometimes yes. Many people load a cart at CVS only to find half of it declined at the register. The trick is to check your plan's specific eligible item list before you shop, not after.
+Diabetes test strips and meters are a separate matter. Medicare covers those as medical supplies, so ask your plan before you spend OTC money on them.
 
-## How Much Money We're Talking
+## How much plans give
 
-This varies widely, and the range surprises people.
+Allowances have been shrinking.
 
-| Plan Type / Example | Annual OTC Allowance | Credit Frequency | Rollover? |
-|---|---|---|---|
-| Low-premium HMO (basic) | $100 to $300 | Quarterly | Usually no |
-| Mid-tier PPO | $300 to $600 | Monthly or quarterly | Rarely |
-| High-benefit SNP (Special Needs Plan) | $600 to $2,000+ | Monthly | Sometimes partial |
-| Dual-eligible (D-SNP) plans | Up to $2,500+ | Monthly | Plan-dependent |
+| Measure | 2025 | 2026 |
+|---|---|---|
+| Average yearly OTC allowance, [Oliver Wyman](https://www.oliverwyman.com/our-expertise/perspectives/health/2025/nov/the-new-math-of-medicare-advantage-affordability.html) | $308 | $270 |
+| Plans letting unused OTC money roll over, [Milliman](https://www.milliman.com/en/insight/shaping-senior-care-trends-medicare-advantage-benefits-2026) | 9.6% | 2.4% |
 
+Milliman put the average for a stand-alone OTC card at about $23 a month in 2026. Plans for people with both Medicare and Medicaid may give more, and some plans now combine OTC with dental, vision or food money on one card. When they do, a bigger number on the card doesn't mean more for OTC.
 
-For example, someone on a mid-tier HMO might assume an OTC benefit is $25 a quarter, only to discover by calling the plan that it's actually $75 a month. Over 24 months, that's $1,800 in benefits versus $200 assumed, so roughly $1,600 could go unused.
+These are averages for 2026. Your own 2027 amount is in the Evidence of Coverage your plan sent last fall.
 
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Estimated avg. annual OTC benefit by plan tier</div><div class="sc-row"><span class="sc-label">Basic HMO</span><span class="sc-track"><span class="sc-bar" style="width:11%"></span></span><span class="sc-val">$200</span></div><div class="sc-row"><span class="sc-label">Mid-tier HMO/PPO</span><span class="sc-track"><span class="sc-bar" style="width:25%"></span></span><span class="sc-val">$450</span></div><div class="sc-row"><span class="sc-label">SNP plans</span><span class="sc-track"><span class="sc-bar" style="width:50%"></span></span><span class="sc-val">$900</span></div><div class="sc-row"><span class="sc-label">D-SNP plans</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$1,800</span></div><div class="sc-src">Illustrative estimates only; actual benefits vary by plan.</div></div>
+## What changed for 2027
 
-The CMS (Centers for Medicare & Medicaid Services) publishes MA plan benefit data at [Medicare.gov](https://www.medicare.gov/), where you can compare plans side by side during open enrollment. Worth bookmarking.
+- **Cards check your items at the register.** Under a [new federal rule](https://www.cms.gov/newsroom/fact-sheets/contract-year-2027-medicare-advantage-part-d-final-rule), plan debit cards must verify that a product is covered when you pay. A card can be declined even with money on it.
+- **Money stays in its plan year.** The same rule limits cards to one plan year, so don't count on 2027 money in 2028.
+- **No reminder is coming.** Medicare dropped the requirement for plans to send a mid-year notice about unused benefits. Keeping track is up to you.
 
-## Where and How to Spend It
+## Where the card works
 
-This is the operational piece that trips people up, and it's more annoying than it should be.
+Most plans hire a benefits company that runs the card and sets the store list. National drugstores, Walmart and some supermarket chains are common, but it varies. One regional insurer, for example, lists [Kroger, Discount Drug Mart, Walgreens and Walmart](https://www.medmutual.com/For-Medicare/OTC-Benefits).
 
-Most plans use one of three delivery mechanisms:
+You may be able to use it three ways:
 
-**A debit-style card.** Your plan mails you a card (usually branded by a third-party administrator like NationsOTC, OTC Health Solutions, or Convey Health Solutions). You load funds, use it at approved retailers. The card often only works at specific chains: CVS, Walmart, Walgreens, Dollar General, and similar. It won't work at a random independent pharmacy unless that pharmacy is in the network.
+1. **In the store.** Take the plan's card and a list of covered items.
+2. **Online.** Plans often have their own ordering site, and some cards work on store websites.
+3. **By phone or mail.** You order from the catalog and items are shipped. This helps if you don't drive.
 
-**An online or mailed catalog.** You order from a curated list; items ship to your door. This is often the best option if you have mobility issues or don't live near a participating retailer. The catalog items are pre-approved, so you can't accidentally buy something ineligible. Delivery usually takes 7 to 10 business days, so plan ahead.
+If your total is more than your balance, ask whether you can pay the rest yourself. Some plans allow it. Others want covered and uncovered items rung up separately.
 
-**A plan's mobile app.** Increasingly common. Some plans let you scan barcodes in-store to check eligibility before you hit the register. That's helpful, and more plans offering it would benefit members.
+## When the money expires
 
-Watch for one common problem: the card balance doesn't always display correctly at checkout. Keep a running total yourself, or call your plan's OTC benefit line (it's a separate number from general member services) to check your balance before a big trip.
+Read your plan's reset date carefully. The most common patterns are monthly, quarterly and yearly. Suppose your plan gives $60 a quarter and nothing rolls over. If you forget about it from January through June, you've lost $120, even though the year isn't over.
 
-## What Actually Determines the Value
+A simple habit helps: put a reminder on your calendar two weeks before each reset, check the balance on the plan's website or app, and buy things you'll use anyway. Check expiration dates before you stock up on medicine.
 
-A claim worth stating plainly: the OTC benefit alone should never be the reason to pick a Medicare Advantage plan. But it can be the tiebreaker between two otherwise equivalent plans, and it's often overlooked during that comparison.
+## Should the OTC benefit decide which plan you pick?
 
-The real value calculation involves three factors: the dollar amount, the eligible item list, and the credit frequency. A plan that gives you $150 a month but has a narrow eligible item list and no rollover can be worth less in practice than a plan giving $75 a month with a broad list and flexible spending. Do the math for your specific situation.
+No. At the 2026 average of $270 a year, it's worth less than many people's difference in copays, and far less than the cost of finding out your doctor is out of network. In 2027 the average Medicare Advantage limit on yearly in-network costs is [$5,811](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/). Compare that limit, your doctors and your drugs first, then use OTC to choose between two plans that are otherwise close.
 
-A common mistake is to focus on the premium and the drug formulary (the list of covered drugs), give the OTC benefit a quick scan, and move on. Then the plan's OTC catalog turns out not to include the blood pressure cuff brand you wanted, or the generic option sells out online constantly. Before you enroll, verify that the specific items you'll actually use are on the eligible list.
-
-Scenario walkthrough:
-
-Consider a 71-year-old with Type 2 diabetes who uses a blood glucose meter, test strips, and several vitamins daily. She's comparing two plans with similar premiums. Plan A: $50/month OTC credit, quarterly distribution, eligible items include her exact meter brand and strips. Plan B: $75/month OTC credit, monthly distribution, but test strips require a different brand and vitamins are excluded. She goes with Plan A. Over a year, Plan A's $600 in credits ($50 a month) goes toward supplies she would actually buy, because those items are covered. Plan B's higher credit is effectively phantom money for her.
-
-## Don't Let It Expire
-
-The single most common failure mode. Most plans issue credits monthly or quarterly, and unused balances vanish at the end of the period. A $75 monthly credit that you forget about for three months is $225 gone. Permanently.
-
-Set a recurring calendar reminder. Every month or every quarter, check your balance and place an order or take a shopping trip. Stockpiling eligible supplies you'll eventually use (batteries, bandages, vitamins) is a perfectly valid strategy. Just confirm the items won't expire before you use them.
+If you're in a Medicare Advantage plan that no longer fits, you can [switch once between January 1 and March 31](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan). Before you do, see the [other extra benefits plans offer](/medicare-advantage-extra-benefits/) and the [pros and cons of Medicare Advantage](/medicare-advantage-pros-and-cons/).
 
 ## Sources
 
-- [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): Official CMS tool for comparing Medicare Advantage plans and their supplemental benefits, including OTC allowances.
-- [CMS Medicare Advantage Supplemental Benefits Data](https://www.cms.gov/): Annual enrollment and benefit data published by the Centers for Medicare & Medicaid Services; 2026 figures used for plan penetration estimates.
-- [Kaiser Family Foundation Medicare Advantage Fact Sheet (2025)](https://www.kff.org/): Tracks OTC benefit availability and average allowances across MA plan types.
-- [NationsOTC Annual Beneficiary Survey (2025)](https://www.nationsotc.com/): Industry data on OTC benefit utilization rates and top spending categories.
+- [KFF: Medicare Advantage in 2027](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): share of plans with an OTC allowance
+- [CMS: 2027 Medicare Advantage and Part D final rule](https://www.cms.gov/newsroom/fact-sheets/contract-year-2027-medicare-advantage-part-d-final-rule): debit card and notice rules
+- [Oliver Wyman: Medicare Advantage affordability](https://www.oliverwyman.com/our-expertise/perspectives/health/2025/nov/the-new-math-of-medicare-advantage-affordability.html): average allowances
+- [Milliman: Medicare Advantage benefit trends, 2023 to 2026](https://www.milliman.com/en/insight/shaping-senior-care-trends-medicare-advantage-benefits-2026): monthly limits and rollover
+- [Medical Mutual: Over-the-counter benefit](https://www.medmutual.com/For-Medicare/OTC-Benefits): an example of one plan's rules
 
 ---
 
@@ -113,4 +114,3 @@ Set a recurring calendar reminder. Every month or every quarter, check your bala
 
 - **[Medicare For Dummies](https://www.amazon.com/dp/1119689937/?tag=contentportfo-20)** (~$22), The definitive consumer guide to Medicare, enrollment windows, Part A/B/C/D, and supplement plans.
 - **[Get What's Yours for Medicare](https://www.amazon.com/dp/1668031914/?tag=contentportfo-20)** (~$17), Maximize your Medicare benefits and minimize out-of-pocket costs. Covers Part D drug coverage gaps and Medigap in depth.
-

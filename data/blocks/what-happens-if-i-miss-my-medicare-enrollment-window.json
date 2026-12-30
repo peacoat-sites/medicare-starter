@@ -3,14 +3,15 @@
   "title": "Fix a missed Medicare enrollment",
   "sub": "Tick steps off as you go. Your progress stays on this device.",
   "titles": [
-   "Review your situation at Medicare.gov",
-   "Gather proof of employer coverage",
-   "",
-   "Enroll in Part D",
-   "Request penalty reconsideration"
+   "Find when your first window closed",
+   "List the coverage you've had since",
+   "Get proof from the employer",
+   "Contact Social Security",
+   "Sign up early in January",
+   "Choose your drug and extra coverage"
   ],
   "watch": {
-   "5": "Don't wait on step 5 if you think there's been a mistake. The process takes time and you want to start it quickly."
+   "5": "The General Enrollment Period closes March 31, 2027. Coverage starts the month after you sign up."
   }
  }
 }

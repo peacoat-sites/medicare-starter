@@ -1,7 +1,7 @@
 ---
 title: "Does Medicare Cover Vision? Eye Exams, Glasses and Costs"
 date: 2026-07-27T16:31:21.974755+00:00
-lastmod: 2026-12-27T00:47:37Z
+lastmod: 2026-12-30T14:59:58Z
 draft: false
 description: "Medicare vision coverage is limited: Original Medicare skips routine eye exams, glasses and contacts. See costs, Advantage benefits and standalone plans."
 image: "/img/heroes/7179233.jpg"
@@ -30,19 +30,25 @@ faqs:
     a: "Under Original Medicare, the only eyeglass benefit is one pair of eyeglasses or one set of contact lenses after cataract surgery. Beyond that, glasses are not covered. Some Medicare Advantage plans include an allowance toward frames or lenses, usually at in-network providers."
 ---
 
-Does Medicare cover vision? Original Medicare mostly does not. It doesn't cover routine eye exams, eyeglasses or contact lenses, even if you've been paying your Part B premium for years. It does cover certain eye care tied to a medical condition, and many Medicare Advantage plans add routine vision benefits. Without that coverage, an eye exam averages about $110 and a pair of glasses about $224.
+Original Medicare doesn't cover routine vision care: no yearly eye exams for glasses, no eyeglasses and no contact lenses. It does cover eye care tied to a medical condition, and many Medicare Advantage plans add a routine vision benefit.
 
-That's the short version of a truth that catches seniors off guard every single day: [Original Medicare](/original-medicare-now-requires-prior-authorization-in-six-states/) (that's Part A and Part B, the government's base program) does not cover routine vision care. No eye exams for glasses. No eyeglasses. No contact lenses. The only exceptions are specific, narrow, and tied to a medical diagnosis, not just blurry vision.
+| Service | Covered by Original Medicare? |
+|---|---|
+| Routine eye exam for glasses | [No](https://www.medicare.gov/coverage/eye-exams-routine) |
+| Glasses or contact lenses | [No](https://www.medicare.gov/coverage/eyeglasses-contact-lenses), except one pair after cataract surgery |
+| Yearly diabetic eye exam | [Yes](https://www.medicare.gov/coverage/eye-exams-for-diabetes), if you have diabetes |
+| Yearly glaucoma screening | [Yes](https://www.medicare.gov/coverage/glaucoma-screenings), if you're at high risk |
+| Macular degeneration tests and treatment | [Yes](https://www.medicare.gov/coverage/macular-degeneration-tests-treatment), for many of them |
+| Cataract surgery | Yes, with a standard lens |
+| LASIK to correct your sight | No |
 
-Many families budget carefully for retirement and completely miss this gap. It's one of the most common and expensive surprises in Medicare, and it's fixable, but only if you plan for it before you need it.
+For the services it covers, you usually pay 20% after the Part B deductible. Without coverage, an eye exam averages about $110 and a pair of glasses about $224.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Original Medicare (Parts A &amp; B) does not cover routine eye exams, eyeglasses, or contacts.</li><li style="margin:5px 0">Medicare does cover eye care tied to medical conditions: glaucoma screenings, diabetic eye exams, and cataract surgery.</li><li style="margin:5px 0">Medicare Advantage plans (Part C) frequently include vision benefits, but benefit levels and network restrictions vary widely.</li><li style="margin:5px 0">An eye exam averages about $110 without insurance, and glasses have a median price of $224.</li><li style="margin:5px 0">As of July 2026, there is no federal law requiring Medicare to add routine vision coverage, despite repeated legislative proposals.</li></ul></div>
 
 ## What Original Medicare Actually Covers (And What It Doesn't)
 
-To be direct, the list of vision services Original Medicare covers is short.
-
-[Medicare Part](/how-to-choose-medicare-part-d-plan/) B will pay 80% of the approved cost (after your Part B deductible, which is [$292 in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles), up from $283 in 2026) for these specific situations:
+Medicare Part B will pay 80% of the approved cost (after your Part B deductible, which is [$292 in 2027](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles), up from $283 in 2026) for these specific situations:
 
 - **Glaucoma screening** once per year if you're at high risk (diabetes, a family history of glaucoma, African American and 50 or older, or Hispanic and 65 or older)
 - **Diabetic retinopathy exams** once per year if you have diabetes, performed by an eye care professional
@@ -51,7 +57,7 @@ To be direct, the list of vision services Original Medicare covers is short.
 
 That last point matters more than people realize. If your ophthalmologist discovers a retinal tear during what started as a routine visit and bills it as treatment, Medicare may cover it. The key word is medical necessity. The doctor's documentation and billing codes determine whether you get covered or get a bill.
 
-What Medicare absolutely won't touch: annual [eye exams](/does-medicare-cover-eye-exams/) to update your glasses prescription, the glasses themselves, contact lenses outside of post-cataract situations, or any kind of low-vision aids. Period.
+Medicare won't pay for annual [eye exams](/does-medicare-cover-eye-exams/) to update your glasses prescription, the glasses themselves, contact lenses outside of post-cataract situations, or low-vision aids.
 
 [Routine eye exams](https://www.medicare.gov/coverage/eye-exams-routine), [glasses and contacts](https://www.medicare.gov/coverage/eyeglasses-contact-lenses) are all excluded under Original Medicare, apart from the pair covered after cataract surgery.
 

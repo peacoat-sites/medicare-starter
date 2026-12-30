@@ -23,7 +23,7 @@ faqs:
     a: "Yes. If you haven't worked enough quarters yourself (40 quarters, or roughly 10 years of Medicare-taxed work), you can qualify for premium-free Part A based on your current or former spouse's work record, as long as you're at least 65 and they've met the 40-quarter requirement."
   - q: "If I delay Social Security until 70, do I also delay Medicare?"
     a: "No. These are separate decisions. You should still enroll in Medicare at 65 (or during your Special Enrollment Period if you have qualifying employer coverage). Delaying Social Security is often a smart financial move. Delaying Medicare without qualifying coverage is almost never a smart move, and comes with permanent penalties."
-lastmod: 2026-12-27T01:16:02Z
+lastmod: 2026-12-30T14:59:58Z
 ---
 
 Many people assume Medicare and Social Security are basically the same program. They're not, and mixing them up can cost you real money and, in some cases, permanently reduce your monthly income.
@@ -89,9 +89,9 @@ IRMAA deserves a closer look because it blindsides people who did everything rig
 
 IRMAA applies to both Part B and Part D premiums. If your modified adjusted gross income (MAGI) from two years ago was above $112,000 for an individual or $224,000 for a couple (the 2027 thresholds), you'll pay more. A lot more. The top tier can push your Part B premium to $711.80/month, per person.
 
-What most people don't realize: you can appeal IRMAA if your income has dropped due to a qualifying life event. Retirement, divorce, death of a spouse, or the loss of income-producing property all qualify. You file Form SSA-44 with the Social Security Administration and request that they use your more recent income instead.
+What most people don't realize: you can appeal IRMAA if your income has dropped due to a qualifying life event. [Qualifying events](https://www.law.cornell.edu/cfr/text/20/418.1205) include retiring or cutting your hours, divorce, the death of a spouse, and losing income-producing property to something outside your control, such as a disaster or fraud. Choosing to sell a property or a business doesn't count. You file Form SSA-44 with the Social Security Administration and request that they use your more recent income instead.
 
-**Worked example:** Consider a married couple who sold their small business in 2025, reporting $340,000 in income that year. In 2027, they're both fully retired with income well under the IRMAA threshold. But Medicare is still using their 2025 tax return, putting them both in the second IRMAA tier, at $418.80 a month each for Part B. If they each file SSA-44 with documentation of their retirement, the outcome could look like this. Their premiums drop back to the standard $209.40/month each, saving them about $419/month combined. That's real money.
+**Worked example:** Consider a married couple who both worked in 2025 and reported $340,000 in income, nearly all of it wages. They both retired in 2026, and their 2027 income is well under the IRMAA threshold. But Medicare is still using their 2025 tax return, putting them both in the second IRMAA tier, at $418.80 a month each for Part B. If they each file SSA-44 with documentation of their retirement, the outcome could look like this. Their premiums drop back to the standard $209.40/month each, saving them about $419/month combined. That's real money.
 
 You can download Form SSA-44 directly from ssa.gov and submit it to your local Social Security office. It's tedious paperwork, yes, but it's worth every minute.
 
