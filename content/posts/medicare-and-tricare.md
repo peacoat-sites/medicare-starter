@@ -70,8 +70,6 @@ Don't skip Medicare Part B. If you don't enroll, you lose TRICARE for Life. Many
 
 The standard Medicare Part B premium in 2027 is $209.40 per month (higher if your income exceeds certain thresholds). That's real money, but it's tiny compared to what TFL gives you back in coverage and peace of mind.
 
-[RELATED: Medicare Part B Enrollment Guide, Avoiding Costly Late Penalties]
-
 ---
 
 ## TRICARE for Life: A Deeper Dive into Your Coverage
@@ -105,8 +103,6 @@ You get solid pharmacy options:
 
 This is why many military retirees skip Medicare Part D (prescription drug coverage). TRICARE's pharmacy benefit is already better. And here's the nice part: if you ever lose TRICARE later and need Part D, you won't face a late enrollment penalty because TRICARE counts as "creditable coverage."
 
-[RELATED: Do You Need Medicare Part D If You Have TRICARE?]
-
 ---
 
 ## Medicare Advantage and TRICARE: Proceed with Caution
@@ -124,8 +120,6 @@ Real-world problems:
 - Out-of-network issues get messy fast
 
 The Defense Health Agency's position is clear: you're financially better off with Original Medicare plus TRICARE for Life than with Medicare Advantage. Always call TRICARE before enrolling in any Advantage plan to check compatibility.
-
-[RELATED: Medicare Advantage vs. Original Medicare, Which Is Right for You?]
 
 ---
 

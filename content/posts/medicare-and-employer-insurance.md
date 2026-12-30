@@ -34,8 +34,6 @@ This distinction will change your entire enrollment strategy. A lot of people at
 
 What if you're covered under your spouse's plan instead of your own? Same rules apply based on your spouse's employer size. If your spouse works at a company with 20+ employees, that plan is primary for you, even though you're the Medicare beneficiary.
 
-[RELATED: [Medicare Enrollment](/medicare-enrollment-at-65/) Periods Explained]
-
 ---
 
 ## When Should You Enroll in Medicare if You Have Employer Coverage?
@@ -64,8 +62,6 @@ These stick around for life. You don't age out of them.
 ### COBRA and Retiree Coverage Are Traps
 
 Here's where a lot of people stumble: [COBRA and retiree health plans](/medicare-and-cobra/) do **not** count as employer coverage for purposes of the Special Enrollment Period. If you're on either one when you turn 65, you still need to enroll during your IEP or face penalties. The moment you become Medicare-eligible, these plans become secondary anyway, meaning they won't pay much of anything.
-
-[RELATED: Medicare Late Enrollment Penalties Guide]
 
 ---
 
@@ -113,8 +109,6 @@ When you get care, hand over both cards. Your doctor's office will bill the prim
 **Step 7: Plan your transition before leaving work**
 If you know you're retiring, start thinking about your Medicare options 3-6 months ahead. Will you go with Original Medicare plus a Medigap plan, or Medicare Advantage? Make sure there's no gap when your employer coverage ends.
 
-[RELATED: Medicare Advantage vs. Original Medicare: Which Is Right for You?]
-
 ---
 
 ## Special Situations: Disability, Retiree Benefits, and the VA
@@ -154,8 +148,6 @@ People mess this up all the time, even when they think they know what they're do
 **Don't overlook dental, vision, and hearing.** Original Medicare covers almost none of these. If your employer plan does, think hard before dropping it. You might end up paying out of pocket for basics that used to be covered.
 
 **Check your options every year.** Employer plans change. October 15, December 7 is Medicare's Annual Enrollment Period. Spend an hour reviewing whether your current setup is still the best choice.
-
-[RELATED: Best Medicare Supplement Plans Compared]
 
 ---
 
