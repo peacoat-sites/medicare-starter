@@ -32,18 +32,18 @@ lastmod: 2026-12-30T17:02:13Z
 
 ## 2027 Part D plans compared
 
-Eight stand-alone drug plans are sold in every region of the country in 2027. KFF, a health policy research group, [published average premiums for these six](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/). The last two columns are our own arithmetic.
+Eight stand-alone drug plans are sold in every region of the country in 2027. KFF, a health policy research group, [published average premiums for these six](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/). The yearly and total columns are our own arithmetic.
 
-| Plan | Average a month | Premiums for the year | Most you'd pay in total |
+| Plan | Monthly | Yearly | Most you'd pay |
 |---|---|---|---|
 | Wellcare Value Script | $6.50 | $78 | $2,478 |
 | Wellcare Classic | $10.90 | $131 | $2,531 |
-| Humana Basic Rx | About $16 | $192 | $2,592 |
-| AARP Medicare Rx Saver (UnitedHealthcare) | About $98 | $1,176 | $3,576 |
+| Humana Basic Rx | $16 | $192 | $2,592 |
+| AARP Medicare Rx Saver | $98 | $1,176 | $3,576 |
 | Humana Premier Rx | $137.40 | $1,649 | $4,049 |
-| AARP Medicare Rx Preferred (UnitedHealthcare) | $204.50 | $2,454 | $4,854 |
+| AARP Medicare Rx Preferred | $204.50 | $2,454 | $4,854 |
 
-The last column is a year of premiums plus the $2,400 limit on covered drugs. It leaves out any late penalty, income surcharge, and drugs the plan doesn't cover.
+"Monthly" is the average premium, and UnitedHealthcare runs both AARP plans. "Most you'd pay" is a year of premiums plus the $2,400 limit on covered drugs. It leaves out any late penalty, income surcharge, and drugs the plan doesn't cover.
 
 Look at the first and last rows. A year of premiums for the most expensive plan costs $2,454. That's nearly the same as the worst possible year on the cheapest plan, $2,478. So **a high premium is hard to justify if a low-cost plan covers all your drugs.** Pay more only when the cheaper plans leave out a drug you need, or when the Plan Finder shows a lower yearly total for your own list.
 
