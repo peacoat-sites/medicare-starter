@@ -61,7 +61,7 @@ If you're not yet on Medicare but will be in the next few years, the 2029 cycle 
 
 The 60-day public comment period on CMS-4215-P closes August 17, 2026. This is a formal federal rulemaking process, which means CMS is legally required to read and respond to substantive comments. Your experience as a patient, caregiver, or Medicare beneficiary counts as substantive.
 
-You can submit comments directly through the Federal Register at federalregister.gov/documents/2026/06/16/2026-12059. Plain language is fine. You don't need a law degree. What you do need is specificity: if a negotiated drug has changed what you pay or what you can afford, say that. Concrete patient experience carries weight in these proceedings.
+You can submit comments directly through the Federal Register at [the proposed rule's page](https://www.federalregister.gov/documents/2026/06/16/2026-12059/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program). Plain language is fine. You don't need a law degree. What you do need is specificity: if a negotiated drug has changed what you pay or what you can afford, say that. Concrete patient experience carries weight in these proceedings.
 
 The program is also not without critics. Pharmaceutical companies argue that negotiated prices reduce revenue available for drug development. That debate is real and ongoing, and it's worth reading perspectives from multiple sources before commenting. SHIP (State Health Insurance Assistance Program) counselors in your state can help you understand how current and proposed changes might affect your specific plan.
 
