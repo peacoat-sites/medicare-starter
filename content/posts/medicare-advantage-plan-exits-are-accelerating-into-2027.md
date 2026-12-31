@@ -1,9 +1,9 @@
 ---
-title: "Medicare Advantage Plan Exits Are Accelerating Into 2027"
+title: "Medicare Advantage Plans That Ended for 2027: Your Options"
 date: 2026-07-10T16:34:20.113278+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-31
 draft: false
-description: "Medicare Advantage plan exits are rising heading into 2027. Learn what these changes mean for beneficiaries and coverage options."
+description: "About 3.1 million people lost their Medicare Advantage drug plan on December 31, 2026. See which companies cut back and what to do before February 28."
 image: "/img/heroes/8439679.jpg"
 categories: ["trending"]
 tags: ["medicare advantage", "policy changes", "open enrollment"]
@@ -15,67 +15,53 @@ slug: "medicare-advantage-plan-exits-are-accelerating-into-2027"
 affiliate_disclosure: true
 ---
 
-Most coverage of the Medicare Advantage shakeout focuses on what already happened. That's the wrong lens. What matters right now, in July 2026, is what's coming, and whether your plan is likely to survive it intact.
+About 3.1 million people were in a Medicare Advantage drug plan that ended on December 31, 2026, [according to KFF](https://www.kff.org/medicare/more-than-4-million-medicare-beneficiaries-will-have-their-medicare-advantage-or-stand-alone-prescription-drug-plan-terminated-at-the-end-of-2026/), a health policy research group. If yours was one of them, you can still pick a new plan until the last day of February.
 
-Here's the situation plainly: a Johns Hopkins Bloomberg School of Public Health study published in February found that roughly 1 in 10 Medicare Advantage enrollees faced forced disenrollment in 2026. That's not a blip. That's a structural shift. And the funding picture heading into 2027 suggests the exits aren't done.
+If you didn't choose one before January 1, you were moved to Original Medicare. You have hospital and medical coverage, but no drug coverage until you join a plan.
 
-## The Funding Math That's Driving This
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">About 14% of people in plans open to everyone lost their plan, close to the 13% a year earlier.</li><li style="margin:5px 0">You have until February 28, 2027 to join a new Medicare Advantage or drug plan.</li><li style="margin:5px 0">You may be able to buy Medigap without health questions, for up to 63 days after your plan ended.</li><li style="margin:5px 0">Most people still have choices. The average person can pick from 28 Medicare Advantage drug plans in 2027.</li></ul></div>
 
-The Centers for Medicare and Medicaid Services (CMS, the federal agency that runs Medicare) proposed only a 0.09% funding increase for Medicare Advantage plans in 2027. Essentially flat. AHIP, the health insurance industry's trade association, warned in March that this near-freeze could trigger further benefit reductions, fewer plan options, or higher costs for beneficiaries who re-enroll during the October Annual Enrollment Period (AEP, the window from October 15 to December 7 when you can switch plans).
+## Which companies cut back
 
-Humana's CEO made the math visible when speaking to analysts in Q1 2026. The company is targeting a return to a 3% individual Medicare Advantage margin by 2028, explicitly citing a funding gap that is "larger than it was a year ago." That language means benefit adjustments into 2027 are already baked in. Humana is one of the two or three largest Medicare Advantage carriers in the country. When they signal cuts, it ripples.
+Four companies account for half of the people who lost a plan open to everyone:
 
-The plan-count data confirms the trend. According to KFF analysis, the average Medicare Advantage prescription drug plan options available per beneficiary dropped from a peak of 36 in 2024 to 32 in 2026. Four fewer choices sounds modest. It isn't, because those losses aren't evenly distributed.
+| Company | People who lost their plan |
+|---|---|
+| Humana | 530,000 |
+| UnitedHealth Group | 367,000 |
+| CVS Health (Aetna) | 254,000 |
+| Aware Integrated (Blue Cross plans in Minnesota) | 249,000 |
 
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Avg. Medicare Advantage drug plan options per beneficiary</div><div class="sc-row"><span class="sc-label">2024 (peak)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">36 plans</span></div><div class="sc-row"><span class="sc-label">2026</span><span class="sc-track"><span class="sc-bar" style="width:89%"></span></span><span class="sc-val">32 plans</span></div><div class="sc-src">Source: KFF, 2026</div></div>
+Another 1.4 million people were in a plan that merged with another from the same company. They were moved automatically. If that's you, check the new plan's doctors and drug list, because they may not be the same.
 
-## Vermont Is the Canary
+The number of plans has fallen every year since 2024, when the average person had [36 to choose from](https://www.kff.org/medicare/the-average-medicare-beneficiary-has-28-medicare-advantage-prescription-drug-plan-options-for-2027/). Rural areas have the fewest. In [193 counties](/medicare-advantage-plans-are-dropping-drug-coverage-in-193-counties/), there is no Medicare Advantage drug plan open to everyone.
 
-No state shows the pressure more starkly. Vermont has seen among the heaviest insurer exits in the country, per research published in AJMC in June. That's a second consecutive year of major insurer exits in a small state where the risk pool never made the math attractive for large national carriers.
+## What to do if your plan ended
 
-Vermont is an extreme case. But the underlying dynamic, insurers exiting markets where margins are too thin or enrollment too small to justify the administrative cost, is playing out in rural counties and smaller metro areas across the country. If your plan serves a relatively small geographic footprint, that's a risk factor worth taking seriously.
+1. **Keep the letter.** It proves that your plan left, which protects your right to buy other coverage.
+2. **Decide between two paths.** You can join another Medicare Advantage plan, or stay in Original Medicare and add a drug plan. Our comparison of [Medicare Advantage and Original Medicare](/medicare-advantage-vs-original-medicare/) sets out the trade-offs.
+3. **If you want Medigap, move quickly.** Medicare says to apply [no more than 63 days after your coverage ends](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For a plan that ended December 31, that is March 4, 2027. Outside a window like this, insurers in most states can turn you down because of your health.
+4. **Join by February 28.** Coverage usually starts the first of the next month, so joining in January means a shorter gap.
 
-## The New Broker Commission Disclosure Is a Real Signal
+## If your plan is still running but got worse
 
-Here's something almost no one is talking about. By July 31, 2026, carriers are required for the first time to disclose their actual 2027 broker commission rates at the plan level. CMS mandated this transparency requirement, and it matters practically.
+You have a different window. Anyone in a Medicare Advantage plan on January 1 can [make one change by March 31](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan). You can move to another Medicare Advantage plan, or go back to Original Medicare and join a drug plan.
 
-Why? Because when an insurer wants to grow a plan, they pay brokers more to sell it. When they want to quietly shrink or exit a plan, commission rates go flat or drop. This disclosure is, in effect, a map of insurer intent. A licensed insurance broker or a State Health Insurance Assistance Program (SHIP) counselor in your state will have access to this data after July 31. Before you make any decisions for 2027, this is worth asking about.
+This window doesn't usually come with the right to buy Medigap without health questions. Ask about Medigap before you leave your plan.
 
-SHIP counselors are free. They're independent. You can find yours at Medicare.gov/contacts.
+## Will it happen again?
 
-## What Beneficiaries Face Right Now: A Comparison
+It may. Insurers have been cutting back to protect their profits as people use more medical care and federal payments tighten, according to [Oliver Wyman](https://www.oliverwyman.com/en/insights/medicare-advantage-market-2027-plan-exits-snp-growth/). Companies announce the next year's plans in the fall. Watch for your Annual Notice of Change in September, and check the [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) from October 1.
 
-The situation isn't identical for everyone. Your risk profile depends heavily on your plan type, your carrier, and your geography. Here's a plain comparison of where people stand heading into AEP.
-
-| Situation | Risk Level | What to Watch |
-| --- | --- | --- |
-| Large national carrier (UHC, Aetna) in a major metro | Lower | Watch for benefit reductions, not exits |
-| Regional or smaller carrier in a rural area | Higher | Check if your plan filed for 2027 |
-| Vermont or low-density state enrollee | High | Assume nothing; verify now |
-| Dual-eligible (Medicare + Medicaid) beneficiary | Variable | Dual Special Needs Plans have different rules |
-| Humana enrollee, any market | Moderate-High | Margin pressure is explicit and public |
-
-A note on what "benefit reductions" means concretely: that's dental, vision, and hearing add-ons shrinking or disappearing, over-the-counter allowances being cut, or prescription drug tiers shifting so your medications cost more. Plans don't have to notify you of these changes until October. You may not realize your plan effectively changed until you're already re-enrolled.
-
-## What to Do Before October 15
-
-You don't need to do anything dramatic. You need to do one thing: verify your plan is active for 2027 before October 15, not after.
-
-Call your plan directly. Ask whether it will be offered in your zip code in 2027. If the representative can't answer clearly, that's an answer. You can also check Medicare.gov's plan finder tool starting October 1, when 2027 plan data becomes available.
-
-If you're on Original Medicare (Parts A and B) with a Medigap supplemental policy, you're largely insulated from this particular disruption. Your coverage doesn't change based on insurer exits. That's worth knowing if you've ever considered switching from Medicare Advantage back to Original Medicare. The tradeoff is higher predictable monthly premiums versus the risk of plan instability. Neither choice is universally right.
-
-If you're currently on Medicare Advantage and satisfied with your care, the goal isn't to panic-switch. It's to confirm your plan's status, review the benefit changes in the Annual Notice of Change letter that arrives each September, and compare before you re-enroll by default. Doing nothing during AEP means staying in your current plan. That's fine if your current plan is stable. It's a problem if it isn't.
-
-Talk to a SHIP counselor or a licensed Medicare broker before you decide. The broker commission disclosures released after July 31 give advisors better information than they've ever had about which plans insurers are actually standing behind heading into 2027.
+A State Health Insurance Assistance Program counselor can go through all of this with you for free. Find yours at [shiphelp.org](https://www.shiphelp.org).
 
 ## Sources
 
-- [Johns Hopkins Bloomberg School of Public Health, Forced Disenrollments Among Medicare Advantage Beneficiaries](https://publichealth.jhu.edu/2026/1-in-10-medicare-advantage-enrollees-face-forced-disenrollment-in-2026) (published February 20, 2026)
-- [AJMC, Unprecedented Spike in Plan Exits Threatens Medicare Advantage Stability](https://www.ajmc.com/view/unprecedented-spike-in-plan-exits-threatens-medicare-advantage-stability) (published June 2, 2026)
-- [AHIP, Proposed Changes to Medicare Advantage and Part D Would Impact Seniors in 2027](https://www.ahip.org/news/articles/if-finalized-proposed-changes-to-medicare-advantage-and-medicare-part-d-would-impact-seniors-coverage-and-care-in-2027) (published March 2, 2026)
-- [KFF, Most Medicare Beneficiaries Affected by Plan Terminations in 2025 Have Options in 2026](https://www.kff.org/medicare/most-medicare-beneficiaries-affected-by-plan-terminations-in-2025-have-robust-medicare-advantage-options-in-2026/) (published March 13, 2026)
-- [LeadGen Economy, Medicare Advantage 2026 AEP Carrier Exits: UHC, Humana, and Aetna](https://www.leadgen-economy.com/blog/medicare-advantage-2026-aep-carrier-exits-uhc-humana-aetna/) (published June 26, 2026)
+- [KFF: More than 4 million people will have their plan terminated at the end of 2026](https://www.kff.org/medicare/more-than-4-million-medicare-beneficiaries-will-have-their-medicare-advantage-or-stand-alone-prescription-drug-plan-terminated-at-the-end-of-2026/)
+- [KFF: The average person has 28 Medicare Advantage drug plan options for 2027](https://www.kff.org/medicare/the-average-medicare-beneficiary-has-28-medicare-advantage-prescription-drug-plan-options-for-2027/)
+- [Medicare.gov: Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
+- [Medicare.gov: Can I change my Medigap policy?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)
+- [Oliver Wyman: A more targeted 2027 Medicare Advantage market takes shape](https://www.oliverwyman.com/en/insights/medicare-advantage-market-2027-plan-exits-snp-growth/)
 
 ---
 

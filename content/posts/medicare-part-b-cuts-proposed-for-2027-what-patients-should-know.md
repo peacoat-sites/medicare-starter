@@ -1,9 +1,9 @@
 ---
-title: "Medicare Part B Cuts Proposed for 2027: What Patients Should Know"
+title: "Medicare Part B Payment Changes in 2027: What Patients Pay"
 date: 2026-08-08T14:42:36.052666+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-31
 draft: false
-description: "Medicare Part B payment cuts proposed for 2027 could affect your healthcare costs. Learn what these changes mean for your benefits and coverage options."
+description: "Part B still covers 80% after a $292 deductible in 2027. See how the payment changes for doctors, hospital drugs and scans affect your share of the bill."
 image: "/img/heroes/12599544.jpg"
 categories: ["trending"]
 tags: ["part b", "policy changes", "premiums"]
@@ -15,74 +15,48 @@ slug: "medicare-part-b-cuts-proposed-for-2027-what-patients-should-know"
 affiliate_disclosure: true
 ---
 
-Medicare beneficiaries may receive letters from their doctors' offices saying they're "reassessing their Medicare participation." This can happen without warning, even for patients in long-term treatment relationships. These notifications may become more common as the 2027 payment rule moves toward a final version.
+The Medicare "cuts" in the 2026 headlines were cuts to what Medicare pays doctors and hospitals. Your Part B benefits were not cut. In 2027 you still pay a $292 yearly deductible, and then usually 20% of the approved amount.
 
-Here's what's happening. On July 14, 2026, the Centers for Medicare & Medicaid Services (CMS, the federal agency that runs Medicare) released its proposed payment rule for 2027. It's a nearly 1,600-page document that [would cut](/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/) what Medicare pays doctors for almost every type of visit and procedure. The comment period closed September 14, 2026, and a final rule is expected before January 1, 2027.
+That 20% is where payment changes reach you. When Medicare's approved amount goes down, your share goes down with it. Here is what each 2027 change does to a patient's bill.
 
-The short version: a temporary 2.5% payment boost that Congress tucked into 2026 legislation called the Working Families Tax Cut Act (WFTCA) is about to expire. When it does, physician pay under [Medicare Part](/comparing-medicare-part-d-plans/) B (the part that covers doctor visits, outpatient care, and preventive services) drops. That affects your care more directly than most people realize.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Part B benefits didn't change: a $292 deductible in 2027, then usually 20%.</li><li style="margin:5px 0">The pay cut for doctors was canceled, so your share of most office visits stays about the same.</li><li style="margin:5px 0">People who get certain hospital drugs should save $900 on average, CMS estimates.</li><li style="margin:5px 0">Other hospital outpatient services may cost more, because the money saved on drugs is moved there.</li></ul></div>
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">CMS proposed rule (July 14, 2026) would drop the Medicare physician conversion factor from $33.40 to $32.84 in 2027.</li><li style="margin:5px 0">The 1.68% cut is driven by expiration of a one-year 2.5% congressional boost from WFTCA.</li><li style="margin:5px 0">Dermatology faces a proposed 9% cut; orthopedic surgery –7%; clinical social work could see +12%.</li><li style="margin:5px 0">The public comment period closed September 14, 2026; a final rule is expected before January 1, 2027.</li><li style="margin:5px 0">Doctors who lose money on Medicare patients may limit how many they accept.</li></ul></div>
+## Your share in 2027, by type of care
 
-## Why This Cut Is Happening Now
+| Type of care | What changed | Your 20% share |
+|---|---|---|
+| Doctor visits | The planned 2.31% cut was offset by Congress | About the same |
+| Drugs given at hospitals with 340B discounts | Medicare pays much less for the drug | Lower |
+| X-rays, CT scans and MRIs without contrast at hospital-owned sites off the main campus | Paid at the lower doctor's office rate | Lower |
+| Other hospital outpatient services | Payment raised to balance the drug cut | May be higher |
 
-Medicare pays doctors using something called the conversion factor, a dollar amount multiplied by the complexity of each service to produce the payment. For 2026, that rate sits at $33.40. The CMS proposed rule for 2027 would drop it to $32.84, a cut of $0.56, or about 1.68%, according to the [CMS Fact Sheet on the CY 2027 Medicare Physician Fee Schedule Proposed Rule](https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-proposed-rule).
+The 340B program lets hospitals that serve many low-income patients buy drugs at a discount. Our page on [hospital outpatient changes for 2027](/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/) covers it in more detail.
 
-That number might sound small. It isn't, especially when stacked on years of payments that haven't kept up with medical inflation. The American Medical Association has pointed out that [Medicare physician](/what-the-2027-medicare-physician-fee-schedule-means-for-patients/) payment has effectively lost about 33% of its purchasing power since 2001 when adjusted for practice costs. The 2.5% boost Congress passed in WFTCA was a one-year patch, not a permanent fix. When that patch expires at the end of 2026, CMS is required to reflect that reality in its proposed rule.
+## A simple example
 
-A House Energy and Commerce subcommittee took a hard look at long-term Medicare physician payment reform in May 2026, which tells you bipartisan frustration with this pattern of temporary fixes is real. But a fix hasn't arrived yet, and the clock is running.
+Say Medicare's approved amount for an office visit is $100, and you have already met your deductible. You pay $20. If Medicare had cut the rate by 2.31%, your share would have dropped by about 46 cents.
 
-## Which Specialties Are Hit Hardest
+That is why a cut for doctors was never a big saving for patients. The worry was that some doctors would see fewer people with Medicare. If that is your concern, see [how to check whether your doctor still takes Medicare](/medicare-physician-pay-cuts-proposed-for-2027-what-beneficiaries-shoul/).
 
-Not every specialty feels this equally. The proposed rule contains sharp differences by specialty, and if your doctor happens to be in one of the harder-hit fields, you may notice changes sooner.
+## The one cut that did go through
 
-| Specialty | Proposed 2027 Change |
-|---|---|
-| Dermatology | –9% |
-| Orthopedic Surgery | –7% |
-| Hand Surgery | –5% |
-| Clinical Social Work | +12% |
+When you have an office visit and a minor procedure on the same day with the same doctor, Medicare pays the costlier one in full and the other at 80%. CMS first proposed 50%, and it also dropped larger operations from the rule. [Holland & Knight's review of the final rule](https://www.hklaw.com/en/insights/publications/2026/11/cms-issues-cy-2027-medicare-physician-fee-schedule-final-rule) says the biggest effect falls on dermatology, ear, nose and throat care, and podiatry.
 
-These figures come from the [LeadingAge analysis of the proposed rule](https://leadingage.org/cy27-physician-fee-schedule-proposed-rule-includes-payment-cuts-and-major-medicare-policy-changes/), published July 16, 2026. What most people don't realize is that Medicare payments aren't just about doctor income. When a specialty faces a large cut, some practices respond by capping the number of Medicare patients they accept, limiting access for everyone on Medicare in that community.
+If your skin doctor's office asks you to split a checkup and a small procedure into two visits, this may be the reason. You can ask whether both can still be done in one trip.
 
-## What This Means for Your Access to Care
+## Ways to lower your Part B costs
 
-Consider a patient whose orthopedic surgeon stops accepting Medicare assignment: that is exactly the access problem these payment cuts can create. A doctor can do one of three things under Medicare: accept "assignment" (meaning they agree to Medicare's payment as full payment), become a non-participating provider (they can bill slightly higher but you pay more), or opt out entirely and operate outside Medicare altogether.
-
-When payment rates drop sharply, the opt-out calculation changes. Practices in high-cost areas like major cities or medically underserved rural regions feel the squeeze most. Specialties like dermatology and orthopedic surgery, which have significant Medicare patient populations and high overhead costs, are particularly vulnerable.
-
-Here's what this means practically for you. If your dermatologist or orthopedic surgeon stops accepting Medicare assignment, your out-of-pocket costs can jump. If they opt out entirely, Medicare won't cover their services at all, unless it's an emergency. Checking whether your doctors are still participating providers is recommended at least once a year, using Medicare.gov's Care Compare tool, and now is a very good time.
-
-## This Is a Proposed Rule, Not a Final One
-
-This matters. The rule released on July 14, 2026, is a proposal until CMS issues a final version. CMS was legally required to accept public comments, and that window closed September 14, 2026. Comments from beneficiaries carried weight alongside those from medical associations and hospital systems, and the final rule may differ from the proposal.
-
-Even with the comment period over, you can still tell your members of Congress what losing access to a specialist would mean for you, since Congress could act before the cut takes effect.
-
-Congress could also act before January 1, 2027. Temporary patches get passed in late December more often than not. But relying on that is not a plan, and the May 2026 House subcommittee hearing suggests Congress is at least aware that the recurring patch-and-expire cycle isn't working long term. Whether that awareness turns into permanent reform this year remains to be seen.
-
-## Steps You Can Take Right Now
-
-You don't need to wait for the final rule before taking action. A few things worth doing now:
-
-First, call your primary care doctor and any specialists you see regularly. Ask directly: "Are you planning to continue accepting Medicare in 2027?" A brief conversation now is far better than a surprise letter later.
-
-Second, look up your doctors on Medicare.gov using the Care Compare tool (medicare.gov/care-compare). It shows current participation status, though it won't yet reflect 2027 decisions.
-
-Third, if you have a Medicare Supplement plan (also called Medigap), review what it covers in terms of excess charges, those are extra amounts a non-participating provider can charge above Medicare rates. Plan F and Plan G handle these differently. If you have Medicare Advantage (Part C, offered by private insurers approved by Medicare), check whether your plan's network still includes your doctors. Advantage plans renegotiate with providers separately, so the fee schedule cut affects them indirectly but the network access risk is real.
-
-Fourth, if you want to weigh in, contact your members of Congress before the end of the year, when temporary payment patches are typically decided.
-
-The payment fight between Congress, CMS, and the medical community has been grinding along for decades. What's different in 2026 is that the cumulative effect of years of below-inflation payments is pushing more practices toward a tipping point. This is not meant to alarm anyone. Knowing what's coming is how beneficiaries protect themselves. Talk to your doctors, check your coverage, and consider contacting your representatives while Congress can still act.
-
----
+- **Ask where a scan will be done.** A freestanding imaging center or doctor's office can cost less than a hospital department.
+- **Look up the price first.** Medicare's [procedure price lookup](https://www.medicare.gov/procedure-price-lookup/) shows average costs at surgery centers and hospital outpatient departments.
+- **Check whether you qualify for help.** A [Medicare Savings Program](/medicare-savings-programs/) can pay your Part B premium, and some also cover the deductible and the 20%.
+- **Review your supplement.** Most Medigap plans pay the 20% for you.
 
 ## Sources
 
-- [CMS Fact Sheet: Calendar Year (CY) 2027 Medicare Physician Fee Schedule Proposed Rule](https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-proposed-rule) (July 14, 2026)
-- [CMS Proposes Medicare Physician Pay Cuts for 2027, Healthcare Finance News](https://www.healthcarefinancenews.com/news/cms-proposes-medicare-physician-pay-cuts-2027) (July 2026)
-- [CY27 Physician Fee Schedule Proposed Rule, LeadingAge](https://leadingage.org/cy27-physician-fee-schedule-proposed-rule-includes-payment-cuts-and-major-medicare-policy-changes/) (July 16, 2026)
-- [CMS Issues CY 2027 Medicare Physician Fee Schedule Proposed Rule, Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/07/cms-issues-cy-2027-medicare-physician-fee-schedule-proposed-rule) (July 2026)
-- [2027 Medicare PFS: Key Changes and Payment Cuts, MDaudit](https://mdaudit.com/blog/2027-medicare-physician-fee-schedule-key-changes-payment-cuts-and-how-to-protect-your-revenue-now/) (July 2026)
+- [CMS: CY 2027 Medicare Physician Fee Schedule final rule fact sheet](https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-final-rule) (November 4, 2026)
+- [CMS: CY 2027 hospital outpatient final rule fact sheet](https://www.cms.gov/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center-0) (November 4, 2026)
+- [Holland & Knight: CMS issues CY 2027 Medicare Physician Fee Schedule final rule](https://www.hklaw.com/en/insights/publications/2026/11/cms-issues-cy-2027-medicare-physician-fee-schedule-final-rule) (November 13, 2026)
+- [California Medical Association: Congress passes bill to extend Medicare physician payment relief through 2027](https://www.cmadocs.org/newsroom/news/view/congress-passes-bill-to-extend-medicare-physician-payment-relief-through-2027) (December 22, 2026)
 
 *Photo: [Lucas Guimarães Bueno](https://www.pexels.com/@lucas-guimaraes-bueno-258458556) via Pexels*
 

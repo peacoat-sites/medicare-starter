@@ -1,9 +1,9 @@
 ---
 title: "How to Prepare for Part D Open Enrollment Before October 15"
 date: 2026-08-05T16:06:50.597126+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-31
 draft: false
-description: "Prepare for Medicare Part D Open Enrollment starting October 15. Learn key steps to review plans, compare costs, and switch coverage to save on prescriptions."
+description: "A checklist for choosing next year's Medicare drug plan: what to gather in September, when prices are published, and how to compare plans by yearly cost."
 image: "/img/heroes/8123888.jpg"
 categories: ["trending"]
 tags: ["open enrollment", "part d", "switching plans"]
@@ -15,63 +15,67 @@ slug: "how-to-prepare-for-part-d-open-enrollment-before-october-15"
 affiliate_disclosure: true
 ---
 
-Most people assume Part D open enrollment is a routine chore, something you skip if nothing major changed with your health. This fall is different. On July 28, 2026, CMS (the Centers for Medicare and Medicaid Services) announced it is ending the Part D Premium Stabilization Demonstration after December 31, 2026, a subsidy program that spent $9.8 billion over 2025 and 2026 to hold down drug plan premiums. When that support disappears, Americans enrolled in standalone Part D plans, also called PDPs ([Prescription Drug](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) Plans), will feel it in their 2027 premiums. The open enrollment window runs October 15 through December 7, 2026, and the best time to prepare is before it opens, before a single 2027 price has even been published.
+Medicare's open enrollment runs from October 15 to December 7 every year. A little work in September makes the choice much easier, because the new prices can be compared as soon as they're published around October 1.
 
-And CMS Administrator Dr. Mehmet Oz did offer some, projecting that most beneficiaries will see increases of less than $10 [per month](/how-much-does-medicare-cost-per-month/). But independent analysts quoted in Forbes on July 31 warned that some plans could see significantly larger jumps, depending on how insurers restructure their offerings once the subsidy cushion is gone. Plan costs won't be certain until mid-to-late September 2026, when insurers release pricing. Every plan loads to Medicare.gov on October 1, giving shoppers a narrow window of just six weeks before enrollment opens. That's why August prep matters so much.
+The next one is in fall 2027, for coverage that starts January 1, 2028.
 
-Many people don't realize this subsidy was even running. If your premium felt stable over the past two years, part of the reason was a $26 per month reduction in 2025 and a $16 per month reduction in 2026, per reporting from MedicareFAQ and Medicare Starter. Those savings were invisible, built into the premium you paid. Now they won't be. To see what it means for you, look at your current plan's premium and ask whether it would still be a good deal without that built-in reduction.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Make a list of your drugs, doses and pharmacies in September.</li><li style="margin:5px 0">Read your plan's Annual Notice of Change, which arrives by the end of September.</li><li style="margin:5px 0">Compare plans by total yearly cost, not by premium.</li><li style="margin:5px 0">Do it every year. The cheapest plan for you can change even if your drugs don't.</li></ul></div>
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">CMS announced on July 28, 2026 that the $9.8B Part D subsidy ends after 2026; standalone plan enrollees face 2027 premium increases.</li><li style="margin:5px 0">The subsidy cut premiums by $26/month in 2025 and $16/month in 2026; removal reverses those savings.</li><li style="margin:5px 0">CMS projects increases under $10/month; independent analysts warn some plans may cost significantly more.</li><li style="margin:5px 0">2027 plan pricing posts to Medicare.gov on October 1, giving you just 6 weeks before Oct. 15 enrollment opens.</li><li style="margin:5px 0">The out-of-pocket cap ($2,100 in 2026) rises to $2,400 in 2027, and the $35 insulin cap remains in place.</li></ul></div>
+## The dates
 
-## What the Subsidy Removal Actually Means in Dollars
+| When | What happens |
+|---|---|
+| September | Your plan sends its Annual Notice of Change |
+| October 1 | Next year's plans can be compared on Medicare.gov |
+| October 15 | You can start switching |
+| December 7 | Last day to switch |
+| January 1 | Your new plan starts |
 
-The stabilization demonstration didn't just soften premiums, it masked how individual plans were actually priced. With the subsidy gone, insurers have to reflect their true cost structures in 2027 bids. Some plans may raise premiums modestly. Others may restructure formularies (the official lists of covered drugs) or shift costs into copays and deductibles rather than the monthly premium line. That's the sneaky part. A plan that shows a small premium increase could still cost you more overall if your drugs suddenly land in a higher cost tier.
+If you change your mind before December 7, you can switch again. The last choice you make is the one that counts.
 
-Here's a quick look at how the subsidy's value shifted over the two years it ran:
+## Step 1: Make your drug list
 
-| Year | Average Monthly Premium Reduction | Program Cost |
-|------|-----------------------------------|--------------|
-| 2025 | $26/month | Part of $9.8B total |
-| 2026 | $16/month | Part of $9.8B total |
-| 2027 | $0 (subsidy ends) | Program ends Dec. 31, 2026 |
+Copy it from the bottles, not from memory. For each prescription, write down:
 
-The declining value from 2025 to 2026 is itself telling. The subsidy was already being wound down incrementally, and now it's gone entirely.
+- The exact name, and whether it's a brand or a generic
+- The dose, such as 20 mg
+- The form, such as tablet, inhaler or pen
+- How many you take in a month
 
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Average monthly premium reduction from Part D subsidy</div><div class="sc-row"><span class="sc-label">2025</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$26</span></div><div class="sc-row"><span class="sc-label">2026</span><span class="sc-track"><span class="sc-bar" style="width:62%"></span></span><span class="sc-val">$16</span></div><div class="sc-row"><span class="sc-label">2027</span><span class="sc-track"><span class="sc-bar" style="width:4%"></span></span><span class="sc-val">$0</span></div><div class="sc-src">Source: CMS / MedicareFAQ, August 2026</div></div>
+Add the two or three pharmacies you'd be willing to use. The same drug can cost more at one than another under the same plan.
 
-## The Good News You Shouldn't Overlook
+## Step 2: Read the notice from your plan
 
-Before panicking, it helps to know that some important protections are staying in place. The annual out-of-pocket cap on drug costs, which started at $2,000 in 2025 under the Inflation Reduction Act and is $2,100 in 2026, continues into 2027 and rises to $2,400. So does the $35 monthly cap on insulin for Medicare beneficiaries. And the Medicare [drug price negotiation](/medicare-drug-price-negotiation-heads-to-2028-what-beneficiaries-shoul/) program is expanding: 10 drugs already have negotiated prices, and 15 additional drugs will gain negotiated prices in 2027. If any of those 25 drugs are in your medicine cabinet, you may actually pay less for those specific medications even as the premium itself rises.
+The Annual Notice of Change shows what will be different next year. Look for three things: the new premium, the new deductible, and any of your drugs that moved to a higher tier or left the list. If your plan is ending, you'll get a letter about that too.
 
-The out-of-pocket cap is especially significant for people on expensive specialty drugs. A premium increase of even $20 to $30 per month could be completely offset by catastrophic cost protection if you're someone who previously spent thousands out of pocket annually.
+## Step 3: Compare the total for the year
 
-## What to Do Right Now, in August
+Go to the [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) and enter your drugs and pharmacies. Sort by the lowest drug and premium cost for the year.
 
-You can't compare 2027 plans yet because they aren't published. But August is exactly the right time to do the groundwork that makes that comparison fast and accurate when October arrives.
+Premiums alone can mislead you. For 2027, one of the lowest-premium plans charges [$20 for each generic](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/), while others with higher premiums charge $0 to $5 for the generics they prefer.
 
-Start with your drug list. Pull together every prescription you take, including the exact dosage, the form (tablet, capsule, injection), and how often you fill it. Don't go from memory. Look at your pharmacy bottles or your current plan's explanation of benefits. Include over-the-counter drugs your doctor has written prescriptions for, because those sometimes qualify for Part D coverage.
+Then check each plan you like for:
 
-Next, know your preferred pharmacies. Medicare.gov's plan comparison tool, which is strongly encouraged for everyone, lets you enter your specific drugs and your pharmacy to generate a true total annual cost estimate, not just the premium. That number is what actually matters.
+- **Restrictions.** Does it need prior approval, or ask you to try another drug first?
+- **Your pharmacy.** Is it a "preferred" one? Those usually have lower copays.
+- **Your worst case.** A year of premiums plus the yearly limit on covered drugs, which is $2,400 in 2027. The 2028 limit hasn't been set yet.
 
-Finally, check whether you qualify for Extra Help (also called the Low Income Subsidy or LIS). Extra Help is a federal program that reduces Part D premiums, deductibles, and copays for people with limited income and resources. The income and asset thresholds were expanded in recent years, and many people who previously didn't qualify now do. You can apply through Social Security at ssa.gov or call 1-800-772-1213.
+## Step 4: Check for help with costs
 
-## When to Actually Compare Plans
+If money is tight, apply for [Extra Help](/medicare-extra-help-program/) at any time of year through Social Security. It can remove your deductible and cut what you pay for each prescription.
 
-The practical answer is: start October 1, not October 15. Plans post to Medicare.gov shortly before enrollment officially opens, which lets you compare without the enrollment clock ticking. The Medicare Plan Finder at Medicare.gov is the official tool, free, and it pulls real-time data from actual plan filings. Enter your drugs, your dosages, and your pharmacy, and sort by estimated annual drug cost rather than premium alone.
+For someone to go through the choices with you, contact your State Health Insurance Assistance Program at [shiphelp.org](https://www.shiphelp.org). It's free, and counselors don't sell plans. Book in September, since October and November fill up.
 
-If you want a second set of eyes, State Health Insurance Assistance Programs, known as SHIP counselors, offer free one-on-one help from trained volunteers. Every state has one. Find yours at shiphelp.org. These counselors are not selling anything. That matters.
+## If you do nothing
 
-One more thing worth saying plainly: don't assume your current plan will remain the best fit just because it worked in 2026. Insurers can and do change formularies, tier placements, and preferred pharmacy networks annually. A plan that covered your specific drug at a Tier 2 copay this year might move it to Tier 3 or 4 next year. The only way to know is to actually compare.
-
-The stakes this fall are real. But the timeline is also workable. Use August to organize. Use October 1 through October 14 to compare. Use October 15 through December 7 to enroll if a better plan exists. And if you're uncertain, please talk to a licensed Medicare counselor or your SHIP program before making any changes. This article gives you the lay of the land, but your situation is specific, and professional guidance is worth seeking.
+You'll usually stay in the same plan at its new price. That was expensive for some people in 2027, when [two widely sold plans rose by $50 or more a month](/medicare-part-d-subsidy-ends-what-higher-premiums-mean-for-2027/) in many states. If you missed the December 7 deadline, see [who can still switch](/your-part-d-drug-plan-premium-is-about-to-change-in-2027/).
 
 ## Sources
 
-- [Medicare Part D Subsidy Ending in 2027: What Beneficiaries Need to Know, MedicareFAQ](https://www.medicarefaq.com/blog/medicare-part-d-subsidy-ending-2027/) (August 3, 2026)
-- [A Medicare Drug Subsidy Is Ending, Here's What Patients Should Know, Forbes](https://www.forbes.com/sites/jessepines/2026/07/31/a-medicare-drug-subsidy-is-ending-heres-what-patients-should-know/) (July 31, 2026)
-- [Medicare Part D Subsidy Ends: What Higher Premiums Mean for 2027, Medicare Starter](https://www.medicarestarter.com/medicare-part-d-subsidy-ends-what-higher-premiums-mean-for-2027/) (July 28, 2026)
-- [Trump Administration Ending Medicare Part D Subsidy, Senior HealthCare Solutions](https://seniorhealthcaresolutions.com/blog/trump-administration-ending-medicare-part-d-subsidy/) (July 30, 2026)
-- [What the Medicare Part D Subsidy News Could Mean for Your 2027 Coverage, RoseHealth](https://roseins.com/medicare-part-d-subsidy-2027-coverage/) (August 3, 2026)
+- [Medicare.gov: Joining a plan](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
+- [Medicare.gov: Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs)
+- [KFF: Medicare Part D premiums and cost sharing in 2027](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/)
+- [KFF: Many Part D stand-alone plan enrollees will see modest premium increases for 2027](https://www.kff.org/medicare/many-medicare-part-d-stand-alone-drug-plan-enrollees-will-see-modest-premium-increases-for-2027-but-others-could-pay-much-more-if-they-dont-switch-plans/)
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
 

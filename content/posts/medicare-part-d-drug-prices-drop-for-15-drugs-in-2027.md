@@ -1,9 +1,9 @@
 ---
-title: "Medicare Part D Drug Prices Drop for 15 Drugs in 2027"
+title: "The 15 Drugs With Lower Medicare Prices in 2027"
 date: 2026-11-21T20:30:56.613074+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-31
 draft: false
-description: "Medicare Part D Drug Prices Drop for 15 Drugs in 2027: Learn which medications are getting more affordable and how this impacts your prescription costs."
+description: "The full list of 15 drugs with negotiated Medicare prices from January 1, 2027, including Ozempic at $274, with old prices and what you will really pay."
 image: "/img/heroes/27241051.jpg"
 categories: ["trending"]
 tags: ["part d", "drug prices", "prescription drugs"]
@@ -15,61 +15,64 @@ slug: "medicare-part-d-drug-prices-drop-for-15-drugs-in-2027"
 affiliate_disclosure: true
 ---
 
-[Open enrollment](/medicare-open-enrollment-period/) closes December 7, 2026, and this year there's a big reason not to let that deadline slip by. Medicare has locked in negotiated prices for 15 drugs that take effect January 1, 2027, including a 71% price cut on Ozempic, Rybelsus, and Wegovy. If you or someone you love takes any of these medications, the plan you pick right now will determine how much of those savings actually reach your wallet.
+Fifteen brand-name drugs have lower Medicare prices from January 1, 2027. Ozempic, Rybelsus and Wegovy count as one drug on the list, at $274 for a 30-day supply. The list price was $959 in 2024.
 
-The Centers for Medicare & Medicaid Services, known as CMS, struck agreements on all 15 drugs in its second negotiation cycle. Price reductions across the group range from 38% to 85% off 2024 list prices, according to CMS negotiated price data published in October 2026. The semaglutide drugs, Ozempic and Rybelsus for type 2 diabetes and Wegovy for weight management, will carry a Medicare negotiated price of $274 for a 30-day supply, down from a 2024 list price of $959. CMS projects these new prices will save Part D ([prescription drug](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) coverage) enrollees about $685 million in out-of-pocket costs in 2027. That's real money. But the negotiated price is only part of the story, and this is the part many people miss during open enrollment.
+You don't have to sign up for anything. If you have Medicare drug coverage and one of these drugs is prescribed for a use your plan covers, the new price applies.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Medicare's 2027 negotiated price for Ozempic, Rybelsus, and Wegovy drops to $274/month, a 71% cut from $959.</li><li style="margin:5px 0">All 15 negotiated drugs see price cuts of 38%–85% off 2024 list prices starting January 1, 2027.</li><li style="margin:5px 0">CMS projects $685 million in Part D out-of-pocket savings for enrollees in 2027.</li><li style="margin:5px 0">The average standalone Part D premium jumps roughly 50%, from $34/month in 2026 to about $51 in 2027.</li><li style="margin:5px 0">The Part D out-of-pocket cap rises to $2,400 in 2027; the standard deductible ceiling goes up to $700.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Prices are 38% to 85% below the 2024 list prices.</li><li style="margin:5px 0">Every Medicare drug plan must cover these drugs, though it can still set rules such as prior approval.</li><li style="margin:5px 0">If you pay a percentage of the price, you should pay less. A flat copay may not change.</li><li style="margin:5px 0">Covered drugs can't cost you more than $2,400 in 2027.</li></ul></div>
 
-## What the Negotiated Prices Actually Are
+## The full list
 
-The Medicare [drug price negotiation](/medicare-drug-price-negotiation-heads-to-2028-what-beneficiaries-shoul/) program was created under the Inflation Reduction Act, and 2027 marks only the second year it's producing real results at the pharmacy counter. CMS publishes a "maximum fair price" for each negotiated drug, and Part D plans are required to offer that drug at or below that price. The 71% reduction on Ozempic gets most of the headlines, and it deserves attention. But the full list covers medications used by millions of seniors across several serious conditions, including heart disease, blood thinners, and diabetes drugs beyond the semaglutide family.
+| Drug | 2027 price | 2024 list price | Commonly used for |
+|---|---|---|---|
+| Ozempic, Rybelsus, Wegovy | $274 | $959 | Type 2 diabetes, heart disease, obesity |
+| Janumet, Janumet XR | $80 | $526 | Type 2 diabetes |
+| Tradjenta | $78 | $488 | Type 2 diabetes |
+| Trelegy Ellipta | $175 | $654 | Asthma, COPD |
+| Breo Ellipta | $67 | $397 | Asthma, COPD |
+| Ofev | $6,350 | $12,622 | Lung scarring (pulmonary fibrosis) |
+| Linzess | $136 | $539 | Chronic constipation, IBS with constipation |
+| Xifaxan | $1,000 | $2,696 | IBS with diarrhea, brain effects of liver disease |
+| Otezla, Otezla XR | $1,650 | $4,722 | Psoriasis, psoriatic arthritis |
+| Vraylar | $770 | $1,376 | Bipolar disorder, depression, schizophrenia |
+| Austedo, Austedo XR | $4,093 | $6,623 | Tardive dyskinesia, Huntington's chorea |
+| Xtandi | $7,004 | $13,480 | Prostate cancer |
+| Ibrance | $7,871 | $15,741 | Breast cancer |
+| Calquence | $8,600 | $14,228 | Certain leukemias and lymphomas |
+| Pomalyst | $8,650 | $21,744 | Multiple myeloma, Kaposi sarcoma |
 
-The reductions across the 15 drugs vary considerably. Here's a snapshot of what the negotiated pricing structure looks like based on data from CMS and reporting by Qz.com:
+Prices are for a 30-day supply, from the [CMS fact sheet](https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf). The exact price depends on the dose. A month of the 2.4 mg Wegovy pens, for example, is $385.63.
 
-| Drug | Primary Use | 2024 List Price (approx.) | 2027 Negotiated Price | Reduction |
-|---|---|---|---|---|
-| Ozempic / Rybelsus / Wegovy | Type 2 diabetes / Weight management | $959/month | $274/month | 71% |
-| Range across all 15 drugs | Various | Varies | Varies | 38%–85% |
+## What you will pay
 
-That range from 38% to 85% matters. Some drugs in the group see more modest cuts; others see even deeper reductions than Ozempic. If you take any medication that might appear on this list, check Medicare.gov or call 1-800-MEDICARE to confirm whether your specific drug is included.
+The negotiated price is the full price of the drug, and your plan pays part of it. Your share depends on where you are in the year:
 
-## Why Your Plan's Formulary Still Matters
+- **Before you meet your deductible,** you pay the full negotiated price. The deductible can be up to $700.
+- **After that,** you pay your plan's copay or a percentage. With a percentage, a lower price means a lower cost. With a flat copay, you may see no difference.
+- **Once you reach $2,400,** covered drugs are free for the rest of the year.
 
-Here's where seniors can get tripped up. The negotiated price is a ceiling, not a universal copay. Each Part D plan places drugs on its own formulary, which is a list of covered drugs organized into pricing tiers. A plan might place Ozempic on Tier 3 or Tier 4, meaning your actual cost-sharing could be a flat copay or a percentage of the drug's cost, not simply $274. Some plans require prior authorization or step therapy (where you try a different drug first) before they'll cover a drug at all.
+CMS expects people with Part D to save about $685 million between them in 2027.
 
-This means two people on the same drug, both enrolled in Medicare Part D, could pay very different amounts depending on the specific plan they choose. Comparing plans on Medicare.gov's Plan Finder tool, using your actual list of prescriptions, is the most reliable way to see your projected annual cost under each plan. The Plan Finder calculates your estimated total drug costs, including premiums, deductibles, and copays, so you can make a side-by-side comparison. Don't just look at the monthly premium. A plan with a lower premium sometimes costs more overall if your drugs sit on expensive tiers.
+## Wegovy and weight loss
 
-## The Premium and Deductible Changes Coming in 2027
+By law, Medicare drug plans don't cover drugs used only to lose weight. A plan can cover Wegovy when it is prescribed for another approved use, such as lowering the risk of a heart attack in someone with heart disease and obesity. There is also a separate, temporary program for weight-loss drugs. Our page on the [Medicare GLP-1 Bridge](/how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/) explains who qualifies.
 
-The good news about negotiated drug prices shares the stage with some less comfortable news. The average monthly standalone Part D premium is expected to jump from $34 in 2026 to roughly $51 in 2027, an increase of about 50%. That increase is tied in part to the expiration of a federal premium stabilization subsidy that had been holding premiums down. As Yahoo Finance reported in November 2026, this is one of the most significant Part D premium increases in recent years, and it catches many people off guard.
+## If the price at the counter looks wrong
 
-The standard Part D deductible ceiling also rises, from $615 in 2026 to $700 in 2027. And the annual out-of-pocket cap, the most you'd pay for covered drugs in a year, moves up from $2,100 to $2,400. That cap is still a meaningful protection; before 2025, there was no cap at all (it began at $2,000 in 2025). But it's worth knowing the number has changed. If you're someone who hits the cap most years because of high-cost medications, $2,400 is your 2027 target to plan around.
+1. Ask the pharmacist whether the claim went through your Medicare plan, and to run it again.
+2. Ask whether you're still in your deductible. That is the usual reason for a high bill in January.
+3. Call your plan and ask what tier the drug is on, and whether it needs prior approval.
+4. If you can't settle it, call 1-800-MEDICARE (1-800-633-4227) or your free State Health Insurance Assistance Program counselor.
 
-| Cost Feature | 2026 | 2027 |
-|---|---|---|
-| Average standalone Part D premium | ~$34/month | ~$51/month |
-| Standard deductible ceiling | $615 | $700 |
-| Annual out-of-pocket cap | $2,100 | $2,400 |
+## Other drugs with negotiated prices
 
-## What to Do Before December 7
-
-Open enrollment runs through December 7, 2026. If you do nothing, you'll stay in your current plan, which may or may not be the right choice given these changes. Your current plan might have adjusted its formulary, its premiums, or its tier placement for 2027.
-
-Start at Medicare.gov and use the Plan Finder with your full medication list. If you take one of the 15 negotiated drugs, specifically check how each plan covers it, what tier it's on, and whether prior authorization is required. Also factor in the new premium range. A plan that looked affordable at $34 a month may now cost $51 or more, and a competing plan might offer better overall value.
-
-If the online tools feel overwhelming, free help is available through SHIP, the State Health Insurance Assistance Program. SHIP counselors are trained volunteers and staff who can walk through plan options with you at no cost. Find your local SHIP at shiphelp.org or call 1-800-MEDICARE. It's also reasonable to consult a licensed Medicare insurance broker, particularly if you take multiple specialty medications.
-
-The savings from negotiated drug prices are real, and $685 million in projected out-of-pocket relief is not a small number. Whether those savings reach you in 2027 depends on the plan you're enrolled in come January 1. Take the time now, before December 7, to make sure your plan is working as hard as you are.
+Ten drugs, including Eliquis, Jardiance and Januvia, got lower prices in January 2026, and those stay in place. The [third group of 13 prices](/medicare-drug-price-negotiation-heads-to-2028-what-beneficiaries-shoul/) starts in January 2028.
 
 ## Sources
 
-- [Medicare Negotiated Ozempic Down to $274 for 2027](https://finance.yahoo.com/healthcare/articles/medicare-negotiated-ozempic-down-274-152254880.html) (published August 2026)
-- [The 15 Drugs Getting Medicare Price Cuts in 2027](https://qz.com/15-drugs-getting-medicare-price-cuts-2027) (published October 21, 2026)
-- [Medicare Drug Price Negotiation Program: 2027 Prices](https://medicareguide.com/medicare-drug-price-cuts-2027) (published October 26, 2026)
-- [Medicare Changes Coming in 2027: What to Know During Open Enrollment](https://finance.yahoo.com/personal-finance/investing/article/medicare-changes-coming-in-2027-what-to-know-during-open-enrollment-171258697.html) (published November 18, 2026)
-- [CMS Issues Details on Medicare Premiums and Deductibles for 2027](https://www.aha.org/news/headline/2026-11-18-cms-issues-details-medicare-premiums-deductibles-2027) (published November 18, 2026)
-- [CMS Negotiated Prices Infographic 2027](https://www.cms.gov/files/document/infographic-negotiated-prices-ipay-2027.pdf) (published 2026)
+- [CMS: Negotiated prices for 2027 fact sheet (PDF)](https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf) (November 2025)
+- [CMS: Selected drugs and negotiated prices](https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices)
+- [Medicare.gov: Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs)
 
 *Photo: [Rufina Rusakova](https://www.pexels.com/@ranevskaja) via Pexels*
 

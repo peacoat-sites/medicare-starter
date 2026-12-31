@@ -1,8 +1,9 @@
 ---
-title: "Medicare Advantage Plans Are Dropping Drug Coverage in 193 Counties"
+title: "No Medicare Advantage Drug Plan in Your County? What to Do in 2027"
 date: 2026-11-29T21:42:08.223461+00:00
+lastmod: 2026-12-31
 draft: false
-description: "Medicare Advantage plans are eliminating drug coverage in 193 counties. Learn how this change affects seniors' prescription costs and what alternatives exist."
+description: "In 2027, 193 counties have no Medicare Advantage plan with drug coverage. See the 16 states, how to get drug coverage and the deadlines that still apply."
 image: "/img/heroes/8529634.jpg"
 categories: ["trending"]
 tags: ["medicare advantage", "prescription drugs", "policy changes"]
@@ -14,62 +15,52 @@ slug: "medicare-advantage-plans-are-dropping-drug-coverage-in-193-counties"
 affiliate_disclosure: true
 ---
 
-If you have a Medicare Advantage plan that includes drug coverage, now is the time to pay close attention to your mail. A KFF analysis published October 9, 2026 found that 193 counties across 16 states will have zero general-enrollment Medicare Advantage prescription drug plans, known as MA-PD plans, available for 2027. That's up from 123 counties this year, a 57% increase in affected areas in just one year. About 638,000 beneficiaries live in those counties, compared to roughly 399,000 people facing the same gap in 2026. The Annual Enrollment Period, the window when you can switch plans, closes December 7, 2026. That's not much time.
+In 193 U.S. counties, no Medicare Advantage plan with drug coverage is open to everyone in 2027. That's up from 123 counties in 2026, according to [KFF, a health policy research group](https://www.kff.org/medicare/medicare-advantage-plan-availability-varies-widely-by-county-for-2027/). About 638,000 people with Medicare live in them.
 
-The insurers driving this retreat include some of the biggest names in Medicare. UnitedHealthcare and Humana are pulling back coverage in multiple counties. Group 1001, which operates under the name Clear Spring Health, and Molina Healthcare are exiting the general-enrollment MA-PD market entirely, according to the KFF analysis. Alaska is the starkest example: not a single county in the entire state will have a general-enrollment [Medicare Advantage drug plan](/best-medicare-advantage-plans/) in 2027, leaving Alaskan Medicare Advantage beneficiaries without that option, though Alaska has historically had very low Medicare Advantage enrollment relative to its total Medicare population.
+If your plan ended on December 31 and you haven't chosen a new one, you still have time. You have until the last day of February to join a drug plan.
 
-If you're in one of the affected counties, your plan isn't disappearing silently. Medicare is required to send you a notice. But the options you need to weigh, and the deadline you're up against, are real.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">If your Medicare Advantage plan ended, you're now in Original Medicare unless you joined another plan.</li><li style="margin:5px 0">Original Medicare doesn't include drug coverage, so you need to join a drug plan yourself.</li><li style="margin:5px 0">You can do that until February 28, 2027 if your plan wasn't renewed.</li><li style="margin:5px 0">You may also have a right to buy Medigap without health questions, for up to 63 days after your coverage ended.</li></ul></div>
 
+## Where the counties are
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">193 counties across 16 states will have no MA-PD plans in 2027, up from 123 counties in 2026.</li><li style="margin:5px 0">About 638,000 beneficiaries are affected, nearly 240,000 more than last year.</li><li style="margin:5px 0">Alaska has zero general-enrollment Medicare Advantage drug plans statewide for 2027.</li><li style="margin:5px 0">Standalone Part D plans will average about $51/month in 2027, per KFF estimates.</li><li style="margin:5px 0">Annual Enrollment Period ends December 7, 2026; act before your coverage lapses.</li></ul></div>
+They are in 16 states: Alaska, California, Colorado, Idaho, Kansas, Minnesota, Montana, Nebraska, Nevada, New Hampshire, North Dakota, Oklahoma, Oregon, South Dakota, Utah and Vermont. New Hampshire, North Dakota and Oklahoma are new to the list this year.
 
+Alaska has no such plan in any county, and it had none in 2026 either.
 
-## Why Insurers Are Pulling Back
+In another 259 counties, only one company offers a Medicare Advantage plan with drug coverage. To check yours, enter your ZIP code in the [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).
 
-Medicare Advantage insurers set their bids and coverage areas well in advance, and several factors have made the math harder for them. Pharmacy costs have climbed. CMS, the Centers for Medicare & Medicaid Services, changed its payment benchmarks. And the Medicare Prescription Drug Negotiation program created by the Inflation Reduction Act is reshaping how drug spending flows through the system. When an insurer can't build a plan that covers drug costs and still stays financially viable in a given county, they simply don't offer one. That may sound cold, but it's the structure of the market. These are private companies choosing which counties to serve, and right now some are choosing fewer.
+## Your choices
 
-The counties losing coverage aren't random. Many are rural, lower-population areas where insurers have thinner networks and less bargaining power with pharmacies. The ConsumerAffairs analysis from October 2026 noted that the full exit of companies like Molina Healthcare from the MA-PD market nationwide signals that some insurers have decided the product isn't workable for them at current reimbursement rates, not just in certain regions but anywhere.
-
-## What This Means for Your Drug Coverage
-
-Losing an MA-PD plan doesn't mean losing drug coverage forever. It means you need to find it somewhere else. The main path is a standalone [Part D plan](/medicare-part-d-donut-hole-2026/), also called a PDP. Part D is the federal prescription drug benefit. You'd pair it with either Original Medicare (Parts A and B) or a Medicare Advantage plan that doesn't include drug coverage, sometimes called an MA-only plan.
-
-Here's a quick look at how the two main coverage structures compare for someone in an affected county:
-
-| Coverage Path | How It Works | Estimated Monthly Drug Premium (2027) |
+| Choice | What you get | Watch for |
 |---|---|---|
-| Standalone Part D (PDP) + Original Medicare | You keep Original Medicare for hospital and medical; add a separate drug plan | ~$51/month average (KFF estimate) |
-| Standalone Part D (PDP) + MA-only plan | You join a Medicare Advantage plan without drugs, then add a Part D plan | ~$51/month for drug plan, plus MA premium if any |
-| Return to Original Medicare + Medigap + Part D | Traditional coverage with a supplement for cost-sharing gaps, plus drug plan | Varies; Medigap premiums depend on plan type, age, and location |
+| Original Medicare + drug plan | Any doctor who takes Medicare, plus drug coverage | No yearly limit on medical costs |
+| Original Medicare + drug plan + Medigap | The same, with most of your share paid | An extra monthly premium |
+| Medicare Advantage without drug coverage | A yearly limit on medical costs | You usually can't add a drug plan |
 
-The $51 average monthly [Part D premium](/medicare-part-b-premium/) from KFF is an average, not a guarantee. Your actual premium depends on which specific drugs you take, which plan covers them well, and where you live. Use Medicare's Plan Finder at Medicare.gov to compare real options in your zip code.
+That last point catches people out. If you join a Medicare Advantage HMO without drug coverage, [you can't join a separate drug plan](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/HMO). It mostly makes sense for people with other drug coverage, such as VA benefits.
 
-## The Medigap Angle Nobody Talks About Enough
+## Step by step, if your plan ended
 
-Here's something that can get lost: if your Medicare Advantage plan is discontinued, you may have a guaranteed-issue right to buy a Medigap, also called Medicare Supplement Insurance, policy. Guaranteed issue means the insurer can't turn you down or charge you more because of health conditions. Normally, Medigap underwriting can be tough if you're older or have pre-existing conditions. This window is a real opportunity, and it doesn't stay open long.
+1. **Find the letter from your plan.** It proves your coverage ended, and you'll need it for a Medigap application.
+2. **Pick a drug plan first.** Everyone in the country can buy one, and the lowest premium is $5.30 a month in most states. Our [2027 Part D comparison](/comparing-medicare-part-d-plans/) shows costs and the number of plans in each state.
+3. **Ask about Medigap right away.** When your plan leaves, insurers generally have to sell you certain Medigap policies whatever your health. Medicare says to apply [no more than 63 days after your coverage ends](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For coverage that ended December 31, that is March 4, 2027.
+4. **Get free help.** A State Health Insurance Assistance Program (SHIP) counselor can check your rights and your options with you. Find yours at [shiphelp.org](https://www.shiphelp.org).
 
-If you've been in a Medicare Advantage plan for years and always assumed Medigap was off the table because you'd miss the open enrollment window, this involuntary disenrollment changes that. It's worth talking to a licensed insurance agent or your State Health Insurance Assistance Program, known as SHIP, counselor to understand exactly which guaranteed-issue rights apply to your situation. SHIP counseling is free. Find your local SHIP at medicare.gov/contacts.
+New drug coverage usually starts the first day of the month after the plan gets your request. If you're about to run out of a medicine, apply before the end of this month.
 
-Thinking about what this would cost you in the longer run? The [Medicare Cost Estimator](/medicare-cost-estimator/) can help you compare estimated yearly costs across different plan structures, including premiums, deductibles, and coverage gaps, so you're comparing real numbers before you decide.
+## Why companies left
 
-## Checking Whether Your County Is Affected
+KFF found that the two largest companies, UnitedHealth Group and Humana, are leaving more counties than they are entering. Health Care Service Corporation is leaving 498 counties. Clear Spring Health and Molina have stopped selling these plans to the general public altogether.
 
-You don't have to guess. The first step is reading any notice Medicare or your insurer has sent you. Medicare Advantage plans are required to send an Annual Notice of Change by September 30 each year. If your plan is being discontinued, you should have received a separate cancellation notice.
-
-After that, go directly to Medicare.gov and use the Plan Finder tool. Enter your zip code, your medications, and your preferred pharmacies. It will show you every plan available in your area for 2027, with estimated annual costs. This is the official CMS data, the same data KFF used in its analysis.
-
-If you live in Alaska, the picture is simpler but harder: there are no MA-PD plans to find. Your realistic choices are a standalone Part D plan paired with Original Medicare or a Medigap policy, or an MA-only plan plus Part D if any MA-only plans serve your area.
-
-## Don't Wait on This One
-
-December 7, 2026 is the hard deadline for the Annual Enrollment Period. After that date, your options narrow significantly until the next enrollment window. If you're one of the 638,000 people in an affected county and you haven't yet checked your 2027 coverage, do it this week, not next month. Plans can fill up, and comparing your options takes time. A free SHIP counselor can walk through choices with you at no cost, with no sales pressure. Medicare.gov also has a 24-hour helpline at 1-800-MEDICARE (1-800-633-4227). The situation is fixable, but the window is short.
+A [review by the consulting firm Oliver Wyman](https://www.oliverwyman.com/en/insights/medicare-advantage-market-2027-plan-exits-snp-growth/) puts it down to people using more medical care and tighter payments from the government.
 
 ## Sources
-- [Medicare Advantage Drug Plans Unavailable in 193 Counties in 2027 | KFF](https://yourfmo.com/medicare-advantage-drug-plans-unavailable-in-193-counties-in-2027-kff/) (October 9, 2026)
-- [Coming Next Year: Medicare Advantage Plans Without Drug Coverage for Almost 640,000 People | MarketWatch / Yahoo News](https://www.yahoo.com/news/politics/articles/coming-next-medicare-advantage-plans-161800444.html) (November 25, 2026)
-- [Major Health Insurers Are Dropping Medicare Advantage in 2027 | ConsumerAffairs](https://www.consumeraffairs.com/news/major-health-insurers-are-dropping-medicare-advantage-in-2027-reducing-options-102626.html) (October 26, 2026)
-- [Medicare Advantage 2027: 193 Counties Lose Drug Plans | TheStreet](https://www.thestreet.com/personal-finance/kff-medicare-advantage-plans-dropped-193-counties-guaranteed-issue-medigap) (October 2026)
-- [638,000 Medicare Beneficiaries in 193 Counties Will Have No General Medicare Advantage Drug Plan for 2027 | MedicalDaily](https://www.medicaldaily.com/medicare-advantage-no-plan-193-counties-2027-kff-479856) (October 2026)
+
+- [KFF: Medicare Advantage plan availability varies widely by county for 2027](https://www.kff.org/medicare/medicare-advantage-plan-availability-varies-widely-by-county-for-2027/) (published October 9, 2026, updated since)
+- [Medicare.gov: Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
+- [Medicare.gov: Health Maintenance Organizations](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/HMO)
+- [Medicare.gov: Can I change my Medigap policy?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)
+- [Oliver Wyman: A more targeted 2027 Medicare Advantage market takes shape](https://www.oliverwyman.com/en/insights/medicare-advantage-market-2027-plan-exits-snp-growth/)
 
 *Photo: [kaboompics](https://www.pexels.com/@karola-g) via Pexels*
 

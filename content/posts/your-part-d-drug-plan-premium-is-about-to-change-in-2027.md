@@ -1,9 +1,9 @@
 ---
-title: "Your Part D Drug Plan Premium Is About to Change in 2027"
+title: "Did Your Part D Premium Go Up in 2027? What You Can Do Now"
 date: 2026-11-16T05:34:05.137784+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-31
 draft: false
-description: "Your Part D drug plan premium is changing in 2027. Learn what to expect, how it impacts your costs, and what steps you should take now to prepare."
+description: "If your Medicare drug plan costs more in 2027, see who can still switch plans, how to lower your drug costs without switching, and when the next chance comes."
 image: "/img/heroes/8441808.jpg"
 categories: ["trending"]
 tags: ["part d", "premiums", "policy changes"]
@@ -15,61 +15,51 @@ slug: "your-part-d-drug-plan-premium-is-about-to-change-in-2027"
 affiliate_disclosure: true
 ---
 
-Most people assume their Medicare drug plan premium is basically stable year to year. Maybe it nudges up a few dollars, maybe it holds steady. What's happening right now is different, and it is easy to miss. A federal subsidy that's been quietly holding down the cost of standalone Medicare Part D drug plans is expiring on December 31, 2026, one full year ahead of schedule. If you're enrolled in a standalone Part D plan, your premium is almost certainly going up in 2027. And the window to do something about it closes when [Medicare Open Enrollment](/medicare-open-enrollment-period/) ends on December 7, 2026.
+If your Medicare drug plan costs more this year, you may be able to switch, but only in certain situations. Open enrollment closed on December 7, 2026. If none of the exceptions fit you, there are still ways to pay less without changing plans.
 
-The program being cut is called the Part D Premium Stabilization Demonstration. The Trump administration ended it early, pulling $9.8 billion in subsidies that insurance companies had been using to keep premiums lower than they otherwise would have been. Without that subsidy, the base beneficiary premium for Part D rises from $38.99 [per month](/how-much-does-medicare-cost-per-month/) in 2026 to $41.33 in 2027. That sounds modest. But the base figure doesn't tell the whole story of what individual plan holders will actually pay, so check your own plan's 2027 premium rather than relying on the national average.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">People who get Extra Help or Medicaid can change drug plans once a month.</li><li style="margin:5px 0">If Medicare didn't renew its contract with your plan, you can choose a new one until February 28, 2027.</li><li style="margin:5px 0">Don't just stop paying. Going without drug coverage can mean a penalty for as long as you have Part D.</li><li style="margin:5px 0">The next open enrollment runs October 15 to December 7, 2027.</li></ul></div>
 
-A KFF analysis published July 29, 2026, found that approximately 45% of standalone Part D enrollees are looking at monthly premium increases of $11 to $20 for 2027. That's not pocket change for someone on a fixed income. CMS Administrator Dr. Mehmet Oz has said most beneficiaries will pay less than $10 more per month and has called the subsidy a "bailout" for insurers. Families USA, an advocacy group, pushed back hard, calling the termination an "unnecessary blow to seniors." As NPR reported in July 2026, the disagreement over who actually benefits from the subsidy, insurers or patients, sits right at the center of this debate.
+## Can you switch now?
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The Part D Premium Stabilization Demonstration ends December 31, 2026, one year early.</li><li style="margin:5px 0">The subsidy helped hold down standalone Part D premiums in 2026.</li><li style="margin:5px 0">KFF projects 45% of standalone enrollees will see monthly increases of $11–$20 in 2027.</li><li style="margin:5px 0">Open Enrollment ends December 7, 2026, the last chance to shop before 2027 rates lock in.</li><li style="margin:5px 0">Medicare Advantage enrollees and Extra Help recipients are largely shielded from these increases.</li></ul></div>
+| Your situation | When you can switch |
+|---|---|
+| You get Extra Help or have Medicaid | Once a month |
+| Your plan's contract wasn't renewed for 2027 | Until February 28, 2027 |
+| You moved out of your plan's area | Up to 2 full months after the move |
+| You're in a Medicare Advantage plan | One change, January 1 to March 31 |
+| A plan with a 5-star rating is sold in your area | Once between December 8 and November 30 |
 
-## Who Feels This Most, and Who Is Protected
+These come from Medicare's list of [special enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods), which has more. A higher premium on its own isn't on it.
 
-Not everyone in Medicare is equally exposed here. The people most at risk are those in [Original Medicare](/medicare-advantage-vs-original-medicare/), meaning traditional fee-for-service Medicare, who have a separate standalone Part D plan. If that's you, your plan's premium is directly tied to what insurance companies charge, and that price has been subsidized. When the subsidy disappears, the full cost lands on you.
+## If you can't switch
 
-Medicare Advantage enrollees are in a different position. Most Medicare Advantage plans bundle drug coverage in, and those plans are structured differently. The subsidy's expiration doesn't hit Advantage enrollees the same way. People who receive Extra Help, also called the Low-Income Subsidy or LIS, are also largely insulated because the government caps how much they pay regardless.
+**Apply for Extra Help.** This is the most useful step, because it lowers your costs and also lets you change plans. In 2027 it means no drug plan deductible, no more than $5.80 for a generic, and no premium on certain plans. Our [Extra Help guide](/medicare-extra-help-program/) covers the income limits and the form.
 
-The rural picture deserves particular attention. Many Part D enrollees in the most rural counties use standalone PDPs (prescription drug plans). Why? Because Medicare Advantage plans are thin or nonexistent in many rural areas. Those folks don't have the option of switching to an Advantage plan to soften the blow. They're locked into the standalone market, which is exactly the market getting hit hardest.
+**Ask for a lower-cost drug.** Take your plan's drug list to your doctor or pharmacist and ask whether a drug on a lower tier would work as well for you. Don't stop or change a medicine by yourself.
 
-## What the Numbers Actually Look Like
+**Compare the cash price.** For some common generics, a pharmacy's own price is lower than your copay. Money you spend outside your plan generally won't count toward your $2,400 yearly limit, so this helps most if you take only a few cheap drugs.
 
-Here's a side-by-side view of the key figures, because the difference between the base premium and what you might actually see matters a lot.
+**Spread the cost.** The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) lets you pay for your drugs in monthly amounts instead of at the counter. It doesn't lower the total, but it can help if January's bill is large.
 
-| What's Changing | 2026 | 2027 |
-| --- | --- | --- |
-| Base Beneficiary Premium | $38.99/month | $41.33/month |
-| Share of enrollees facing $11–$20 monthly increase | n/a | ~45% (KFF estimate) |
+## Don't drop your coverage
 
-The base premium increase of about $2.34 per month looks small. But the subsidy had been quietly holding down what plans charged, so the real-world swing for many people is larger than the official base figures suggest.
+If you cancel your drug plan and go 63 days or more in a row without similar coverage, you can owe a [late enrollment penalty](/medicare-part-d-late-enrollment-penalty/) when you come back. In 2027 it is 1% of $41.33, about 41 cents a month, for each month you went without. It's added to your premium for as long as you have Part D.
 
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Part D base beneficiary premium, 2026 vs 2027</div><div class="sc-row"><span class="sc-label">2026 base premium</span><span class="sc-track"><span class="sc-bar" style="width:94%"></span></span><span class="sc-val">$38.99</span></div><div class="sc-row"><span class="sc-label">2027 base premium</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$41.33</span></div><div class="sc-src">Source: CMS 2026-2027 data</div></div>
+## Why premiums moved
 
-## Why This Is Happening Now, and What the Debate Looks Like
+A federal subsidy for stand-alone drug plans ended with 2026. The effect was uneven, with some plans up by more than $50 a month and others slightly down. We explain [what happened and which plans changed most](/medicare-part-d-subsidy-ends-what-higher-premiums-mean-for-2027/) on a separate page.
 
-The Premium Stabilization Demonstration was created under the Biden administration as a temporary measure to soften the premium increases that followed the Inflation Reduction Act's major Part D redesign. The Trump administration cut it a year early, arguing the money was flowing to insurers rather than directly benefiting patients. CMS Administrator Oz used the word "bailout" deliberately. His argument is that insurers had been pocketing the support without passing savings through to beneficiaries in meaningful ways.
+## Before next fall
 
-Families USA and other patient advocates see it differently. Their position, covered in reporting by Yahoo News in August 2026, is that whatever the mechanism, the subsidy was keeping costs lower for real people, and removing it means those people pay more. The research is honestly a bit mixed on exactly how much of the subsidy flowed through to premiums versus insurer profits. But for someone sitting with a drug plan bill that goes up $15 or $18 a month in January, the policy debate probably feels pretty abstract.
-
-## What You Can Actually Do Before December 7
-
-Open Enrollment for Medicare runs October 15 through December 7, 2026. That deadline isn't flexible. Any plan changes you make take effect January 1, 2027. So right now, before that window closes, it makes sense to do a few things.
-
-First, pull up your current plan's 2027 premium. Plans are required to send Annual Notice of Change letters, and those should have arrived or will arrive soon. The new premium will be listed there. Then go to Medicare.gov and use the Plan Finder tool to compare what else is available in your zip code for 2027. Put your actual medications in. The cheapest premium isn't always the best deal once you factor in copays and deductibles for your specific drugs.
-
-Second, anyone who thinks they might qualify for Extra Help (income and resource limits apply) can call 1-800-MEDICARE or visit socialsecurity.gov. Extra Help can dramatically reduce what you pay for drugs and premiums. Forbes noted in July 2026 that many people who qualify for Extra Help don't know it, which is a fixable problem.
-
-Third, if you're in a rural area, ask a State Health Insurance Assistance Program counselor, called a SHIP counselor, what standalone options exist for your county. SHIP counseling is free and unbiased. Find your local counselor at shiphelp.org.
-
-The expiration of this subsidy isn't a catastrophe for every single Part D enrollee, but it's a real cost increase for a lot of people who are already managing tight budgets. It is also happening quietly, so many people won't notice until January. The window to respond is small. Talk to a Medicare counselor, check your plan, and don't assume last year's choice is still the right one.
+Write October 15 on your calendar now. The same plan can cost $6 a month in one region and more than $160 in another, so the comparison is worth an hour each year. Our [Part D preparation checklist](/how-to-prepare-for-part-d-open-enrollment-before-october-15/) shows what to gather, and the [2027 plan comparison](/comparing-medicare-part-d-plans/) shows how far prices range.
 
 ## Sources
 
-- [PBS NewsHour, This Medicare Part D subsidy is expiring. We answered your questions.](https://www.pbs.org/newshour/health/this-medicare-part-d-subsidy-is-expiring-we-answered-your-questions) (published August 2026)
-- [NPR, The Trump administration's move to end subsidies for Medicare drug plans could cost consumers](https://www.npr.org/2026/07/29/nx-s1-5912039/the-trump-administrations-move-to-end-subsidies-for-medicare-drug-plans-could-cost-consumers) (published July 29, 2026)
-- [Forbes, A Medicare Drug Subsidy Is Ending, Here's What Patients Should Know](https://www.forbes.com/sites/jessepines/2026/07/31/a-medicare-drug-subsidy-is-ending-heres-what-patients-should-know/) (published July 31, 2026)
-- [Medicare Starter, Medicare Part D Subsidy Ends: What Higher Premiums Mean for 2027](https://www.medicarestarter.com/medicare-part-d-subsidy-ends-what-higher-premiums-mean-for-2027/) (published August 2026)
-- [Policy Guide, Medicare Part D Subsidies Ending in 2027? What to Know](https://www.policyguide.com/medicare/medicare-part-d-news/) (published September 2026)
-- [Yahoo News / Families USA, A Medicare Part D subsidy program is ending. Millions could see higher premiums.](https://www.yahoo.com/news/us/article/a-medicare-part-d-subsidy-program-is-ending-millions-of-americans-could-see-higher-monthly-premiums-102239941.html) (published August 2026)
+- [Medicare.gov: Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
+- [Medicare.gov: Joining a plan](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
+- [Medicare.gov: Help with drug costs](https://www.medicare.gov/basics/costs/help/drug-costs)
+- [Medicare.gov: Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs)
+- [KFF: Medicare Part D premiums and cost sharing in 2027](https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/)
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*
 

@@ -1,9 +1,9 @@
 ---
-title: "Medicare 2027 Premiums Are Out: What the New Numbers Mean for You"
+title: "Medicare Costs in 2027: Premiums, Deductibles and Income Surcharges"
 date: 2026-11-18T21:51:52.539596+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-31
 draft: false
-description: "CMS set the 2027 Part B premium at $209.40 a month, up $6.50, with a $292 deductible. See the 2027 IRMAA tiers, Part D changes and what to do before December 7."
+description: "The 2027 Part B premium is $209.40 a month with a $292 deductible. See the income surcharges, hospital and drug costs, and what you can still change."
 image: "/img/heroes/4386366.jpg"
 categories: ["trending"]
 tags: ["premiums", "part b", "irmaa", "part d"]
@@ -15,25 +15,29 @@ slug: "medicare-2027-premiums-just-dropped-what-the-new-numbers-mean-for-you"
 affiliate_disclosure: true
 ---
 
-The official numbers are finally here. On November 17, 2026, the Centers for Medicare & Medicaid Services (CMS) released the 2027 Medicare cost figures, and the timing couldn't be tighter: the [Annual Enrollment Period](/medicare-annual-enrollment-period-dates/) (AEP) closes on December 7, just 20 days away. If you're still comparing plans or wondering whether to switch, these are the real numbers you've been waiting for.
+The standard Medicare Part B premium in 2027 is $209.40 a month, up $6.50 from 2026. The yearly Part B deductible is $292, up $9. Together they cost most people $87 more over the year.
 
-The headline is reasonably good news. The standard [Medicare Part](/medicare-part-d-donut-hole-2026/) B premium, which covers outpatient care, doctor visits, and preventive services, rises to $209.40 per month in 2027, up $6.50 from $202.90 this year. That's a 3.2% increase, and it's a noticeable contrast to the $17.90 jump absorbed for 2026 ($185.00 to $202.90). AARP called it only a slight increase, and that framing feels accurate. Still, "smaller than last year" doesn't mean free, and there are some other cost changes that deserve a closer look before December 7 arrives.
+The Centers for Medicare & Medicaid Services (CMS), which runs Medicare, [published the figures on November 17, 2026](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles).
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Part B premium rises $6.50 to $209.40/month in 2027, the smallest dollar increase in recent years.</li><li style="margin:5px 0">Part B deductible increases $9 to $292; combined annual cost rise is $87 for standard enrollees.</li><li style="margin:5px 0">Part D deductible jumps $85 to $700 in 2027; the out-of-pocket cap rises to $2,400.</li><li style="margin:5px 0">Part A inpatient deductible increases $40 to $1,776 per benefit period.</li><li style="margin:5px 0">High earners may pay up to $711.80/month total for Part B due to IRMAA surcharges.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Part B is $209.40 a month, and more if your 2025 income was above $112,000 ($224,000 for a couple).</li><li style="margin:5px 0">The Part B deductible is $292, and the hospital deductible is $1,776.</li><li style="margin:5px 0">A drug plan's deductible can be up to $700, and covered drugs can't cost you more than $2,400 in the year.</li><li style="margin:5px 0">Open enrollment is over, but some people can still change plans.</li></ul></div>
 
-## What the Part B Changes Actually Mean for Your Budget
+## 2026 and 2027 side by side
 
-The Part B deductible, the amount you pay out of pocket before Medicare starts covering your share, rises $9 to $292 in 2027, up from $283 this year. Put the two changes together and a standard enrollee faces $87 more in total [annual Part B costs](/total-medicare-costs-per-year-average/). That's about $7.25 extra [per month](/how-much-does-medicare-cost-per-month/). Not painful for most people, but real money nonetheless, especially for those on a fixed income.
+| Cost | 2026 | 2027 |
+|---|---|---|
+| Part B monthly premium | $202.90 | $209.40 |
+| Part B yearly deductible | $283 | $292 |
+| Part A hospital deductible | $1,736 | $1,776 |
+| Highest Part D deductible | $615 | $700 |
+| Part D yearly limit on covered drugs | $2,100 | $2,400 |
 
-As the CMS fact sheet published November 17 makes clear, these standard figures apply to most Medicare beneficiaries. But "most" isn't everyone, and that distinction matters a lot depending on your income.
+The Part D figures are from [Medicare.gov](https://www.medicare.gov/health-drug-plans/part-d/basics/costs). For a full year's budget, see [total Medicare costs per year](/total-medicare-costs-per-year-average/).
 
-## The IRMAA Factor: Higher-Income Beneficiaries Pay Significantly More
+## If your income is higher
 
-IRMAA stands for Income-Related Monthly Adjustment Amount. It's a surcharge added to your Part B premium if your modified adjusted gross income exceeds certain thresholds, based on your tax return from two years prior. So your 2027 premium is determined by your 2025 income.
+People with higher incomes pay more for Part B and Part D. The surcharge is called IRMAA, and for 2027 it is based on your 2025 tax return.
 
-The surcharges are steep at the top. In 2027, the highest IRMAA tier adds $502.40 per month to the standard premium, bringing the total Part B cost to $711.80 per month for those enrollees. That's about $8,542 per year for Part B alone. Even the first IRMAA tier adds $83.70 a month to the Part B premium ($293.10 total), so if your income was above $112,000 as an individual or $224,000 as a couple in 2025, check your tier carefully. Medicare.gov has a tool to help you estimate where you land.
-
-| Income (Individual, 2025) | Income (Married Filing Jointly, 2025) | 2027 Monthly Part B Premium | 2027 Part D Surcharge |
+| 2025 income, single | 2025 income, couple filing jointly | Part B a month | Added to Part D |
 |---|---|---|---|
 | $112,000 or less | $224,000 or less | $209.40 | $0 |
 | $112,001 to $141,000 | $224,001 to $282,000 | $293.10 | $15.40 |
@@ -42,47 +46,34 @@ The surcharges are steep at the top. In 2027, the highest IRMAA tier adds $502.4
 | $212,001 to $499,999 | $424,001 to $749,999 | $670.00 | $88.30 |
 | $500,000 or more | $750,000 or more | $711.80 | $96.40 |
 
-*Brackets and amounts from the CMS 2027 fact sheet (November 17, 2026). The Part D surcharge is added to your plan premium. Married couples filing separately have different brackets; see our [IRMAA brackets guide](/irmaa-medicare-surcharge/).*
+Married couples who file separately have different brackets, listed in our [IRMAA guide](/irmaa-medicare-surcharge/).
 
-## Part D Drug Coverage: The Changes That Might Surprise You
+If your income has dropped since 2025 because you retired, divorced or lost a spouse, you can ask Social Security to use a more recent year. It's a request worth making, because the first step up alone adds $83.70 a month.
 
-Part D covers prescription drugs, either through a standalone plan or through a Medicare Advantage plan that includes drug coverage. The 2027 numbers here are worth your attention.
+## Hospital costs
 
-The standard Part D deductible rises to $700 in 2027. That's an $85 jump, and it's the figure Kiplinger flagged as one of the more significant cost shifts for the coming year. Not every Part D plan charges the full deductible, but many do, particularly for brand-name drugs. If you're on expensive medications, compare deductible structures carefully before December 7.
+Most people pay no monthly premium for Part A, which covers hospital stays. If you are admitted, you pay a $1,776 deductible for each benefit period. A benefit period begins the day you're admitted and ends after 60 days in a row without hospital or skilled nursing care. If you go back in after that, you pay it again.
 
-The annual out-of-pocket cap for Part D also increases to $2,400 in 2027. This cap was introduced as part of the Inflation Reduction Act reforms and is protective for people with high drug costs. Even at $2,400, it's a ceiling that many beneficiaries in past years never had. If your medications are costly, hitting the cap means Medicare picks up 100% of covered drug costs for the rest of the year.
+## Drug costs
 
-## Part A: The Hospital Coverage Numbers
+Your drug plan can charge a deductible of up to $700, though some charge less. Once you've spent $2,400 on covered drugs in 2027, you pay nothing more for them until the end of the year. Premiums don't count toward that limit.
 
-Part A covers inpatient hospital stays, skilled nursing facility care, and hospice. Most people don't pay a monthly premium for Part A if they or their spouse worked and paid Medicare taxes for at least 10 years (40 quarters). But the inpatient deductible, what you owe per benefit period if you're admitted, does change.
+## What you can still change
 
-In 2027, the Part A inpatient deductible rises to $1,776 per benefit period. A benefit period starts the day you're admitted and ends after you've been out of the hospital or skilled nursing facility for 60 consecutive days. It's not an annual deductible; you could technically owe it more than once in a year if you have separate hospital stays.
+Open enrollment ended on December 7, 2026. You may have another chance if:
 
-| Cost Type | 2026 Amount | 2027 Amount | Change |
-|---|---|---|---|
-| Part B Monthly Premium (standard) | $202.90 | $209.40 | +$6.50 |
-| Part B Annual Deductible | $283 | $292 | +$9 |
-| Part D Standard Deductible | $615 | $700 | +$85 |
-| Part D Out-of-Pocket Cap | $2,100 | $2,400 | +$300 |
-| Part A Inpatient Deductible | $1,736 | $1,776 | +$40 |
+- **You're in a Medicare Advantage plan.** You can [make one change between January 1 and March 31](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan).
+- **Medicare didn't renew its contract with your plan.** You have [until the last day of February](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods) to pick a new one.
+- **You have Medicaid or get Extra Help.** You can change drug coverage once a month.
 
-## What to Do Before December 7
-
-You have until December 7 at midnight to enroll in, switch, or drop a Medicare Advantage (Part C) or Part D plan. Coverage from any change made during the AEP takes effect January 1, 2027. With the 2027 cost figures now confirmed, you can compare plans with real numbers rather than estimates.
-
-A few things worth checking in the final weeks: review your current plan's annual notice of change, which should have arrived in late September, since premiums, formularies (the list of covered drugs), and networks can all shift year to year. Use the Medicare Plan Finder at Medicare.gov to compare options in your ZIP code. And if your income changed significantly in 2025, consider whether IRMAA might affect you, or whether a previous surcharge might be appealed if your income dropped due to a qualifying life event.
-
-A licensed State Health Insurance Assistance Program (SHIP) counselor can walk you through your options at no cost. Find your local SHIP at shiphelp.org.
-
-These numbers are now official. The deadline is close. Taking an hour this week to review your plan against the confirmed 2027 costs could save you money for the entire coming year, and that's worth the time.
+If the premium itself is hard to pay, check [Medicare Savings Programs](/medicare-savings-programs/). They can cover your Part B premium, and you can apply at any time of year.
 
 ## Sources
 
-- [2027 Medicare Parts A & B Premiums and Deductibles, CMS Fact Sheet](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles) (November 17, 2026)
-- [Medicare Part B Premium 2027: $209.40, Deductible $292, FedRateCalc](https://fedratecalc.com/medicare-part-b-premium-2027/) (November 17, 2026)
-- [Medicare's Standard Part B Premium Increases Slightly for 2027, AARP](https://www.aarp.org/medicare/medicare-part-b-premium-2027/) (November 17, 2026)
-- [What You Will Pay for Medicare in 2027, Kiplinger](https://www.kiplinger.com/retirement/medicare/what-you-will-pay-for-medicare-in-2027) (November 17, 2026)
-- [Medicare Open Enrollment Started: 3 Major Changes Will Hit Seniors in 2027, Newsweek](https://www.newsweek.com/medicare-open-enrollment-started-3-major-changes-will-hit-seniors-in-2027-12595530) (October 2026)
+- [CMS: 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles) (November 17, 2026)
+- [Medicare.gov: Part D costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs)
+- [Medicare.gov: Joining a plan](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
+- [Medicare.gov: Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
 
 *Photo: [https://kaboompics.com/](https://www.pexels.com/@karola-g) via Pexels*
 

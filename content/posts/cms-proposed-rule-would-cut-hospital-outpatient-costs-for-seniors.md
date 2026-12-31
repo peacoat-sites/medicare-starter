@@ -1,9 +1,9 @@
 ---
-title: "CMS Proposed Rule Would Cut Hospital Outpatient Costs for Seniors"
+title: "Medicare Hospital Outpatient Costs in 2027: What Changes for You"
 date: 2026-07-12T15:08:56.728591+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-31
 draft: false
-description: "The CMS proposed rule aims to reduce hospital outpatient costs for seniors, potentially lowering out-of-pocket expenses for them."
+description: "Medicare's 2027 hospital outpatient rule lowers what many patients pay for infused drugs and some scans, and lets 637 more procedures be done as outpatient."
 image: "/img/heroes/236380.jpg"
 categories: ["trending"]
 tags: ["hospital care", "out-of-pocket costs", "policy changes"]
@@ -15,62 +15,60 @@ slug: "cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors"
 affiliate_disclosure: true
 ---
 
-It is easy to assume that a Medicare payment rule is hospital business, not yours. That assumption is worth questioning right now. On July 2, 2026, the Centers for Medicare & Medicaid Services (CMS, the federal agency that runs Medicare) dropped what analysts are calling one of the most sweeping outpatient payment proposals in years. It affects roughly 3,500 hospitals and 6,400 ambulatory surgical centers across the country. And buried inside the policy language are changes that could directly shift where you get your MRI, what you pay for certain medications, and whether your next procedure happens in a hospital or an outpatient surgery center. The public comment window closes August 31, 2026. That means right now, today, ordinary people can still weigh in.
+If you get drugs by infusion at a hospital, or scans at a hospital-owned clinic, your share of the cost may go down in 2027. Medicare's final rule for hospital outpatient care, [issued on November 4, 2026](https://www.cms.gov/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center-0), took effect with the new year. "Outpatient" means care you receive without being admitted.
 
-## What CMS Is Actually Proposing
+The savings aren't spread evenly. To balance the drug cut, Medicare raises what it pays for other outpatient services by [about 7.5%](https://www.nortonrosefulbright.com/en/insights/publications/2026/11/cms-reshapes-outpatient-payments-in-cy-2027), so some of those may cost you more.
 
-The formal name is the Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) proposed rule. OPPS is the payment system Medicare uses to reimburse hospitals for services you receive without being admitted overnight. Think imaging, infusions, minor procedures, and specialty clinic visits.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Medicare pays much less for drugs that hospitals buy through the 340B discount program.</li><li style="margin:5px 0">CMS expects people who get one of those drugs to save an average of $900 in 2027.</li><li style="margin:5px 0">X-rays, CT scans and MRIs without contrast cost less at many hospital-owned sites away from the main campus.</li><li style="margin:5px 0">Another 637 procedures can now be covered as outpatient care, which changes how you are billed.</li></ul></div>
 
-On the surface, the rule offers a modest 2.4% net payment rate increase for hospitals. CMS gets there by taking a 3.2% market basket update (essentially an inflation adjustment) and subtracting a 0.8% productivity cut. That sounds like good news. But provider groups, including the American Hospital Association, are not treating it that way. As the AHA noted almost immediately after the release, other cuts in the same rule effectively erase that increase for many facilities. The headline number and the real-world impact are two different things.
+## The changes at a glance
 
-## The 340B Drug Cut Is the One to Watch
+| Change | Effect on patients |
+|---|---|
+| 340B drugs paid at average sales price minus 28% | $1.1 billion less in drug costs for patients in the first year |
+| Lower rate for scans without contrast at off-campus sites | About $70 million less in cost sharing |
+| 637 procedures leave the inpatient-only list | More surgery choices, billed under Part B |
+| 2.3% general increase for hospitals | Higher prices for many services |
 
-This is where the dollar amounts get large fast. The 340B Drug Pricing Program allows certain hospitals serving low-income and rural communities to buy outpatient drugs at a discount. Right now, Medicare reimburses those hospitals at ASP+6%, meaning the average sales price of a drug plus 6%. CMS is proposing to drop that to ASP minus 33.4%.
+All four come from the CMS fact sheet. The rule applies to Original Medicare. Medicare Advantage plans set their own cost sharing.
 
-That's a reduction of about 39 percentage points in reimbursement for covered drugs (from ASP+6% to ASP-33.4%).
+## Hospital drugs: the largest saving
 
-CMS estimates the change would save Medicare $4.85 billion in 2027 alone and save patients $1.15 billion in cost-sharing. Cost-sharing is the portion you pay, so that beneficiary savings figure matters. But hospital advocacy groups argue that safety-net hospitals, the ones most likely to serve Medicaid patients and rural communities, will absorb brutal financial hits that could affect staffing and services. The 340B cut also gets far less public attention than the imaging changes, even though it is nearly 20 times larger in dollar terms ($4.85 billion versus $260 million in estimated savings).
+The 340B program lets hospitals that serve many low-income patients buy outpatient drugs at a discount. Until now Medicare paid those hospitals the drug's average sales price plus 6%. Your 20% was figured on that amount, and CMS found that in some cases the patient's share alone was more than the hospital had paid for the drug.
 
-## Site-Neutral Imaging: Why Your MRI Location Could Change
+In 2027 Medicare pays the average sales price minus 28%. CMS had proposed a deeper cut, minus 33.4%.
 
-The term "site-neutral payment" sounds technical but the practical meaning is simple. Right now, Medicare pays hospitals more than it pays independent physician offices for the exact same imaging service. CMS has been trying to close that gap for years, and this rule takes another significant step.
+What it means for you:
 
-The proposal would align reimbursement for off-campus imaging-without-contrast services, which includes most standard MRIs, with what Medicare pays in a physician office setting. CMS estimates this saves $260 million in 2027. According to analysis from Holland & Knight covering the proposed rule, this is part of a broader CMS push to reduce what the agency views as unjustified payment differentials based on where care is delivered rather than what care is delivered.
+- Your share of the drug should fall if your hospital is in the 340B program. Ask the billing office, "Is this drug billed as a 340B drug?"
+- If you have a Medigap plan that already pays your 20%, you may not notice a difference.
+- Hospital groups say the lower payments will strain hospitals that serve poorer areas. If your infusion clinic changes its hours or location, ask where else you can be treated.
 
-Here's why this matters directly: if a hospital-owned imaging center near a beneficiary is suddenly reimbursed at a lower rate, that facility may refer patients elsewhere, reduce hours, or reassign equipment. Some of that may ultimately lower out-of-pocket costs. Some of it may reduce access. The research here is mixed on which effect dominates in rural versus urban markets.
+## Scans at hospital-owned clinics
 
-## Surgical Procedures Moving Out of Hospitals
+Medicare has often paid more for the same scan when a hospital owns the clinic. From 2027, scans without contrast at many off-campus hospital sites are paid at the doctor's office rate. That includes certain X-rays, ultrasounds, bone density scans, CT scans and MRIs. Rural sole community hospitals are exempt.
 
-The rule also proposes removing 637 procedures from Medicare's Inpatient-Only (IPO) list. The IPO list specifies surgeries that Medicare will only cover when performed in a hospital with a full inpatient admission. Removing a procedure from that list means Medicare would also cover it in outpatient settings, including ambulatory surgical centers (ASCs).
+If the scan is done inside the main hospital, the old, higher rate still applies. Ask your doctor whether a clinic or imaging center would do just as well.
 
-ASCs typically cost Medicare less. They often cost patients less too, since your cost-sharing is tied to the total payment rate. But outpatient surgery is not appropriate for every patient, particularly those with complex health conditions who may need the monitoring and backup that only a full hospital stay provides.
+## More surgery without an overnight stay
 
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Estimated 2027 Medicare savings by policy change</div><div class="sc-row"><span class="sc-label">340B Drug Payment Cut</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">4,850 $M</span></div><div class="sc-row"><span class="sc-label">Site-Neutral Imaging</span><span class="sc-track"><span class="sc-bar" style="width:5%"></span></span><span class="sc-val">260 $M</span></div><div class="sc-src">Source: CMS CY 2027 OPPS Proposed Rule Fact Sheet, July 2, 2026</div></div>
+Medicare used to cover some operations only if you were admitted. That list is being phased out over three years, and 637 more procedures came off it for 2027. They include digestive, urinary, respiratory and gynecologic procedures.
 
-| Policy Change | Who It Affects | Estimated 2027 Savings |
-|---|---|---|
-| 340B drug payment reduction (ASP+6% to ASP-33.4%) | Safety-net hospitals, patients using outpatient infusion drugs | $4.85 billion (Medicare); $1.15 billion (patients) |
-| Site-neutral off-campus imaging | Hospital outpatient imaging departments | $260 million |
-| IPO list removal (637 procedures) | Patients eligible for outpatient surgery | Not separately quantified |
-| Net payment rate increase | All OPPS hospitals | +2.4% baseline |
+You and your doctor still decide where surgery is safest. The setting changes how you pay, though:
 
-## How Beneficiaries Can Still Participate
+- **Inpatient:** Part A applies, with a $1,776 deductible per benefit period in 2027.
+- **Outpatient:** Part B applies. You pay the $292 yearly deductible and then usually 20%.
+- **Nursing home care afterward:** Medicare's coverage of a skilled nursing stay usually depends on [three days as an inpatient](https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care). Outpatient time doesn't count toward them.
 
-Here's what most coverage of this rule skips entirely: you have standing to comment. CMS is legally required to read and consider public comments before finalizing any proposed rule. Comments are due by August 31, 2026, and you can submit them through the Federal Register, which published the full proposed rule on July 7, 2026.
-
-You don't need to be a health policy expert. A comment describing how you access outpatient services, where you get imaging done, or how drug costs affect your ability to follow a treatment plan is exactly the kind of real-world evidence CMS considers. Patient and beneficiary voices are underrepresented in these comment files compared to hospital systems and industry associations.
-
-If you want to understand the full scope before commenting, the CMS fact sheet released on July 2 is the most readable summary available, and it's free at Medicare.gov and the CMS newsroom. You can also talk to a State Health Insurance Assistance Program (SHIP) counselor, which is a free local resource, by calling 1-800-MEDICARE.
-
-The 2027 rule won't be finalized until late fall 2026, which means the changes described here are still proposals. Costs and access could look different in the final version depending on what CMS hears between now and August 31. If any part of this affects where you get care or what you pay, this is one of the rare moments where the feedback loop between policy and patients is actually open.
+Before you schedule, ask, "Will I be admitted as an inpatient, or is this outpatient?"
 
 ## Sources
 
-- [CMS CY 2027 OPPS/ASC Proposed Rule Fact Sheet](https://www.cms.gov/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center) (July 2, 2026)
-- [Holland & Knight: CMS Issues Sweeping CY 2027 Hospital OPPS/ASC Proposed Rule](https://www.hklaw.com/en/insights/publications/2026/07/cms-issues-sweeping-cy-2027-hospital-opps) (July 2026)
-- [MedCity News: What to Know About CMS' New Proposed Outpatient Payment Rule](https://medcitynews.com/2026/07/cms-hospital-medicare-payment/) (July 2026)
-- [AHA News: CMS Proposes Increases to Medicare Hospital Outpatient Payment Rates](https://www.aha.org/news/headline/2026-07-02-cms-proposes-increases-medicare-hospital-outpatient-department-payment-rates-site-neutral-and-340b) (July 2, 2026)
-- [Federal Register: Medicare OPPS and ASC Payment Systems Proposed Rule](https://www.federalregister.gov/documents/2026/07/07/2026-13656/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment) (July 7, 2026)
+- [CMS: CY 2027 hospital outpatient and surgery center final rule fact sheet](https://www.cms.gov/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center-0) (November 4, 2026)
+- [Federal Register: CY 2027 hospital outpatient final rule](https://www.federalregister.gov/documents/2026/11/06/2026-22739/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment) (November 6, 2026)
+- [American Hospital Association: CMS finalizes changes to hospital outpatient payment](https://www.aha.org/node/712317) (November 2026)
+- [Norton Rose Fulbright: CMS reshapes outpatient payments in CY 2027](https://www.nortonrosefulbright.com/en/insights/publications/2026/11/cms-reshapes-outpatient-payments-in-cy-2027) (November 2026)
+- [KFF: Site-neutral payment reforms](https://www.kff.org/quick-insights/the-trump-administration-continues-to-advance-incremental-site-neutral-payment-reforms/)
 
 ---
 
