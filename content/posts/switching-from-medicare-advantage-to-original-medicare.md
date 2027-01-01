@@ -88,7 +88,7 @@ When you first enrolled in Medicare Part B at 65, you had a guaranteed issue rig
 
 That window closes once you're on Medicare Advantage.
 
-When you switch back to Original Medicare, you're generally not entitled to guaranteed issue. In most states, Medigap insurers can use medical underwriting, they review your health history and either charge significantly more or deny you coverage outright. Diabetes, heart disease, cancer history, dozens of other conditions can make Medigap unaffordable or unavailable.
+When you switch back to Original Medicare, you're generally not entitled to guaranteed issue. In most states, Medigap insurers can use medical underwriting, they review your health history and either charge significantly more or deny you coverage outright. Diabetes, heart disease, cancer history, dozens of other conditions can make Medigap unaffordable or unavailable. Before you give up your plan, check [what your state requires of Medigap insurers](/medigap-rules-by-state/).
 
 There are exceptions. New York, Connecticut, Massachusetts, and Maine have stronger consumer protections requiring year-round guaranteed issue. A handful of other states have limited protections. Certain SEP situations come with a guaranteed issue right. But in most states, most of the time, switching back without Medigap coverage is a serious financial risk.
 

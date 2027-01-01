@@ -1,7 +1,7 @@
 ---
 title: "800 Medicare SHIP Counselors: Your State's Free Health Insurance Help"
 date: 2026-11-16T23:21:57.109163+00:00
-lastmod: 2026-11-26
+lastmod: 2027-01-01T23:44:50Z
 draft: false
 description: "Find out how many SHIP counselors serve your state and get free Medicare insurance guidance from trained local advisors."
 image: "/img/heroes/7551645.jpg"
@@ -54,25 +54,25 @@ One thing that can go wrong: you might reach a statewide SHIP hotline and get pu
 
 Here's a quick reference for states that use a different local name so you're not searching in circles.
 
-| State | Local SHIP Program Name |
-|---|---|
-| California | HICAP (Health Insurance Counseling and Advocacy Program) |
-| New York | HIICAP (Health Insurance Information, Counseling and Assistance Program) |
-| Florida | SHINE (Serving Health Insurance Needs of Elders) |
-| Illinois | SHIP (Senior Health Insurance Program) |
-| Texas | HICAP (Health Information Counseling and Advocacy Program) |
-| Pennsylvania | APPRISE |
-| Ohio | OSHIIP (Ohio Senior Health Insurance Information Program) |
-| Michigan | MMAP (Michigan Medicare/Medicaid Assistance Program) |
-| New Jersey | SHIP (uses the national name) |
-| Washington | SHIBA (Statewide Health Insurance Benefits Advisors) |
-| Oregon | SHIBA (Senior Health Insurance Benefits Assistance) |
-| Arizona | SHIP / Arizona State SHIP |
-| North Carolina | SHIIP (Seniors' Health Insurance Information Program) |
-| Virginia | VICAP (Virginia Insurance Counseling and Assistance Program) |
-| Georgia | GeorgiaCares |
+| State | Local SHIP Program Name | Phone |
+|---|---|---|
+| California | HICAP (Health Insurance Counseling and Advocacy Program) | 1-800-434-0222 |
+| New York | HIICAP (Health Insurance Information, Counseling and Assistance Program) | 1-800-701-0501 |
+| Florida | SHINE (Serving Health Insurance Needs of Elders) | 1-800-963-5337 |
+| Illinois | SHIP (Senior Health Insurance Program) | 1-800-252-8966 |
+| Texas | HICAP (Health Information, Counseling, and Advocacy Program) | 1-800-252-9240 |
+| Pennsylvania | PA MEDI (Pennsylvania Medicare Education and Decision Insight), formerly APPRISE | 1-800-783-7067 |
+| Ohio | OSHIIP (Ohio Senior Health Insurance Information Program) | 1-800-686-1578 |
+| Michigan | Michigan SHIP (State Health Insurance Assistance Program); older name MMAP | 1-800-803-7174 |
+| New Jersey | SHIP (uses the national name) | 1-800-792-8820 |
+| Washington | SHIBA (Statewide Health Insurance Benefits Advisors) | 1-800-562-6900 |
+| Oregon | SHIBA (Senior Health Insurance Benefits Assistance) | 1-800-722-4134 |
+| Arizona | Arizona SHIP (uses the national name) | 1-800-432-4040 |
+| North Carolina | SHIIP (Seniors' Health Insurance Information Program) | 1-855-408-1212 |
+| Virginia | VICAP (Virginia Insurance Counseling and Assistance Program) | 1-800-552-3402 |
+| Georgia | Georgia SHIP, formerly GeorgiaCares | 1-866-552-4464, option 4 |
 
-This isn't exhaustive, but it covers the states where Google searches most often return confusing results. When in doubt, go directly to shiphelp.org.
+This list doesn't cover every state. For the rest, and for the latest numbers, use the [state pages at shiphelp.org](https://www.shiphelp.org/), where we checked these names and numbers in January 2027.
 
 ## When You Should Call SHIP
 

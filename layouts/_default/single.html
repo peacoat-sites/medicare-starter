@@ -155,7 +155,7 @@
 <!-- AI Disclosure -->
 <div class="ai-disclosure">
   <p>This article was produced with assistance from AI tools and reviewed by
-    {{ if .Params.author }}<a href="/{{ .Params.author_slug | default (.Params.author | urlize) }}/">{{ .Params.author }}</a>{{ else }}our editorial team{{ end }}.
+    {{ $rv := .Site.Data.reviewer }}{{ if and $rv (ne $rv.name (.Params.author | default "")) }}<a href="/{{ $rv.slug }}/">{{ $rv.name }}</a>{{ else if .Params.author }}<a href="/{{ .Params.author_slug | default (.Params.author | urlize) }}/">{{ .Params.author }}</a>{{ else }}our editorial team{{ end }}.
   </p>
 </div>
 {{- end }}
@@ -293,7 +293,7 @@
     <!-- AI Disclosure -->
 <div class="ai-disclosure">
   <p>This article was produced with assistance from AI tools and reviewed by
-    {{ if .Params.author }}<a href="/{{ .Params.author_slug | default (.Params.author | urlize) }}/">{{ .Params.author }}</a>{{ else }}our editorial team{{ end }}.
+    {{ $rv := .Site.Data.reviewer }}{{ if and $rv (ne $rv.name (.Params.author | default "")) }}<a href="/{{ $rv.slug }}/">{{ $rv.name }}</a>{{ else if .Params.author }}<a href="/{{ .Params.author_slug | default (.Params.author | urlize) }}/">{{ .Params.author }}</a>{{ else }}our editorial team{{ end }}.
   </p>
 </div>
     {{- end }}

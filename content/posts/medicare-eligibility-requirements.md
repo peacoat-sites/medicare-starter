@@ -3,7 +3,7 @@ title: "Who Really Qualifies for Medicare Coverage?"
 date: 2026-05-21T22:02:48.542871+00:00
 draft: false
 description: "Learn who qualifies for Medicare, including age requirements, disability criteria, and citizenship rules. Find out if you're eligible and how to enroll today."
-image: "/img/heroes/5098043.jpg"
+image: "/img/heroes/8972802.jpg"
 categories: ["Medicare Basics"]
 tags: ["eligibility", "enrollment", "original medicare"]
 slug: "medicare-eligibility-requirements"

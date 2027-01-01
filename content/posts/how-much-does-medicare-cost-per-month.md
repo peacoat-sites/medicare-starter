@@ -50,6 +50,8 @@ CMS [announced the 2027 amounts](https://www.cms.gov/newsroom/fact-sheets/2027-m
 | Part A hospital deductible (per benefit period) | $1,736 | $1,776 |
 | IRMAA starts above (single / joint income) | $109,000 / $218,000 (2024 income) | $112,000 / $224,000 (2025 income) |
 
+<p><a class="qc-cta" style="text-decoration:none" href="/medicare-cost-estimator/">Estimate your yearly costs &rarr;</a></p>
+
 Year-by-year history is on our [Medicare costs by year](/medicare-costs-by-year/) page, and the full surcharge tables are in our [IRMAA brackets guide](/irmaa-medicare-surcharge/).
 
 ## How much does Medicare Part B cost per month?

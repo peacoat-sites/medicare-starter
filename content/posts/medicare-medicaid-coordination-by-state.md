@@ -1,7 +1,7 @@
 ---
 title: "Medicare and Medicaid Coordination by State: Key Coverage Differences"
 date: 2026-07-17T15:23:54.697784+00:00
-lastmod: 2026-11-26
+lastmod: 2027-01-01T23:44:50Z
 draft: false
 description: "Learn how Medicare and Medicaid coordination varies by state, including eligibility rules, coverage gaps, and enrollment requirements."
 image: "/img/heroes/7821684.jpg"
@@ -15,7 +15,7 @@ slug: "medicare-medicaid-coordination-by-state"
 affiliate_disclosure: true
 faqs:
   - q: "What does 'dually eligible' mean and how do I know if I qualify?"
-    a: "Dually eligible means you're enrolled in both Medicare and Medicaid at the same time. You likely qualify if you're on Medicare and your monthly income is below roughly $1,255 (for the most comprehensive benefits) or up to around $1,660 for premium-only help. Asset limits also apply, though many states have raised or eliminated them. Your state Medicaid agency can confirm in one phone call."
+    a: "Dually eligible means you're enrolled in both Medicare and Medicaid at the same time. You likely qualify if you're on Medicare and your monthly income is no more than $1,350 for one person (for the most comprehensive benefits) or up to $1,816 for premium-only help. Those are the 2026 federal limits. Asset limits also apply, though many states have raised or eliminated them. Your state Medicaid agency can confirm in one phone call."
   - q: "Does Medicaid cover what Medicare doesn't, like dental and vision?"
     a: "It depends entirely on your state. Federal law doesn't require state Medicaid programs to cover dental or vision for adults, but many states do offer these benefits for dual-eligible seniors, especially if you're enrolled in a D-SNP. California and New York are among the more generous states; others offer very little. Always ask your state Medicaid office what's specifically available for dually eligible adults."
   - q: "Can providers still bill me if I'm a QMB?"
@@ -48,14 +48,14 @@ The acronyms in this space are notoriously confusing. But a few of them will dir
 
 **Medicare Savings Programs (MSPs)** are the ones most people miss entirely. These are Medicaid programs that help pay Medicare premiums, deductibles, and copays. There are four levels, and they're broken down by income:
 
-| MSP Level | What It Covers | Monthly Income Limit (Individual, 2026 approximate) |
-|---|---|---|
-| Qualified Medicare Beneficiary (QMB) | Part A & B premiums, deductibles, copays, coinsurance | ~$1,255/month |
-| Specified Low-Income Medicare Beneficiary (SLMB) | Part B premium only | ~$1,478/month |
-| Qualifying Individual (QI) | Part B premium only | ~$1,660/month |
-| Qualified Disabled and Working Individuals (QDWI) | Part A premium only | ~$4,615/month |
+| MSP Level | What It Covers | Monthly Income Limit, Single (2026) | Monthly Income Limit, Couple (2026) |
+|---|---|---|---|
+| Qualified Medicare Beneficiary (QMB) | Part A & B premiums, deductibles, copays, coinsurance | $1,350 | $1,824 |
+| Specified Low-Income Medicare Beneficiary (SLMB) | Part B premium only | $1,616 | $2,184 |
+| Qualifying Individual (QI) | Part B premium only | $1,816 | $2,455 |
+| Qualified Disabled and Working Individuals (QDWI) | Part A premium only | $5,405 | $7,299 |
 
-*Note: These are approximate federal benchmarks. States set their own limits and some are more generous. Confirm your state's current figures at [Medicare.gov](https://www.medicare.gov) or with your state Medicaid office.*
+*These are the [2026 federal limits on Medicare.gov](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). The 2027 limits aren't out yet. Savings also count: the limit is $9,950 for one person and $14,910 for a couple, or $4,000 and $6,000 for QDWI. Limits are slightly higher in Alaska and Hawaii, and some states are more generous, so check with your state Medicaid office.*
 
 The QMB level is the one that shocks people when they discover it. If you qualify, providers are literally prohibited by federal law from billing you for [Medicare cost](/medicare-cost-for-low-income-seniors/)-sharing. Not "they probably won't bill you." They cannot. If that happens to you, call 1-800-MEDICARE and report it.
 
@@ -97,6 +97,7 @@ Your best free resource is your local SHIP (State Health Insurance Assistance Pr
 
 ## Sources
 
+- [Medicare.gov, Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs): 2026 income and resource limits for all four programs.
 - [Medicare.gov](https://www.medicare.gov): Official federal Medicare program information, including plan finder and MSP eligibility guidance.
 - [KFF (Kaiser Family Foundation) Medicaid Benefits Survey](https://www.kff.org/medicaid/): Annual state-by-state analysis of Medicaid benefit generosity, used to estimate dental benefit values in the chart above.
 - [CMS Medicare-Medicaid Coordination Office](https://www.cms.gov/Medicare-Medicaid-Coordination/Medicare-and-Medicaid-Coordination/Medicare-Medicaid-Coordination-Office): Federal office overseeing D-SNP and integrated care model policies.

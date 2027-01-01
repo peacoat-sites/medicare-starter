@@ -16,14 +16,14 @@ faqs:
   - q: "Do I need a referral from my doctor to get physical therapy?"
     a: "Yes. Medicare requires that a doctor, nurse practitioner, or other qualified provider order the therapy and document that it's medically necessary. You can't just walk into a clinic and start therapy on your own."
   - q: "What's the difference between my deductible and the therapy cap?"
-    a: "Your Part B deductible ($292 in 2027) applies to all Part B services, including physical therapy. Once you've met it, Medicare pays 80 percent. Medicare also has an annual threshold for all your outpatient therapy combined in a calendar year; once costs pass it, your therapist must document that the care is still medically necessary. Meet the deductible first, then Medicare pays 80 percent of covered therapy."
+    a: "Your Part B deductible ($292 in 2027) applies to all Part B services, including physical therapy. Once you've met it, Medicare pays 80 percent. Medicare also has an annual threshold for outpatient therapy (one amount for physical and speech therapy together, another for occupational therapy); once costs pass it, your therapist must document that the care is still medically necessary. Meet the deductible first, then Medicare pays 80 percent of covered therapy."
   - q: "Can I switch therapists mid-treatment if I don't like the first one?"
     a: "Yes. You can switch therapists anytime. Just tell your clinic you'd like to transfer to a different provider or facility. Medicare will continue coverage with the new therapist as long as the therapy remains medically necessary. There's no penalty for switching."
   - q: "Does Medicare cover in-home physical therapy?"
     a: "Yes, if you're homebound (meaning leaving home is difficult or impossible). Your doctor has to order it, and it's usually covered under Part B as an outpatient service. Some Advantage plans require pre-auth for home visits. This is a good question to confirm with your plan before scheduling."
   - q: "What happens if I've used all my visits and still need therapy?"
     a: "Medicare does not simply stop paying when therapy costs pass the annual threshold. If your therapist documents that the care is still medically necessary, Medicare continues to cover it. If a claim is denied, you can appeal to Medicare (Original) or your plan (Advantage). Success isn't guaranteed, but it's worth asking."
-lastmod: 2026-12-27T01:16:02Z
+lastmod: 2027-01-01T23:44:50Z
 ---
 
 A common source of confusion is physical therapy coverage after surgery. Someone might get approval from their surgeon, but when they call their Medicare plan, they hear vague terms like "medically necessary" and "needing approval first" without clear answers. Physical therapy is one of those benefits that looks straightforward on paper until you actually try to use it, and then suddenly you're wondering whether you need pre-approval, how many visits you get, and whether that outpatient clinic down the street is in-network.
@@ -32,11 +32,13 @@ Here's what most people don't realize: Medicare does cover physical therapy, occ
 
 ## How Medicare Covers Physical Therapy
 
-Original Medicare (Parts A and B) covers physical therapy in three settings: inpatient (hospital), skilled nursing facility, and outpatient. Each setting has different rules, and Coverage rules differ across these three settings. It's not.
+Original Medicare (Parts A and B) covers physical therapy in three settings: inpatient (hospital), skilled nursing facility, and outpatient. Each setting has different rules.
 
 For outpatient physical therapy, which is what most people use after an injury or surgery, Medicare Part B will cover it if a doctor or other qualified professional (like a nurse practitioner) orders it and it's deemed medically necessary. That "medically necessary" language matters. Medicare isn't paying for someone to get stronger in general; they're paying because you have a specific condition (a broken ankle, a stroke, frozen shoulder, spinal fusion) that requires treatment to improve function or prevent it from getting worse.
 
-Here's the part that trips people up: Original Medicare has an annual dollar threshold for outpatient therapy services (physical, occupational, and speech therapy combined). Once your therapy costs pass that threshold, your therapist has to add a modifier to the claim confirming the care is medically necessary, and extra documentation may be required. It isn't a hard cutoff, and the amount adjusts annually. Check Medicare.gov to confirm the current figure before you start.
+Here's the part that trips people up: Original Medicare has an annual dollar threshold for outpatient therapy. Physical and speech therapy share one amount, and occupational therapy has its own. In 2026 [each was $2,480](https://www.cms.gov/medicare/coding-billing/therapy-services). Once your therapy costs pass that threshold, your therapist has to add a modifier to the claim confirming the care is medically necessary, and extra documentation may be required. It isn't a hard cutoff, and the amount adjusts annually. Check Medicare.gov to confirm the current figure before you start.
+
+<p><a class="qc-cta" style="text-decoration:none" href="/medicare-advantage-prior-authorization/">See how plan approval works &rarr;</a></p>
 
 ## Your Plan Type Affects What You Actually Get
 

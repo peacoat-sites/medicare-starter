@@ -25,7 +25,7 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-12-22T15:00:00Z
+lastmod: 2027-01-01T23:44:50Z
 ---
 **Medicare in California follows the same federal rules as everywhere else, but your plan choices depend on your county.** For 2027 there are 394 Medicare Advantage plans across the state, and almost everyone can get one with a $0 premium. California also gives you a yearly chance to switch Medigap plans without health questions, plus help with costs if your income is limited.
 
@@ -100,6 +100,8 @@ Here's how the main options break down:
 | QMB | $1,330 | $1,804 |
 | SLMB | $1,596 | $2,165 |
 | QI | $1,796 | $2,436 |
+
+[Medicare.gov](https://www.medicare.gov/basics/costs/help/medicare-savings-programs) shows limits $20 higher for each program ($1,350 for one person on QMB, for example), so don't rule yourself out if you're just over the amounts in this table.
 
 California had dropped its asset test, but it returned on January 1, 2026. The limit is $130,000 for one person and $195,000 for a couple, which is still far above the [federal limit](/medicare-savings-programs/) of $9,950 and $14,910. Your home usually doesn't count. These limits change, so confirm them with your county social services office before you apply, and apply even if you are slightly over.
 

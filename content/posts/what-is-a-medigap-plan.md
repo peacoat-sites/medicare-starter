@@ -14,7 +14,7 @@ faqs:
  - q: "Can I have both a Medigap plan and Medicare Advantage at the same time?"
    a: "No, and the rules here are firm. Medigap only works with Original Medicare (Parts A and B). If you're enrolled in a Medicare Advantage plan, you can't use a Medigap policy. Insurers are actually prohibited from selling you a Medigap plan if they know you're in Medicare Advantage. These are separate coverage approaches, not layers you can stack."
  - q: "What happens if I miss my Medigap open enrollment window?"
-   a: "In most states, you can still apply for a Medigap plan after your open enrollment period ends, but insurers can use medical underwriting. That means they can reject your application, charge higher premiums based on your health history, or impose waiting periods. The research here is mixed on how often people get rejected versus approved at higher rates. It depends heavily on your state, the insurer, and your specific health history. This is why acting during the open enrollment window matters so much."
+   a: "In most states, you can still apply for a Medigap plan after your open enrollment period ends, but insurers can use medical underwriting. That means they can reject your application, charge higher premiums based on your health history, or impose waiting periods. How often that happens depends heavily on your state, the insurer, and your specific health history. This is why acting during the open enrollment window matters so much."
  - q: "Are Medigap premiums tax deductible?"
    a: "Potentially, yes. Medigap premiums may be deductible as a medical expense on your federal taxes, but only if your total unreimbursed medical expenses exceed 7.5% of your adjusted gross income, and only if you itemize deductions rather than taking the standard deduction. For most seniors, this threshold isn't reached, but it's worth discussing with a tax professional if you have significant medical costs."
  - q: "Does Medigap cover dental, vision, or hearing?"
@@ -72,7 +72,7 @@ This is where people make expensive, permanent mistakes.
 
 Your golden window is the Medigap Open Enrollment Period. It starts the month you turn 65 AND enroll in Medicare Part B, and it runs for six months. During this window, insurance companies cannot deny you, charge you more for health conditions, or impose waiting periods. They have to accept you.
 
-Outside that window, most states allow medical underwriting. Insurers can examine your health history, charge higher premiums, reject you entirely, or impose waiting periods for pre-existing conditions. If you have diabetes, heart disease, or cancer history, getting a Medigap plan becomes very difficult and very expensive outside open enrollment.
+Outside that window, most states allow medical underwriting. Insurers can examine your health history, charge higher premiums, reject you entirely, or impose waiting periods for pre-existing conditions. If you have diabetes, heart disease, or cancer history, getting a Medigap plan becomes very difficult and very expensive outside open enrollment. A few states are more forgiving, and our [Medigap rules by state](/medigap-rules-by-state/) page lists them.
 
 Some Protected Enrollment Rights kick in under specific circumstances: losing employer coverage, your Medicare Advantage plan leaving your area, or moving. [Medicare.gov](https://www.medicare.gov/) lists exactly which situations qualify. Check it if you're considering a switch.
 

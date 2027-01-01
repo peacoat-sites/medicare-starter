@@ -23,7 +23,7 @@ author: "Dorothy Chen"
 author_slug: "dorothy-chen"
 author_title: "Medicare Specialist"
 author_bio: "Dorothy Chen has a professional background in benefits and writes about Medicare enrollment, Medigap selection, and the ongoing decisions that come with managing healthcare in retirement. She is not an insurance agent and does not sell plans, which means her guidance is entirely focused on helping people understand their options. At Medicare Starter, she covers enrollment timelines, plan types, and the decisions that matter most when turning 65."
-lastmod: 2026-12-27T00:56:46Z
+lastmod: 2027-01-01T23:44:50Z
 ---
 Most people assume Medicare is just... Medicare. Federal program, same rules everywhere, one-size-fits-all. That is true for Original Medicare, but the program plays out differently state by state once you look at the plans, prices, and assistance around it. Texas is one of the most interesting cases in the country, and not always in a good way.
 
@@ -83,7 +83,7 @@ If your income is modest, you may qualify for one of four Medicare Savings Progr
 
 There's also Extra Help (also called the Low Income Subsidy, or LIS), a federal program that dramatically reduces Part D drug costs. In 2027, Extra Help limits drug copays to $5.80 for generics and $14.40 for brand-name drugs. The latest published resource limits, for 2026, are $18,090 for a single person and $36,100 for a married couple. You apply through the Social Security Administration or through your state Medicaid office.
 
-Figuring out whether you qualify for these programs can be confusing. The best free resource in Texas is a SHIP counselor. SHIP stands for State Health Insurance Assistance Program, and [Texas's SHIP program (called HIICAP, or Health Information Counseling and Advocacy Program)](https://www.shiphelp.org/) offers free, unbiased counseling from trained volunteers who have no financial stake in what plan you choose. They can sit with you, review your specific drugs and doctors, and help you apply for assistance programs. They are strongly recommended for anyone navigating these choices.
+Figuring out whether you qualify for these programs can be confusing. The best free resource in Texas is a SHIP counselor. SHIP stands for State Health Insurance Assistance Program, and [Texas's SHIP program](https://www.shiphelp.org/ships/texas/), called HICAP (Health Information, Counseling, and Advocacy Program), offers free, unbiased counseling from trained volunteers who have no financial stake in what plan you choose. They can sit with you, review your specific drugs and doctors, and help you apply for assistance programs. Call 1-800-252-9240. They are strongly recommended for anyone navigating these choices.
 
 ## When to Enroll: Texas-Specific Timing Traps
 

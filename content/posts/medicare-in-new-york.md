@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-12-27T01:16:02Z
+lastmod: 2027-01-01T23:44:50Z
 ---
 New York has some of the most generous Medicare rules in the country, and many people living here never take advantage of them. Plenty of seniors in this state can end up overpaying, sometimes by hundreds of dollars a month, simply because nobody explained what New York does differently. This guide covers those differences.
 
@@ -88,7 +88,7 @@ If your income and assets are limited, you may qualify for one or more programs 
 
 In New York, the income and asset limits for MSPs are actually more generous than the federal minimums. New York has expanded eligibility, which means some people who wouldn't qualify for help in other states do qualify here. And New York doesn't count your home, car, or most household goods as assets in the MSP calculation, which matters a lot for people who own property but have modest monthly income.
 
-Apply for MSPs through your local Department of Social Services. You can also get free, unbiased help from your local SHIP counselor. [The State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, one-on-one counseling from trained volunteers and staff across every county in New York. They don't sell anything. They just help. In New York, SHIP operates as NY Connects and HIICAP (Health Insurance Information, Counseling, and Assistance Program). Call 1-800-701-0501 to find your nearest counselor.
+Apply for MSPs through your local Department of Social Services. You can also get free, unbiased help from your local SHIP counselor. [The State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) offers free, one-on-one counseling from trained volunteers and staff across every county in New York. They don't sell anything. They just help. In New York, SHIP is called [HIICAP](https://www.shiphelp.org/ships/new-york/) (Health Insurance Information, Counseling and Assistance Program). Call 1-800-701-0501 to find your nearest counselor.
 
 The [Centers for Medicare & Medicaid Services](https://www.cms.gov/) also publishes updated income and asset limits for all the savings programs each year, and their website is actually useful for this specific piece of research.
 

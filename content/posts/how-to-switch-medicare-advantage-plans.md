@@ -4,7 +4,7 @@ date: 2026-12-13T05:39:56.965232+00:00
 draft: false
 description: "Learn when you can switch Medicare Advantage plans, enrollment deadlines, and how to compare options before making a change to your coverage."
 image: "/img/heroes/5989942.jpg"
-categories: ["Enrollment Scenarios"]
+categories: ["Enrollment Periods"]
 tags: ["switching plans", "medicare advantage", "open enrollment"]
 author: "Robert Williams"
 author_slug: "robert-williams"

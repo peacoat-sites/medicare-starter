@@ -1,9 +1,9 @@
 ---
 title: "Medicare in Pennsylvania: Your Complete Coverage Guide"
 date: 2026-07-24T15:39:29.426176+00:00
-lastmod: 2026-12-27T00:56:46Z
+lastmod: 2027-01-01T23:44:50Z
 draft: false
-description: "Medicare in Pennsylvania includes state help like PACE and PACENET, free APPRISE counseling, and Medicare Savings Programs that can cover your premium."
+description: "Medicare in Pennsylvania includes state help like PACE and PACENET, free PA MEDI counseling, and Medicare Savings Programs that can cover your premium."
 image: "/img/heroes/4173244.jpg"
 categories: ["State Medicare Resources"]
 tags: ["state plans", "low income assistance", "premiums"]
@@ -14,10 +14,10 @@ author_bio: "Frank Thompson is a retirement planning researcher who focuses on t
 slug: "medicare-in-pennsylvania"
 affiliate_disclosure: true
 faqs:
-  - q: "What is APPRISE and how do I find it in Pennsylvania?"
-    a: "APPRISE is Pennsylvania's free Medicare counseling program, staffed by trained volunteers who have nothing to sell you. Call the PA Department of Aging helpline at 1-800-753-8827 or visit aging.pa.gov to find your county's APPRISE contact and schedule a free one-on-one review of your Medicare situation."
+  - q: "What is PA MEDI and how do I reach it?"
+    a: "PA MEDI (Pennsylvania Medicare Education and Decision Insight) is the state's free Medicare counseling program. It used to be called APPRISE. Trained counselors work through local Area Agencies on Aging and have nothing to sell you. Call the PA MEDI Helpline at 1-800-783-7067, Monday through Friday, 8 a.m. to 5 p.m."
   - q: "Can I have both PACE/PACENET and Medicare Part D in Pennsylvania?"
-    a: "Yes, and in most cases you should. PACE/PACENET typically works as secondary coverage, picking up costs after Part D pays first. Having both usually results in lower out-of-pocket drug costs than either program alone. An APPRISE counselor can show you exactly how they'd interact for your specific medications."
+    a: "Yes, and in most cases you should. PACE/PACENET typically works as secondary coverage, picking up costs after Part D pays first. Having both usually results in lower out-of-pocket drug costs than either program alone. A PA MEDI counselor can show you exactly how they'd interact for your specific medications."
   - q: "When can I change my Medicare Advantage plan in Pennsylvania?"
     a: "The main window is October 15 through December 7 each year (Annual Open Enrollment), with changes effective January 1. There's also a shorter Medicare Advantage Open Enrollment period from January 1 through March 31, during which you can switch Advantage plans or return to Original Medicare once."
   - q: "Do Pennsylvania Medicare Advantage plans cover dental and vision?"
@@ -30,7 +30,7 @@ Many people in Pennsylvania leave money on the table because they don't know the
 
 That's the thing about Medicare in Pennsylvania. The federal rules apply to everyone, yes. But Pennsylvania layers on programs, resources, and protections that many states simply don't offer, and if you don't know they exist, you won't use them. Here is what actually matters in Pennsylvania.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Pennsylvania's PACE/PACENET program helps seniors with prescription drug costs; income limits are around $33,500 (single) and $41,500 (couple) as of 2026.</li><li style="margin:5px 0">APPRISE is PA's free Medicare counseling program, trained volunteers can review your plan at no charge.</li><li style="margin:5px 0">Pennsylvania has hundreds of Medicare Advantage and Part D plans; the plan that was cheapest last year may cost significantly more this year.</li><li style="margin:5px 0">Pennsylvania's PACE program is NOT the same as Medicare, it supplements it and has its own eligibility rules.</li><li style="margin:5px 0">You can compare all Pennsylvania Medicare plans at Medicare.gov's Plan Finder, ideally with an APPRISE counselor walking alongside you.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Pennsylvania's PACE/PACENET program helps seniors with prescription drug costs; income limits are around $33,500 (single) and $41,500 (couple) as of 2026.</li><li style="margin:5px 0">PA MEDI is the state's free Medicare counseling program. Call 1-800-783-7067 for a plan review at no charge.</li><li style="margin:5px 0">Pennsylvania has hundreds of Medicare Advantage and Part D plans; the plan that was cheapest last year may cost significantly more this year.</li><li style="margin:5px 0">Pennsylvania's PACE program is NOT the same as Medicare, it supplements it and has its own eligibility rules.</li><li style="margin:5px 0">You can compare all Pennsylvania Medicare plans at Medicare.gov's Plan Finder, ideally with a PA MEDI counselor walking alongside you.</li></ul></div>
 
 ## What You're Actually Dealing With: The Federal Baseline
 
@@ -44,7 +44,7 @@ One thing most people don't realize: there's no single "Pennsylvania Medicare" a
 
 This is the program most worth checking, because many eligible people have never heard of it.
 
-Pennsylvania runs two related [prescription drug](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) assistance programs: PACE (Pharmaceutical Assistance Contract for the Elderly) and PACENET, its broader-income-range sibling. Both are administered by the state, not by Medicare. And both exist specifically to help Pennsylvanians who are 65 or older (or certain younger adults with disabilities) afford medications.
+Pennsylvania runs two related [prescription drug](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) assistance programs: PACE (Pharmaceutical Assistance Contract for the Elderly) and PACENET, its broader-income-range sibling. Both are administered by the state, not by Medicare. And both exist specifically to help Pennsylvanians who are 65 or older afford medications.
 
 As of 2026, the income cutoffs are roughly $14,500 for single people under PACE and up to $33,500 for singles under PACENET. Married couples can qualify at higher combined incomes, around $41,500 under PACENET. Those aren't perfect round numbers because the program adjusts annually, so check with the Pennsylvania Department of Aging directly or call 1-800-225-7223 for current figures.
 
@@ -54,15 +54,15 @@ PACE/PACENET coordinates with [Medicare Part](/medicare-part-d-donut-hole-2026/)
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Estimated monthly Rx copays: PACE vs. PACENET vs. typical Part D (no extra help)</div><div class="sc-row"><span class="sc-label">PACE copay (per drug)</span><span class="sc-track"><span class="sc-bar" style="width:15%"></span></span><span class="sc-val">$7</span></div><div class="sc-row"><span class="sc-label">PACENET copay (per drug)</span><span class="sc-track"><span class="sc-bar" style="width:26%"></span></span><span class="sc-val">$12</span></div><div class="sc-row"><span class="sc-label">Typical Part D (generic)</span><span class="sc-track"><span class="sc-bar" style="width:21%"></span></span><span class="sc-val">$10</span></div><div class="sc-row"><span class="sc-label">Typical Part D (brand-name, no extra help)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$47</span></div><div class="sc-src">Illustrative copay examples only; actual costs vary by plan and drug.</div></div>
 
-## APPRISE: Free Help That's Actually Good
+## PA MEDI: Free Help That's Actually Good
 
 Be careful about where your advice comes from. Many insurance seminars marketed to seniors in Pennsylvania are really sales pitches for specific Medicare Advantage plans, and the person leading them may have a financial stake in what you choose. That is legal, and sometimes the plan being pushed is decent, but you deserve to know the difference. Ask any presenter whether they are paid commission by the plans they discuss.
 
-APPRISE is Pennsylvania's State Health Insurance Assistance Program (often called SHIP nationally). It's federally funded, locally staffed by trained volunteers and counselors, and completely free with absolutely no product to sell. They can sit with you, look at your actual medications and doctors, and tell you whether your current plan still makes sense or whether you'd be better off elsewhere.
+[PA MEDI](https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling), short for Pennsylvania Medicare Education and Decision Insight, is Pennsylvania's State Health Insurance Assistance Program (often called SHIP nationally). You may remember it by its old name, APPRISE. The Pennsylvania Department of Aging runs it through 52 local Area Agencies on Aging. It's free, and the counselors don't sell insurance. They can sit with you, look at your actual medications and doctors, and tell you whether your current plan still makes sense or whether you'd be better off elsewhere.
 
-The AARP Medicare resource center (https://www.aarp.org/health/medicare-insurance/) also has solid plan comparison tools, though having a human walk through the numbers is often the better choice for anything complex. To find your local APPRISE office, call the PDA Helpline at 1-800-753-8827 or search by county at aging.pa.gov.
+The AARP Medicare resource center (https://www.aarp.org/health/medicare-insurance/) also has solid plan comparison tools, though having a human walk through the numbers is often the better choice for anything complex. To reach a counselor, call the [PA MEDI Helpline at 1-800-783-7067](https://www.shiphelp.org/ships/pennsylvania/), Monday through Friday, 8 a.m. to 5 p.m.
 
-Consider a hypothetical Lancaster County resident who switched plans with the help of an APPRISE counselor. She'd been on a Medicare Advantage plan with a $0 premium and thought she was saving money. The counselor pulled up her actual claims and showed her she'd paid $2,340 out-of-pocket the prior year in copays for specialist visits and a short hospital stay. A different plan with a $47 monthly premium would have capped her costs at $1,200. She made the switch during Open Enrollment and came out roughly $900 ahead that year.
+Consider a hypothetical Lancaster County resident who switched plans with the help of a PA MEDI counselor. She'd been on a Medicare Advantage plan with a $0 premium and thought she was saving money. The counselor pulled up her actual claims and showed her she'd paid $2,340 out-of-pocket the prior year in copays for specialist visits and a short hospital stay. A different plan with a $47 monthly premium would have capped her costs at $1,200. She made the switch during Open Enrollment and came out roughly $900 ahead that year.
 
 ## Choosing a Plan in Pennsylvania
 
@@ -91,14 +91,16 @@ For a healthy 65-year-old on a few generics who doesn't travel much, a $0-premiu
 
 Beyond PACE/PACENET, there's another layer of help that comes through the federal Medicare Savings Programs (MSPs). These programs are administered by Pennsylvania's Department of Human Services and can help pay your Part B premium, deductibles, and coinsurance if your income and assets fall within certain limits.
 
-Here's a quick look at the current 2026 income ranges for Pennsylvania:
+These are the [federal monthly income limits for 2026](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). The 2027 limits aren't out yet.
 
-| Program | Who It Helps | What It Covers |
-|---|---|---|
-| Qualified Medicare Beneficiary (QMB) | Income near 100% federal poverty level (~$1,255/mo individual) | Part A and B premiums, deductibles, copays |
-| Specified Low-Income Medicare Beneficiary (SLMB) | Income 100-120% FPL | Part B premium only |
-| Qualifying Individual (QI) | Income 120-135% FPL | Part B premium (limited slots, first-come) |
-| Qualified Disabled and Working Individuals (QDWI) | Certain disabled working adults | Part A premium |
+For QMB, SLMB and QI, savings can't be more than $9,950 for one person or $14,910 for a married couple. For QDWI the limits are $4,000 and $6,000.
+
+| Program | Income limit, single | Income limit, couple | What It Covers |
+|---|---|---|---|
+| Qualified Medicare Beneficiary (QMB) | $1,350 | $1,824 | Part A and B premiums, deductibles, copays |
+| Specified Low-Income Medicare Beneficiary (SLMB) | $1,616 | $2,184 | Part B premium only |
+| Qualifying Individual (QI) | $1,816 | $2,455 | Part B premium (limited slots, first-come) |
+| Qualified Disabled and Working Individuals (QDWI) | $5,405 | $7,299 | Part A premium, for certain disabled working adults |
 
 Applying for these goes through your county assistance office in Pennsylvania, not through Medicare directly. If you qualify for QMB, something important: providers are actually prohibited from billing you copays and cost-sharing. If you receive a bill that should never have been sent, don't just pay it. Call 1-800-MEDICARE and report it.
 
@@ -120,6 +122,8 @@ Miss your window without a qualifying exception, and you'll pay a penalty on you
 - [KFF, Medicare Advantage 2027 Spotlight](https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/): 2027 out-of-pocket limits for Medicare Advantage plans
 - [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov, Compare Medigap plan benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits): 2027 out-of-pocket limits for Plans K and L
+- [Medicare.gov, Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs): 2026 income and resource limits
+- [Pennsylvania Department of Aging, PA MEDI](https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling): Free Medicare counseling and the helpline number
 - [Pennsylvania Department of Aging, PACE/PACENET program](https://www.aging.pa.gov): Official program rules, income limits, and enrollment for Pennsylvania's pharmaceutical assistance programs.
 - [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Federal Medicare program rules, Part B premiums, and Medicare Savings Program guidelines for 2026.
 - [Medicare.gov Plan Finder](https://www.medicare.gov/plan-compare/): Official CMS tool for comparing all Medicare Advantage and Part D plans by ZIP code in Pennsylvania.

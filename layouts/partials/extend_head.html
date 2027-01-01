@@ -31,16 +31,16 @@
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">
-{{ with .Params.image }}<meta property="og:image" content="{{ . }}">{{ end }}
+{{ with .Params.image }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
 <!-- Twitter Card -->
 <meta name="twitter:card" content="{{ if .Params.image }}summary_large_image{{ else }}summary{{ end }}">
 <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
 <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
-{{ with .Params.image }}<meta name="twitter:image" content="{{ . }}">{{ end }}
+{{ with .Params.image }}<meta name="twitter:image" content="{{ . | absURL }}">{{ end }}
 
 {{- /* consent v1 (2026-12-10): honor the cookie banner's Decline before ads or analytics load */ -}}
 <script>try{if(localStorage.getItem('cookie_consent')==='declined'){(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1}}catch(e){}</script>
-{{ with .Site.Params.adsense_id }}
+{{ with (and (ne .Kind "404") .Site.Params.adsense_id) }}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}"
      crossorigin="anonymous" data-overlays="collapsed-bottom"></script>
 {{ end }}
@@ -55,11 +55,14 @@
   gtag("js", new Date());
   try{if(localStorage.getItem('cookie_consent')==='declined'){window['ga-disable-{{ . }}']=true}}catch(e){}
   gtag("config", "{{ . }}");
+  (function(){var used=0;
+  document.addEventListener("change",function(e){var t=e.target;if(used||!t.matches||!t.matches("input:not([type=search]):not([type=email]),select")||!t.closest("main,article,.calc,[class*=calc],[class*=tool],[class*=quiz]"))return;used=1;gtag("event","tool_use",{tool_path:location.pathname})},true);
+  document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^=http]");if(a&&a.host!==location.host)gtag("event","outbound_click",{link_domain:a.host})},true)})();
 </script>
 {{ end }}
 
 <!-- Schema Markup -->
-{{ if eq .Type "posts" }}
+{{ if and .IsPage (eq .Type "posts") }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -91,7 +94,7 @@
     "name": "{{ .Site.Title | replaceRE "\"" "\\\"" }}"
   },
   "url": "{{ .Permalink }}{{ with .Params.image }}",
-  "image": "{{ . }}{{ end }}"
+  "image": "{{ . | absURL }}{{ end }}"
 }
 </script>
 <script type="application/ld+json">

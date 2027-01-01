@@ -85,7 +85,7 @@ This is one of the most important decisions most people never think to ask about
 
 Your Medigap Open Enrollment Period starts the first month you're both 65 or older AND enrolled in Medicare Part B. It lasts exactly six months. During this window, insurers can't deny you coverage or charge you more because of pre-existing conditions. This is the most protected moment to buy a Medigap policy.
 
-Miss this window and most insurers will use medical underwriting, which means they can turn you down or charge higher premiums based on your health history. Some exceptions exist, called Guaranteed Issue rights, that protect you in specific situations like losing employer coverage.
+Miss this window and most insurers will use medical underwriting, which means they can turn you down or charge higher premiums based on your health history. Some exceptions exist, called Guaranteed Issue rights, that protect you in specific situations like losing employer coverage. Some states go further, so look up [your state's Medigap rules](/medigap-rules-by-state/).
 
 Here's a practical checklist:
 

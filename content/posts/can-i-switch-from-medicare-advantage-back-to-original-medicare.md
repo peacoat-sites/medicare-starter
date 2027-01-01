@@ -23,7 +23,7 @@ faqs:
     a: "Yes, but it requires a qualifying life event that triggers a Special Enrollment Period. Examples include moving to an area your plan doesn't serve, your plan leaving your area, or qualifying for Medicaid or Extra Help. If you think a life event might apply, call 1-800-MEDICARE or check with your local SHIP counselor to confirm eligibility."
   - q: "Does switching back to Original Medicare affect my Part A or Part B benefits?"
     a: "No. Your underlying Medicare Part A (hospital insurance) and Part B (medical insurance) coverage remains in place the whole time you're in a Medicare Advantage plan. You're not giving those up when you join MA, and you're not re-enrolling in them when you leave. You're simply changing how those benefits are delivered."
-lastmod: 2026-12-27T01:16:02Z
+lastmod: 2027-01-01T23:44:50Z
 ---
 
 You're probably sitting with a stack of Explanation of Benefits forms, a provider directory that somehow keeps shrinking, and a growing suspicion that your Medicare Advantage plan isn't quite what it was sold to you as. Maybe your cardiologist just left the network. Maybe you're facing a big procedure and the prior authorization process has you ready to scream. Whatever got you here, you're not alone, and the question you're asking is one of the most important ones you can ask: can I actually go back to Original Medicare?
@@ -56,7 +56,7 @@ This is where people get hurt, and it deserves more attention than it usually ge
 
 When you first enrolled in Medicare Part B, you had what's called a "guaranteed issue" right to buy a Medicare Supplement policy (commonly called Medigap) without medical underwriting. That window is gone once you've been in Medicare Advantage. In most states, when you [switch back to Original Medicare](/switching-from-medicare-advantage-to-original-medicare/), insurance companies can review your health history and deny you Medigap coverage, or charge you significantly more, based on preexisting conditions.
 
-A few states (California, Connecticut, Maine, Massachusetts, Missouri, New York, and a handful of others) have ongoing guaranteed issue protections, meaning insurers must sell you a Medigap policy regardless of your health. If you live in one of those states, this is a much smaller concern. But if you're in Texas, Florida, Ohio, or most other states, this is a real risk.
+[Connecticut, Maine, Massachusetts and New York](https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/) require insurers to sell Medigap regardless of your health, either all year or once a year, though in Maine the yearly window may cover only Plan A. Our [table of Medigap rules by state](/medigap-rules-by-state/) shows what yours does. If you live in a state with strong rules, this is a much smaller concern. But if you're in Texas, Florida, Ohio, or most other states, this is a real risk.
 
 For example, someone switching back to Original Medicare at 71 after their plan's network dropped a key provider might qualify for a Plan G Medigap policy at around $180 a month if they're in good health. However, those with diabetes, heart disease, or a recent cancer diagnosis may face quotes of $400 a month or denial altogether. Original Medicare without any supplement means you're on the hook for 20% of Part B costs after the $292 annual deductible, with no cap, which can be devastating in a serious illness.
 

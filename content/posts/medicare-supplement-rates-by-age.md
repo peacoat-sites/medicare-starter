@@ -70,7 +70,7 @@ For example, someone who delays enrolling in a supplement plan during their init
 
 In most states, if you miss that window, insurers can and will underwrite you. "Guaranteed issue" rights exist in a few specific situations (your employer coverage ended, your Medicare Advantage plan left the area, etc.), but outside of those situations, your health becomes part of the equation.
 
-A handful of states offer additional protections. Connecticut, Massachusetts, Maine, and New York all have guaranteed issue regardless of when you apply. Minnesota has its own standardized plan structure. If you live in one of those states, you have more flexibility. If you don't, treat your Open Enrollment Period like a deadline you cannot miss.
+A handful of states offer additional protections. Connecticut, Massachusetts, Maine, and New York all have guaranteed issue regardless of when you apply. Minnesota has its own standardized plan structure. If you live in one of those states, you have more flexibility. You can look up yours in our [state-by-state Medigap rules](/medigap-rules-by-state/). If you don't, treat your Open Enrollment Period like a deadline you cannot miss.
 
 ## Gender, Tobacco, and Geography All Move the Number
 

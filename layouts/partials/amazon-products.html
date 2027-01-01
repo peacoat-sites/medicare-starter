@@ -1,18 +1,6 @@
-{{- $pageKw := slice -}}
-{{- range .Params.tags -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
-{{- range .Params.keywords -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
-{{- $products := $.Site.Data.amazon_products.products | default slice -}}
-{{- $matches := slice -}}
-{{- range $products -}}
-  {{- $prod := . -}}
-  {{- $prodTags := slice -}}
-  {{- range .tags -}}{{- $prodTags = $prodTags | append (lower .) -}}{{- end -}}
-  {{- $overlap := intersect $pageKw $prodTags -}}
-  {{- if $overlap -}}{{- $matches = $matches | append $prod -}}{{- end -}}
-{{- end -}}
-{{- $toShow := $matches | first 3 -}}
-{{- if lt (len $toShow) 1 -}}{{- $toShow = $products | first 3 -}}{{- end -}}
-{{- with $toShow -}}
+{{- $picks := slice -}}
+{{- with .File -}}{{- with index (site.Data.amazon_picks | default dict) .ContentBaseName -}}{{- range $t := . -}}{{- range where (site.Data.amazon_products.products | default slice) "title" $t | first 1 -}}{{- $picks = $picks | append . -}}{{- end -}}{{- end -}}{{- end -}}{{- end -}}
+{{- with after 1 $picks | first 3 -}}
 <div class="amazon-products">
   <h3 class="amazon-products-heading">Recommended Products</h3>
   <div class="amazon-products-grid">

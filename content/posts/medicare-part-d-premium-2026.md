@@ -23,7 +23,7 @@ author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 author_bio: "Susan Park has spent years helping Medicare-eligible adults compare plan options, and she has developed a systematic approach to cutting through the overwhelming number of choices in most markets. She understands the key differences between Medicare Advantage and Medigap and how to evaluate a plan based on actual healthcare usage rather than the premium alone. At Medicare Starter, she covers plan comparison, network considerations, and annual enrollment decisions."
-lastmod: 2026-12-27T01:16:02Z
+lastmod: 2027-01-01T23:44:50Z
 ---
 You opened your Medicare plan confirmation letter expecting the usual small tweak to your prescription drug costs. Instead, the 2027 premium figure staring back at you is noticeably higher than what you paid last year. You're not imagining it, and you're not alone. Part D premiums are climbing again in 2027, and the reasons why, and what you can do about it, are worth understanding before you accept whatever plan you're currently enrolled in as your only option.
 
@@ -95,7 +95,7 @@ People who automatically qualify for Extra Help include those enrolled in full M
 
 To apply: go to ssa.gov/extrahelp or call Social Security at 1-800-772-1213. The application is straightforward and Social Security will tell you quickly whether you qualify. If you're even close to the income threshold, apply anyway. The worst outcome is a denial letter.
 
-One practical note: if you qualify for Extra Help, you also get a Special Enrollment Period to switch Part D plans at any time throughout the year, not just during Open Enrollment. That flexibility matters if your health situation changes mid-year.
+One practical note: if you qualify for Extra Help, you can also [switch to a different stand-alone drug plan once a calendar month](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods), not just during Open Enrollment. That flexibility matters if your health situation changes mid-year.
 
 ## When Your Current Plan Might Still Be the Right One
 

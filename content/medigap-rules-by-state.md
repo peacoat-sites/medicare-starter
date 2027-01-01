@@ -7,7 +7,7 @@ author: "Susan Park"
 author_slug: "susan-park"
 author_title: "Plan Comparison Specialist"
 description: "Every state's Medigap switching rules in one table: birthday rule states, year-round guaranteed issue, rating methods, and typical 2026 Plan G premiums for a 65-year-old."
-categories: ["Medigap"]
+categories: ["Medigap Plans"]
 featured_depth: true
 faqs:
   - q: "What is the Medigap birthday rule?"

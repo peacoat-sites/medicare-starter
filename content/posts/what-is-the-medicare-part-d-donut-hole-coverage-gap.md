@@ -42,7 +42,7 @@ Your costs move through three phases during a calendar year, and everything rese
 | Initial coverage | Until your out-of-pocket costs reach $2,400 | Your plan's copay or coinsurance |
 | Catastrophic coverage | After you reach $2,400 | $0 for covered drugs |
 
-Those are [the 2027 limits](/medicare-part-d-deductible-2026/). Plans can set a lower deductible or none at all. No point in the year now raises your share because of what you have already spent.
+Those are [the 2027 limits](/medicare-part-d-deductible/). Plans can set a lower deductible or none at all. No point in the year now raises your share because of what you have already spent.
 
 ## What the Donut Hole Used to Cost
 

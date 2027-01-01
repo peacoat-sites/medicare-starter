@@ -35,7 +35,7 @@ Plan F is one of the standardized [Medigap plans](/what-is-a-medigap-plan/) (Med
 
 ## Why people can't buy it anymore
 
-The Medicare Access and CHIP Reauthorization Act of 2015 (MACRA) barred [Medigap plans](/best-medigap-plans-2026/) from covering the Part B deductible for people newly eligible on or after January 1, 2020. Plan F and Plan C both cover that deductible, so both closed to newcomers. The change was intended to give people some cost-sharing in their Part B coverage.
+The Medicare Access and CHIP Reauthorization Act of 2015 (MACRA) barred [Medigap plans](/best-medigap-plans/) from covering the Part B deductible for people newly eligible on or after January 1, 2020. Plan F and Plan C both cover that deductible, so both closed to newcomers. The change was intended to give people some cost-sharing in their Part B coverage.
 
 Nobody was kicked out. If you already have Plan F, you keep it, and insurers can't cancel it as long as you pay premiums.
 
@@ -47,7 +47,7 @@ You also qualify if you got Medicare earlier through disability. Check your Medi
 
 ## What Plan F actually covers
 
-Plan F pays nearly everything Original Medicare leaves behind: the Part A deductible, Part A hospital coinsurance, Part B coinsurance, the Part B deductible, Part B excess charges, skilled nursing coinsurance, blood, hospice coinsurance, and emergency care abroad (after a $250 deductible, up to a lifetime limit). You still pay your [Part B premium](/medicare-part-b-premium-2026/), which is $209.40 a month in 2027.
+Plan F pays nearly everything Original Medicare leaves behind: the Part A deductible, Part A hospital coinsurance, Part B coinsurance, the Part B deductible, Part B excess charges, skilled nursing coinsurance, blood, hospice coinsurance, and emergency care abroad (after a $250 deductible, up to a lifetime limit). You still pay your [Part B premium](/medicare-part-b-premium/), which is $209.40 a month in 2027.
 
 There's also a high-deductible version of Plan F, sold in many states. You pay a set deductible out of pocket before it pays anything, in exchange for a lower premium. Check the current deductible amount on Medicare.gov.
 

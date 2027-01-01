@@ -25,7 +25,7 @@ author: "Robert Williams"
 author_slug: "robert-williams"
 author_title: "Benefits Advocate"
 author_bio: "Robert Williams is trained through the SHIP counselor framework and focuses on helping lower-income seniors access the full range of benefits available to them, including Extra Help with prescription costs, Medicare Savings Programs, and Medicaid coordination. At Medicare Starter, he covers low-income benefit programs, avoiding common enrollment penalties, and getting help navigating Medicare when the process feels overwhelming."
-lastmod: 2026-12-27T01:16:02Z
+lastmod: 2027-01-01T23:44:50Z
 ---
 **The best Medicare Part D plan is the one that covers your specific drugs at the lowest total yearly cost, not the one with the lowest premium.** Plans are regional, so the right choice depends on your medications, your pharmacy and where you live. Open Enrollment runs October 15 through December 7, and switching plans is allowed every year.
 
@@ -122,7 +122,7 @@ This quick comparison framework can help you organize your research:
 
 If your income and resources are limited, you may qualify for Extra Help, officially called the Low Income Subsidy (LIS). This is a federal program that pays for most of your Part D costs, including premiums, deductibles, and copays. For 2026, people with income below 150% of the federal poverty level who meet the resource limit ($18,090 single / $36,100 married) qualify for full Extra Help. People with Medicaid, SSI or a Medicare Savings Program qualify automatically.
 
-Many people who are eligible for Extra Help never apply, often because they assume their income or savings are too high. If your income is near the limit, apply anyway, since the application is free and Social Security makes the decision. You apply through Social Security, either online at ssa.gov, by phone, or at your local Social Security office. If you qualify, you also get a Special Enrollment Period to switch Part D plans at any time during the year, which is a significant flexibility benefit.
+Many people who are eligible for Extra Help never apply, often because they assume their income or savings are too high. If your income is near the limit, apply anyway, since the application is free and Social Security makes the decision. You apply through Social Security, either online at ssa.gov, by phone, or at your local Social Security office. If you qualify, you can also [switch to a different stand-alone drug plan once a calendar month](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods), not just in the fall.
 
 Not sure whether you qualify? Your State Health Insurance Assistance Program (SHIP) can help. SHIP counselors provide free, unbiased Medicare counseling. Find your local SHIP at shiphelp.org.
 

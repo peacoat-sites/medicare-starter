@@ -23,7 +23,7 @@ faqs:
    a: "Look at your Medicare card or any recent letter from Medicare or Social Security. If you have full Medicaid, SSI, or a Medicare Savings Program, you have automatic Extra Help. You can also call 1-800-MEDICARE (1-800-633-4227) and ask directly. It takes about five minutes."
  - q: "Does Extra Help coverage renew automatically?"
    a: "If you have automatic Extra Help (through Medicaid, SSI, or an MSP), it renews as long as you stay enrolled in those programs. If you applied directly through Social Security, you'll typically receive a review letter periodically, usually once a year, to confirm your situation hasn't changed significantly. Respond to those letters promptly. Missing one can interrupt your benefits."
-lastmod: 2026-12-27T19:30:00Z
+lastmod: 2027-01-01T23:44:50Z
 ---
 Most people who qualify for the Medicare Low Income Subsidy never apply. That's not exaggeration. Many eligible people aren't enrolled, which means they're throwing away real money every single month. Many eligible seniors end up paying $50, $80, or sometimes $140 a month for prescriptions they could get for almost nothing through this program, simply because they weren't aware it existed.
 
@@ -66,7 +66,7 @@ If you get full Extra Help, your premium is covered up to a "benchmark" amount M
 
 So when you're newly approved for Extra Help, or if Annual Enrollment Period is coming up (October 15 through December 7 each year), check whether your current plan is still benchmark-priced. Medicare changes which plans qualify every year. It's easy to stay on autopilot with the same plan, but benchmark status changes yearly, so a plan that was free one year might suddenly cost $25 a month the next. That's $300 a year gone for no reason.
 
-People with Extra Help also get a [Special Enrollment Period](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) (SEP) letting them switch Part D plans once per quarter, January through September. Most people don't know they have it.
+People with Extra Help also get a [Special Enrollment Period](/how-to-choose-a-medicare-part-d-prescription-drug-plan/) (SEP) letting them [switch to a different stand-alone drug plan once a calendar month](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods). You can also use it to leave a Medicare Advantage plan with drug coverage and return to Original Medicare with a separate drug plan. The change starts the first day of the next month.
 
 ## If You Have a Medicare Advantage Plan
 

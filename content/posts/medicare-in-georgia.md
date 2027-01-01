@@ -1,7 +1,7 @@
 ---
 title: "Medicare Coverage in Georgia: Your Complete Enrollment Guide"
 date: 2026-11-24T23:28:28.326277+00:00
-lastmod: 2026-12-27T01:16:02Z
+lastmod: 2027-01-01T23:44:50Z
 draft: false
 description: "Learn how to enroll in Medicare in Georgia, understand coverage options, find local resources, and avoid common enrollment mistakes."
 image: "/img/heroes/5790828.jpg"
@@ -15,7 +15,7 @@ slug: "medicare-in-georgia"
 affiliate_disclosure: true
 faqs:
   - q: "Does Georgia have its own Medicare program separate from federal Medicare?"
-    a: "No. Medicare is a federal program and operates the same way in every state. What differs in Georgia is plan availability, Medicaid rules, and local assistance programs like GeorgiaCares."
+    a: "No. Medicare is a federal program and operates the same way in every state. What differs in Georgia is plan availability, Medicaid rules, and local assistance programs like Georgia SHIP."
   - q: "Can I keep my Georgia Blue Cross Blue Shield doctor if I switch to Medicare Advantage?"
     a: "Maybe, but don't assume. Each Medicare Advantage plan has its own network, and it has nothing to do with your previous commercial insurance network. Call the Medicare Advantage plan directly and confirm your specific doctor is in-network before you enroll."
   - q: "What if I'm turning 65 but still working full-time in Georgia?"
@@ -23,14 +23,14 @@ faqs:
   - q: "How do I appeal an IRMAA surcharge if my income dropped significantly?"
     a: "File a request for a new initial determination using SSA Form SSA-44. Life-changing events like retirement, divorce, or death of a spouse can qualify you for a reduced IRMAA tier based on current income rather than income from two years ago."
   - q: "Is there a free way to get help comparing Medicare plans in Georgia?"
-    a: "Yes. GeorgiaCares counselors provide free, unbiased help at no cost to you. Call 1-866-552-4464. These counselors are not selling plans and don't earn commissions, so their advice isn't shaped by financial incentives."
+    a: "Yes. Georgia SHIP counselors (the program used to be called GeorgiaCares) provide free, unbiased help. Call 1-866-552-4464 and choose option 4. These counselors are not selling plans and don't earn commissions, so their advice isn't shaped by financial incentives."
 ---
 
 Georgia has more Medicare options than most people realize, and choosing wrong in this state can cost you thousands of dollars a year. That's not an exaggeration. Many Georgia beneficiaries choose private Medicare Advantage plans rather than Original Medicare, and the differences between those two paths are significant. The good news: once you understand how the pieces fit together, the choices get a lot clearer.
 
 The basics work the same everywhere. Part A covers hospital stays, skilled nursing facility (SNF) care, hospice, and some home health. Part B covers outpatient care, doctor visits, and preventive services. Part D covers prescription drugs. Medicare Advantage (also called Part C) bundles A, B, and usually D into a private plan. What changes by state is plan availability, premium variation, Medicaid expansion rules, and the local resources you can tap for free help.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Georgia seniors can get free, unbiased Medicare counseling from Georgia's SHIP program, GeorgiaCares.</li><li style="margin:5px 0">In 2027, the standard Part B premium is $209.40/month; higher earners pay more through IRMAA surcharges.</li><li style="margin:5px 0">Georgia has not fully expanded Medicaid under the ACA; its "Pathways to Coverage" program is a partial expansion with specific work requirements.</li><li style="margin:5px 0">Medicare Advantage enrollment in Georgia is high; always compare plan networks carefully before enrolling.</li><li style="margin:5px 0">The Part D out-of-pocket cap is $2,400 in 2027, a significant protection for people on expensive medications.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Georgia seniors can get free, unbiased Medicare counseling from Georgia SHIP, formerly called GeorgiaCares.</li><li style="margin:5px 0">In 2027, the standard Part B premium is $209.40/month; higher earners pay more through IRMAA surcharges.</li><li style="margin:5px 0">Georgia has not fully expanded Medicaid under the ACA; its "Pathways to Coverage" program is a partial expansion with specific work requirements.</li><li style="margin:5px 0">Medicare Advantage enrollment in Georgia is high; always compare plan networks carefully before enrolling.</li><li style="margin:5px 0">The Part D out-of-pocket cap is $2,400 in 2027, a significant protection for people on expensive medications.</li></ul></div>
 
 ## Original Medicare vs. Medicare Advantage in Georgia
 
@@ -48,7 +48,7 @@ Use the [Medicare Plan Quiz](/medicare-plan-quiz/) to think through which approa
 
 Georgia has a few programs worth knowing about that don't get enough attention.
 
-**GeorgiaCares** is Georgia's State Health Insurance Assistance Program (SHIP). It provides free, one-on-one counseling to help Georgians understand Medicare, compare plans, and spot billing errors. These counselors are trained volunteers and staff who have no financial stake in which plan you choose. That independence matters. You can reach GeorgiaCares at 1-866-552-4464. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) national site also has a locator to find counselors near you.
+**[Georgia SHIP](https://aging.georgia.gov/georgia-ship)**, formerly called GeorgiaCares, is the state's State Health Insurance Assistance Program. The Department of Human Services' Division of Aging Services runs it. It provides free, one-on-one counseling to help Georgians understand Medicare, compare plans, and spot billing errors. These counselors are trained volunteers and staff who have no financial stake in which plan you choose. That independence matters. You can reach Georgia SHIP at 1-866-552-4464, option 4, Monday through Friday, 8 a.m. to 5 p.m. The [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) national site also has a locator to find counselors near you.
 
 **Medicare Savings Programs (MSPs)** help lower-income Georgians pay Medicare costs. There are four levels, each covering different expenses:
 
@@ -115,7 +115,7 @@ Step 6 is where things can go wrong. Online directories aren't always current. A
 - [Medicare.gov, Avoid late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties): How the penalties work, with the 2027 national base premium
 - [Medicare.gov](https://www.medicare.gov/): Official Medicare website from CMS with plan finder, cost information, and enrollment resources.
 - [Centers for Medicare & Medicaid Services (CMS.gov)](https://www.cms.gov/): Official CMS homepage with Medicare program information, including premiums and cost-sharing.
-- [GeorgiaCares](https://www.georgiacares.com): Georgia's State Health Insurance Assistance Program offering free, unbiased local Medicare counseling.
+- [Georgia SHIP](https://aging.georgia.gov/georgia-ship): Georgia's State Health Insurance Assistance Program offering free, unbiased local Medicare counseling.
 - [Social Security Administration](https://www.ssa.gov): Extra Help/LIS information and Medicare enrollment.
 - [Georgia Division of Family and Children Services (DFCS)](https://dfcs.georgia.gov/): Georgia Department of Human Services agency for benefits applications, including Medicare Savings Programs.
 

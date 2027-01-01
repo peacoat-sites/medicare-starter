@@ -115,7 +115,7 @@ Some people sleep better knowing their coverage is airtight. If unexpected bills
 
 Here's something critical: when you enroll matters as much as which plan you choose. During your Medigap Open Enrollment Period (six months starting the month you're both 65 and enrolled in Part B), insurers can't reject you or charge more based on health history. You get Plan G or Plan N at the same rate as someone in perfect health.
 
-Outside that window, insurers in most states can use medical underwriting. They can ask about your health history, charge you more, or decline you altogether. This isn't a technicality. Waiting to enroll can backfire: develop a health condition, and you may find Medigap coverage unavailable at any price.
+Outside that window, insurers in most states can use medical underwriting. They can ask about your health history, charge you more, or decline you altogether. Some states let you switch around your birthday or at any time; check [the rules in your state](/medigap-rules-by-state/). This isn't a technicality. Waiting to enroll can backfire: develop a health condition, and you may find Medigap coverage unavailable at any price.
 
 If you're approaching Medicare eligibility, pay serious attention to this timing. Don't let plan comparisons distract you from enrolling at the right time. A good plan you can actually qualify for beats a great plan you can't get.
 

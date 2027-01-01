@@ -63,7 +63,7 @@ Retirement is the most common qualifying event, because it counts as a work stop
 
 ## Who shouldn't bother
 
-Skip the form if your lower income still lands in the same [IRMAA tier](/irmaa-medicare-surcharge-2026/). Dropping even one tier helps, but Social Security [won't act on a drop](https://www.law.cornell.edu/cfr/text/20/418.1220) that doesn't change what you owe.
+Skip the form if your lower income still lands in the same [IRMAA tier](/irmaa-medicare-surcharge/). Dropping even one tier helps, but Social Security [won't act on a drop](https://www.law.cornell.edu/cfr/text/20/418.1220) that doesn't change what you owe.
 
 Also be careful if your income is likely to bounce back. Retiring and then taking a large IRA withdrawal or a Roth conversion in the same year can erase the benefit. Check your numbers first with the [IRMAA Calculator](/irmaa-medicare-calculator/).
 

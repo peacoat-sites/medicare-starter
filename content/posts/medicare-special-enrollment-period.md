@@ -23,7 +23,7 @@ author: "Nancy Davis"
 author_slug: "nancy-davis"
 author_title: "Drug Plan Analyst"
 author_bio: "Nancy Davis has spent years analyzing Medicare Part D plans and helping seniors reduce their out-of-pocket prescription costs. She knows how the coverage gap works, which strategies actually reduce costs, and how to compare formularies across plans to find the best fit for a specific medication list. At Medicare Starter, she covers Part D plan selection, the out-of-pocket cap, and how to use the Medicare Plan Finder effectively."
-lastmod: 2026-11-26
+lastmod: 2027-01-01T23:44:50Z
 ---
 You missed your Medicare signup window and now you're panicking. Or maybe you just retired at 67, lost your employer health coverage last Friday, and someone told you that you "might" be able to still enroll. That "might" is doing a lot of work in that sentence, and it's exactly what this article is here to clear up.
 
@@ -59,7 +59,7 @@ Safest move: enroll in Part B before or during the month your group coverage end
 | Loss of Creditable Coverage | Medicaid, union, or other qualifying plan ends | SEP granted upon loss | Varies |
 | Move Out of Service Area | Relocate outside plan's service area | SEP granted upon move | Varies |
 | Plan Exits Medicare | Medicare Advantage or Part D plan stops operating in area | SEP granted upon notice | Varies |
-| Qualifying for Extra Help | Become eligible for Low Income Subsidy | Once per quarter (switch Part D plans) | Varies |
+| Qualifying for Extra Help | Become eligible for Low Income Subsidy | Once a calendar month (switch stand-alone drug plans) | First day of the next month |
 | Exceptional Circumstances | Natural disaster, plan error, or other uncontrollable event | Case by case | Case by case |
 
 Employer coverage SEP gets the spotlight, but there are others covering real situations.
@@ -70,7 +70,7 @@ Employer coverage SEP gets the spotlight, but there are others covering real sit
 
 **Your plan leaves Medicare.** If your Medicare Advantage or Part D plan stops operating in your area or exits Medicare entirely, you get an SEP to pick a different plan.
 
-**Qualifying for Extra Help.** If you become eligible for the Low Income Subsidy (LIS), also called Extra Help, which reduces Part D drug costs for people with limited income and resources, you gain a permanent SEP that lets you switch Part D plans once per quarter.
+**Qualifying for Extra Help.** If you become eligible for the Low Income Subsidy (LIS), also called Extra Help, which reduces Part D drug costs for people with limited income and resources, you can [switch to a different stand-alone drug plan once a calendar month](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods) for as long as you get it. You can also leave a Medicare Advantage plan with drug coverage and return to Original Medicare with a separate drug plan. People with Medicaid can do the same, and those with full Medicaid can join or switch to an integrated D-SNP once a month.
 
 **Returning from incarceration or living in a PACE program.** Narrower circumstances, but Medicare does account for them.
 

@@ -3,14 +3,14 @@
      Reusable across the portfolio (engine specs, carrier comparison, food-safety DBs, glossaries, by-state tables). */}}
 {{ $key := .Get 0 }}{{ $d := index site.Data $key }}
 {{ with $d }}
-<div class="dtbl" data-cfg='{{ . | jsonify }}'>
+<div class="dtbl{{ if gt (len .rows) 12 }} dtbl-short{{ end }}" data-cfg='{{ . | jsonify }}'>
   {{ with .title }}<div class="dtbl-head">{{ . }}</div>{{ end }}
   <div class="dtbl-controls">
     {{ if ne .search false }}<input class="dtbl-search" type="search" placeholder="{{ .search_placeholder | default "Search…" }}" aria-label="Search table">{{ end }}
     <div class="dtbl-filters"></div>
     <span class="dtbl-count" aria-live="polite"></span>
   </div>
-  <div class="dtbl-scroll"><table class="dtbl-table"><thead></thead><tbody></tbody></table></div>
+  <div class="dtbl-scroll"><table class="dtbl-table"><thead><tr>{{ range .columns }}<th data-k="{{ .key }}" class="{{ if .wide }}dtbl-wide{{ end }}">{{ .label | safeHTML }}<span class="dtbl-arrow">▲▼</span></th>{{ end }}</tr></thead><tbody>{{ $cols := .columns }}{{ range $row := .rows }}<tr>{{ range $cols }}{{ $v := index $row .key }}<td data-l="{{ .label }}" class="{{ if .primary }}dtbl-primary{{ end }}{{ if .wide }} dtbl-wide{{ end }}">{{ if ne $v nil }}{{ $v | string | safeHTML }}{{ end }}</td>{{ end }}</tr>{{ end }}</tbody></table></div>
   {{ with .note }}<p class="dtbl-note">{{ . }}</p>{{ end }}
 </div>
 <style>

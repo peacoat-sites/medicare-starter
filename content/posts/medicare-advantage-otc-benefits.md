@@ -47,6 +47,8 @@ Your plan's OTC catalog is the only list that counts. Look up the exact product 
 
 Diabetes test strips and meters are a separate matter. Medicare covers those as medical supplies, so ask your plan before you spend OTC money on them.
 
+<p><a class="qc-cta" style="text-decoration:none" href="/medicare-advantage-extra-benefits/">See other extra benefits &rarr;</a></p>
+
 ## How much plans give
 
 Allowances have been shrinking.

@@ -56,7 +56,7 @@
         "@id": "{{ .Permalink }}"
       },
       "isPartOf": { "@id": "{{ .Site.BaseURL }}#website" }{{ if .Params.image }},
-      "image": {{ .Params.image | jsonify }}{{ end }}
+      "image": {{ .Params.image | absURL | jsonify }}{{ end }}
     },
     {
       "@type": "BreadcrumbList",

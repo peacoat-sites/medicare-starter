@@ -1,7 +1,7 @@
 ---
 title: "Medicare in Arizona: Plans, Coverage, and Enrollment Help"
 date: 2026-08-13T15:08:42.174532+00:00
-lastmod: 2026-12-27T00:56:46Z
+lastmod: 2027-01-01T23:44:50Z
 draft: false
 description: "Arizona Medicare plans include Original Medicare with Medigap, Advantage, and Part D. Options vary by county, from 43 plans in Maricopa to 5 in Graham."
 image: "/img/heroes/8376222.jpg"
@@ -32,11 +32,11 @@ faqs:
 
 The rest of this article compares Original Medicare and Medicare Advantage, explains the snowbird problem, covers Part D drug plans and Extra Help, and shows how to get free counseling through Arizona's SHIP program.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Arizona has one of the largest Medicare Advantage plan markets in the U.S., with 40+ plan options in major metro areas as of 2026.</li><li style="margin:5px 0">$0-premium Medicare Advantage plans are widely available in most Arizona counties.</li><li style="margin:5px 0">Arizona's SHIP program (called SHIP Arizona, run through the Arizona Department of Insurance) offers free one-on-one counseling.</li><li style="margin:5px 0">Part D drug plan costs vary dramatically by county; always use Medicare.gov's Plan Finder before enrolling.</li><li style="margin:5px 0">Snowbirds spending 6+ months in Arizona may need to update their Medicare plan to reflect their primary residence.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Arizona has one of the largest Medicare Advantage plan markets in the U.S., with 40+ plan options in major metro areas as of 2026.</li><li style="margin:5px 0">$0-premium Medicare Advantage plans are widely available in most Arizona counties.</li><li style="margin:5px 0">Arizona's SHIP program (run by the Arizona Department of Economic Security) offers free one-on-one counseling at 1-800-432-4040.</li><li style="margin:5px 0">Part D drug plan costs vary dramatically by county; always use Medicare.gov's Plan Finder before enrolling.</li><li style="margin:5px 0">Snowbirds spending 6+ months in Arizona may need to update their Medicare plan to reflect their primary residence.</li></ul></div>
 
 ## What Arizona's Medicare Landscape Actually Looks Like
 
-Maricopa County (metro Phoenix) is a Medicare Advantage goldmine, and that word is not used lightly. As of this year, beneficiaries there can choose from plans offered by UnitedHealthcare, Humana, Aetna, Blue Cross Blue Shield of Arizona, Cigna, Devoted Health, and several others. The competition keeps premiums low and benefits surprisingly rich. Some $0-premium plans include dental, vision, hearing, and even over-the-counter (OTC) allowances of $75 to $150 per quarter. That's not universal, and it won't last forever as the regulatory environment shifts, but right now it's real.
+Maricopa County (metro Phoenix) has the most Medicare Advantage plans of the Arizona counties listed below. As of this year, beneficiaries there can choose from plans offered by UnitedHealthcare, Humana, Aetna, Blue Cross Blue Shield of Arizona, Cigna, Devoted Health, and several others. The competition keeps premiums low and benefits surprisingly rich. Some $0-premium plans include dental, vision, hearing, and even over-the-counter (OTC) allowances of $75 to $150 per quarter. That's not universal, and it won't last forever as the regulatory environment shifts, but right now it's real.
 
 Pima County (Tucson) and Yavapai County (Prescott area) also have robust plan availability. Rural counties like Greenlee, La Paz, and Graham are a different story. There, [Original Medicare](/original-medicare-now-requires-prior-authorization-in-six-states/) (Parts A and B) plus a Medigap supplement may actually be the stronger choice, not because Advantage plans are bad in principle, but because limited provider networks in rural areas can create real headaches when you need a specialist two hours away.
 
@@ -81,7 +81,7 @@ The basic comparison is laid out below, because most articles either oversell Ad
 
 Original Medicare has no out-of-pocket maximum, which is a significant financial risk. A single hospital stay carries a $1,776 Part A deductible in 2027, and skilled nursing days 21-100 cost $222 per day, so a long hospitalization and rehab can add up quickly. That's why anyone choosing Original Medicare in Arizona should pair it with a Medigap (Medicare Supplement) policy. Plan G is currently the most popular for new enrollees, covering almost everything except the Part B deductible ($292 in 2027). Monthly premiums for Plan G in Arizona typically run between $90 and $200 depending on age, gender, tobacco use, and the insurer.
 
-Medigap premiums in Arizona appear to be fairly competitive compared to many other states, though no rigorous study is cited here, so treat that as a general impression rather than a established finding. Premiums vary by insurer, age, and zip code, so get quotes from several companies for the same plan letter before you decide.
+Medigap premiums in Arizona vary by insurer, age, and zip code, so get quotes from several companies for the same plan letter before you decide.
 
 ## The Snowbird Problem (It's Bigger Than You Think)
 
@@ -103,11 +103,9 @@ One underappreciated wrinkle in Arizona: the state doesn't have its own drug ass
 
 ## Getting Help: Arizona's SHIP Program
 
-Make [Arizona's SHIP program](https://www.shiphelp.org/) one of your first calls. SHIP stands for State Health Insurance Assistance Program, and in Arizona it operates through the Arizona Department of Insurance and Financial Institutions. The counselors are trained volunteers and staff who have no financial stake in what you enroll in. They're not selling you anything.
+Make [Arizona's SHIP program](https://www.shiphelp.org/ships/arizona/) one of your first calls. SHIP stands for State Health Insurance Assistance Program, and in Arizona it is run by the [Department of Economic Security, Division of Aging and Adult Services](https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011). The counselors are trained volunteers and staff who have no financial stake in what you enroll in. They're not selling you anything.
 
-You can reach Arizona SHIP by calling 1-800-432-4040. They offer appointments at locations throughout the state, including senior centers, libraries, and community health clinics. During Medicare's busiest periods, October through December, wait times for appointments can stretch to two to three weeks, so don't wait until November to call if you want help before the AEP deadline.
-
-SHIP counselors in high-volume areas like Phoenix tend to have deeper expertise with local plan markets, while counselors in rural counties may have less local knowledge simply due to fewer cases.
+You can reach Arizona SHIP by calling 1-800-432-4040. They offer appointments at locations throughout the state, including senior centers, libraries, and community health clinics. You may need to leave a message and wait for a call back, so don't wait until November to call if you want help before the AEP deadline.
 
 ## Sources
 
@@ -115,8 +113,8 @@ SHIP counselors in high-volume areas like Phoenix tend to have deeper expertise 
 - [CMS, 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles): Official 2027 amounts
 - [Medicare.gov](https://www.medicare.gov/): Official federal resource for plan comparison, Part D finder, and enrollment periods; current as of August 2026.
 - [Centers for Medicare & Medicaid Services (CMS) Medicare Plan Finder](https://www.medicare.gov/plan-compare/): County-level data on plan availability and premiums, 2026 plan year.
-- [Arizona Department of Insurance and Financial Institutions, SHIP Program](https://www.azinsurance.gov/): State-level counseling program information and contact details.
-- [SHIP Locator, shiphelp.org](https://www.shiphelp.org/): National directory for finding local SHIP counselors by state.
+- [CMS contacts directory, Arizona SHIP](https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011): The state agency that runs the program, and its phone number.
+- [shiphelp.org, Arizona](https://www.shiphelp.org/ships/arizona/): Arizona SHIP contact details.
 - [CMS, Medicare & You Handbook](https://www.medicare.gov/publications/10050-medicare-and-you.epub): Official CMS annual overview of Medicare benefits, costs, and coverage rules.
 
 ---
