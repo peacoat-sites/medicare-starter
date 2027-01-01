@@ -1,7 +1,7 @@
 ---
 title: "Original Medicare Now Requires Prior Authorization in Six States"
 date: 2026-07-21T15:50:34.307907+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-31T22:20:00Z
 draft: false
 description: "Original Medicare expands prior authorization requirements in six states."
 image: "/img/heroes/8441787.jpg"
@@ -17,36 +17,35 @@ affiliate_disclosure: true
 
 Most people with [Traditional Medicare](/traditional-medicare-has-no-spending-cap-a-new-bill-would-change-that/) have never had to ask permission before getting a test or procedure. You show your red-white-and-blue Medicare card, your doctor orders the service, and the claim gets paid. That's how it has always worked. But as of January 1, 2026, that assumption is no longer true for beneficiaries living in six specific states, and months into this experiment, a lot of people still don't know it applies to them.
 
-The program is called WISeR, which stands for Wasteful and Inappropriate Service Reduction. It's the first time in Medicare's 60-year history that the federal Centers for Medicare & Medicaid Services, or CMS, has required prior authorization inside Traditional Medicare (also called [Original Medicare](/switching-from-medicare-advantage-to-original-medicare/) or Part A and Part B). If you live in Arizona, New Jersey, Ohio, Oklahoma, Texas, or Washington, and your doctor wants to order one of 17 specific Part B procedures, the provider now has to get pre-approval before delivering that care. Miss that step and you could be on the hook for the bill yourself.
+The program is called WISeR, which stands for Wasteful and Inappropriate Service Reduction. It's run by the Centers for Medicare & Medicaid Services, or CMS, and applies to Traditional Medicare (also called [Original Medicare](/switching-from-medicare-advantage-to-original-medicare/) or Part A and Part B). If you live in Arizona, New Jersey, Ohio, Oklahoma, Texas, or Washington, and your doctor recommends one of 13 specific services, Medicare will review it. Technically, your doctor has a choice. They can ask for approval first, or do the procedure and have the claim [reviewed before Medicare pays it](https://www.cms.gov/priorities/innovation/files/wiser-provider-supplier-guide.pdf).
 
 Awareness is low even among people directly affected, so don't assume your doctor's office or anyone else has told you the rules changed. According to reporting from TIME in May 2026, beneficiaries and advocates are raising real concerns about confusion and care delays. The pilot runs all the way through December 31, 2031, after which CMS will decide whether to roll it out nationwide. That's not a small test. That's roughly six years of real patients experiencing a fundamentally different Medicare than the one they enrolled in. If you live in one of the six states, it's worth asking before any non-routine procedure whether prior authorization applies.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">WISeR is the first prior authorization program inside Traditional Medicare, active since January 1, 2026.</li><li style="margin:5px 0">Six states are affected: Arizona, New Jersey, Ohio, Oklahoma, Texas, and Washington.</li><li style="margin:5px 0">Seventeen specific Part B procedures require pre-approval before care is delivered.</li><li style="margin:5px 0">Medigap supplement plan holders (Plan G, Plan N, etc.) in those states are also subject to the rules.</li><li style="margin:5px 0">The pilot runs through December 31, 2031; CMS will then decide whether to expand it nationwide.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">WISeR brought approval reviews for certain services to Traditional Medicare on January 1, 2026.</li><li style="margin:5px 0">Six states are affected: Arizona, New Jersey, Ohio, Oklahoma, Texas, and Washington.</li><li style="margin:5px 0">Thirteen services are reviewed, either before you get the care or before Medicare pays the claim.</li><li style="margin:5px 0">Medigap supplement plan holders (Plan G, Plan N, etc.) in those states are also subject to the rules.</li><li style="margin:5px 0">The pilot runs through December 31, 2031; CMS will then decide whether to expand it nationwide.</li></ul></div>
 
-## Which 17 Procedures Are We Talking About?
+## Which 13 Services Need Approval?
 
-CMS hasn't published the full list in one easy consumer-facing document, which is itself part of the problem. But the procedures covered tend to cluster around services that have historically shown patterns of overuse or outright fraud. Think certain imaging services, some types of [durable medical equipment](/medicare-durable-medical-equipment-coverage/) (that's things like wheelchairs or home oxygen), and specific surgical procedures. Resource Medicare's November 2025 analysis of the WISeR rule noted that these 17 services were specifically selected because they appear frequently in fraud investigations and wasteful billing patterns.
+| Type of care | Services on the WISeR list |
+|---|---|
+| Back and neck | Epidural steroid injections for pain, cervical (neck) fusion, cement repair of spinal compression fractures |
+| Knee | Arthroscopic cleaning or trimming for an arthritic knee |
+| Nerve treatments | Electrical nerve stimulators, vagus nerve stimulation, phrenic nerve stimulators, nerve-destroying procedures such as those for trigeminal nerve pain |
+| Sleep apnea | Hypoglossal nerve stimulation |
+| Bladder control | Incontinence control devices, sacral nerve stimulators |
+| Sexual health | Diagnosis and treatment of impotence |
+| Wound care | Skin substitutes for leg and foot wounds that won't heal |
 
-Here's a simplified look at the categories and what the authorization requirement means in practice:
+That's 13 services in [CMS's July 2026 guide](https://www.cms.gov/priorities/innovation/files/wiser-provider-supplier-guide.pdf). Two more are on hold: deep brain stimulation and an image-guided procedure for spinal stenosis. They don't need WISeR approval now, but CMS says it will look at them again in a later year.
 
-| Service Category | Example Procedures | Prior Auth Required? |
-|---|---|---|
-| Advanced imaging | Certain MRI and CT scans | Yes, in WISeR pilot states |
-| Durable medical equipment | Specific home health devices | Yes, in WISeR pilot states |
-| Certain surgical services | Procedures flagged for overuse patterns | Yes, in WISeR pilot states |
-| Routine office visits | Standard evaluation and management | No |
-| Standard lab work | Blood panels, urinalysis | No |
-| Most Part A services | Hospital inpatient stays | No |
-
-The lack of a plain-English, complete list of the exact 17 procedures from CMS is a real gap. The best move right now is to ask your doctor's office to check before any non-routine procedure whether it requires prior authorization under WISeR. They should be checking anyway, but the system is new enough that not every practice has solid processes in place yet.
+MRI and CT scans, lab work, office visits, emergency care and inpatient-only procedures aren't part of WISeR. If you aren't sure about a procedure, ask your doctor's office whether its billing code is on the WISeR list.
 
 ## How the Review Process Actually Works
 
-Here's where it gets more interesting. CMS isn't using human reviewers alone to flag claims. According to analysis from Katten's QuickReads in November 2025, prior authorization contractors are using a combination of clinicians and AI-driven technology to review requests before care is delivered. The AI flags claims that look potentially wasteful or fraudulent, and then human clinicians make the final call.
+Here's where it gets more interesting. CMS isn't using human reviewers alone to flag claims. According to analysis from Katten's QuickReads in November 2025, prior authorization contractors are using a combination of clinicians and AI-driven technology to review requests before care is delivered. Reviewers use Medicare's existing coverage rules, and [a human clinician must review a request before it's turned down](https://www.cms.gov/priorities/innovation/files/wiser-provider-supplier-guide.pdf).
 
 That's a pretty significant shift in how Medicare oversight works. For proponents, it's a smarter, faster way to catch fraud before money goes out the door rather than chasing it afterward. For critics, the concern is real: an AI flagging a legitimate medical need as suspicious, a review that takes days, and a patient who needed that procedure last week. TIME's reporting in May 2026 captures both sides of this debate without sugarcoating it, and that tension is worth considering.
 
-CMS is also exploring a compliance-based exemption process in 2026. The idea is that high-performing providers who consistently show proper documentation could eventually be exempt from the pre-approval requirement. That would be a meaningful relief valve for experienced physicians with clean track records. But as of this writing, that process has been described as "being explored," so it may not yet be operational for most practices.
+Most decisions are due within three days, or two days if waiting could seriously harm your health. Since July 2026, doctors who have sent in at least 10 requests and had enough of them approved [can be exempted for at least a year](https://www.cms.gov/priorities/innovation/files/wiser-provider-supplier-guide.pdf).
 
 ## What This Means If You Have a Medigap Plan
 
@@ -58,9 +57,9 @@ This matters a lot because many people choose Medigap specifically to reduce pap
 
 If you live in Arizona, New Jersey, Ohio, Oklahoma, Texas, or Washington and you're on Traditional Medicare, here are the practical realities to keep in mind.
 
-Before any non-routine procedure, ask your doctor's office: "Is this one of the 17 WISeR procedures? Has prior authorization been requested?" Don't assume they've already built this into their workflow. Some practices are on top of it; some are not.
+Before any non-routine procedure, ask your doctor's office: "Is this one of the 13 WISeR services? Has prior authorization been requested?" Don't assume they've already built this into their workflow. Some practices are on top of it; some are not.
 
-If you get a prior authorization denial, you have the right to appeal. Medicare's appeals process hasn't changed. You can request a redetermination, and if that fails, there are multiple additional levels of appeal. GoodRx's overview of Medicare prior authorization notes that understanding your appeal rights is one of the most important protections available to beneficiaries in any prior authorization situation.
+If the request is turned down, that decision can't be appealed by itself. Your doctor can [send it again as many times as needed](https://www.cms.gov/priorities/innovation/files/wiser-provider-supplier-guide.pdf) with more records, and can ask to speak with a clinician who knows the condition. If you have the procedure anyway and Medicare denies the claim, your normal appeal rights apply. Before then, your doctor may ask you to sign a notice saying Medicare might not pay. Ask what you'd owe before you sign it. See [how Medicare appeals work](/medicare-appeals-process/).
 
 And if you're not sure whether WISeR applies to a specific service your doctor is recommending, call 1-800-MEDICARE (that's 1-800-633-4227) or visit Medicare.gov. The WISeR model is new enough that even some providers are still catching up.
 
@@ -68,7 +67,7 @@ The research on whether prior authorization programs actually improve care quali
 
 ## Sources
 
-- [Resource Medicare, Prior Approval Required for These 17 Services](https://www.resourcemedicare.com/post/new-medicare-changes-in-2026-prior-approval-required-for-these-17-services) (published November 4, 2025)
+- [CMS: WISeR Provider and Supplier Operational Guide, version 7.0](https://www.cms.gov/priorities/innovation/files/wiser-provider-supplier-guide.pdf) (July 24, 2026)
 - [TIME, Medicare's New Prior Approval Pilot: What You Need to Know](https://time.com/7313351/medicare-prior-authorization-pilot-states-concerns/) (published May 11, 2026)
 - [GoodRx, Does Medicare Require Prior Authorization?](https://www.goodrx.com/insurance/medicare/does-medicare-require-prior-authorization) (published September 26, 2025)
 - [Katten / QuickReads, Medicare Launches Prior Authorization Pilot for Six States](https://quickreads.ext.katten.com/post/102luvu/medicare-launches-prior-authorization-pilot-for-select-services-in-six-states-wh) (published November 18, 2025)
