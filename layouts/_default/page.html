@@ -19,7 +19,7 @@
       {{- range .Params.faqs }}
       <div class="faq-item">
         <h3 class="faq-question">{{ .q }}</h3>
-        <p class="faq-answer">{{ .a }}</p>
+        <p class="faq-answer">{{ .a | markdownify }}</p>
       </div>
       {{- end }}
     </div>
